@@ -1,0 +1,42 @@
+{
+  "url": "https://www.cc-ai.cn/fable-games/games/randomgame/index.html",
+  "final_url": "https://www.cc-ai.cn/fable-games/games/randomgame/index.html",
+  "slug": "dawnward",
+  "title": "Dawnward",
+  "description": "",
+  "captured_at": "2026-12-06T15:01:24.462154+00:00",
+  "assets": {
+    "https://www.cc-ai.cn/fable-games/games/_shared/fonts.css": {
+      "path": "site/fable-games/games/_shared/fonts.css",
+      "content_type": "text/css",
+      "size": 4556,
+      "status": 200
+    },
+    "https://www.cc-ai.cn/fable-games/games/randomgame/index.html": {
+      "path": "index.html",
+      "content_type": "text/html",
+      "size": 677601,
+      "status": 200
+    },
+    "https://www.cc-ai.cn/fable-games/games/_shared/fonts/outfit-latin-400-normal.woff2": {
+      "path": "site/fable-games/games/_shared/fonts/outfit-latin-400-normal.woff2",
+      "content_type": "font/woff2",
+      "size": 14032,
+      "status": 200
+    },
+    "https://www.cc-ai.cn/fable-games/games/_shared/fonts/cinzel-latin-800-normal.woff2": {
+      "path": "site/fable-games/games/_shared/fonts/cinzel-latin-800-normal.woff2",
+      "content_type": "font/woff2",
+      "size": 15260,
+      "status": 200
+    },
+    "https://www.cc-ai.cn/fable-games/games/_shared/fonts/outfit-latin-600-normal.woff2": {
+      "path": "site/fable-games/games/_shared/fonts/outfit-latin-600-normal.woff2",
+      "content_type": "font/woff2",
+      "size": 14140,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

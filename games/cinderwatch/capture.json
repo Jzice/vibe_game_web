@@ -1,0 +1,18 @@
+{
+  "url": "https://kevintngo.github.io/cinderwatch/",
+  "final_url": "https://kevintngo.github.io/cinderwatch/",
+  "slug": "cinderwatch",
+  "title": "Cinderwatch",
+  "description": "Cinderwatch: a self-playing 3D isometric tower defense in a single HTML file.",
+  "captured_at": "2026-12-06T13:41:11.785376+00:00",
+  "assets": {
+    "https://kevintngo.github.io/cinderwatch/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 1110764,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

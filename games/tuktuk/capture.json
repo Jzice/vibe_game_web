@@ -1,0 +1,66 @@
+{
+  "url": "https://www.cc-ai.cn/fable-games/games/tuktuk/index.html",
+  "final_url": "https://www.cc-ai.cn/fable-games/games/tuktuk/index.html",
+  "slug": "tuktuk",
+  "title": "توك توك: وسّع يا باشا",
+  "description": "لعبة توك توك تلاتية الأبعاد في شارع مصري. كل حاجة فيها مرسومة بالكود.",
+  "captured_at": "2026-12-06T15:04:54.361006+00:00",
+  "assets": {
+    "https://www.cc-ai.cn/fable-games/games/tuktuk/index.html": {
+      "path": "index.html",
+      "content_type": "text/html",
+      "size": 4165,
+      "status": 200
+    },
+    "https://www.cc-ai.cn/fable-games/games/_shared/fonts.css": {
+      "path": "site/fable-games/games/_shared/fonts.css",
+      "content_type": "text/css",
+      "size": 4556,
+      "status": 200
+    },
+    "https://www.cc-ai.cn/fable-games/games/_shared/fonts/cairo-latin-900-normal.woff2": {
+      "path": "site/fable-games/games/_shared/fonts/cairo-latin-900-normal.woff2",
+      "content_type": "font/woff2",
+      "size": 15240,
+      "status": 200
+    },
+    "https://www.cc-ai.cn/fable-games/games/tuktuk/game.js": {
+      "path": "site/fable-games/games/tuktuk/game.js",
+      "content_type": "application/javascript",
+      "size": 39856,
+      "status": 200
+    },
+    "https://www.cc-ai.cn/fable-games/games/_shared/fonts/cairo-latin-600-normal.woff2": {
+      "path": "site/fable-games/games/_shared/fonts/cairo-latin-600-normal.woff2",
+      "content_type": "font/woff2",
+      "size": 15280,
+      "status": 200
+    },
+    "https://www.cc-ai.cn/fable-games/games/_shared/fonts/cairo-arabic-900-normal.woff2": {
+      "path": "site/fable-games/games/_shared/fonts/cairo-arabic-900-normal.woff2",
+      "content_type": "font/woff2",
+      "size": 14020,
+      "status": 200
+    },
+    "https://www.cc-ai.cn/fable-games/games/_shared/fonts/cairo-arabic-600-normal.woff2": {
+      "path": "site/fable-games/games/_shared/fonts/cairo-arabic-600-normal.woff2",
+      "content_type": "font/woff2",
+      "size": 13896,
+      "status": 200
+    },
+    "https://www.cc-ai.cn/fable-games/games/tuktuk/three.module.js": {
+      "path": "site/fable-games/games/tuktuk/three.module.js",
+      "content_type": "application/javascript",
+      "size": 658900,
+      "status": 200
+    },
+    "https://www.cc-ai.cn/fable-games/games/tuktuk/three.core.js": {
+      "path": "site/fable-games/games/tuktuk/three.core.js",
+      "content_type": "application/javascript",
+      "size": 1474799,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

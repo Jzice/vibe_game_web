@@ -1,0 +1,24 @@
+{
+  "url": "https://www.cc-ai.cn/fable-games/games/gametest/index.html",
+  "final_url": "https://www.cc-ai.cn/fable-games/games/gametest/index.html",
+  "slug": "apex-circuit",
+  "title": "Apex Circuit",
+  "description": "",
+  "captured_at": "2026-12-06T15:02:47.177011+00:00",
+  "assets": {
+    "https://www.cc-ai.cn/fable-games/games/gametest/index.html": {
+      "path": "index.html",
+      "content_type": "text/html",
+      "size": 76832,
+      "status": 200
+    },
+    "https://www.cc-ai.cn/fable-games/games/_shared/three/build/three.module.min.js": {
+      "path": "site/fable-games/games/_shared/three/build/three.module.min.js",
+      "content_type": "application/javascript",
+      "size": 670681,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

@@ -1,0 +1,48 @@
+{
+  "url": "https://www.cc-ai.cn/fable-games/games/fivemin/index.html",
+  "final_url": "https://www.cc-ai.cn/fable-games/games/fivemin/index.html",
+  "slug": "universo",
+  "title": "Becario del Universo",
+  "description": "",
+  "captured_at": "2026-12-06T14:59:41.982741+00:00",
+  "assets": {
+    "https://www.cc-ai.cn/fable-games/games/fivemin/index.html": {
+      "path": "index.html",
+      "content_type": "text/html",
+      "size": 49244,
+      "status": 200
+    },
+    "https://www.cc-ai.cn/fable-games/games/_shared/fonts.css": {
+      "path": "site/fable-games/games/_shared/fonts.css",
+      "content_type": "text/css",
+      "size": 4556,
+      "status": 200
+    },
+    "https://www.cc-ai.cn/fable-games/games/_shared/fonts/courier-prime-latin-400-normal.woff2": {
+      "path": "site/fable-games/games/_shared/fonts/courier-prime-latin-400-normal.woff2",
+      "content_type": "font/woff2",
+      "size": 18640,
+      "status": 200
+    },
+    "https://www.cc-ai.cn/fable-games/games/_shared/fonts/courier-prime-latin-700-normal.woff2": {
+      "path": "site/fable-games/games/_shared/fonts/courier-prime-latin-700-normal.woff2",
+      "content_type": "font/woff2",
+      "size": 19348,
+      "status": 200
+    },
+    "https://www.cc-ai.cn/fable-games/games/_shared/fonts/courier-prime-latin-400-italic.woff2": {
+      "path": "site/fable-games/games/_shared/fonts/courier-prime-latin-400-italic.woff2",
+      "content_type": "font/woff2",
+      "size": 21556,
+      "status": 200
+    },
+    "https://www.cc-ai.cn/fable-games/games/_shared/fonts/bungee-latin-400-normal.woff2": {
+      "path": "site/fable-games/games/_shared/fonts/bungee-latin-400-normal.woff2",
+      "content_type": "font/woff2",
+      "size": 14344,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

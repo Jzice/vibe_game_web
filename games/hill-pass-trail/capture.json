@@ -1,0 +1,18 @@
+{
+  "url": "https://ni4180.kicp.fun/",
+  "final_url": "https://ni4180.kicp.fun/",
+  "slug": "hill-pass-trail",
+  "title": "HILL PASS TRAIL — Endless Rainy Mountain Rally",
+  "description": "",
+  "captured_at": "2026-12-06T13:40:40.113241+00:00",
+  "assets": {
+    "https://ni4180.kicp.fun/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 739904,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

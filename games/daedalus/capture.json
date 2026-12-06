@@ -1,0 +1,18 @@
+{
+  "url": "https://www.cc-ai.cn/fable-games/games/daedalus/index.html",
+  "final_url": "https://www.cc-ai.cn/fable-games/games/daedalus/index.html",
+  "slug": "daedalus",
+  "title": "DAEDALUS",
+  "description": "",
+  "captured_at": "2026-12-06T14:59:04.171197+00:00",
+  "assets": {
+    "https://www.cc-ai.cn/fable-games/games/daedalus/index.html": {
+      "path": "index.html",
+      "content_type": "text/html",
+      "size": 124424,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.cc-ai.cn/fable-games/games/towerdefence/index.html",
+  "final_url": "https://www.cc-ai.cn/fable-games/games/towerdefence/index.html",
+  "slug": "pathogen-defence",
+  "title": "Pathogen Defence",
+  "description": "",
+  "captured_at": "2026-12-06T15:03:58.775783+00:00",
+  "assets": {
+    "https://www.cc-ai.cn/fable-games/games/towerdefence/index.html": {
+      "path": "index.html",
+      "content_type": "text/html",
+      "size": 220964,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}
