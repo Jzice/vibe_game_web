@@ -1,0 +1,30 @@
+{
+  "url": "https://cell.rockeymen.xyz/",
+  "final_url": "https://cell.rockeymen.xyz/",
+  "slug": "cell",
+  "title": "Cell Atlas · Plant & Human Cells",
+  "description": "",
+  "captured_at": "2026-12-07T04:19:39.627513+00:00",
+  "assets": {
+    "https://cell.rockeymen.xyz/": {
+      "path": "index.html",
+      "content_type": "text/html",
+      "size": 689404,
+      "status": 200
+    },
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092": {
+      "path": "_remote/static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "content_type": "text/javascript;charset=UTF-8",
+      "size": 31853,
+      "status": 200
+    },
+    "https://cell.rockeymen.xyz/cdn-cgi/rum?": {
+      "path": "cdn-cgi/rum",
+      "content_type": "text/plain",
+      "size": 0,
+      "status": 204
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

@@ -1,0 +1,363 @@
+{
+  "pageTitle": "Earnings | Tesana",
+  "title": "Earnings",
+  "subtitle": "Get paid for verified video views and game plays. Cash out weekly.",
+  "loading": "Loading earnings...",
+  "submitButton": "Submit a clip",
+  "tabs": {
+    "submissions": "Your clips",
+    "accounts": "Accounts",
+    "byGame": "By game",
+    "payouts": "Payouts"
+  },
+  "accounts": {
+    "addTitle": "Link a social account",
+    "addSubtitle": "Verify the accounts you post from so your clips can be approved for earnings.",
+    "handlePlaceholder": "@yourhandle or profile URL",
+    "add": "Add",
+    "adding": "Adding...",
+    "addError": "Couldn't add that account. Check the handle and try again.",
+    "loading": "Loading accounts...",
+    "empty": "No linked accounts yet. Add the accounts you post your clips from.",
+    "remove": "Remove",
+    "verifiedOn": "Verified {{date}}",
+    "instructions": "Add the token below to your {{platform}} bio, then click Verify.",
+    "copy": "Copy",
+    "copied": "Copied",
+    "verifyNow": "Verify now",
+    "verifying": "Verifying...",
+    "redditManual": "Reddit is verified manually. Keep the token in your bio — we'll review it shortly.",
+    "bioHintGeneric": "Put the token anywhere in your public profile bio.",
+    "bioHint": {
+      "tiktok": "TikTok app → Profile → Edit profile → Bio.",
+      "instagram": "Instagram → Edit profile → Bio.",
+      "youtube": "YouTube Studio → Customization → Basic info → Description.",
+      "facebook": "Your Facebook Page → About → Intro / Bio.",
+      "x": "X → Edit profile → Bio.",
+      "reddit": "Reddit → Settings → Profile → About (manual review)."
+    },
+    "status": {
+      "pending": "Not verified",
+      "verifying": "Checking...",
+      "verified": "Verified",
+      "failed": "Not found yet",
+      "revoked": "Revoked"
+    }
+  },
+  "stats": {
+    "lifetime": "Lifetime earned",
+    "pending": "Pending payout",
+    "pendingMinimum": "Auto-paid weekly above {{minimum}}",
+    "lastPayout": "Last payout",
+    "noPayoutYet": "No payouts yet",
+    "connect": {
+      "readyTitle": "Stripe Connect is ready",
+      "readySubtitle": "Earnings cash out automatically on Mondays.",
+      "continueTitle": "Finish Stripe onboarding",
+      "notSetupTitle": "Set up Stripe to receive payouts",
+      "notSetupSubtitle": "You can submit clips and earn — but you'll need a payout account before you can cash out.",
+      "openDashboard": "Open Stripe dashboard",
+      "continueOnboarding": "Continue onboarding",
+      "startOnboarding": "Set up payouts"
+    }
+  },
+  "vertical": {
+    "viewsTitle": "Social view earnings",
+    "viewsSub": "{{units}} verified views",
+    "playsTitle": "Game play earnings",
+    "playsSub": "{{units}} verified plays",
+    "coinsTitle": "In-game purchase earnings",
+    "coinsSub": "{{count}} purchases",
+    "otherTitle": "Prizes and settlements"
+  },
+  "chart": {
+    "last30Days": "Last 30 days",
+    "tooltip": "${{plays}} plays · ${{views}} views",
+    "legendPlays": "Plays",
+    "legendViews": "Views",
+    "tooltipTotal": "${{total}} earned",
+    "legendCoins": "Purchases"
+  },
+  "status": {
+    "fetching_metadata": "Checking...",
+    "pending": "Pending",
+    "under_review": "Under review",
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "paused": "Paused"
+  },
+  "rejectionReason": {
+    "not_tesana": "Doesn't feature a Tesana game",
+    "low_quality": "Low quality / off-topic",
+    "duplicate": "Duplicate submission",
+    "policy": "Violates content policy",
+    "ownership": "You don't own this footage",
+    "inactive": "Post no longer accessible",
+    "invalid_url": "Not a supported post link",
+    "stale_post": "Posted more than 24 hours ago",
+    "ownership_unverified": "Account isn't a verified linked account",
+    "other": "See review notes"
+  },
+  "table": {
+    "loading": "Loading clips...",
+    "emptyTitle": "No clips submitted yet",
+    "emptySubtitle": "Post a clip of your game on TikTok, Reddit, Instagram, YouTube, or Facebook and submit the link to start earning per 1k views.",
+    "emptyCta": "Submit your first clip",
+    "cancel": "Cancel",
+    "posted": "Posted {{date}}",
+    "col": {
+      "clip": "Clip",
+      "game": "Game",
+      "views": "Views",
+      "earned": "Earned",
+      "status": "Status"
+    }
+  },
+  "byGame": {
+    "empty": "No earnings by game yet. Submit a clip or add services to a game to start filling this in.",
+    "detail": "Open game",
+    "col": {
+      "game": "Game",
+      "views": "From views",
+      "plays": "From plays",
+      "coins": "From purchases",
+      "other": "Other",
+      "total": "Total"
+    }
+  },
+  "payouts": {
+    "empty": "No payouts yet. Your balance is sent to your bank every Monday once it reaches ${{minimum}}.",
+    "state": {
+      "pending": "Pending",
+      "processing": "Processing",
+      "paid": "Paid",
+      "failed": "Failed",
+      "cancelled": "Cancelled"
+    },
+    "col": {
+      "date": "Paid on",
+      "period": "Period",
+      "amount": "Amount",
+      "status": "Status",
+      "transfer": "Transfer ID"
+    }
+  },
+  "submitModal": {
+    "title": "Submit a clip for earnings",
+    "subtitle": "Paste the public URL of your TikTok, Instagram, YouTube, Facebook, X, or Reddit post that features your game.",
+    "urlLabel": "Post URL",
+    "urlHint": "Accepted: direct TikTok, Instagram, YouTube, Facebook, X, or Reddit post links.",
+    "invalidUrl": "That's not a supported post link. Paste the direct URL to a TikTok, Instagram, YouTube, Facebook, X, or Reddit post.",
+    "verifyFirstTitle": "Verify @{{handle}} first",
+    "verifyFirstBody": "Add and verify this account under the Accounts tab before submitting its posts for earnings.",
+    "ownershipNote": "Make sure the account that posted this is verified under the Accounts tab, or it may be rejected.",
+    "gameLabel": "Game featured in this clip",
+    "pickGame": "Pick a game...",
+    "loadingGames": "Loading your games...",
+    "rateTitle": "How much you earn",
+    "rateTier1": "$4 per 1k views (first 10k)",
+    "rateTier2": "$3 per 1k (10k–100k), $2 per 1k (100k–1M)",
+    "rateTier3": "$1.25 per 1k after 1M views — pays out weekly",
+    "submit": "Submit for review",
+    "submitting": "Submitting...",
+    "close": "Close",
+    "genericError": "Submission failed. Please try again.",
+    "legalFootnote": "By submitting, you confirm you own the footage and agree to the earnings program terms."
+  },
+  "terms": {
+    "title": "Tesana Earnings — Terms",
+    "subtitle": "A few quick rules before your first payout. The Earnings Program is available on paid (Pro and up) plans, and payouts run through Stripe.",
+    "close": "Close",
+    "rates": {
+      "title": "Tiered CPM rates",
+      "body": "Views earn $4–$1.25 per 1,000 depending on tier. Plays earn $0.08–$0.03 each (highest on the first 1,000). Rates and caps may change at any time."
+    },
+    "payout": {
+      "title": "Weekly payouts",
+      "body": "Eligible balances above the minimum are transferred to your Stripe Connect account every Monday. Sub-minimum balances roll over."
+    },
+    "fraud": {
+      "title": "Anti-fraud rules",
+      "body": "Tesana verifies all views and plays. Payments may be paused or reversed if we detect botted views, duplicate IPs, or content that doesn't feature a Tesana game."
+    },
+    "taxes": {
+      "title": "Taxes",
+      "body": "You are responsible for any taxes on your earnings. Stripe will issue 1099-K / equivalent forms when applicable."
+    },
+    "agreeCopy": "I confirm I own the rights to any footage I submit and agree to the Tesana Earnings Program terms.",
+    "accept": "Accept and enable payouts",
+    "accepting": "Saving..."
+  },
+  "firstGamePrompt": {
+    "title": "You built your first game!",
+    "subtitle": "Now turn it into income. Share a clip on social media or get plays on Tesana — we pay you per verified view and per verified play.",
+    "shareCta": "Share & earn",
+    "learnCta": "See how earnings work",
+    "later": "Maybe later",
+    "close": "Close",
+    "statViews": "$2–$4",
+    "statViewsSub": "per 1k views",
+    "statPlays": "Up to $0.08",
+    "statPlaysSub": "per play",
+    "statPayout": "Weekly",
+    "statPayoutSub": "Stripe payouts"
+  },
+  "callout": {
+    "studioTitle": "Earn from this game",
+    "studioBody": "Submit a clip on TikTok or Reddit to get paid per verified view, plus a CPM on every play.",
+    "studioCta": "Set up earnings",
+    "publishedTitle": "Game is live — start earning",
+    "publishedBody": "Post a clip and Tesana will pay you $2–$4 per 1k views.",
+    "publishedCta": "Submit a clip",
+    "settingsTitle": "Open the full earnings dashboard",
+    "settingsBody": "See your CPM payouts from clips and plays, manage submitted clips, and view payout history.",
+    "settingsCta": "View earnings dashboard"
+  },
+  "dashboardBanner": {
+    "title": "Earn money from your games",
+    "body": "Start earning by sharing your games on social media. We pay $2–$4 per 1k views.",
+    "cta": "Get started",
+    "dismiss": "Dismiss"
+  },
+  "onboardingHint": "Pro tip: every game you build can earn you money — $2–$4 per 1k views on TikTok / Reddit, plus a CPM on plays.",
+  "publishBanner": {
+    "title": "Earn from clips",
+    "body": "Post a clip on TikTok / Reddit and we'll pay you per 1k views.",
+    "cta": "Submit clip"
+  },
+  "menuItem": "Earn money",
+  "landing": {
+    "pageTitle": "Earn money making games | Tesana",
+    "metaDescription": "Make a game on Tesana, share a clip on TikTok or Reddit, and get paid per 1k views and per play. Cash out weekly via Stripe.",
+    "hero": {
+      "badge": "New: Tesana Earnings Program",
+      "titleLine1": "Make a game.",
+      "titleLine2": "Share it. Earn money.",
+      "subtitle": "Tesana pays creators per verified view of their gameplay clips, and per verified play of their games. Average viral post: $290. Cash out via Stripe weekly.",
+      "startCta": "Start earning",
+      "estimateCta": "Estimate your earnings"
+    },
+    "howItWorks": {
+      "title": "How it works",
+      "subtitle": "Three simple steps from idea to income.",
+      "step1Title": "Make a game",
+      "step1Body": "Describe your idea — Tesana builds it. Done in minutes, playable in your browser.",
+      "step2Title": "Share a clip",
+      "step2Body": "Post a clip of your game on TikTok, Reddit, Instagram, YouTube, or X. Submit the link to Tesana.",
+      "step3Title": "Get paid",
+      "step3Body": "We track verified views + plays and pay you per 1k views and per play. Stripe payouts every Monday."
+    },
+    "calculator": {
+      "title": "How much can you earn?",
+      "subtitle": "Move the sliders. Real-time math from our actual rate card.",
+      "viewsLabel": "Views on social media",
+      "viewsCount": "{{views}} views",
+      "playsLabel": "Plays on Tesana",
+      "playsCount": "{{plays}} plays",
+      "earns": "earns <bold>${{amount}}</bold>",
+      "estimatedLabel": "Estimated earnings",
+      "makeFirstGame": "Make your first game"
+    },
+    "rates": {
+      "title": "Rate card",
+      "subtitle": "Two independent earning rails. You can earn from one, the other, or both.",
+      "viewCpm": {
+        "title": "Social view CPM",
+        "body": "Tiered CPM that pays the most for early traction.",
+        "tier1Range": "0 – 10k",
+        "tier2Range": "10k – 100k",
+        "tier3Range": "100k – 1M",
+        "tier4Range": "1M+",
+        "tierSub": "per 1k views"
+      },
+      "playCpm": {
+        "title": "Game play CPM",
+        "body": "Highest rate on your first plays — every game starts paying right away.",
+        "tier1Range": "First 1,000",
+        "tier2Range": "1,000 – 10,000",
+        "tier3Range": "10,000+",
+        "tierSub": "per play"
+      }
+    },
+    "examples": {
+      "title": "Real-world examples",
+      "indieHit": "Indie hit",
+      "tikTokSuccess": "TikTok success",
+      "goingViral": "Going viral",
+      "bigBreak": "Big break",
+      "viewsCount": "{{views}} views",
+      "playsCount": "{{plays}} plays"
+    },
+    "faq": {
+      "title": "FAQ",
+      "q1": {
+        "q": "How do I get paid?",
+        "a": "You connect a Stripe Connect Express account from your earnings dashboard. We send weekly transfers every Monday for any pending balance over the minimum payout."
+      },
+      "q2": {
+        "q": "How are views counted?",
+        "a": "We poll TikTok, Instagram, YouTube, X, and Reddit periodically and credit you for the verified view count delta. Views are independently checked for fraud — botted views never get paid out."
+      },
+      "q3": {
+        "q": "How are plays counted?",
+        "a": "A play counts when a unique player spends 30+ seconds in your game with at least a few interactions. We filter for bots, datacenter IPs, and duplicate sessions."
+      },
+      "q4": {
+        "q": "Which plans can earn?",
+        "a": "The Creator Earnings Program is available on paid plans (Pro and up). You'll also connect a Stripe account to withdraw your earnings to your bank."
+      },
+      "q5": {
+        "q": "What about taxes?",
+        "a": "You are responsible for any taxes on your earnings. Stripe will issue 1099-K or equivalent tax documents when applicable."
+      },
+      "q6": {
+        "q": "Can my submission get rejected?",
+        "a": "Yes — we only pay for clips that actually feature a Tesana game and that you own. We'll show you the rejection reason in your dashboard so you can resubmit."
+      }
+    },
+    "footer": {
+      "title": "Your first paycheck is one game away.",
+      "subtitle": "Build any game, share a clip, get paid. Free to start.",
+      "startCta": "Start earning",
+      "pricingCta": "See pricing"
+    }
+  },
+  "leaderboard": {
+    "title": "Top earners this month",
+    "subtitle": "Real creators, real payouts. Live updated from our earnings ledger.",
+    "topCreators": "Top creators",
+    "noCreators": "No verified earnings this month yet.",
+    "payoutEntries_one": "{{count}} payout entry",
+    "payoutEntries_other": "{{count}} payout entries",
+    "topClips": "Top clips",
+    "noClips": "No verified clips yet — your shot at #1.",
+    "platformClip": "{{platform}} clip",
+    "platformAndViews": "{{platform}} · {{views}} views"
+  },
+  "iap": {
+    "error": "Couldn't load this game's sales. Try again in a moment.",
+    "empty": "No in-game purchases yet. Sales will show up here as players buy from your shop.",
+    "stat": {
+      "earned": "Earned",
+      "sales": "Sales",
+      "refunded": "Refunded",
+      "coins": "Coins spent"
+    },
+    "window": "Last {{days}} days · {{sales}} sales · {{earned}}",
+    "windowOption": "{{days}}d",
+    "tooltip": "{{sales}} sales · {{earned}}",
+    "itemsTitle": "What sold",
+    "col": {
+      "item": "Item",
+      "sold": "Sold",
+      "coins": "Coins",
+      "earned": "Earned",
+      "lastSold": "Last sold"
+    },
+    "refundCount": "({{count}} refunded)",
+    "refunded": "Refunded",
+    "recentTitle": "Recent sales",
+    "coins": "{{coins}} coins",
+    "unlabelled": "Item not recorded"
+  }
+}

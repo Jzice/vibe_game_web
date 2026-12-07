@@ -1,0 +1,9 @@
+{
+  "url": "https://dc5fzrbo8ssfx.cloudfront.net/laas/",
+  "slug": "laas",
+  "title": "",
+  "description": "",
+  "assets": {},
+  "failures": [],
+  "error": "Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://dc5fzrbo8ssfx.cloudfront.net/laas/\", waiting until \"domcontentloaded\"\n"
+}

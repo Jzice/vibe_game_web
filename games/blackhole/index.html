@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pocket Black Hole</title>
+<meta name="description" content="A real-time black hole in your browser. Every pixel is a light ray traced backwards through curved space. Orbit it, switch gravity off, fall in.">
+<link rel="canonical" href="./index.html/">
+<link rel="icon" href="./_offline-stub.png" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pocket Black Hole">
+<meta property="og:description" content="A real-time black hole in your browser. Every pixel is a light ray traced backwards through curved space. Orbit it, switch gravity off, fall in.">
+<meta property="og:url" content="./index.html/">
+<meta property="og:image" content="./index.html/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="./index.html/og.png">
+<style>
+:root { padding: env(safe-area-inset-top, 0px) 0 env(safe-area-inset-bottom, 0px); box-sizing: border-box; }
+body { margin: 0; }
+[hidden] { display: none !important; }
+</style>
+<link rel="stylesheet" href="./_remote/fonts.googleapis.com/css2__q_family_Instrument_Serif_ital_0_1_family_IBM_Plex_Mono_wght_400_500_display_swap">
+<style>
+/* Layout: the simulation is the whole screen; a quiet instrument readout sits on its edges. Single dark look by choice. */
+:root {
+  color-scheme: dark;
+  --void: #020204;
+  --ink: #f3ead9;
+  --dim: #9b9384;
+  --ember: #ffb066;
+  --line: rgba(243, 234, 217, 0.18);
+  --panel: rgba(8, 7, 10, 0.62);
+  --scrim: rgba(2, 2, 4, 0.82);
+  --display: "Instrument Serif", "Iowan Old Style", Georgia, serif;
+  --data: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+html, body { height: 100%; }
+body {
+  background: var(--void); color: var(--ink);
+  font-family: var(--data); font-size: 12px;
+  overflow: hidden; position: relative;
+}
+canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+#view { touch-action: none; cursor: grab; }
+#view:active { cursor: grabbing; }
+#bloom { pointer-events: none; mix-blend-mode: screen; filter: contrast(2.6) brightness(0.75) blur(16px); opacity: 0.85; }
+.hud {
+  position: absolute; inset: 0; pointer-events: none;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 18px;
+  display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+  background: linear-gradient(to bottom, var(--scrim), transparent 24%, transparent 74%, var(--scrim));
+}
+.top { display: flex; flex-direction: column; gap: 4px; max-width: 34rem; }
+h1 { margin: 0; font-family: var(--display); font-weight: 400; font-style: italic; font-size: clamp(30px, 5vw, 52px); line-height: 1; letter-spacing: -0.01em; }
+.sub { margin: 0; color: var(--ink); opacity: 0.72; letter-spacing: 0.04em; line-height: 1.5; }
+.bottom { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 14px; }
+.read { display: flex; gap: 22px; flex-wrap: wrap; font-variant-numeric: tabular-nums; }
+.read div { display: flex; flex-direction: column; gap: 3px; }
+.read span { color: var(--ink); opacity: 0.7; text-transform: uppercase; letter-spacing: 0.12em; font-size: 10px; }
+.read b { font-weight: 500; font-size: 15px; color: var(--ink); }
+.ctl {
+  pointer-events: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px;
+  background: var(--panel); border: 1px solid var(--line); padding: 10px 12px;
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+}
+.ctl label { display: flex; align-items: center; gap: 7px; cursor: pointer; letter-spacing: 0.04em; white-space: nowrap; }
+.ctl input[type="checkbox"] { accent-color: var(--ember); width: 15px; height: 15px; margin: 0; }
+.ctl input[type="range"] { accent-color: var(--ember); width: 110px; }
+button {
+  font: inherit; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer;
+  color: var(--void); background: var(--ember); border: 0; padding: 9px 14px;
+}
+button:hover { background: var(--ink); }
+button:disabled { opacity: 0.45; cursor: default; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+#veil { position: absolute; inset: 0; background: var(--void); opacity: 0; pointer-events: none; display: grid; place-items: center; text-align: center; padding: 24px; }
+#veil p { margin: 0; font-family: var(--display); font-style: italic; font-size: clamp(24px, 4.5vw, 44px); line-height: 1.15; max-width: 18em; text-wrap: balance; opacity: 0; transition: opacity 1.2s; }
+#veil.say p { opacity: 1; }
+#err { position: absolute; inset: 0; display: grid; place-items: center; padding: 24px; text-align: center; color: var(--dim); white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<canvas id="view" aria-label="Real-time simulation of a black hole with an accretion disk. Drag to orbit, scroll or pinch to zoom."></canvas>
+<canvas id="bloom" aria-hidden="true"></canvas>
+<div id="err" hidden></div>
+
+<div class="hud">
+  <div class="top">
+    <h1>Pocket Black Hole</h1>
+    <p class="sub">Every pixel is a light ray traced backwards through curved space. Drag to orbit. Scroll or pinch to get closer.</p>
+  </div>
+  <div class="bottom">
+    <div class="read" aria-live="off">
+      <div><span>Distance, in horizon radii</span><b id="rDist">18.0</b></div>
+      <div><span>1 s here, outside</span><b id="rTime">1.029 s</b></div>
+      <div><span>Sky you can still see</span><b id="rSky">99%</b></div>
+    </div>
+    <div class="ctl">
+      <label><input type="checkbox" id="lens" checked> Gravity bends light</label>
+      <label><input type="checkbox" id="dop" checked> Doppler beaming</label>
+      <label>Heat <input type="range" id="temp" min="2500" max="14000" step="100" value="6200"></label>
+      <button id="fall" type="button">Fall in</button>
+    </div>
+  </div>
+</div>
+<div id="veil"><p>Event horizon.<br>From here, every direction points inward.</p></div>
+
+<script>
+(function () {
+  var cv = document.getElementById('view');
+  var bl = document.getElementById('bloom');
+  var errBox = document.getElementById('err');
+  function fail(msg) { errBox.hidden = false; errBox.textContent = msg; }
+
+  var gl = cv.getContext('webgl', { antialias: false, alpha: false, powerPreference: 'high-performance' });
+  if (!gl) { fail('This browser has no WebGL, so the simulation cannot run here.'); return; }
+  var bctx = bl.getContext('2d');
+
+  var VS = 'attribute vec2 a; void main(){ gl_Position = vec4(a, 0.0, 1.0); }';
+  var FS = [
+  'precision highp float;',
+  'uniform vec2 uRes; uniform float uTime; uniform vec3 uCam; uniform mat3 uBasis;',
+  'uniform float uLens, uDop, uTemp, uFov;',
+  'const float RIN = 3.0; const float ROUT = 11.5;',
+  'float h13(vec3 p){ p = fract(p * 0.1031); p += dot(p, p.zyx + 31.32); return fract((p.x + p.y) * p.z); }',
+  'float n3(vec3 x){ vec3 i = floor(x); vec3 f = fract(x); f = f*f*(3.0-2.0*f);',
+  '  return mix(mix(mix(h13(i), h13(i+vec3(1.,0.,0.)), f.x), mix(h13(i+vec3(0.,1.,0.)), h13(i+vec3(1.,1.,0.)), f.x), f.y),',
+  '             mix(mix(h13(i+vec3(0.,0.,1.)), h13(i+vec3(1.,0.,1.)), f.x), mix(h13(i+vec3(0.,1.,1.)), h13(i+vec3(1.,1.,1.)), f.x), f.y), f.z); }',
+  'float fbm(vec3 p){ float a = 0.5; float s = 0.0; for(int i=0;i<4;i++){ s += a*n3(p); p = p*2.03 + 11.7; a *= 0.5; } return s; }',
+  // blackbody colour, temperature in kelvin
+  'vec3 bb(float T){ float t = clamp(T, 1000.0, 40000.0) / 100.0; vec3 c;',
+  '  c.r = t <= 66.0 ? 1.0 : 1.292936 * pow(t - 60.0, -0.1332047);',
+  '  c.g = t <= 66.0 ? 0.390082 * log(t) - 0.631841 : 1.129891 * pow(t - 60.0, -0.0755148);',
+  '  c.b = t >= 66.0 ? 1.0 : (t <= 19.0 ? 0.0 : 0.543207 * log(t - 10.0) - 1.196254);',
+  '  return clamp(c, 0.0, 1.0); }',
+  'vec3 starLayer(vec3 d, float s, float thr, float gain){',
+  '  vec3 p = d * s; vec3 id = floor(p); float h = h13(id);',
+  '  if (h < thr) return vec3(0.0);',
+  '  vec3 o = vec3(h13(id + 1.7), h13(id + 5.3), h13(id + 9.1));',
+  '  vec3 c = normalize(id + 0.25 + 0.5 * o);',
+  '  float dd = length(d - c) * s;',
+  '  float b = exp(-dd * dd * 110.0) * gain * (0.2 + 5.0 * pow(o.x, 8.0));',
+  '  return b * mix(vec3(1.0, 0.72, 0.5), vec3(0.62, 0.78, 1.0), o.y); }',
+  'vec3 sky(vec3 d){',
+  '  vec3 c = starLayer(d, 60.0, 0.95, 1.5) + starLayer(d, 130.0, 0.93, 1.0) + starLayer(d, 260.0, 0.90, 0.6);',
+  '  vec3 ax = normalize(vec3(0.35, 0.82, 0.45)); float band = exp(-pow(dot(d, ax) * 3.2, 2.0));',
+  '  float neb = fbm(d * 3.5 + 4.0); float dust = fbm(d * 9.0 - 2.0);',
+  '  c += band * (0.035 + 0.10 * neb * neb) * mix(vec3(0.55, 0.62, 1.0), vec3(1.0, 0.78, 0.6), dust) * smoothstep(0.25, 0.75, dust + 0.25);',
+  '  return c; }',
+  'vec4 disk(vec3 c, vec3 v){',
+  '  float r = length(c.xz); if (r < RIN || r > ROUT) return vec4(0.0);',
+  '  float w = sqrt(0.5 / (r * r * r));',
+  '  float ph = fract(uTime / 24.0); float w1 = 1.0 - abs(2.0 * ph - 1.0);',
+  '  float a1 = w * (8.0 + 24.0 * ph); float a2 = w * (8.0 + 24.0 * fract(ph + 0.5));',
+  '  vec2 q1 = vec2(cos(a1) * c.x + sin(a1) * c.z, -sin(a1) * c.x + cos(a1) * c.z);',
+  '  vec2 q2 = vec2(cos(a2) * c.x + sin(a2) * c.z, -sin(a2) * c.x + cos(a2) * c.z);',
+  '  float n = mix(fbm(vec3(q2 * 1.25, 3.7)), fbm(vec3(q1 * 1.25, 0.3)), w1);',
+  '  float rings = 0.55 + 0.45 * n3(vec3(r * 2.6, 1.3, 7.1));',
+  '  float env = smoothstep(RIN, RIN + 0.5, r) * (1.0 - smoothstep(ROUT * 0.55, ROUT, r));',
+  '  float beta = sqrt(0.5 / (r - 1.0)); float gam = 1.0 / sqrt(1.0 - beta * beta);',
+  '  vec3 tg = normalize(vec3(-c.z, 0.0, c.x));',
+  '  float g = sqrt(1.0 - 1.0 / r) / (gam * (1.0 - beta * dot(tg, -normalize(v))));',
+  '  g = mix(1.0, g, uDop);',
+  '  float dens = smoothstep(0.18, 0.85, n) * rings;',
+  '  vec3 col = bb(uTemp * pow(r / RIN, -0.75) * g) * g * g * g * pow(RIN / r, 2.1) * (0.35 + 1.9 * dens) * 3.2;',
+  '  return vec4(col, clamp((0.3 + 0.9 * dens) * env, 0.0, 1.0)); }',
+  'void main(){',
+  '  vec2 uv = (gl_FragCoord.xy - 0.5 * uRes) / uRes.y;',
+  '  vec3 rd = normalize(uBasis * vec3(uv * uFov, 1.0));',
+  '  vec3 p = uCam; float r0 = length(p); vec3 rh = p / r0;',
+  // a hovering observer sees the sky squeezed outward: scale the radial part of the ray
+  '  float f = mix(1.0, sqrt(max(1.0 - 1.0 / r0, 0.0)), uLens);',
+  '  float dr = dot(rd, rh); vec3 v = normalize(rh * dr * f + (rd - rh * dr));',
+  '  vec3 hv = cross(p, v); float h2 = dot(hv, hv);',
+  '  float rmax = max(30.0, r0 * 1.5);',
+  '  vec3 col = vec3(0.0); float tr = 1.0; float esc = 0.0;',
+  '  for (int i = 0; i < 230; i++) {',
+  '    float r2 = dot(p, p); float r = sqrt(r2);',
+  '    if (r < 1.0) break;',
+  '    if (r > rmax && dot(p, v) > 0.0) { esc = 1.0; break; }',
+  '    float dt = r * mix(0.035, 0.09, smoothstep(1.5, 9.0, r));',
+  '    v += (-1.5 * h2 * uLens / (r2 * r2 * r)) * p * dt;',
+  '    vec3 np = p + v * dt;',
+  '    if (p.y * np.y < 0.0) {',
+  '      vec4 d = disk(mix(p, np, p.y / (p.y - np.y)), v);',
+  '      col += tr * d.rgb * d.a; tr *= 1.0 - d.a;',
+  '      if (tr < 0.01) break;',
+  '    }',
+  '    p = np;',
+  '  }',
+  '  if (esc > 0.5) col += tr * sky(normalize(v));',
+  '  col = (col * (2.51 * col + 0.03)) / (col * (2.43 * col + 0.59) + 0.14);',
+  '  col = pow(clamp(col, 0.0, 1.0), vec3(0.4545));',
+  '  col += (h13(vec3(gl_FragCoord.xy, uTime)) - 0.5) / 255.0;',
+  '  gl_FragColor = vec4(col, 1.0);',
+  '}'].join('\n');
+
+  function sh(type, src) {
+    var s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s);
+    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) { var log = gl.getShaderInfoLog(s); console.error(log); fail('The simulation could not start on this graphics card.\n' + log); return null; }
+    return s;
+  }
+  var vs = sh(gl.VERTEX_SHADER, VS), fs = sh(gl.FRAGMENT_SHADER, FS);
+  if (!vs || !fs) return;
+  var pr = gl.createProgram(); gl.attachShader(pr, vs); gl.attachShader(pr, fs); gl.linkProgram(pr);
+  if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) { fail('The simulation could not start.\n' + gl.getProgramInfoLog(pr)); return; }
+  gl.useProgram(pr);
+  var buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+  var loc = gl.getAttribLocation(pr, 'a'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+  var U = {}; ['uRes', 'uTime', 'uCam', 'uBasis', 'uLens', 'uDop', 'uTemp', 'uFov'].forEach(function (n) { U[n] = gl.getUniformLocation(pr, n); });
+
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var S = { yaw: 0.6, pitch: 0.13, dist: 18, lens: 1, dop: 1, lensT: 1, dopT: 1, q: 1, lastTouch: -1e9, fall: null };
+  var HOME = 18, MIN = 1.6, MAX = 42;
+
+  function resize() {
+    var dpr = Math.min(window.devicePixelRatio || 1, 1.5) * S.q;
+    var w = Math.max(2, Math.round(cv.clientWidth * dpr)), h = Math.max(2, Math.round(cv.clientHeight * dpr));
+    if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; bl.width = Math.max(2, w >> 2); bl.height = Math.max(2, h >> 2); gl.viewport(0, 0, w, h); }
+  }
+
+  // pointer: one finger orbits, two pinch
+  var pts = {}, pinch = 0;
+  cv.addEventListener('pointerdown', function (e) { cv.setPointerCapture(e.pointerId); pts[e.pointerId] = { x: e.clientX, y: e.clientY }; pinch = 0; });
+  cv.addEventListener('pointermove', function (e) {
+    var p = pts[e.pointerId]; if (!p) return;
+    var ids = Object.keys(pts);
+    if (ids.length === 1) {
+      S.yaw -= (e.clientX - p.x) * 0.005;
+      S.pitch = Math.max(-1.45, Math.min(1.45, S.pitch + (e.clientY - p.y) * 0.005));
+    }
+    p.x = e.clientX; p.y = e.clientY;
+    if (ids.length === 2) {
+      var a = pts[ids[0]], b = pts[ids[1]], d = Math.hypot(a.x - b.x, a.y - b.y);
+      if (pinch && !S.fall) S.dist = Math.max(MIN, Math.min(MAX, S.dist * pinch / d));
+      pinch = d;
+    }
+    S.lastTouch = performance.now();
+  });
+  function up(e) { delete pts[e.pointerId]; pinch = 0; }
+  cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
+  cv.addEventListener('wheel', function (e) {
+    e.preventDefault(); if (S.fall) return;
+    S.dist = Math.max(MIN, Math.min(MAX, S.dist * Math.exp(e.deltaY * 0.0012)));
+    S.lastTouch = performance.now();
+  }, { passive: false });
+
+  var veil = document.getElementById('veil'), fallBtn = document.getElementById('fall');
+  document.getElementById('lens').addEventListener('change', function (e) { S.lensT = e.target.checked ? 1 : 0; });
+  document.getElementById('dop').addEventListener('change', function (e) { S.dopT = e.target.checked ? 1 : 0; });
+  var tempEl = document.getElementById('temp');
+  fallBtn.addEventListener('click', function () {
+    if (S.fall) return;
+    S.fall = { t0: performance.now(), d0: S.dist }; fallBtn.disabled = true;
+  });
+
+  var rDist = document.getElementById('rDist'), rTime = document.getElementById('rTime'), rSky = document.getElementById('rSky');
+  function readout() {
+    var r = S.dist;
+    rDist.textContent = r.toFixed(r < 3 ? 2 : 1);
+    var k = 1 / Math.sqrt(1 - 1 / r);
+    rTime.textContent = (k < 100 ? k.toFixed(3) : Math.round(k)) + ' s';
+    // share of the sky not swallowed by the shadow, for someone hovering at r
+    var s = Math.min(1, Math.sqrt(27 / 4 * (1 - 1 / r)) / r), c = Math.sqrt(1 - s * s);
+    var open = r >= 1.5 ? (1 + c) / 2 : (1 - c) / 2;
+    rSky.textContent = (open * 100 < 10 ? (open * 100).toFixed(1) : Math.round(open * 100)) + '%';
+  }
+
+  var t0 = performance.now(), last = t0, acc = 0, frames = 0, simT = 0, tick = 0;
+  function frame(now) {
+    var dt = Math.min(0.1, (now - last) / 1000); last = now;
+    // adapt resolution to keep it smooth
+    acc += dt; frames++;
+    if (frames === 24) {
+      var ms = acc / frames * 1000;
+      if (ms > 26 && S.q > 0.3) S.q *= 0.85; else if (ms < 14 && S.q < 1) S.q = Math.min(1, S.q * 1.1);
+      acc = 0; frames = 0;
+    }
+    resize();
+    if (!still) simT += dt * 3;
+    S.lens += (S.lensT - S.lens) * Math.min(1, dt * 2.2);
+    S.dop += (S.dopT - S.dop) * Math.min(1, dt * 4);
+    if (!still && !Object.keys(pts).length && now - S.lastTouch > 3500) S.yaw += dt * 0.05;
+
+    if (S.fall) {
+      var ft = (now - S.fall.t0) / 1000;
+      if (ft < 15) {
+        S.dist = 1.012 + (S.fall.d0 - 1.012) * Math.exp(-0.5 * ft);
+        veil.style.opacity = Math.max(0, (ft - 12.5) / 2.5);
+      } else if (ft < 20) { veil.style.opacity = 1; veil.classList.add('say'); }
+      else if (ft < 21.2) { veil.classList.remove('say'); S.dist = HOME; }
+      else if (ft < 23.5) { veil.style.opacity = 1 - (ft - 21.2) / 2.3; }
+      else { veil.style.opacity = 0; S.fall = null; fallBtn.disabled = false; }
+    }
+
+    var cp = Math.cos(S.pitch), sp = Math.sin(S.pitch), cy = Math.cos(S.yaw), sy = Math.sin(S.yaw);
+    var pos = [S.dist * cp * sy, S.dist * sp, S.dist * cp * cy];
+    var f = [-cp * sy, -sp, -cp * cy];
+    var r = [f[2], 0, -f[0]]; var rl = Math.hypot(r[0], r[2]); r = [r[0] / rl, 0, r[2] / rl];
+    r = [-r[0], 0, -r[2]];
+    var u = [r[1] * f[2] - r[2] * f[1], r[2] * f[0] - r[0] * f[2], r[0] * f[1] - r[1] * f[0]];
+    if (u[1] < 0) { u = [-u[0], -u[1], -u[2]]; }
+    var roll = -0.2, cr = Math.cos(roll), sr = Math.sin(roll);
+    var r2 = [r[0] * cr + u[0] * sr, r[1] * cr + u[1] * sr, r[2] * cr + u[2] * sr];
+    var u2 = [u[0] * cr - r[0] * sr, u[1] * cr - r[1] * sr, u[2] * cr - r[2] * sr];
+    var asp = cv.width / cv.height;
+    gl.uniform2f(U.uRes, cv.width, cv.height);
+    gl.uniform1f(U.uTime, simT);
+    gl.uniform3f(U.uCam, pos[0], pos[1], pos[2]);
+    gl.uniformMatrix3fv(U.uBasis, false, new Float32Array([r2[0], r2[1], r2[2], u2[0], u2[1], u2[2], f[0], f[1], f[2]]));
+    gl.uniform1f(U.uLens, S.lens); gl.uniform1f(U.uDop, S.dop);
+    gl.uniform1f(U.uTemp, +tempEl.value);
+    gl.uniform1f(U.uFov, 1.1 * Math.max(1, 1.15 / asp));
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+    bctx.drawImage(cv, 0, 0, bl.width, bl.height);
+    if ((tick++ & 7) === 0) readout();
+    requestAnimationFrame(frame);
+  }
+  window.__bh = S;
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

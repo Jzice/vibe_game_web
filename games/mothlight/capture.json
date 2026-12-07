@@ -1,0 +1,29 @@
+{
+  "url": "https://justice.bj.cn/__gen/92.scratch/games/mothlight.html",
+  "final_url": "https://justice.bj.cn/__gen/92.scratch/games/mothlight.html",
+  "slug": "mothlight",
+  "title": "MOTHLIGHT // Vesper-9",
+  "description": "",
+  "captured_at": "2026-12-07T04:18:26.586822+00:00",
+  "assets": {
+    "https://justice.bj.cn/__gen/92.scratch/games/mothlight.html": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 1171727,
+      "status": 200
+    },
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092": {
+      "path": "_remote/static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "content_type": "text/javascript;charset=UTF-8",
+      "size": 31853,
+      "status": 200
+    }
+  },
+  "failures": [
+    {
+      "url": "https://justice.bj.cn/cdn-cgi/rum?",
+      "status": 405
+    }
+  ],
+  "attempt": 1
+}

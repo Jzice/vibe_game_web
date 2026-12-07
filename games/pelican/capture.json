@@ -1,0 +1,51 @@
+{
+  "url": "https://itbanana.com/demos/fable-52/pelican",
+  "final_url": "https://itbanana.com/demos/fable-52/pelican",
+  "slug": "pelican",
+  "title": "鹈鹕的海滨骑行",
+  "description": "",
+  "captured_at": "2026-12-07T04:19:49.993081+00:00",
+  "assets": {
+    "https://itbanana.com/cdn-cgi/speculation": {
+      "path": "site/cdn-cgi/speculation",
+      "content_type": "application/speculationrules+json",
+      "size": 151,
+      "status": 200
+    },
+    "https://itbanana.com/demos/fable-52/pelican": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 750582,
+      "status": 200
+    },
+    "https://static.cloudflareinsights.com/beacon.min.js": {
+      "path": "_remote/static.cloudflareinsights.com/beacon.min.js",
+      "content_type": "text/javascript;charset=UTF-8",
+      "size": 31853,
+      "status": 200
+    },
+    "https://itbanana.com/cdn-cgi/challenge-platform/h/g/scripts/jsd/8eb8d769d22a/main.js?ray=a660bbbcfd642b82": {
+      "path": "site/cdn-cgi/challenge-platform/h/g/scripts/jsd/8eb8d769d22a/main.js__q_ray_a660bbbcfd642b82",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 44519,
+      "status": 200
+    },
+    "https://cloudflareinsights.com/cdn-cgi/rum": {
+      "path": "_remote/cloudflareinsights.com/cdn-cgi/rum",
+      "content_type": "text/plain",
+      "size": 0,
+      "status": 204
+    }
+  },
+  "failures": [
+    {
+      "url": "https://itbanana.com/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a660bbbcfd642b82",
+      "error": "Response.body: Response body is unavailable for redirect responses"
+    },
+    {
+      "url": "https://itbanana.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/8eb8d769d22a/0.09562071047455445:1796614648:zT6w0OpHyDyQ74dkxP7QBUwhJpBTrImNhNBwSGVeVsk/a660bbbcfd642b82",
+      "error": "[WinError 123] 文件名、目录名或卷标语法不正确。: 'cache\\\\raw\\\\pelican\\\\site\\\\cdn-cgi\\\\challenge-platform\\\\h\\\\g\\\\jsd\\\\oneshot\\\\8eb8d769d22a\\\\0.09562071047455445:1796614648:zT6w0OpHyDyQ74dkxP7QBUwhJpBTrImNhNBwSGVeVsk'"
+    }
+  ],
+  "attempt": 1
+}

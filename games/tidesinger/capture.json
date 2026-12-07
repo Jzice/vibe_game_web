@@ -1,0 +1,138 @@
+{
+  "url": "https://tidesinger.netlify.app/",
+  "final_url": "https://tidesinger.netlify.app/",
+  "slug": "tidesinger",
+  "title": "TIDESINGER",
+  "description": "",
+  "captured_at": "2026-12-07T04:38:56.280616+00:00",
+  "assets": {
+    "https://tidesinger.netlify.app/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=UTF-8",
+      "size": 868,
+      "status": 200
+    },
+    "https://tidesinger.netlify.app/assets/index-BgaR4sF6.css": {
+      "path": "assets/index-BgaR4sF6.css",
+      "content_type": "text/css; charset=UTF-8",
+      "size": 13365,
+      "status": 200
+    },
+    "https://tidesinger.netlify.app/assets/index-BMmARApb.js": {
+      "path": "assets/index-BMmARApb.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 721903,
+      "status": 200
+    },
+    "https://tidesinger.netlify.app/assets/audio/hurt.mp3": {
+      "path": "assets/audio/hurt.mp3",
+      "content_type": "audio/mpeg",
+      "size": 17180,
+      "status": 200
+    },
+    "https://tidesinger.netlify.app/assets/audio/breach.mp3": {
+      "path": "assets/audio/breach.mp3",
+      "content_type": "audio/mpeg",
+      "size": 18434,
+      "status": 200
+    },
+    "https://tidesinger.netlify.app/assets/audio/eat.mp3": {
+      "path": "assets/audio/eat.mp3",
+      "content_type": "audio/mpeg",
+      "size": 13836,
+      "status": 200
+    },
+    "https://tidesinger.netlify.app/assets/audio/charge.mp3": {
+      "path": "assets/audio/charge.mp3",
+      "content_type": "audio/mpeg",
+      "size": 17180,
+      "status": 200
+    },
+    "https://tidesinger.netlify.app/assets/audio/ui.mp3": {
+      "path": "assets/audio/ui.mp3",
+      "content_type": "audio/mpeg",
+      "size": 10493,
+      "status": 200
+    },
+    "https://tidesinger.netlify.app/assets/audio/sonar.mp3": {
+      "path": "assets/audio/sonar.mp3",
+      "content_type": "audio/mpeg",
+      "size": 26793,
+      "status": 200
+    },
+    "https://tidesinger.netlify.app/assets/audio/splash.mp3": {
+      "path": "assets/audio/splash.mp3",
+      "content_type": "audio/mpeg",
+      "size": 26793,
+      "status": 200
+    },
+    "https://tidesinger.netlify.app/assets/audio/sharkhit.mp3": {
+      "path": "assets/audio/sharkhit.mp3",
+      "content_type": "audio/mpeg",
+      "size": 20106,
+      "status": 200
+    },
+    "https://tidesinger.netlify.app/assets/audio/crystal.mp3": {
+      "path": "assets/audio/crystal.mp3",
+      "content_type": "audio/mpeg",
+      "size": 41839,
+      "status": 200
+    },
+    "https://tidesinger.netlify.app/assets/audio/heartbeat.mp3": {
+      "path": "assets/audio/heartbeat.mp3",
+      "content_type": "audio/mpeg",
+      "size": 23031,
+      "status": 200
+    },
+    "https://tidesinger.netlify.app/assets/audio/gate.mp3": {
+      "path": "assets/audio/gate.mp3",
+      "content_type": "audio/mpeg",
+      "size": 56886,
+      "status": 200
+    },
+    "https://tidesinger.netlify.app/assets/audio/whale.mp3": {
+      "path": "assets/audio/whale.mp3",
+      "content_type": "audio/mpeg",
+      "size": 72768,
+      "status": 200
+    },
+    "https://tidesinger.netlify.app/assets/audio/shell.mp3": {
+      "path": "assets/audio/shell.mp3",
+      "content_type": "audio/mpeg",
+      "size": 26793,
+      "status": 200
+    },
+    "https://tidesinger.netlify.app/assets/audio/ambience.mp3": {
+      "path": "assets/audio/ambience.mp3",
+      "content_type": "audio/mpeg",
+      "size": 224906,
+      "status": 200
+    },
+    "https://tidesinger.netlify.app/assets/audio/music-title.mp3": {
+      "path": "assets/audio/music-title.mp3",
+      "content_type": "audio/mpeg",
+      "size": 1120593,
+      "status": 200
+    },
+    "https://tidesinger.netlify.app/assets/audio/music-deep.mp3": {
+      "path": "assets/audio/music-deep.mp3",
+      "content_type": "audio/mpeg",
+      "size": 1520162,
+      "status": 200
+    },
+    "https://tidesinger.netlify.app/assets/audio/music-serene.mp3": {
+      "path": "assets/audio/music-serene.mp3",
+      "content_type": "audio/mpeg",
+      "size": 1520998,
+      "status": 200
+    },
+    "https://tidesinger.netlify.app/assets/images/rock2-normal.png": {
+      "path": "assets/images/rock2-normal.png",
+      "content_type": "image/png",
+      "size": 1975029,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

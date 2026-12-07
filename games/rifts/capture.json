@@ -1,0 +1,58 @@
+{
+  "url": "https://www.spawn.co/@abbidabbi/rifts",
+  "slug": "rifts",
+  "title": "",
+  "description": "",
+  "assets": {},
+  "failures": [
+    {
+      "url": "https://play.spawn.co/v4/client/pool/9d5c4347-935e4d5f60f8e3f3.mjs?wave=whole",
+      "error": "net::ERR_CACHE_MISS"
+    },
+    {
+      "url": "https://www.spawn.co/api/session/grant",
+      "status": 403
+    },
+    {
+      "url": "https://play.spawn.co/v4/client/pool/c594a708-a4fd4e0ac984a2e2.mjs?wave=whole",
+      "error": "net::ERR_CACHE_MISS"
+    },
+    {
+      "url": "https://play.spawn.co/v4/client/pool/20419b358d449bf3.mjs",
+      "error": "Response.body: Target page, context or browser has been closed"
+    },
+    {
+      "url": "https://play.spawn.co/v4/client/pool/79b1b38f85a86ceb.mjs",
+      "error": "Response.body: Target page, context or browser has been closed"
+    },
+    {
+      "url": "https://play.spawn.co/v4/client/pool/3a6345ca304e48bc.mjs",
+      "error": "Response.body: Target page, context or browser has been closed"
+    },
+    {
+      "url": "https://play.spawn.co/v4/client/pool/47acba9fe9e1a52e.mjs",
+      "error": "Response.body: Target page, context or browser has been closed"
+    },
+    {
+      "url": "https://play.spawn.co/v4/client/pool/1fd56d4a-3d53b4b3ac9cc16e.mjs",
+      "error": "Response.body: Target page, context or browser has been closed"
+    },
+    {
+      "url": "https://play.spawn.co/v4/client/pool/8470e5fcd747a5a5.mjs",
+      "error": "Response.body: Response body is unavailable"
+    },
+    {
+      "url": "https://play.spawn.co/v4/client/pool/b01835d7-7cb51c5c033c6113.mjs",
+      "error": "Response.body: Target page, context or browser has been closed"
+    },
+    {
+      "url": "https://play.spawn.co/world-store/values/3b70b0f9dcac6da439c627f31f7d8326e93569d5d3e4b7fbdcdae8ca54399b61",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://play.spawn.co/world-store/values/3b70b0f9dcac6da439c627f31f7d8326e93569d5d3e4b7fbdcdae8ca54399b61",
+      "error": "Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier\nResponse body is not available for a response that was navigated away from. Read response.body"
+    }
+  ],
+  "error": "'1-9' does not appear to be an IPv4 or IPv6 address"
+}

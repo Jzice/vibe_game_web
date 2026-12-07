@@ -1,0 +1,8 @@
+<script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>{"has_access":true,"is_free":true,"is_owner":false,"is_staff":false,"has_purchased":false,"pricing_type":"free","price":null,"minimum_price":null,"slug":"open-road-0379f35f","purchasable":false,"purchase_block_reason":null,"preview_available":false,"preview_ends_at":null,"preview_seconds_left":0,"preview_seconds":600}

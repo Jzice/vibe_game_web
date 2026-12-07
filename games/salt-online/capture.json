@@ -1,0 +1,179 @@
+{
+  "url": "https://jzice.github.io/salt_online_web",
+  "final_url": "https://jzice.github.io/salt_online_web/",
+  "slug": "salt-online",
+  "title": "盐线行动 · Saltline",
+  "description": "",
+  "captured_at": "2026-12-07T04:15:54.841531+00:00",
+  "assets": {
+    "https://jzice.github.io/salt_online_web/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 3656,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/assets/index-CAhsPMDV.css": {
+      "path": "assets/index-CAhsPMDV.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 116629,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/noto-cjk-09.woff2": {
+      "path": "fonts/noto-cjk-09.woff2",
+      "content_type": "font/woff2",
+      "size": 60208,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/noto-cjk-16.woff2": {
+      "path": "fonts/noto-cjk-16.woff2",
+      "content_type": "font/woff2",
+      "size": 52796,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/HTxwL3I-JCGChYJ8VI-L6OO_au7B4873z3bWuYMBYro.woff2": {
+      "path": "fonts/HTxwL3I-JCGChYJ8VI-L6OO_au7B4873z3bWuYMBYro.woff2",
+      "content_type": "font/woff2",
+      "size": 14844,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/fC1_PZJEZG-e9gHhdI4-NBbfd2ys3SjJCx1czNDuDJAM2w.woff2": {
+      "path": "fonts/fC1_PZJEZG-e9gHhdI4-NBbfd2ys3SjJCx1czNDuDJAM2w.woff2",
+      "content_type": "font/woff2",
+      "size": 35520,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/noto-cjk-18.woff2": {
+      "path": "fonts/noto-cjk-18.woff2",
+      "content_type": "font/woff2",
+      "size": 45992,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/-F63fjptAgt5VM-kVkqdyU8n1i8q131nj-o.woff2": {
+      "path": "fonts/-F63fjptAgt5VM-kVkqdyU8n1i8q131nj-o.woff2",
+      "content_type": "font/woff2",
+      "size": 10052,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/noto-cjk-15.woff2": {
+      "path": "fonts/noto-cjk-15.woff2",
+      "content_type": "font/woff2",
+      "size": 56264,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/noto-cjk-17.woff2": {
+      "path": "fonts/noto-cjk-17.woff2",
+      "content_type": "font/woff2",
+      "size": 52228,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/noto-cjk-14.woff2": {
+      "path": "fonts/noto-cjk-14.woff2",
+      "content_type": "font/woff2",
+      "size": 57740,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/noto-cjk-13.woff2": {
+      "path": "fonts/noto-cjk-13.woff2",
+      "content_type": "font/woff2",
+      "size": 58428,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/noto-cjk-12.woff2": {
+      "path": "fonts/noto-cjk-12.woff2",
+      "content_type": "font/woff2",
+      "size": 57460,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/noto-cjk-08.woff2": {
+      "path": "fonts/noto-cjk-08.woff2",
+      "content_type": "font/woff2",
+      "size": 64340,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/noto-cjk-02.woff2": {
+      "path": "fonts/noto-cjk-02.woff2",
+      "content_type": "font/woff2",
+      "size": 58028,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/noto-cjk-19.woff2": {
+      "path": "fonts/noto-cjk-19.woff2",
+      "content_type": "font/woff2",
+      "size": 76324,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/assets/index-DfmTLazF.js": {
+      "path": "assets/index-DfmTLazF.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 10823063,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/noto-cjk-07.woff2": {
+      "path": "fonts/noto-cjk-07.woff2",
+      "content_type": "font/woff2",
+      "size": 60828,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/-F6qfjptAgt5VM-kVkqdyU8n3twJwlBFgsAXHNk.woff2": {
+      "path": "fonts/-F6qfjptAgt5VM-kVkqdyU8n3twJwlBFgsAXHNk.woff2",
+      "content_type": "font/woff2",
+      "size": 10060,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/noto-cjk-11.woff2": {
+      "path": "fonts/noto-cjk-11.woff2",
+      "content_type": "font/woff2",
+      "size": 62400,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/noto-cjk-10.woff2": {
+      "path": "fonts/noto-cjk-10.woff2",
+      "content_type": "font/woff2",
+      "size": 61188,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/noto-cjk-00.woff2": {
+      "path": "fonts/noto-cjk-00.woff2",
+      "content_type": "font/woff2",
+      "size": 41392,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/HTxwL3I-JCGChYJ8VI-L6OO_au7B4-Lwz3bWuYMBYro.woff2": {
+      "path": "fonts/HTxwL3I-JCGChYJ8VI-L6OO_au7B4-Lwz3bWuYMBYro.woff2",
+      "content_type": "font/woff2",
+      "size": 14680,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/HTx3L3I-JCGChYJ8VI-L6OO_au7B6xHT2lv0tKk.woff2": {
+      "path": "fonts/HTx3L3I-JCGChYJ8VI-L6OO_au7B6xHT2lv0tKk.woff2",
+      "content_type": "font/woff2",
+      "size": 14672,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/noto-cjk-04.woff2": {
+      "path": "fonts/noto-cjk-04.woff2",
+      "content_type": "font/woff2",
+      "size": 63732,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/noto-cjk-01.woff2": {
+      "path": "fonts/noto-cjk-01.woff2",
+      "content_type": "font/woff2",
+      "size": 64376,
+      "status": 200
+    },
+    "https://jzice.github.io/salt_online_web/fonts/noto-cjk-06.woff2": {
+      "path": "fonts/noto-cjk-06.woff2",
+      "content_type": "font/woff2",
+      "size": 62444,
+      "status": 200
+    }
+  },
+  "failures": [
+    {
+      "url": "https://jzice.github.io/salt_online_web",
+      "error": "Response.body: Response body is unavailable for redirect responses"
+    }
+  ],
+  "attempt": 1
+}

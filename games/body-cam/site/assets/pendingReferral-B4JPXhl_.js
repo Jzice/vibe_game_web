@@ -1,0 +1,1 @@
+const n="tesana_pending_referral";function t(e){if(typeof window>"u")return;const r=(e||"").trim();if(r)try{localStorage.setItem(n,r)}catch{}}function o(){if(typeof window>"u")return null;try{const e=localStorage.getItem(n);return e&&localStorage.removeItem(n),e||null}catch{return null}}export{o as c,t as r};

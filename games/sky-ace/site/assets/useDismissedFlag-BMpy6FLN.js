@@ -1,0 +1,1 @@
+import{r as s}from"./vendor-react-n80H7KbU.js";function i(t){const[e,r]=s.useState(()=>{try{return localStorage.getItem(t)==="1"}catch{return!1}}),a=s.useCallback(()=>{r(!0);try{localStorage.setItem(t,"1")}catch{}},[t]);return[e,a]}export{i as u};

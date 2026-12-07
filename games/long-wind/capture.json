@@ -1,0 +1,192 @@
+{
+  "url": "https://jbang2004.github.io/long-wind/",
+  "final_url": "https://jbang2004.github.io/long-wind/",
+  "slug": "long-wind",
+  "title": "长风 · Long Wind",
+  "description": "",
+  "captured_at": "2026-12-07T04:42:09.314674+00:00",
+  "assets": {
+    "https://jbang2004.github.io/long-wind/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 4635,
+      "status": 200
+    },
+    "https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;600;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap": {
+      "path": "_remote/fonts.googleapis.com/css2__q_family_Ma_Shan_Zheng_family_Noto_Serif_SC_wght_400_600_900_family_Cormorant_Garamond_ital_wght_0_400_0_600_1_400_display_swap",
+      "content_type": "text/css; charset=utf-8",
+      "size": 451549,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd58jD-iNM8.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/cormorantgaramond/v21/co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd58jD-iNM8.woff2",
+      "content_type": "font/woff2",
+      "size": 23660,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/mashanzheng/v18/NaPecZTRCLxvwo41b4gvzkXaRMGEFoZJFdX0wQ5Xo5Hr21L9zCcRFhbSe5Nk0pIMuUkHEA.118.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/mashanzheng/v18/NaPecZTRCLxvwo41b4gvzkXaRMGEFoZJFdX0wQ5Xo5Hr21L9zCcRFhbSe5Nk0pIMuUkHEA.118.woff2",
+      "content_type": "font/woff2",
+      "size": 69868,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/mashanzheng/v18/NaPecZTRCLxvwo41b4gvzkXaRMGEFoZJFdX0wQ5Xo5Hr21L9zCcRFhbSe5Nk0pIMuUkHEA.117.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/mashanzheng/v18/NaPecZTRCLxvwo41b4gvzkXaRMGEFoZJFdX0wQ5Xo5Hr21L9zCcRFhbSe5Nk0pIMuUkHEA.117.woff2",
+      "content_type": "font/woff2",
+      "size": 77396,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/mashanzheng/v18/NaPecZTRCLxvwo41b4gvzkXaRMGEFoZJFdX0wQ5Xo5Hr21L9zCcRFhbSe5Nk0pIMuUkHEA.111.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/mashanzheng/v18/NaPecZTRCLxvwo41b4gvzkXaRMGEFoZJFdX0wQ5Xo5Hr21L9zCcRFhbSe5Nk0pIMuUkHEA.111.woff2",
+      "content_type": "font/woff2",
+      "size": 92212,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/index-DUwsWGRs.js": {
+      "path": "assets/index-DUwsWGRs.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 83528,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/atmosphere-BNENFJca.js": {
+      "path": "assets/atmosphere-BNENFJca.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8632,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/chunks-6pQwEQwq.js": {
+      "path": "assets/chunks-6pQwEQwq.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5738,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/preload-helper-uBIymjUX.js": {
+      "path": "assets/preload-helper-uBIymjUX.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1233,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/noise-D9IUCAHK.js": {
+      "path": "assets/noise-D9IUCAHK.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5350,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/globals-29H6lCK0.js": {
+      "path": "assets/globals-29H6lCK0.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1690,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/GLTFLoader-ClMm1rNm.js": {
+      "path": "assets/GLTFLoader-ClMm1rNm.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 44345,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/glsl-BgzraZja.js": {
+      "path": "assets/glsl-BgzraZja.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 113,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/bus-B6XsRwpa.js": {
+      "path": "assets/bus-B6XsRwpa.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 340,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/lamps-BoRlsdIe.js": {
+      "path": "assets/lamps-BoRlsdIe.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1025,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/wind-BKJvbr9K.js": {
+      "path": "assets/wind-BKJvbr9K.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3328,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/quality-CtuRFTEn.js": {
+      "path": "assets/quality-CtuRFTEn.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 924,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/assets-Ch6kO2eH.js": {
+      "path": "assets/assets-Ch6kO2eH.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1152,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/BufferGeometryUtils-WOx_-h3q.js": {
+      "path": "assets/BufferGeometryUtils-WOx_-h3q.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4752,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/three.core-DtjtRha-.js": {
+      "path": "assets/three.core-DtjtRha-.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 377376,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/three.module-YNTH5p0u.js": {
+      "path": "assets/three.module-YNTH5p0u.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 365159,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/full-12aUuMM6.js": {
+      "path": "assets/full-12aUuMM6.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 18763,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/levels-M6gOBaAd.js": {
+      "path": "assets/levels-M6gOBaAd.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 222,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/town-DbPZJVkl.js": {
+      "path": "assets/town-DbPZJVkl.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1967,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/steppe-D8ygY-uB.js": {
+      "path": "assets/steppe-D8ygY-uB.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 656,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/bamboo-D4bMiQa3.js": {
+      "path": "assets/bamboo-D4bMiQa3.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2132,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/levels-CVRJG1Og.js": {
+      "path": "assets/levels-CVRJG1Og.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 793,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/layout-9WBKMUr8.js": {
+      "path": "assets/layout-9WBKMUr8.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 141,
+      "status": 200
+    },
+    "https://jbang2004.github.io/long-wind/assets/layout-Dwvbg8vm.js": {
+      "path": "assets/layout-Dwvbg8vm.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2374,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

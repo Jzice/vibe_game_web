@@ -1,0 +1,1 @@
+import{aU as t}from"./index-jruL9K12.js";function e(n=typeof window>"u"?null:window.location){if(!n)return t;const o=n.hostname.split(".");return o.length<3?t:`${n.protocol}//${o.slice(1).join(".")}`}function r(n){window.location.replace(n)}export{r as l,e as s};

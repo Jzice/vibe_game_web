@@ -1,0 +1,18 @@
+{
+  "url": "https://jzice.github.io/learn_kill_web/",
+  "final_url": "https://jzice.github.io/learn_kill_web/",
+  "slug": "learn-kill",
+  "title": "学堂杀 · 九科争鸣",
+  "description": "",
+  "captured_at": "2026-12-06T23:29:31.257632+00:00",
+  "assets": {
+    "https://jzice.github.io/learn_kill_web/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 768123,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

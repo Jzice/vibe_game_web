@@ -1,0 +1,48 @@
+{
+  "url": "https://official.homie.rocks/kart-royale/play?via=homie.rocks&room=pub-100000000",
+  "final_url": "https://official.homie.rocks/kart-royale/play?via=homie.rocks&room=pub-100000000",
+  "slug": "kart-royale",
+  "title": "Kart Royale · Play",
+  "description": "",
+  "captured_at": "2026-12-07T04:17:09.984592+00:00",
+  "assets": {
+    "https://official.homie.rocks/kart-royale/play?via=homie.rocks&room=pub-100000000": {
+      "path": "index__q_via_homie.rocks_room_pub-100000000.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 119892,
+      "status": 200
+    },
+    "https://official.homie.rocks/games/kart-royale/_landing/wide.jpg": {
+      "path": "site/games/kart-royale/_landing/wide.jpg",
+      "content_type": "image/jpeg",
+      "size": 150789,
+      "status": 200
+    },
+    "https://official.homie.rocks/kart-royale/__game/?room=pub-100000000&device=desk&want=play&b=mSBnT_7MFdap8mZ1HLmY5g&sh=0.58.19-1weg3c6&pf=1": {
+      "path": "site/kart-royale/__game/__q_room_pub-100000000_device_desk_want_play_b_mSBnT_7MFdap8mZ1HLmY5g_sh_0.58.19-1weg3c6_pf_1",
+      "content_type": "text/html; charset=utf-8",
+      "size": 8469,
+      "status": 200
+    },
+    "https://official.homie.rocks/kart-royale/__game/assets/index-9JzJTszz.css": {
+      "path": "site/kart-royale/__game/assets/index-9JzJTszz.css",
+      "content_type": "text/css",
+      "size": 37076,
+      "status": 200
+    },
+    "https://official.homie.rocks/kart-royale/__game/assets/index-DTHNHwrC.js": {
+      "path": "site/kart-royale/__game/assets/index-DTHNHwrC.js",
+      "content_type": "text/javascript",
+      "size": 2055148,
+      "status": 200
+    },
+    "https://official.homie.rocks/kart-royale/__game/art/boot-wide.jpg": {
+      "path": "site/kart-royale/__game/art/boot-wide.jpg",
+      "content_type": "image/jpeg",
+      "size": 93886,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

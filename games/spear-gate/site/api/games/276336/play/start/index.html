@@ -1,0 +1,8 @@
+<script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>{"play_token":"Gbr1aEt-MNDB7ILQ.1796618487.276336.6686a9e862f9bcd67298faff595e21083dde8a430d707f59eba3e040a2b2626f","play_id":884173,"issued_at":1796618487}

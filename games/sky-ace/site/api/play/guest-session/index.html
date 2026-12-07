@@ -1,0 +1,8 @@
+<script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>{"token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwbGF5ZXJJZCI6InBseV85ZWY2NzU1YjU2YWQ0NjQwIiwiZ2FtZUlkIjoiNzU5MjNmY2QtMjMwNy00OTZiLWE1MGItMTU0NjQ5Yzk1YjJmIiwiaXNMaW5rZWQiOmZhbHNlLCJ0ZXNhbmFVc2VySWQiOm51bGwsInJhaWwiOiJ0ZXNhbmEiLCJtcCI6dHJ1ZSwid29ybGQiOiJnYW1lLTIwMjYwOTI4LTZkZDFhYTNkIiwiYnVpbGQiOiI2MzdjNmEzNDU4MGUiLCJpYXQiOjE3OTY2MTg0MTQsImV4cCI6MTc5NjYyNTYxNH0.foFiPLvc4L-KE6-glaFtgOBEAF-9JynWkHI9fkQB_Qg","endpoint":"https://d3cbjx3gy93tul.cloudfront.net","game_id":277222,"play_game_id":"75923fcd-2307-496b-a50b-154649c95b2f","multiplayer":true,"has_shop":false,"player":{"id":"ply_9ef6755b56ad4640","display_name":"fableddingo17","is_guest":true}}

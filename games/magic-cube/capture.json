@@ -1,0 +1,23 @@
+{
+  "url": "https://jzice.github.io/magic_cube_web",
+  "final_url": "https://jzice.github.io/magic_cube_web/",
+  "slug": "magic-cube",
+  "title": "Three.js N阶魔方模拟器 · 互动教学+音效",
+  "description": "",
+  "captured_at": "2026-12-06T23:45:25.143267+00:00",
+  "assets": {
+    "https://jzice.github.io/magic_cube_web/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 576637,
+      "status": 200
+    }
+  },
+  "failures": [
+    {
+      "url": "https://jzice.github.io/magic_cube_web",
+      "error": "Response.body: Response body is unavailable for redirect responses"
+    }
+  ],
+  "attempt": 1
+}

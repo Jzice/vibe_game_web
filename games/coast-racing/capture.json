@@ -1,0 +1,147 @@
+{
+  "url": "https://itbanana.com/demos/fable-52/coast-racing/",
+  "final_url": "https://itbanana.com/demos/fable-52/coast-racing/",
+  "slug": "coast-racing",
+  "title": "黄昏海岸公路",
+  "description": "",
+  "captured_at": "2026-12-07T04:16:37.755637+00:00",
+  "assets": {
+    "https://itbanana.com/demos/fable-52/coast-racing/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 3038,
+      "status": 200
+    },
+    "https://itbanana.com/cdn-cgi/speculation": {
+      "path": "site/cdn-cgi/speculation",
+      "content_type": "application/speculationrules+json",
+      "size": 151,
+      "status": 200
+    },
+    "https://itbanana.com/demos/fable-52/coast-racing/js/track.js": {
+      "path": "js/track.js",
+      "content_type": "application/javascript",
+      "size": 5836,
+      "status": 200
+    },
+    "https://itbanana.com/demos/fable-52/coast-racing/js/post.js": {
+      "path": "js/post.js",
+      "content_type": "application/javascript",
+      "size": 11992,
+      "status": 200
+    },
+    "https://itbanana.com/demos/fable-52/coast-racing/js/hud.js": {
+      "path": "js/hud.js",
+      "content_type": "application/javascript",
+      "size": 1564,
+      "status": 200
+    },
+    "https://itbanana.com/demos/fable-52/coast-racing/js/rng.js": {
+      "path": "js/rng.js",
+      "content_type": "application/javascript",
+      "size": 3239,
+      "status": 200
+    },
+    "https://itbanana.com/demos/fable-52/coast-racing/js/terrain.js": {
+      "path": "js/terrain.js",
+      "content_type": "application/javascript",
+      "size": 6434,
+      "status": 200
+    },
+    "https://itbanana.com/demos/fable-52/coast-racing/js/textures.js": {
+      "path": "js/textures.js",
+      "content_type": "application/javascript",
+      "size": 12576,
+      "status": 200
+    },
+    "https://itbanana.com/demos/fable-52/coast-racing/js/ocean.js": {
+      "path": "js/ocean.js",
+      "content_type": "application/javascript",
+      "size": 4299,
+      "status": 200
+    },
+    "https://itbanana.com/demos/fable-52/coast-racing/js/geo.js": {
+      "path": "js/geo.js",
+      "content_type": "application/javascript",
+      "size": 5412,
+      "status": 200
+    },
+    "https://itbanana.com/demos/fable-52/coast-racing/js/props.js": {
+      "path": "js/props.js",
+      "content_type": "application/javascript",
+      "size": 24275,
+      "status": 200
+    },
+    "https://itbanana.com/demos/fable-52/coast-racing/js/effects.js": {
+      "path": "js/effects.js",
+      "content_type": "application/javascript",
+      "size": 5660,
+      "status": 200
+    },
+    "https://itbanana.com/demos/fable-52/coast-racing/js/road.js": {
+      "path": "js/road.js",
+      "content_type": "application/javascript",
+      "size": 6588,
+      "status": 200
+    },
+    "https://itbanana.com/demos/fable-52/coast-racing/js/car.js": {
+      "path": "js/car.js",
+      "content_type": "application/javascript",
+      "size": 14273,
+      "status": 200
+    },
+    "https://itbanana.com/demos/fable-52/coast-racing/js/camera.js": {
+      "path": "js/camera.js",
+      "content_type": "application/javascript",
+      "size": 3212,
+      "status": 200
+    },
+    "https://itbanana.com/demos/fable-52/coast-racing/js/sky.js": {
+      "path": "js/sky.js",
+      "content_type": "application/javascript",
+      "size": 5460,
+      "status": 200
+    },
+    "https://itbanana.com/demos/fable-52/coast-racing/js/main.js": {
+      "path": "js/main.js",
+      "content_type": "application/javascript",
+      "size": 4085,
+      "status": 200
+    },
+    "https://itbanana.com/demos/fable-52/coast-racing/lib/three.min.js": {
+      "path": "lib/three.min.js",
+      "content_type": "application/javascript",
+      "size": 743194,
+      "status": 200
+    },
+    "https://static.cloudflareinsights.com/beacon.min.js": {
+      "path": "_remote/static.cloudflareinsights.com/beacon.min.js",
+      "content_type": "text/javascript;charset=UTF-8",
+      "size": 31853,
+      "status": 200
+    },
+    "https://itbanana.com/cdn-cgi/challenge-platform/h/g/scripts/jsd/8eb8d769d22a/main.js?ray=a660b6add94969d1": {
+      "path": "site/cdn-cgi/challenge-platform/h/g/scripts/jsd/8eb8d769d22a/main.js__q_ray_a660b6add94969d1",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 43477,
+      "status": 200
+    },
+    "https://cloudflareinsights.com/cdn-cgi/rum": {
+      "path": "_remote/cloudflareinsights.com/cdn-cgi/rum",
+      "content_type": "text/plain",
+      "size": 0,
+      "status": 204
+    }
+  },
+  "failures": [
+    {
+      "url": "https://itbanana.com/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a660b6add94969d1",
+      "error": "Response.body: Response body is unavailable for redirect responses"
+    },
+    {
+      "url": "https://itbanana.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/8eb8d769d22a/0.09562071047455445:1796614648:zT6w0OpHyDyQ74dkxP7QBUwhJpBTrImNhNBwSGVeVsk/a660b6add94969d1",
+      "error": "[WinError 123] 文件名、目录名或卷标语法不正确。: 'cache\\\\raw\\\\coast-racing\\\\site\\\\cdn-cgi\\\\challenge-platform\\\\h\\\\g\\\\jsd\\\\oneshot\\\\8eb8d769d22a\\\\0.09562071047455445:1796614648:zT6w0OpHyDyQ74dkxP7QBUwhJpBTrImNhNBwSGVe"
+    }
+  ],
+  "attempt": 1
+}

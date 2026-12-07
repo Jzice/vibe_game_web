@@ -1,0 +1,348 @@
+{
+  "url": "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/",
+  "final_url": "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/",
+  "slug": "hiroshima-1945-3d-pure-code",
+  "title": "ENOLA GAY · 31,060 FEET · HIROSHIMA 1945",
+  "description": "",
+  "captured_at": "2026-12-07T04:45:26.118884+00:00",
+  "assets": {
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 5357,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/styles/layout.css": {
+      "path": "styles/layout.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 619,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/styles/components/pip.css": {
+      "path": "styles/components/pip.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 818,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/styles/components/controls.css": {
+      "path": "styles/components/controls.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 3668,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/styles/components/briefing.css": {
+      "path": "styles/components/briefing.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 2004,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/styles/components/hud.css": {
+      "path": "styles/components/hud.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 3363,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/styles/tokens.css": {
+      "path": "styles/tokens.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 807,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/main.js": {
+      "path": "src/main.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 21222,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/schemas/aircraft.schema.js": {
+      "path": "schemas/aircraft.schema.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1221,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/ui/timeline-bar.js": {
+      "path": "src/ui/timeline-bar.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3862,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/aircraft/greenhouse-cockpit.js": {
+      "path": "src/aircraft/greenhouse-cockpit.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 36897,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/data/hiroshima-geo.js": {
+      "path": "data/hiroshima-geo.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5463,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/data/mission-1945.js": {
+      "path": "data/mission-1945.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7945,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/world/hiroshima-terrain.js": {
+      "path": "src/world/hiroshima-terrain.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 19852,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/ui/director-camera.js": {
+      "path": "src/ui/director-camera.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2772,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/aircraft/flight-engineer-station.js": {
+      "path": "src/aircraft/flight-engineer-station.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8978,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/data/b29-instruments-spec.js": {
+      "path": "data/b29-instruments-spec.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4615,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/core/clock.js": {
+      "path": "src/core/clock.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1972,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/core/quality.js": {
+      "path": "src/core/quality.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 358,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/world/hiroshima-city.js": {
+      "path": "src/world/hiroshima-city.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 28116,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/aircraft/fuselage-empennage.js": {
+      "path": "src/aircraft/fuselage-empennage.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 26205,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/audio/audio-self-test.js": {
+      "path": "src/audio/audio-self-test.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2838,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/ui/hud-controller.js": {
+      "path": "src/ui/hud-controller.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3325,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/ui/terrain-selector.js": {
+      "path": "src/ui/terrain-selector.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1311,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/aircraft/instruments-canvas.js": {
+      "path": "src/aircraft/instruments-canvas.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 21584,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/vendor/three.module.js": {
+      "path": "vendor/three.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 338908,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/data/b29-airframe-spec.js": {
+      "path": "data/b29-airframe-spec.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4223,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/core/engine.js": {
+      "path": "src/core/engine.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 12653,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/physics/head-inertia.js": {
+      "path": "src/physics/head-inertia.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 14230,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/aircraft/lofted-airframe.js": {
+      "path": "src/aircraft/lofted-airframe.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 22578,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/ui/camera-stations.js": {
+      "path": "src/ui/camera-stations.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3842,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/ui/clean-pip-director.js": {
+      "path": "src/ui/clean-pip-director.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9475,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/aircraft/crew-animator.js": {
+      "path": "src/aircraft/crew-animator.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 13893,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/physics/flight-dynamics.js": {
+      "path": "src/physics/flight-dynamics.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 10445,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/schemas/mission.schema.js": {
+      "path": "schemas/mission.schema.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1826,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/world/terrain-modes.js": {
+      "path": "src/world/terrain-modes.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2608,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/aircraft/hand-sculptor.js": {
+      "path": "src/aircraft/hand-sculptor.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 29798,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/atmosphere/sky-scattering.glsl.js": {
+      "path": "src/atmosphere/sky-scattering.glsl.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2809,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/aircraft/crew-sculptor.js": {
+      "path": "src/aircraft/crew-sculptor.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 24443,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/data/hiroshima-dem-1945.js": {
+      "path": "data/hiroshima-dem-1945.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 311658,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/audio/radial-engines.js": {
+      "path": "src/audio/radial-engines.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2373,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/audio/blast-acoustics.js": {
+      "path": "src/audio/blast-acoustics.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3234,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/audio/cockpit-foley.js": {
+      "path": "src/audio/cockpit-foley.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3141,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/data/montage-pip-spec.js": {
+      "path": "data/montage-pip-spec.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4138,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/postprocess/dual-kawase-bloom.js": {
+      "path": "src/postprocess/dual-kawase-bloom.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5180,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/atmosphere/noise-baker-3d.js": {
+      "path": "src/atmosphere/noise-baker-3d.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5053,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/atmosphere/volumetric-clouds.glsl.js": {
+      "path": "src/atmosphere/volumetric-clouds.glsl.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 10976,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/data/hiroshima-dem-math.js": {
+      "path": "data/hiroshima-dem-math.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4051,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/postprocess/godrays-tonemap.js": {
+      "path": "src/postprocess/godrays-tonemap.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6591,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/vendor/three.core.min.js": {
+      "path": "vendor/three.core.min.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 381124,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/data/hiroshima-dem-compact.js": {
+      "path": "data/hiroshima-dem-compact.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 48301,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/physics/shockwave-solver.js": {
+      "path": "src/physics/shockwave-solver.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6362,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/aircraft/boeing-yoke.js": {
+      "path": "src/aircraft/boeing-yoke.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 14162,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/aircraft/ik-solver.js": {
+      "path": "src/aircraft/ik-solver.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4071,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/physics/bomb-ballistics.js": {
+      "path": "src/physics/bomb-ballistics.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8058,
+      "status": 200
+    },
+    "https://wwh5441.github.io/hiroshima-1945-3d-pure-code/src/world/mushroom-volume.js": {
+      "path": "src/world/mushroom-volume.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7710,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

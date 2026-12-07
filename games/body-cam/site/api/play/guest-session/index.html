@@ -1,0 +1,8 @@
+<script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>{"token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwbGF5ZXJJZCI6InBseV8yMTBmZWFkMDljYTdhODAyIiwiZ2FtZUlkIjoiZDE5ZTdlNjQtMTk1My00MjkyLWFjYzgtODVhNjhjM2Y2OGU5IiwiaXNMaW5rZWQiOmZhbHNlLCJ0ZXNhbmFVc2VySWQiOm51bGwsInJhaWwiOiJ0ZXNhbmEiLCJtcCI6dHJ1ZSwid29ybGQiOiJnYW1lLTIwMjYwOTI3LWVhMDRjOGRjIiwiYnVpbGQiOiJiOWUxYTVlMjJjNDUiLCJpYXQiOjE3OTY2MTg0NzcsImV4cCI6MTc5NjYyNTY3N30.J2-KR9d_VI6B3VFEP-5UAM0B8U7p6enhe-9ziV7F13o","endpoint":"https://d3cbjx3gy93tul.cloudfront.net","game_id":276352,"play_game_id":"d19e7e64-1953-4292-acc8-85a68c3f68e9","multiplayer":true,"has_shop":false,"player":{"id":"ply_210fead09ca7a802","display_name":"electricbadger86","is_guest":true}}

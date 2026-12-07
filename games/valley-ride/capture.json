@@ -1,0 +1,138 @@
+{
+  "url": "https://starknightt.github.io/valley-ride/",
+  "final_url": "https://starknightt.github.io/valley-ride/",
+  "slug": "valley-ride",
+  "title": "Valley Ride",
+  "description": "",
+  "captured_at": "2026-12-07T04:38:49.411540+00:00",
+  "assets": {
+    "https://starknightt.github.io/valley-ride/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 7796,
+      "status": 200
+    },
+    "https://starknightt.github.io/valley-ride/assets/main-C5S8_bSD.js": {
+      "path": "assets/main-C5S8_bSD.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1576277,
+      "status": 200
+    },
+    "https://starknightt.github.io/valley-ride/world/meta.json": {
+      "path": "world/meta.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 45385,
+      "status": 200
+    },
+    "https://starknightt.github.io/valley-ride/world/mask1.bin.gz": {
+      "path": "world/mask1.bin.gz",
+      "content_type": "application/gzip",
+      "size": 345133,
+      "status": 200
+    },
+    "https://starknightt.github.io/valley-ride/world/mask0.bin.gz": {
+      "path": "world/mask0.bin.gz",
+      "content_type": "application/gzip",
+      "size": 1644630,
+      "status": 200
+    },
+    "https://starknightt.github.io/valley-ride/world/shore.bin.gz": {
+      "path": "world/shore.bin.gz",
+      "content_type": "application/gzip",
+      "size": 1165032,
+      "status": 200
+    },
+    "https://starknightt.github.io/valley-ride/world/height.bin.gz": {
+      "path": "world/height.bin.gz",
+      "content_type": "application/gzip",
+      "size": 3548519,
+      "status": 200
+    },
+    "https://starknightt.github.io/valley-ride/assets/trees/textures/needles_c.webp": {
+      "path": "assets/trees/textures/needles_c.webp",
+      "content_type": "image/webp",
+      "size": 634872,
+      "status": 200
+    },
+    "https://starknightt.github.io/valley-ride/assets/trees/textures/needles_m.webp": {
+      "path": "assets/trees/textures/needles_m.webp",
+      "content_type": "image/webp",
+      "size": 181234,
+      "status": 200
+    },
+    "https://starknightt.github.io/valley-ride/assets/trees/textures/bark_pine_n.webp": {
+      "path": "assets/trees/textures/bark_pine_n.webp",
+      "content_type": "image/webp",
+      "size": 1382728,
+      "status": 200
+    },
+    "https://starknightt.github.io/valley-ride/assets/trees/textures/bark_pine_c.webp": {
+      "path": "assets/trees/textures/bark_pine_c.webp",
+      "content_type": "image/webp",
+      "size": 889818,
+      "status": 200
+    },
+    "https://starknightt.github.io/valley-ride/assets/trees/textures/bark_pine_m.webp": {
+      "path": "assets/trees/textures/bark_pine_m.webp",
+      "content_type": "image/webp",
+      "size": 214250,
+      "status": 200
+    },
+    "https://starknightt.github.io/valley-ride/assets/trees/textures/bark_fir_c.webp": {
+      "path": "assets/trees/textures/bark_fir_c.webp",
+      "content_type": "image/webp",
+      "size": 1049276,
+      "status": 200
+    },
+    "https://starknightt.github.io/valley-ride/assets/trees/textures/bark_fir_n.webp": {
+      "path": "assets/trees/textures/bark_fir_n.webp",
+      "content_type": "image/webp",
+      "size": 1644300,
+      "status": 200
+    },
+    "https://starknightt.github.io/valley-ride/assets/trees/textures/bark_fir_m.webp": {
+      "path": "assets/trees/textures/bark_fir_m.webp",
+      "content_type": "image/webp",
+      "size": 202812,
+      "status": 200
+    },
+    "https://starknightt.github.io/valley-ride/assets/trees/textures/pine_needles_c.webp": {
+      "path": "assets/trees/textures/pine_needles_c.webp",
+      "content_type": "image/webp",
+      "size": 801606,
+      "status": 200
+    },
+    "https://starknightt.github.io/valley-ride/assets/trees/textures/pine_needles_n.webp": {
+      "path": "assets/trees/textures/pine_needles_n.webp",
+      "content_type": "image/webp",
+      "size": 633094,
+      "status": 200
+    },
+    "https://starknightt.github.io/valley-ride/assets/trees/textures/pine_needles_m.webp": {
+      "path": "assets/trees/textures/pine_needles_m.webp",
+      "content_type": "image/webp",
+      "size": 876780,
+      "status": 200
+    },
+    "https://starknightt.github.io/valley-ride/assets/trees/textures/pine_bark_c.webp": {
+      "path": "assets/trees/textures/pine_bark_c.webp",
+      "content_type": "image/webp",
+      "size": 426100,
+      "status": 200
+    },
+    "https://starknightt.github.io/valley-ride/assets/trees/textures/pine_bark_n.webp": {
+      "path": "assets/trees/textures/pine_bark_n.webp",
+      "content_type": "image/webp",
+      "size": 914194,
+      "status": 200
+    },
+    "https://starknightt.github.io/valley-ride/assets/trees/textures/pine_bark_m.webp": {
+      "path": "assets/trees/textures/pine_bark_m.webp",
+      "content_type": "image/webp",
+      "size": 828450,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

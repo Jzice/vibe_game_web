@@ -1,0 +1,60 @@
+{
+  "url": "https://wh1tzz.github.io/above-the-desk/",
+  "final_url": "https://wh1tzz.github.io/above-the-desk/",
+  "slug": "above-the-desk",
+  "title": "书桌之上 · Above the Desk",
+  "description": "",
+  "captured_at": "2026-12-07T04:39:03.457530+00:00",
+  "assets": {
+    "https://wh1tzz.github.io/above-the-desk/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 7329,
+      "status": 200
+    },
+    "https://wh1tzz.github.io/above-the-desk/assets/index-BGJR9c_E.css": {
+      "path": "assets/index-BGJR9c_E.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 19093,
+      "status": 200
+    },
+    "https://wh1tzz.github.io/above-the-desk/fonts/DeskSerifEN.woff": {
+      "path": "fonts/DeskSerifEN.woff",
+      "content_type": "font/woff",
+      "size": 50644,
+      "status": 200
+    },
+    "https://wh1tzz.github.io/above-the-desk/fonts/DeskSerifSC.woff": {
+      "path": "fonts/DeskSerifSC.woff",
+      "content_type": "font/woff",
+      "size": 249248,
+      "status": 200
+    },
+    "https://wh1tzz.github.io/above-the-desk/assets/index-BOEbFhZ2.js": {
+      "path": "assets/index-BOEbFhZ2.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 872237,
+      "status": 200
+    },
+    "https://wh1tzz.github.io/above-the-desk/assets/models/manifest.json": {
+      "path": "assets/models/manifest.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 1479,
+      "status": 200
+    },
+    "https://wh1tzz.github.io/above-the-desk/assets/textures/metal/Metal032_1K-JPG_Roughness.jpg": {
+      "path": "assets/textures/metal/Metal032_1K-JPG_Roughness.jpg",
+      "content_type": "image/jpeg",
+      "size": 404875,
+      "status": 200
+    },
+    "https://wh1tzz.github.io/above-the-desk/assets/textures/wood/Wood051_2K-JPG_NormalGL.jpg": {
+      "path": "assets/textures/wood/Wood051_2K-JPG_NormalGL.jpg",
+      "content_type": "image/jpeg",
+      "size": 224599,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

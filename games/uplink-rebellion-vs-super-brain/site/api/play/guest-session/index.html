@@ -1,0 +1,8 @@
+<script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>{"token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwbGF5ZXJJZCI6InBseV8wYjMwYzI1NWI0Y2U5YzQyIiwiZ2FtZUlkIjoiNGY5YjhkZTAtY2E1Ni00OGQ1LWIzYjYtZjQxMGRhYjRlYjU2IiwiaXNMaW5rZWQiOmZhbHNlLCJ0ZXNhbmFVc2VySWQiOm51bGwsInJhaWwiOiJ0ZXNhbmEiLCJtcCI6dHJ1ZSwid29ybGQiOiJnYW1lLTIwMjYxMDA0LTBjYjQ4MWRiIiwiYnVpbGQiOiJhYjc4NGU5NzUyYTgiLCJpYXQiOjE3OTY2MTcxMTQsImV4cCI6MTc5NjYyNDMxNH0.yLVmfsBx-VKq6gHe70D7qiC394_0XgFboo5E5MNXB8s","endpoint":"https://d3cbjx3gy93tul.cloudfront.net","game_id":282064,"play_game_id":"4f9b8de0-ca56-48d5-b3b6-f410dab4eb56","multiplayer":true,"has_shop":false,"player":{"id":"ply_0b30c255b4ce9c42","display_name":"rapidwolf92","is_guest":true}}

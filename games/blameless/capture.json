@@ -1,0 +1,9 @@
+{
+  "url": "https://blameless.petruha.ge/",
+  "slug": "blameless",
+  "title": "",
+  "description": "",
+  "assets": {},
+  "failures": [],
+  "error": "Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://blameless.petruha.ge/\", waiting until \"domcontentloaded\"\n"
+}

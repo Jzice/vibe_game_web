@@ -1,0 +1,23 @@
+{
+  "url": "https://jzice.github.io/zm_kill_web",
+  "final_url": "https://jzice.github.io/zm_kill_web/",
+  "slug": "zm-kill",
+  "title": "掌门杀 · 修真门派",
+  "description": "",
+  "captured_at": "2026-12-06T23:30:11.159493+00:00",
+  "assets": {
+    "https://jzice.github.io/zm_kill_web/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 711492,
+      "status": 200
+    }
+  },
+  "failures": [
+    {
+      "url": "https://jzice.github.io/zm_kill_web",
+      "error": "Response.body: Response body is unavailable for redirect responses"
+    }
+  ],
+  "attempt": 1
+}

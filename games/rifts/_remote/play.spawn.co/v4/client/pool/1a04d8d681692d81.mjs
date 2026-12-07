@@ -1,0 +1,5 @@
+;const{Maf:O,B57:W,h5p:o}=$Ss;
+var C=typeof setImmediate==="function"?setImmediate:void 0,L=typeof setTimeout==="function"?setTimeout:void 0,x,s=[],N=!1,f=function(P,D){if(x===void 0)x=new MessageChannel,x.port1.onmessage=function(){N=!0,s.shift()?.()};s.push(P);let F=W();x.port2.postMessage(null),o("hop",D,W()-F)},V=function(P,D){let F=L;if(N&&F!==void 0)N=!1,F(P,0);else f(P,D)},U=4,Y=function(P){if(typeof MessageChannel>"u"||C!==void 0)P();else f(P,"arm")},B=function(P,D){if(C!==void 0)C(P);else if(typeof MessageChannel>"u")L?.(P,0);else V(P,D)},a=(P)=>O(P)&&("postTask"in P)&&typeof P.postTask==="function",q={priority:"user-visible"},z={priority:"user-blocking"},G=function(P,D=!1){let F=Reflect.get(globalThis,"scheduler");if(a(F)){F.postTask(P,D?z:q);return}B(P,"task")},J=()=>new Promise((P)=>B(P,"yield"));var j="worker-stood",K=()=>({kind:"worker-stood"}),Q="bytes-landed";;
+Object.assign($Ss,{Gja:G,JsY:K,ZTh:j,ftn:U,sIE:J,xmp:Q,y0q:Y});
+
+;import{S as $Ss}from"./8470e5fcd747a5a5.mjs";export{G as Gja,J as sIE,K as JsY,Q as xmp,U as ftn,Y as y0q,j as ZTh};

@@ -1,0 +1,114 @@
+{
+  "url": "https://starshipdogfight.netlify.app/",
+  "final_url": "https://starshipdogfight.netlify.app/",
+  "slug": "starshipdogfight",
+  "title": "Starship Dogfight Arena",
+  "description": "",
+  "captured_at": "2026-12-07T04:40:11.663628+00:00",
+  "assets": {
+    "https://starshipdogfight.netlify.app/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=UTF-8",
+      "size": 1008,
+      "status": 200
+    },
+    "https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&display=swap": {
+      "path": "_remote/fonts.googleapis.com/css2__q_family_Orbitron_wght_500_700_900_family_Rajdhani_wght_500_600_700_display_swap",
+      "content_type": "text/css; charset=utf-8",
+      "size": 4896,
+      "status": 200
+    },
+    "https://starshipdogfight.netlify.app/assets/index-DoNjpOS3.css": {
+      "path": "assets/index-DoNjpOS3.css",
+      "content_type": "text/css; charset=UTF-8",
+      "size": 13858,
+      "status": 200
+    },
+    "https://starshipdogfight.netlify.app/assets/index-Du9ZjQKi.js": {
+      "path": "assets/index-Du9ZjQKi.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 2867385,
+      "status": 200
+    },
+    "https://starshipdogfight.netlify.app/assets/audio/sfx/death.mp3": {
+      "path": "assets/audio/sfx/death.mp3",
+      "content_type": "audio/mpeg",
+      "size": 41839,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/rajdhani/v17/LDI2apCSOBg7S-QT7pb0EPOreec.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/rajdhani/v17/LDI2apCSOBg7S-QT7pb0EPOreec.woff2",
+      "content_type": "font/woff2",
+      "size": 15084,
+      "status": 200
+    },
+    "https://starshipdogfight.netlify.app/assets/audio/sfx/laser.mp3": {
+      "path": "assets/audio/sfx/laser.mp3",
+      "content_type": "audio/mpeg",
+      "size": 10493,
+      "status": 200
+    },
+    "https://starshipdogfight.netlify.app/assets/audio/sfx/missile.mp3": {
+      "path": "assets/audio/sfx/missile.mp3",
+      "content_type": "audio/mpeg",
+      "size": 17180,
+      "status": 200
+    },
+    "https://starshipdogfight.netlify.app/assets/audio/sfx/empty.mp3": {
+      "path": "assets/audio/sfx/empty.mp3",
+      "content_type": "audio/mpeg",
+      "size": 8821,
+      "status": 200
+    },
+    "https://starshipdogfight.netlify.app/assets/audio/sfx/hit.mp3": {
+      "path": "assets/audio/sfx/hit.mp3",
+      "content_type": "audio/mpeg",
+      "size": 12164,
+      "status": 200
+    },
+    "https://starshipdogfight.netlify.app/assets/audio/sfx/explosion.mp3": {
+      "path": "assets/audio/sfx/explosion.mp3",
+      "content_type": "audio/mpeg",
+      "size": 23031,
+      "status": 200
+    },
+    "https://starshipdogfight.netlify.app/assets/audio/sfx/pickup.mp3": {
+      "path": "assets/audio/sfx/pickup.mp3",
+      "content_type": "audio/mpeg",
+      "size": 13836,
+      "status": 200
+    },
+    "https://starshipdogfight.netlify.app/assets/audio/sfx/rock.mp3": {
+      "path": "assets/audio/sfx/rock.mp3",
+      "content_type": "audio/mpeg",
+      "size": 24703,
+      "status": 200
+    },
+    "https://starshipdogfight.netlify.app/assets/audio/sfx/wave.mp3": {
+      "path": "assets/audio/sfx/wave.mp3",
+      "content_type": "audio/mpeg",
+      "size": 21359,
+      "status": 200
+    },
+    "https://starshipdogfight.netlify.app/assets/audio/music/combat.mp3": {
+      "path": "assets/audio/music/combat.mp3",
+      "content_type": "audio/mpeg",
+      "size": 767418,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/orbitron/v35/yMJRMIlzdpvBhQQL_Qq7dy0.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/orbitron/v35/yMJRMIlzdpvBhQQL_Qq7dy0.woff2",
+      "content_type": "font/woff2",
+      "size": 11800,
+      "status": 200
+    },
+    "https://starshipdogfight.netlify.app/assets/models/asteroid.glb": {
+      "path": "assets/models/asteroid.glb",
+      "content_type": "application/octet-stream",
+      "size": 2691740,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

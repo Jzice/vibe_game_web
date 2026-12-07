@@ -1,0 +1,1 @@
+import{r as e}from"./vendor-react-n80H7KbU.js";const r=e.createContext(null);function a(){const t=e.useContext(r);if(!t)throw new Error("usePlayerShell must be used inside <PlayerShell>");return t}const l={playingNow:0,chatUnread:!1},n=e.createContext(l);function s(){return e.useContext(n)}export{r as P,s as a,n as b,a as u};

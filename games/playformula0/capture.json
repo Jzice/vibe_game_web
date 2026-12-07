@@ -1,0 +1,234 @@
+{
+  "url": "https://playformula0.com/",
+  "final_url": "https://playformula0.com/",
+  "slug": "playformula0",
+  "title": "FormulaZero - Race a hybrid-era race car in your browser",
+  "description": "",
+  "captured_at": "2026-12-07T04:17:37.055395+00:00",
+  "assets": {
+    "https://playformula0.com/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 11658,
+      "status": 200
+    },
+    "https://playformula0.com/fonts/saira.css": {
+      "path": "fonts/saira.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 2331,
+      "status": 200
+    },
+    "https://playformula0.com/assets/html-mMJvz6AN.js": {
+      "path": "assets/html-mMJvz6AN.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 73,
+      "status": 200
+    },
+    "https://playformula0.com/assets/rules-BH81svEw.js": {
+      "path": "assets/rules-BH81svEw.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1246,
+      "status": 200
+    },
+    "https://playformula0.com/loader-bg.webp": {
+      "path": "loader-bg.webp",
+      "content_type": "image/webp",
+      "size": 50820,
+      "status": 200
+    },
+    "https://playformula0.com/assets/inputs-DKcwXiY-.js": {
+      "path": "assets/inputs-DKcwXiY-.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 237,
+      "status": 200
+    },
+    "https://playformula0.com/assets/modulepreload-polyfill-P2Xu9kJm.js": {
+      "path": "assets/modulepreload-polyfill-P2Xu9kJm.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 670,
+      "status": 200
+    },
+    "https://playformula0.com/assets/link-BdjS1mXH.js": {
+      "path": "assets/link-BdjS1mXH.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7326,
+      "status": 200
+    },
+    "https://playformula0.com/assets/dist-YsYPr2ps.js": {
+      "path": "assets/dist-YsYPr2ps.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 560198,
+      "status": 200
+    },
+    "https://playformula0.com/assets/main-DMFi4SAw.css": {
+      "path": "assets/main-DMFi4SAw.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 109908,
+      "status": 200
+    },
+    "https://playformula0.com/assets/online-CvOss6Tg.js": {
+      "path": "assets/online-CvOss6Tg.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8989,
+      "status": 200
+    },
+    "https://playformula0.com/assets/leaderboard-COqDMFlZ.js": {
+      "path": "assets/leaderboard-COqDMFlZ.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 47179,
+      "status": 200
+    },
+    "https://playformula0.com/home/background-blur.webp": {
+      "path": "home/background-blur.webp",
+      "content_type": "image/webp",
+      "size": 12198,
+      "status": 200
+    },
+    "https://playformula0.com/assets/main-B4519alB.js": {
+      "path": "assets/main-B4519alB.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1709143,
+      "status": 200
+    },
+    "https://playformula0.com/fonts/saira-semi-condensed-latin-700-normal.woff2": {
+      "path": "fonts/saira-semi-condensed-latin-700-normal.woff2",
+      "content_type": "font/woff2",
+      "size": 18084,
+      "status": 200
+    },
+    "https://playformula0.com/fonts/saira-semi-condensed-latin-400-normal.woff2": {
+      "path": "fonts/saira-semi-condensed-latin-400-normal.woff2",
+      "content_type": "font/woff2",
+      "size": 18332,
+      "status": 200
+    },
+    "https://playformula0.com/home/multiplayer.webp": {
+      "path": "home/multiplayer.webp",
+      "content_type": "image/webp",
+      "size": 21060,
+      "status": 200
+    },
+    "https://playformula0.com/home/time-trial.webp": {
+      "path": "home/time-trial.webp",
+      "content_type": "image/webp",
+      "size": 19234,
+      "status": 200
+    },
+    "https://playformula0.com/home/daily-challenge.webp": {
+      "path": "home/daily-challenge.webp",
+      "content_type": "image/webp",
+      "size": 60708,
+      "status": 200
+    },
+    "https://playformula0.com/home/career.webp": {
+      "path": "home/career.webp",
+      "content_type": "image/webp",
+      "size": 50294,
+      "status": 200
+    },
+    "https://playformula0.com/fonts/saira-semi-condensed-latin-600-normal.woff2": {
+      "path": "fonts/saira-semi-condensed-latin-600-normal.woff2",
+      "content_type": "font/woff2",
+      "size": 18220,
+      "status": 200
+    },
+    "https://playformula0.com/track/brianza-park/outline.json": {
+      "path": "track/brianza-park/outline.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 1658,
+      "status": 200
+    },
+    "https://playformula0.com/track/pearl-marina/outline.json": {
+      "path": "track/pearl-marina/outline.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 1719,
+      "status": 200
+    },
+    "https://playformula0.com/track/goldstone/outline.json": {
+      "path": "track/goldstone/outline.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 1688,
+      "status": 200
+    },
+    "https://playformula0.com/track/bergspiel/outline.json": {
+      "path": "track/bergspiel/outline.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 1720,
+      "status": 200
+    },
+    "https://playformula0.com/track/sandia-park/outline.json": {
+      "path": "track/sandia-park/outline.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 1727,
+      "status": 200
+    },
+    "https://playformula0.com/track/eau-bleue/outline.json": {
+      "path": "track/eau-bleue/outline.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 1728,
+      "status": 200
+    },
+    "https://playformula0.com/assets/online-lxIRVwWv.js": {
+      "path": "assets/online-lxIRVwWv.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 65,
+      "status": 200
+    },
+    "https://playformula0.com/track/dois-lagos/outline.json": {
+      "path": "track/dois-lagos/outline.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 1712,
+      "status": 200
+    },
+    "https://playformula0.com/fz/array/phc_rJq2wUzy7c8DPqHC72mLbxtjis5c9Ae5t5T5cbAmBccB/config.js": {
+      "path": "fz/array/phc_rJq2wUzy7c8DPqHC72mLbxtjis5c9Ae5t5T5cbAmBccB/config.js",
+      "content_type": "application/javascript",
+      "size": 815,
+      "status": 200
+    },
+    "https://playformula0.com/audio/ui-move.mp3": {
+      "path": "audio/ui-move.mp3",
+      "content_type": "audio/mpeg",
+      "size": 4432,
+      "status": 206
+    },
+    "https://playformula0.com/audio/ui-go.mp3": {
+      "path": "audio/ui-go.mp3",
+      "content_type": "audio/mpeg",
+      "size": 20157,
+      "status": 206
+    },
+    "https://playformula0.com/audio/ui-select.mp3": {
+      "path": "audio/ui-select.mp3",
+      "content_type": "audio/mpeg",
+      "size": 6313,
+      "status": 206
+    },
+    "https://playformula0.com/fz/static/1.446.3/surveys.js": {
+      "path": "fz/static/1.446.3/surveys.js",
+      "content_type": "application/javascript",
+      "size": 143875,
+      "status": 200
+    },
+    "https://game-server-production-1a1b.up.railway.app/rooms": {
+      "path": "_remote/game-server-production-1a1b.up.railway.app/rooms",
+      "content_type": "application/json",
+      "size": 97,
+      "status": 200
+    },
+    "https://odlrgtzdnweduiztttkr.supabase.co/rest/v1/rpc/board_state": {
+      "path": "_remote/odlrgtzdnweduiztttkr.supabase.co/rest/v1/rpc/board_state",
+      "content_type": "application/json; charset=utf-8",
+      "size": 299,
+      "status": 200
+    },
+    "https://odlrgtzdnweduiztttkr.supabase.co/rest/v1/rpc/driver_count": {
+      "path": "_remote/odlrgtzdnweduiztttkr.supabase.co/rest/v1/rpc/driver_count",
+      "content_type": "application/json; charset=utf-8",
+      "size": 5,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

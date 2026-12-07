@@ -1,0 +1,42 @@
+{
+  "url": "https://paulgegenyi.com/blackhole",
+  "final_url": "https://paulgegenyi.com/blackhole",
+  "slug": "blackhole",
+  "title": "Pocket Black Hole",
+  "description": "",
+  "captured_at": "2026-12-07T04:43:58.018309+00:00",
+  "assets": {
+    "https://paulgegenyi.com/blackhole": {
+      "path": "index.html",
+      "content_type": "text/html",
+      "size": 18249,
+      "status": 200
+    },
+    "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap": {
+      "path": "_remote/fonts.googleapis.com/css2__q_family_Instrument_Serif_ital_0_1_family_IBM_Plex_Mono_wght_400_500_display_swap",
+      "content_type": "text/css; charset=utf-8",
+      "size": 6305,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/ibmplexmono/v23/-F63fjptAgt5VM-kVkqdyU8n1i8q1w.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/ibmplexmono/v23/-F63fjptAgt5VM-kVkqdyU8n1i8q1w.woff2",
+      "content_type": "font/woff2",
+      "size": 14648,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/instrumentserif/v5/jizHRFtNs2ka5fXjeivQ4LroWlx-6zAjjH7M.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/instrumentserif/v5/jizHRFtNs2ka5fXjeivQ4LroWlx-6zAjjH7M.woff2",
+      "content_type": "font/woff2",
+      "size": 22128,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3twJwlBFgg.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3twJwlBFgg.woff2",
+      "content_type": "font/woff2",
+      "size": 14904,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

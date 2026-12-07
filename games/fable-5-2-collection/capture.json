@@ -1,0 +1,48 @@
+{
+  "url": "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/",
+  "final_url": "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/",
+  "slug": "fable-5-2-collection",
+  "title": "Claude Fable 5.2 HTML Files",
+  "description": "",
+  "captured_at": "2026-12-07T04:45:03.689314+00:00",
+  "assets": {
+    "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 562904,
+      "status": 200
+    },
+    "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/thumbs/002-airship-terminal-split-flap.jpg": {
+      "path": "thumbs/002-airship-terminal-split-flap.jpg",
+      "content_type": "image/jpeg",
+      "size": 266900,
+      "status": 200
+    },
+    "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/thumbs/001-suminagashi-marbling-tray.jpg": {
+      "path": "thumbs/001-suminagashi-marbling-tray.jpg",
+      "content_type": "image/jpeg",
+      "size": 127773,
+      "status": 200
+    },
+    "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/thumbs/003-anatomy-of-a-croissant.jpg": {
+      "path": "thumbs/003-anatomy-of-a-croissant.jpg",
+      "content_type": "image/jpeg",
+      "size": 144410,
+      "status": 200
+    },
+    "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/thumbs/005-working-slide-rule.jpg": {
+      "path": "thumbs/005-working-slide-rule.jpg",
+      "content_type": "image/jpeg",
+      "size": 209738,
+      "status": 200
+    },
+    "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/thumbs/004-lighthouse-keeper-night-watch.jpg": {
+      "path": "thumbs/004-lighthouse-keeper-night-watch.jpg",
+      "content_type": "image/jpeg",
+      "size": 135244,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

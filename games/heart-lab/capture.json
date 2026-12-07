@@ -1,0 +1,90 @@
+{
+  "url": "https://artificialanalysiscdn.com/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/index.html",
+  "final_url": "https://artificialanalysiscdn.com/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/index.html",
+  "slug": "heart-lab",
+  "title": "Heart — conduction, contraction and hemodynamics",
+  "description": "",
+  "captured_at": "2026-12-07T04:45:10.260836+00:00",
+  "assets": {
+    "https://artificialanalysiscdn.com/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/index.html": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 14648,
+      "status": 200
+    },
+    "https://artificialanalysiscdn.com/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/assets/main.js": {
+      "path": "site/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/assets/main.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 73885,
+      "status": 200
+    },
+    "https://artificialanalysiscdn.com/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/assets/sim.js": {
+      "path": "site/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/assets/sim.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 22336,
+      "status": 200
+    },
+    "https://artificialanalysiscdn.com/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/vendor/three/examples/jsm/controls/OrbitControls.js": {
+      "path": "site/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/vendor/three/examples/jsm/controls/OrbitControls.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 40755,
+      "status": 200
+    },
+    "https://artificialanalysiscdn.com/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/vendor/three/examples/jsm/loaders/GLTFLoader.js": {
+      "path": "site/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/vendor/three/examples/jsm/loaders/GLTFLoader.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 117570,
+      "status": 200
+    },
+    "https://artificialanalysiscdn.com/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/vendor/three/build/three.module.js": {
+      "path": "site/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/vendor/three/build/three.module.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 662772,
+      "status": 200
+    },
+    "https://artificialanalysiscdn.com/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/vendor/three/examples/jsm/utils/BufferGeometryUtils.js": {
+      "path": "site/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/vendor/three/examples/jsm/utils/BufferGeometryUtils.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 37712,
+      "status": 200
+    },
+    "https://artificialanalysiscdn.com/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/vendor/three/examples/jsm/utils/SkeletonUtils.js": {
+      "path": "site/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/vendor/three/examples/jsm/utils/SkeletonUtils.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 11535,
+      "status": 200
+    },
+    "https://artificialanalysiscdn.com/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/vendor/three/build/three.core.js": {
+      "path": "site/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/vendor/three/build/three.core.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 1458113,
+      "status": 200
+    },
+    "https://artificialanalysiscdn.com/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/assets/heart_data.json": {
+      "path": "site/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/assets/heart_data.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 108260,
+      "status": 200
+    },
+    "https://artificialanalysiscdn.com/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/assets/heart_lo.glb": {
+      "path": "site/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/assets/heart_lo.glb",
+      "content_type": "model/gltf-binary",
+      "size": 2116664,
+      "status": 200
+    },
+    "https://artificialanalysiscdn.com/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/assets/studio_matcap.png": {
+      "path": "site/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/assets/studio_matcap.png",
+      "content_type": "image/png",
+      "size": 57830,
+      "status": 200
+    },
+    "https://artificialanalysiscdn.com/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/assets/studio_backdrop.jpg": {
+      "path": "site/media-arena/e3fe55b8-c64c-4e5e-a735-e6a474971f38/assets/studio_backdrop.jpg",
+      "content_type": "image/jpeg",
+      "size": 6730,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

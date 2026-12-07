@@ -1,0 +1,870 @@
+{
+  "url": "https://lo-th.github.io/phy/index.html",
+  "final_url": "https://lo-th.github.io/phy/index.html",
+  "slug": "phy",
+  "title": "PHY",
+  "description": "",
+  "captured_at": "2026-12-07T04:42:48.995025+00:00",
+  "assets": {
+    "https://lo-th.github.io/phy/index.html": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 1551,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/assets/index.css": {
+      "path": "site/phy/assets/index.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 1588,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/Main.js": {
+      "path": "site/phy/src/Main.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 28835,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/constants.js": {
+      "path": "site/phy/src/constants.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1123,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/libs/detect-gpu.esm.js": {
+      "path": "site/phy/src/libs/detect-gpu.esm.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6811,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/libs/tween.esm.js": {
+      "path": "site/phy/src/libs/tween.esm.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 32811,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/Hub.js": {
+      "path": "site/phy/src/3TH/Hub.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 35819,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/Controller.js": {
+      "path": "site/phy/src/3TH/Controller.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 19983,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/objects/Vignette.js": {
+      "path": "site/phy/src/3TH/objects/Vignette.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3354,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/Env.js": {
+      "path": "site/phy/src/3TH/Env.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11205,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/objects/Reflector.js": {
+      "path": "site/phy/src/3TH/objects/Reflector.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 16889,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/Lights.js": {
+      "path": "site/phy/src/3TH/Lights.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7359,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/objects/VignetteGpu.js": {
+      "path": "site/phy/src/3TH/objects/VignetteGpu.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3015,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/Editor.js": {
+      "path": "site/phy/src/3TH/Editor.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 17371,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/objects/ReflectorGpu.js": {
+      "path": "site/phy/src/3TH/objects/ReflectorGpu.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9088,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/Gui.js": {
+      "path": "site/phy/src/3TH/Gui.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 39229,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/objects/Building.js": {
+      "path": "site/phy/src/3TH/objects/Building.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11097,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/build/three.module.js": {
+      "path": "site/phy/three/build/three.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 651006,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/objects/Planet.js": {
+      "path": "site/phy/src/3TH/objects/Planet.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3344,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/helpers/DirectionalHelper.js": {
+      "path": "site/phy/src/3TH/helpers/DirectionalHelper.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 896,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/objects/Sparkle.js": {
+      "path": "site/phy/src/3TH/objects/Sparkle.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9513,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/Phy.js": {
+      "path": "site/phy/src/Phy.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 245,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/materials/Fluid.js": {
+      "path": "site/phy/src/3TH/materials/Fluid.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8551,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/helpers/VertexNormalsHelper.js": {
+      "path": "site/phy/three/examples/jsm/helpers/VertexNormalsHelper.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3458,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/materials/Diamond.js": {
+      "path": "site/phy/src/3TH/materials/Diamond.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 14098,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/helpers/VertexTangentsHelper.js": {
+      "path": "site/phy/three/examples/jsm/helpers/VertexTangentsHelper.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2955,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/lighting/LightProbeGridGPU.js": {
+      "path": "site/phy/src/3TH/lighting/LightProbeGridGPU.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 17817,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/lighting/LightProbeGrid.js": {
+      "path": "site/phy/src/3TH/lighting/LightProbeGrid.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 19548,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/build/three.webgpu.js": {
+      "path": "site/phy/three/build/three.webgpu.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2207171,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/Pool.js": {
+      "path": "site/phy/src/3TH/Pool.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 26547,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/libs/uil.module.min.js": {
+      "path": "site/phy/src/libs/uil.module.min.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 128583,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/controls/OrbitControls.js": {
+      "path": "site/phy/three/examples/jsm/controls/OrbitControls.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 40504,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/loaders/HDRLoader.js": {
+      "path": "site/phy/three/examples/jsm/loaders/HDRLoader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 12079,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/math.js": {
+      "path": "site/phy/src/3TH/math.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 19970,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/objects/GroundedSkybox.js": {
+      "path": "site/phy/three/examples/jsm/objects/GroundedSkybox.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1980,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/loaders/EXRLoader.js": {
+      "path": "site/phy/three/examples/jsm/loaders/EXRLoader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 86154,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/utils/TextureAnalys.js": {
+      "path": "site/phy/src/3TH/utils/TextureAnalys.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7335,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/helpers/LightProbeGridHelper.js": {
+      "path": "site/phy/three/examples/jsm/helpers/LightProbeGridHelper.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4150,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/helpers/LightProbeGridHelperGPU.js": {
+      "path": "site/phy/src/3TH/helpers/LightProbeGridHelperGPU.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5221,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/utils/ImgTool.js": {
+      "path": "site/phy/src/3TH/utils/ImgTool.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 27042,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/build/three.tsl.js": {
+      "path": "site/phy/three/build/three.tsl.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 34837,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/libs/codeflask.module.js": {
+      "path": "site/phy/src/libs/codeflask.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 36862,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/Video.js": {
+      "path": "site/phy/src/3TH/Video.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3469,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/ColorCheck.js": {
+      "path": "site/phy/src/3TH/ColorCheck.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 22756,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/math/MeshSurfaceSampler.js": {
+      "path": "site/phy/three/examples/jsm/math/MeshSurfaceSampler.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8161,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/core/MathTool.js": {
+      "path": "site/phy/src/core/MathTool.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 45263,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/Engine.js": {
+      "path": "site/phy/src/motor/Engine.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 45292,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/libs/cm6.module.js": {
+      "path": "site/phy/src/libs/cm6.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 451224,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/loaders/UltraHDRLoader.js": {
+      "path": "site/phy/three/examples/jsm/loaders/UltraHDRLoader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 19696,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/loaders/GLTFLoader.js": {
+      "path": "site/phy/three/examples/jsm/loaders/GLTFLoader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 117528,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/loaders/OBJLoader.js": {
+      "path": "site/phy/three/examples/jsm/loaders/OBJLoader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 22916,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/loaders/STLLoader.js": {
+      "path": "site/phy/three/examples/jsm/loaders/STLLoader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 10715,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/loaders/FBXLoader.js": {
+      "path": "site/phy/three/examples/jsm/loaders/FBXLoader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 111266,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/libs/meshopt_decoder.module.js": {
+      "path": "site/phy/src/libs/meshopt_decoder.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 29604,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/build/three.core.js": {
+      "path": "site/phy/three/build/three.core.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1455808,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/libs/KTX2Loader.js": {
+      "path": "site/phy/src/libs/KTX2Loader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3056,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/libs/DRACOLoader.min.js": {
+      "path": "site/phy/src/libs/DRACOLoader.min.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 63368,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/utils/GlbTool.js": {
+      "path": "site/phy/src/3TH/utils/GlbTool.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7017,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/libs/fflate.module.js": {
+      "path": "site/phy/three/examples/jsm/libs/fflate.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 89384,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/core/Config.js": {
+      "path": "site/phy/src/core/Config.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2818,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/base/Geo.js": {
+      "path": "site/phy/src/motor/base/Geo.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1607,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/extra/Stats.js": {
+      "path": "site/phy/src/motor/extra/Stats.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4159,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/Solver.js": {
+      "path": "site/phy/src/motor/Solver.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5777,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/extra/Button.js": {
+      "path": "site/phy/src/motor/extra/Button.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2918,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/extra/MouseTool.js": {
+      "path": "site/phy/src/motor/extra/MouseTool.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 17975,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/extra/Breaker.js": {
+      "path": "site/phy/src/motor/extra/Breaker.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3954,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/geometries/Torus.js": {
+      "path": "site/phy/src/motor/geometries/Torus.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1659,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/vehicles/Helicopter.js": {
+      "path": "site/phy/src/motor/vehicles/Helicopter.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5277,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/vehicles/RayCar.js": {
+      "path": "site/phy/src/motor/vehicles/RayCar.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 40349,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/libs/wiggle.module.js": {
+      "path": "site/phy/src/libs/wiggle.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 18165,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/libs/speech.module.js": {
+      "path": "site/phy/src/libs/speech.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 42255,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/base/Timer.js": {
+      "path": "site/phy/src/motor/base/Timer.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1443,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/base/Mat.js": {
+      "path": "site/phy/src/motor/base/Mat.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 19761,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/base/User.js": {
+      "path": "site/phy/src/motor/base/User.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9479,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/Ray.js": {
+      "path": "site/phy/src/motor/Ray.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5893,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/libs/lzma-wasm.js": {
+      "path": "site/phy/src/libs/lzma-wasm.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 260324,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/Joint.js": {
+      "path": "site/phy/src/motor/Joint.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 10022,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/Contact.js": {
+      "path": "site/phy/src/motor/Contact.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1498,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/Character.js": {
+      "path": "site/phy/src/motor/Character.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 817,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/Terrain.js": {
+      "path": "site/phy/src/motor/Terrain.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2410,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/Vehicle.js": {
+      "path": "site/phy/src/motor/Vehicle.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 10173,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/Collision.js": {
+      "path": "site/phy/src/motor/Collision.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1327,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/Body.js": {
+      "path": "site/phy/src/motor/Body.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 31230,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/extra/Textfield.js": {
+      "path": "site/phy/src/motor/extra/Textfield.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2434,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/extra/Debuger.js": {
+      "path": "site/phy/src/motor/extra/Debuger.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2968,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/extra/Envmap.js": {
+      "path": "site/phy/src/motor/extra/Envmap.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5214,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/geometries/Container.js": {
+      "path": "site/phy/src/motor/geometries/Container.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2814,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/extra/Grass.js": {
+      "path": "site/phy/src/motor/extra/Grass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8599,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/character/AutoRagdoll.js": {
+      "path": "site/phy/src/motor/character/AutoRagdoll.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3227,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/extra/SoftSolver.js": {
+      "path": "site/phy/src/motor/extra/SoftSolver.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 12582,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/vehicles/Kart.js": {
+      "path": "site/phy/src/motor/vehicles/Kart.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6600,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/character/SkeletonExtand.js": {
+      "path": "site/phy/src/3TH/character/SkeletonExtand.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6565,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/character/Avatar.js": {
+      "path": "site/phy/src/3TH/character/Avatar.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 34606,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/libs/smoke.module.js": {
+      "path": "site/phy/src/libs/smoke.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 53321,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/utils/SkeletonUtils.js": {
+      "path": "site/phy/three/examples/jsm/utils/SkeletonUtils.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11535,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/utils/BufferGeometryUtils.js": {
+      "path": "site/phy/three/examples/jsm/utils/BufferGeometryUtils.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 37658,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/curves/NURBSCurve.js": {
+      "path": "site/phy/three/examples/jsm/curves/NURBSCurve.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3888,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/loaders/KTX2Loader.js": {
+      "path": "site/phy/three/examples/jsm/loaders/KTX2Loader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 36567,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/core/Item.js": {
+      "path": "site/phy/src/core/Item.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1077,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/geometries/Geometry.js": {
+      "path": "site/phy/src/motor/geometries/Geometry.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 32035,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/geometries/CircleHelper.js": {
+      "path": "site/phy/src/motor/geometries/CircleHelper.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2251,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/helpers/BoxHelper.js": {
+      "path": "site/phy/src/3TH/helpers/BoxHelper.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2579,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/libs/fracture.module.js": {
+      "path": "site/phy/src/libs/fracture.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 33739,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/Geometry.js": {
+      "path": "site/phy/src/3TH/Geometry.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 30309,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/textures/CarbonTexture.js": {
+      "path": "site/phy/src/3TH/textures/CarbonTexture.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2382,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/materials/MeshSssMaterial.js": {
+      "path": "site/phy/src/3TH/materials/MeshSssMaterial.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9843,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/core/Instance.js": {
+      "path": "site/phy/src/core/Instance.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8098,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/extra/JointDebug.js": {
+      "path": "site/phy/src/motor/extra/JointDebug.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9592,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/geometries/CapsuleHelper.js": {
+      "path": "site/phy/src/motor/geometries/CapsuleHelper.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5684,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/geometries/BoxHelperExtra.js": {
+      "path": "site/phy/src/motor/geometries/BoxHelperExtra.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4124,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/geometries/ConvexGeometry.js": {
+      "path": "site/phy/src/motor/geometries/ConvexGeometry.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1702,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/objects/Landscape.js": {
+      "path": "site/phy/src/3TH/objects/Landscape.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 31836,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/geometries/GrassGeometry.js": {
+      "path": "site/phy/src/motor/geometries/GrassGeometry.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 948,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/core/MiniMath.js": {
+      "path": "site/phy/src/core/MiniMath.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 638,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/geometries/SphereHelper.js": {
+      "path": "site/phy/src/motor/geometries/SphereHelper.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4036,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/character/Hero.js": {
+      "path": "site/phy/src/motor/character/Hero.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 39605,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/extra/SkyShader.js": {
+      "path": "site/phy/src/motor/extra/SkyShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8045,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/character/SkeletonBody.js": {
+      "path": "site/phy/src/motor/character/SkeletonBody.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 36169,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/character/AnimPack.js": {
+      "path": "site/phy/src/3TH/character/AnimPack.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4854,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/libs/bvhlab.module.js": {
+      "path": "site/phy/src/libs/bvhlab.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 164317,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/character/Human.js": {
+      "path": "site/phy/src/3TH/character/Human.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 16640,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/character/ExoSkeleton.js": {
+      "path": "site/phy/src/3TH/character/ExoSkeleton.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6207,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/character/AnimRetarget.js": {
+      "path": "site/phy/src/3TH/character/AnimRetarget.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6763,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/character/Barbados.js": {
+      "path": "site/phy/src/3TH/character/Barbados.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2555,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/character/AvatarTools.js": {
+      "path": "site/phy/src/3TH/character/AvatarTools.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 602,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/character/AnimFBX.js": {
+      "path": "site/phy/src/3TH/character/AnimFBX.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5883,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/character/Eva.js": {
+      "path": "site/phy/src/3TH/character/Eva.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4509,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/character/AvatarAnimation.js": {
+      "path": "site/phy/src/3TH/character/AvatarAnimation.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 13647,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/Tension.js": {
+      "path": "site/phy/src/3TH/Tension.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6090,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/character/Lee.js": {
+      "path": "site/phy/src/3TH/character/Lee.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2493,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/character/Human_low.js": {
+      "path": "site/phy/src/3TH/character/Human_low.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3920,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/curves/NURBSUtils.js": {
+      "path": "site/phy/three/examples/jsm/curves/NURBSUtils.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 10802,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/libs/zstddec.module.js": {
+      "path": "site/phy/three/examples/jsm/libs/zstddec.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 39754,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/utils/WorkerPool.js": {
+      "path": "site/phy/three/examples/jsm/utils/WorkerPool.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3110,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/libs/ktx-parse.module.js": {
+      "path": "site/phy/three/examples/jsm/libs/ktx-parse.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 19932,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/math/ColorSpaces.js": {
+      "path": "site/phy/three/examples/jsm/math/ColorSpaces.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4290,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/geometries/Tubular.js": {
+      "path": "site/phy/src/motor/geometries/Tubular.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 18876,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/geometries/Tubular.js": {
+      "path": "site/phy/src/3TH/geometries/Tubular.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 17322,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/3TH/AutoSvg.js": {
+      "path": "site/phy/src/3TH/AutoSvg.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9655,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/motor/geometries/ConvexHull.js": {
+      "path": "site/phy/src/motor/geometries/ConvexHull.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 32983,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/utils/SortUtils.js": {
+      "path": "site/phy/three/examples/jsm/utils/SortUtils.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3354,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/src/libs/animlab.module.js": {
+      "path": "site/phy/src/libs/animlab.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 173630,
+      "status": 200
+    },
+    "https://lo-th.github.io/phy/three/examples/jsm/loaders/SVGLoader.js": {
+      "path": "site/phy/three/examples/jsm/loaders/SVGLoader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 76850,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

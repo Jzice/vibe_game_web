@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0d10" />
+    <meta name="color-scheme" content="dark" />
+    <title>STEELDAWN</title>
+    <!-- "Add to Home Screen" launches fullscreen in landscape (iOS has no element Fullscreen API) -->
+    <link rel="manifest" href="./_offline-stub.json" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="STEELDAWN" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="apple-touch-icon" href="./_offline-stub.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./_offline-stub.png" />
+    <!-- the main menu's background, the largest thing the menu needs: fetch it alongside the scripts -->
+    <link rel="preload" href="./art/menu-bg.webp" as="image" type="image/webp" fetchpriority="low" />
+    <style>html{-webkit-text-size-adjust:100%;-moz-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:transparent;touch-action:manipulation}html,body{color:#d7dde4;overscroll-behavior:none;-webkit-touch-callout:none;background:#0b0d10;height:100%;margin:0;font-family:Segoe UI,Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif;overflow:hidden}#app{position:fixed;inset:0}</style>
+    <script type="module" crossorigin src="./assets/index-Dvu258y9.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/boot-Csj7-PhO.js">
+    <link rel="modulepreload" crossorigin href="./assets/kit-DW_zGAKr.js">
+    <link rel="modulepreload" crossorigin href="./assets/storage-DqS6SB5P.js">
+    <link rel="modulepreload" crossorigin href="./assets/signal-BLgkLJbm.js">
+    <link rel="modulepreload" crossorigin href="./assets/online-laij_81w.js">
+    <link rel="modulepreload" crossorigin href="./assets/session-CbMsX5uy.js">
+    <link rel="modulepreload" crossorigin href="./assets/launch-C6ZZoc6k.js">
+    <link rel="modulepreload" crossorigin href="./assets/cloud-DobWog7x.js">
+    <link rel="modulepreload" crossorigin href="./assets/src-C81uGxJi.js">
+    <link rel="modulepreload" crossorigin href="./assets/resume-C4fOr5u_.js">
+    <link rel="modulepreload" crossorigin href="./assets/local-AcQgvwrX.js">
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-DK3Fl9T5.js">
+    <link rel="modulepreload" crossorigin href="./assets/src-Cw6aSJMa.js">
+    <link rel="modulepreload" crossorigin href="./assets/balance-z4L15MtU.js">
+    <link rel="modulepreload" crossorigin href="./assets/common-Dkb0q54l.js">
+    <link rel="modulepreload" crossorigin href="./assets/lockStats-lIPpMKK6.js">
+    <link rel="modulepreload" crossorigin href="./assets/fullscreen-C7xFm2O1.js">
+    <link rel="modulepreload" crossorigin href="./assets/serverNews-BXLNiYR1.js">
+    <link rel="modulepreload" crossorigin href="./assets/telemetry-DcjoMLXr.js">
+    <link rel="modulepreload" crossorigin href="./assets/settings-BBGJX3Xi.js">
+    <link rel="preload" as="style" crossorigin href="./assets/boot-D24pDviW.css">
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/barlow-400-qiz4-Cze.woff2">
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/barlow-condensed-500-BgYH2mbd.woff2">
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/barlow-condensed-600-DepVgxBB.woff2">
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/barlow-condensed-700-v1xN8_Wq.woff2">
+  </head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>

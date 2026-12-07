@@ -1,0 +1,372 @@
+{
+  "url": "https://bruno-simon.com/",
+  "final_url": "https://bruno-simon.com/",
+  "slug": "bruno-portfolio",
+  "title": "Bruno's",
+  "description": "",
+  "captured_at": "2026-12-07T04:18:01.891155+00:00",
+  "assets": {
+    "https://bruno-simon.com/": {
+      "path": "index.html",
+      "content_type": "text/html",
+      "size": 58883,
+      "status": 200
+    },
+    "https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Nunito:wght@400;700;900&display=block": {
+      "path": "_remote/fonts.googleapis.com/css2__q_family_Amatic_SC_wght_700_family_Nunito_wght_400_700_900_display_block",
+      "content_type": "text/css; charset=utf-8",
+      "size": 7358,
+      "status": 200
+    },
+    "https://www.googletagmanager.com/gtag/js?id=G-JMSN30BQ5J": {
+      "path": "_remote/www.googletagmanager.com/gtag/js__q_id_G-JMSN30BQ5J",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 482025,
+      "status": 200
+    },
+    "https://bruno-simon.com/respawns/respawnsReferences-compressed.glb": {
+      "path": "respawns/respawnsReferences-compressed.glb",
+      "content_type": "application/octet-stream",
+      "size": 2836,
+      "status": 200
+    },
+    "https://bruno-simon.com/behindTheScene/stars.ktx": {
+      "path": "behindTheScene/stars.ktx",
+      "content_type": "application/octet-stream",
+      "size": 18026,
+      "status": 200
+    },
+    "https://bruno-simon.com/assets/index-BM1b7eY0.css": {
+      "path": "assets/index-BM1b7eY0.css",
+      "content_type": "text/css",
+      "size": 38958,
+      "status": 200
+    },
+    "https://bruno-simon.com/intro/sound.ktx": {
+      "path": "intro/sound.ktx",
+      "content_type": "application/octet-stream",
+      "size": 947,
+      "status": 200
+    },
+    "https://bruno-simon.com/palette.ktx": {
+      "path": "palette.ktx",
+      "content_type": "application/octet-stream",
+      "size": 1504,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/amaticsc/v28/TUZ3zwprpvBS1izr_vOMscGKfrUC.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/amaticsc/v28/TUZ3zwprpvBS1izr_vOMscGKfrUC.woff2",
+      "content_type": "font/woff2",
+      "size": 27220,
+      "status": 200
+    },
+    "https://bruno-simon.com/assets/dist-BiW6BJVu.js": {
+      "path": "assets/dist-BiW6BJVu.js",
+      "content_type": "application/javascript",
+      "size": 27737,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/nunito/v32/XRXV3I6Li01BKofINeaB.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/nunito/v32/XRXV3I6Li01BKofINeaB.woff2",
+      "content_type": "font/woff2",
+      "size": 39128,
+      "status": 200
+    },
+    "https://bruno-simon.com/fonts/Pally-Medium.woff2": {
+      "path": "fonts/Pally-Medium.woff2",
+      "content_type": "font/woff2",
+      "size": 22604,
+      "status": 200
+    },
+    "https://bruno-simon.com/assets/index-DZgz1LCb.js": {
+      "path": "assets/index-DZgz1LCb.js",
+      "content_type": "application/javascript",
+      "size": 3819170,
+      "status": 200
+    },
+    "https://bruno-simon.com/ui/map.svg": {
+      "path": "ui/map.svg",
+      "content_type": "image/svg+xml",
+      "size": 1050,
+      "status": 200
+    },
+    "https://bruno-simon.com/respawns/respawnsReferences-compressed.glb?cb=1": {
+      "path": "respawns/respawnsReferences-compressed.glb__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 2836,
+      "status": 200
+    },
+    "https://bruno-simon.com/intro/sound.ktx?cb=1": {
+      "path": "intro/sound.ktx__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 947,
+      "status": 200
+    },
+    "https://bruno-simon.com/draco/draco_wasm_wrapper.js": {
+      "path": "draco/draco_wasm_wrapper.js",
+      "content_type": "application/javascript",
+      "size": 58763,
+      "status": 200
+    },
+    "https://bruno-simon.com/palette.ktx?cb=1": {
+      "path": "palette.ktx__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 1504,
+      "status": 200
+    },
+    "https://bruno-simon.com/behindTheScene/stars.ktx?cb=1": {
+      "path": "behindTheScene/stars.ktx__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 18026,
+      "status": 200
+    },
+    "https://bruno-simon.com/basis/basis_transcoder.js": {
+      "path": "basis/basis_transcoder.js",
+      "content_type": "application/javascript",
+      "size": 57533,
+      "status": 200
+    },
+    "https://bruno-simon.com/draco/draco_decoder.wasm": {
+      "path": "draco/draco_decoder.wasm",
+      "content_type": "application/wasm",
+      "size": 285747,
+      "status": 200
+    },
+    "https://bruno-simon.com/basis/basis_transcoder.wasm": {
+      "path": "basis/basis_transcoder.wasm",
+      "content_type": "application/wasm",
+      "size": 527333,
+      "status": 200
+    },
+    "https://bruno-simon.com/sounds/reveal/reveal-1.mp3": {
+      "path": "sounds/reveal/reveal-1.mp3",
+      "content_type": "audio/mpeg",
+      "size": 43139,
+      "status": 200
+    },
+    "https://bruno-simon.com/assets/rapier-DfGXH9Do.js": {
+      "path": "assets/rapier-DfGXH9Do.js",
+      "content_type": "application/javascript",
+      "size": 184515,
+      "status": 200
+    },
+    "https://bruno-simon.com/vehicle/default-compressed.glb?cb=1": {
+      "path": "vehicle/default-compressed.glb__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 34824,
+      "status": 200
+    },
+    "https://bruno-simon.com/foliage/foliageSDF.ktx?cb=1": {
+      "path": "foliage/foliageSDF.ktx__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 3076,
+      "status": 200
+    },
+    "https://bruno-simon.com/playground/playgroundPhysical-compressed.glb?cb=1": {
+      "path": "playground/playgroundPhysical-compressed.glb__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 1904,
+      "status": 200
+    },
+    "https://bruno-simon.com/bushes/bushesReferences-compressed.glb?cb=1": {
+      "path": "bushes/bushesReferences-compressed.glb__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 25588,
+      "status": 200
+    },
+    "https://bruno-simon.com/flowers/flowersReferences-compressed.glb?cb=1": {
+      "path": "flowers/flowersReferences-compressed.glb__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 19412,
+      "status": 200
+    },
+    "https://bruno-simon.com/bricks/bricks-compressed.glb?cb=1": {
+      "path": "bricks/bricks-compressed.glb__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 7456,
+      "status": 200
+    },
+    "https://bruno-simon.com/fences/fences-compressed.glb?cb=1": {
+      "path": "fences/fences-compressed.glb__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 8692,
+      "status": 200
+    },
+    "https://bruno-simon.com/playground/playgroundVisual-compressed.glb?cb=1": {
+      "path": "playground/playgroundVisual-compressed.glb__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 27536,
+      "status": 200
+    },
+    "https://bruno-simon.com/benches/benches-compressed.glb?cb=1": {
+      "path": "benches/benches-compressed.glb__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 7080,
+      "status": 200
+    },
+    "https://bruno-simon.com/explosiveCrates/explosiveCrates-compressed.glb?cb=1": {
+      "path": "explosiveCrates/explosiveCrates-compressed.glb__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 8588,
+      "status": 200
+    },
+    "https://bruno-simon.com/lanterns/lanterns-compressed.glb?cb=1": {
+      "path": "lanterns/lanterns-compressed.glb__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 11388,
+      "status": 200
+    },
+    "https://bruno-simon.com/floor/slabs.ktx": {
+      "path": "floor/slabs.ktx",
+      "content_type": "application/octet-stream",
+      "size": 12715,
+      "status": 200
+    },
+    "https://bruno-simon.com/birchTrees/birchTreesVisual-compressed.glb?cb=1": {
+      "path": "birchTrees/birchTreesVisual-compressed.glb__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 5084,
+      "status": 200
+    },
+    "https://bruno-simon.com/terrain/terrain.ktx?cb=1": {
+      "path": "terrain/terrain.ktx__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 350064,
+      "status": 200
+    },
+    "https://bruno-simon.com/terrain/terrain-compressed.glb?cb=1": {
+      "path": "terrain/terrain-compressed.glb__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 26208,
+      "status": 200
+    },
+    "https://bruno-simon.com/birchTrees/birchTreesReferences-compressed.glb?cb=1": {
+      "path": "birchTrees/birchTreesReferences-compressed.glb__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 23980,
+      "status": 200
+    },
+    "https://bruno-simon.com/oakTrees/oakTreesVisual-compressed.glb?cb=1": {
+      "path": "oakTrees/oakTreesVisual-compressed.glb__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 5188,
+      "status": 200
+    },
+    "https://bruno-simon.com/cherryTrees/cherryTreesVisual-compressed.glb?cb=1": {
+      "path": "cherryTrees/cherryTreesVisual-compressed.glb__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 5232,
+      "status": 200
+    },
+    "https://bruno-simon.com/cherryTrees/cherryTreesReferences-compressed.glb?cb=1": {
+      "path": "cherryTrees/cherryTreesReferences-compressed.glb__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 19624,
+      "status": 200
+    },
+    "https://bruno-simon.com/scenery/scenery-compressed.glb?cb=1": {
+      "path": "scenery/scenery-compressed.glb__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 47892,
+      "status": 200
+    },
+    "https://bruno-simon.com/oakTrees/oakTreesReferences-compressed.glb?cb=1": {
+      "path": "oakTrees/oakTreesReferences-compressed.glb__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 21572,
+      "status": 200
+    },
+    "https://bruno-simon.com/areas/areas-compressed.glb?cb=1": {
+      "path": "areas/areas-compressed.glb__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 639312,
+      "status": 200
+    },
+    "https://bruno-simon.com/poleLights/poleLights-compressed.glb?cb=1": {
+      "path": "poleLights/poleLights-compressed.glb__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 43204,
+      "status": 200
+    },
+    "https://bruno-simon.com/areas/satanStar.ktx?cb=1": {
+      "path": "areas/satanStar.ktx__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 1915,
+      "status": 200
+    },
+    "https://bruno-simon.com/whispers/whisperFlame.ktx?cb=1": {
+      "path": "whispers/whisperFlame.ktx__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 8512,
+      "status": 200
+    },
+    "https://bruno-simon.com/tornado/tornadoPathReferences-compressed.glb?cb=1": {
+      "path": "tornado/tornadoPathReferences-compressed.glb__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 1808,
+      "status": 200
+    },
+    "https://bruno-simon.com/overlay/overlayPattern.ktx?cb=1": {
+      "path": "overlay/overlayPattern.ktx__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 16672,
+      "status": 200
+    },
+    "https://bruno-simon.com/interactivePoints/interactivePointsKeyIconCross.ktx?cb=1": {
+      "path": "interactivePoints/interactivePointsKeyIconCross.ktx__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 773,
+      "status": 200
+    },
+    "https://bruno-simon.com/interactivePoints/interactivePointsKeyIconEnter.ktx?cb=1": {
+      "path": "interactivePoints/interactivePointsKeyIconEnter.ktx__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 813,
+      "status": 200
+    },
+    "https://bruno-simon.com/jukebox/jukeboxMusicNotes.ktx?cb=1": {
+      "path": "jukebox/jukeboxMusicNotes.ktx__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 627,
+      "status": 200
+    },
+    "https://bruno-simon.com/interactivePoints/interactivePointsKeyIconA.ktx?cb=1": {
+      "path": "interactivePoints/interactivePointsKeyIconA.ktx__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 819,
+      "status": 200
+    },
+    "https://bruno-simon.com/career/careerFreelancer.ktx?cb=1": {
+      "path": "career/careerFreelancer.ktx__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 14688,
+      "status": 200
+    },
+    "https://bruno-simon.com/achievements/glyphs.ktx?cb=1": {
+      "path": "achievements/glyphs.ktx__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 2926,
+      "status": 200
+    },
+    "https://bruno-simon.com/career/careerImmersiveGarden.ktx?cb=1": {
+      "path": "career/careerImmersiveGarden.ktx__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 20688,
+      "status": 200
+    },
+    "https://bruno-simon.com/career/careerUzik.ktx?cb=1": {
+      "path": "career/careerUzik.ktx__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 10368,
+      "status": 200
+    },
+    "https://bruno-simon.com/career/careerOnlineTeacher.ktx?cb=1": {
+      "path": "career/careerOnlineTeacher.ktx__q_cb_1",
+      "content_type": "application/octet-stream",
+      "size": 30832,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

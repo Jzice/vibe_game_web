@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+    <meta charset="UTF-8" />
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=a0b684e6-2c96-4bf7-a3cd-2d59568aa4db
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>Championship Snooker Arena · 9-Ball</title>
+    <link rel="preconnect" href="./_offline-stub.js" />
+    <link rel="preconnect" href="./_offline-stub.js" crossorigin />
+    <link
+      href="./_remote/fonts.googleapis.com/css2__q_family_Oswald_wght_400_600_700_display_swap"
+      rel="stylesheet"
+    />
+    <style>
+      #loading {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 18px;
+        background: #0a0c0b;
+        color: #d8b465;
+        font-family: 'Oswald', 'Arial Narrow', Arial, sans-serif;
+        letter-spacing: 0.3em;
+        transition: opacity 0.8s;
+      }
+      #loading.gone { opacity: 0; pointer-events: none; }
+      #loading .ring {
+        width: 54px; height: 54px; border-radius: 50%;
+        border: 2px solid rgba(216, 180, 101, 0.2);
+        border-top-color: #d8b465;
+        animation: spin 1s linear infinite;
+      }
+      @keyframes spin { to { transform: rotate(360deg); } }
+    </style>
+    <script type="module" crossorigin src="./assets/index-BMTiczQX.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-y97CAlnW.css">
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="vignette"></div>
+    <div id="hud"></div>
+    <div id="loading">
+      <div class="ring"></div>
+      <div>CHAMPIONSHIP SNOOKER ARENA</div>
+    </div>
+  </body>
+</html>

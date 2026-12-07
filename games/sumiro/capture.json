@@ -1,0 +1,312 @@
+{
+  "url": "https://xikhar.github.io/sumiro/",
+  "final_url": "https://xikhar.github.io/sumiro/",
+  "slug": "sumiro",
+  "title": "Sumiro",
+  "description": "",
+  "captured_at": "2026-12-07T04:39:08.939350+00:00",
+  "assets": {
+    "https://xikhar.github.io/sumiro/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 1289,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/rolldown-runtime-DK3Fl9T5.js": {
+      "path": "bundle/rolldown-runtime-DK3Fl9T5.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 158,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/index-DnHRwVtn.js": {
+      "path": "bundle/index-DnHRwVtn.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 858948,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/layout-BxJUyHwJ.js": {
+      "path": "bundle/layout-BxJUyHwJ.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1224,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/trail-BFIL-IHB.js": {
+      "path": "bundle/trail-BFIL-IHB.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1801,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/collision-DtBQEpmQ.js": {
+      "path": "bundle/collision-DtBQEpmQ.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8315,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/chapters-B8aGs4KP.js": {
+      "path": "bundle/chapters-B8aGs4KP.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1728,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/ink_material-CrFtRYQr.js": {
+      "path": "bundle/ink_material-CrFtRYQr.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 72263,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/camera_rig-DQPkG66d.js": {
+      "path": "bundle/camera_rig-DQPkG66d.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 17227,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/arms-Cwb3n1Xt.js": {
+      "path": "bundle/arms-Cwb3n1Xt.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 25154,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/audio-ByKsc24o.js": {
+      "path": "bundle/audio-ByKsc24o.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 62906,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/cat-Kd4-3ZMc.js": {
+      "path": "bundle/cat-Kd4-3ZMc.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 59146,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/rail-V5OV_nvf.js": {
+      "path": "bundle/rail-V5OV_nvf.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 56496,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/constants-BjlLV5tN.js": {
+      "path": "bundle/constants-BjlLV5tN.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1984,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/layout-DibyQJX5.js": {
+      "path": "bundle/layout-DibyQJX5.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 260,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/music-AzT4oE4y.js": {
+      "path": "bundle/music-AzT4oE4y.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 10922,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/env_pines-C0lTcpyl.js": {
+      "path": "bundle/env_pines-C0lTcpyl.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11954,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/layout-BFL31pIQ.js": {
+      "path": "bundle/layout-BFL31pIQ.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 279,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/fx_crows-DJTvZQ8q.js": {
+      "path": "bundle/fx_crows-DJTvZQ8q.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 31849,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/combat-Dp_zXhrv.js": {
+      "path": "bundle/combat-Dp_zXhrv.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 74865,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/env_bridge_stairs-Bdtei0oG.js": {
+      "path": "bundle/env_bridge_stairs-Bdtei0oG.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3666,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/backdrop-DdFE5-aJ.js": {
+      "path": "bundle/backdrop-DdFE5-aJ.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 18086,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/anim-DUsNrsnS.js": {
+      "path": "bundle/anim-DUsNrsnS.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 14706,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/cards-gb6epnqc.js": {
+      "path": "bundle/cards-gb6epnqc.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3054,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/geo_debug-gXLEy3uF.js": {
+      "path": "bundle/geo_debug-gXLEy3uF.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1547,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/materials-CGuChJ0C.js": {
+      "path": "bundle/materials-CGuChJ0C.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2556,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/props-BZsdMGq1.js": {
+      "path": "bundle/props-BZsdMGq1.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2610,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/sight-DXR0ElmN.js": {
+      "path": "bundle/sight-DXR0ElmN.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4176,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/env_plateau-2JhtlrC-.js": {
+      "path": "bundle/env_plateau-2JhtlrC-.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7775,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/hud-D8uImnxA.js": {
+      "path": "bundle/hud-D8uImnxA.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 23948,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/cutscene-BTqk4hMj.js": {
+      "path": "bundle/cutscene-BTqk4hMj.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 54391,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/level-O-RtwNJJ.js": {
+      "path": "bundle/level-O-RtwNJJ.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 22669,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/render_pipeline-BTCk4Dyc.js": {
+      "path": "bundle/render_pipeline-BTCk4Dyc.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 16919,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/env_cliff-B6IBJqzA.js": {
+      "path": "bundle/env_cliff-B6IBJqzA.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 990,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/fx_ink-BUkqeCIC.js": {
+      "path": "bundle/fx_ink-BUkqeCIC.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 14325,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/hold_probe-BrZC07ez.js": {
+      "path": "bundle/hold_probe-BrZC07ez.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5154,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/fx_ink_step-DtZJDfXq.js": {
+      "path": "bundle/fx_ink_step-DtZJDfXq.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3843,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/kit-B01EgPBo.js": {
+      "path": "bundle/kit-B01EgPBo.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8079,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/env_gate-_uuAXCZF.js": {
+      "path": "bundle/env_gate-_uuAXCZF.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3589,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/game-B5zfa1fm.js": {
+      "path": "bundle/game-B5zfa1fm.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 15411,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/fx_mist-CAABMH6I.js": {
+      "path": "bundle/fx_mist-CAABMH6I.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 10793,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/bundle/player-1_KrBWnI.js": {
+      "path": "bundle/player-1_KrBWnI.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 56279,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/assets/backdrop/hills.json": {
+      "path": "assets/backdrop/hills.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 10293,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/assets/backdrop/strips.json": {
+      "path": "assets/backdrop/strips.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 948,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/assets/backdrop/hills.glb": {
+      "path": "assets/backdrop/hills.glb",
+      "content_type": "model/gltf-binary",
+      "size": 1825784,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/assets/backdrop/sky_bank.jpg": {
+      "path": "assets/backdrop/sky_bank.jpg",
+      "content_type": "image/jpeg",
+      "size": 19811,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/assets/backdrop/sky.jpg": {
+      "path": "assets/backdrop/sky.jpg",
+      "content_type": "image/jpeg",
+      "size": 563294,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/assets/backdrop/floor.jpg": {
+      "path": "assets/backdrop/floor.jpg",
+      "content_type": "image/jpeg",
+      "size": 179591,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/assets/backdrop/noise.jpg": {
+      "path": "assets/backdrop/noise.jpg",
+      "content_type": "image/jpeg",
+      "size": 331688,
+      "status": 200
+    },
+    "https://xikhar.github.io/sumiro/assets/backdrop/far.webp": {
+      "path": "assets/backdrop/far.webp",
+      "content_type": "image/webp",
+      "size": 421918,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

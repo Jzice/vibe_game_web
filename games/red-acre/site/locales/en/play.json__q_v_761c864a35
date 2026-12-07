@@ -1,0 +1,194 @@
+{
+  "playingNow": {
+    "count_one": "{{count, number}} playing now",
+    "count_other": "{{count, number}} playing now",
+    "short_one": "{{count, number}} playing",
+    "short_other": "{{count, number}} playing"
+  },
+  "rail": {
+    "label": "Game controls",
+    "menu": "Tesana menu",
+    "edit": "Edit",
+    "backToEditing": "Back to editing",
+    "about": "About this game",
+    "comments": "Comments",
+    "commentsWithCount": "Comments ({{count}})",
+    "chat": "Chat",
+    "chatWithCount": "Chat ({{count}} playing now)",
+    "chatUnread": "Chat, new messages",
+    "chatWithCountUnread": "Chat ({{count}} playing now), new messages",
+    "settings": "Settings",
+    "favorite": "Favorite",
+    "favorited": "Favorited",
+    "favoriteWithCount": "Favorite ({{count}})"
+  },
+  "menu": {
+    "label": "Leave the game",
+    "home": "Home",
+    "discover": "Discover",
+    "yourGames": "Your games",
+    "openFullPage": "Open full page",
+    "backToEditing": "Back to editing",
+    "closePreview": "Close game",
+    "signIn": "Sign in",
+    "signUp": "Sign up"
+  },
+  "card": {
+    "follow": "Follow",
+    "following": "Following",
+    "share": "Share",
+    "storePage": "Store page",
+    "moreByCreator": "More by this creator",
+    "report": "Report game",
+    "favorites_one": "{{count, number}} favorite",
+    "favorites_other": "{{count, number}} favorites"
+  },
+  "report": {
+    "title": "Report this game",
+    "signIn": "Sign in to report a game.",
+    "back": "Back",
+    "why": "What's wrong with it?",
+    "note": "Add a note (optional)",
+    "failed": "That didn't send. Try again.",
+    "cancel": "Cancel",
+    "send": "Send report",
+    "sending": "Sending…",
+    "thanks": "Thanks. We'll take a look.",
+    "done": "Done",
+    "reasons": {
+      "broken": "It doesn't work",
+      "spam": "Spam or scam",
+      "copyright": "Copies someone's work",
+      "sexual": "Sexual content",
+      "violence": "Violence or gore",
+      "hate": "Hate speech",
+      "harassment": "Bullying or harassment",
+      "self_harm": "Self-harm",
+      "other": "Something else"
+    }
+  },
+  "problem": {
+    "title": "Something's wrong",
+    "label": "What happened?",
+    "placeholder": "What happened? (optional)",
+    "send": "Send",
+    "sending": "Sending…",
+    "back": "Back",
+    "done": "Done",
+    "sent": "Thanks, it's sent. We'll look at it.",
+    "invalid": "Couldn't send it.",
+    "throttled": "Too many reports just now. Try again in a minute.",
+    "failed": "Couldn't send it. Try again."
+  },
+  "settings": {
+    "sound": "Sound",
+    "soundOn": "Sound on",
+    "volume": "Volume",
+    "view": "View",
+    "fullscreen": "Fullscreen",
+    "reportBug": "Report a bug",
+    "bugSubject": "Bug in {{name}}"
+  },
+  "sheet": {
+    "open": "Game menu",
+    "close": "Close",
+    "backShort": "Editor"
+  },
+  "shell": {
+    "loading": "Loading {{name}}",
+    "failedTitle": "This game didn't load",
+    "failedBody": "Check your connection and try again.",
+    "notReadyTitle": "This game is still being built",
+    "notReadyBody": "Come back in a few minutes.",
+    "retry": "Try again",
+    "slowTitle": "Taking longer than usual",
+    "backToPlay": "Back to Play"
+  },
+  "launch": {
+    "builtWith": "Built with Tesana. Make your own games.",
+    "get": "Get",
+    "dismiss": "Dismiss",
+    "guideTitle": "Add to Home Screen",
+    "guideSubtitle": "Play {{name}} like a real app",
+    "step1": "Tap the Share button",
+    "step1Body": "At the bottom of Safari",
+    "step2": "Choose “Add to Home Screen”",
+    "step2Body": "Scroll down the share menu to find it",
+    "step3": "Tap “Add”",
+    "step3Body": "The game appears on your home screen"
+  },
+  "studio": {
+    "playMode": "Play",
+    "showChat": "Game chat",
+    "hideChat": "Hide game chat"
+  },
+  "app": {
+    "stoppedTitle": "This game stopped",
+    "stoppedBody": "Something went wrong while it was running.",
+    "reload": "Reload",
+    "back": "Back",
+    "blockedTitle": "Games are blocked on this device",
+    "blockedBody": "Screen Time or your school's settings stop games here. Ask whoever manages this device.",
+    "missingTitle": "This game can't be played right now",
+    "missingBody": "It may still be building, or it was taken down.",
+    "noBuildTitle": "This game is still being made",
+    "noBuildBody": "It doesn't have a playable version yet. Check back soon.",
+    "noBuildOwnerBody": "It doesn't have a playable version yet. Open it in Studio to finish it.",
+    "openStudio": "Open in Studio",
+    "close": "Close game",
+    "webTitle": "This game opens in the browser for now",
+    "webBody": "The in-app player is not ready yet. Open the preview to play it.",
+    "openPreview": "Open preview"
+  },
+  "appHost": {
+    "gameMissing": "This game is not available right now.",
+    "notInApp": "This game is not available in this app."
+  },
+  "prompt": {
+    "ask": "Ask for a change…",
+    "open": "Ask for a change",
+    "openHint": "Ask for a change (/)",
+    "placeholder": "Describe a change to your game",
+    "send": "Send",
+    "close": "Close",
+    "dismiss": "Dismiss",
+    "ownerOnly": "Only you can see this",
+    "keys": "Enter to send · Esc to close",
+    "title": "Change {{name}}",
+    "tab": "Change",
+    "tabWorking": "Building",
+    "openStudio": "Open in Studio",
+    "sending": "Sending…",
+    "working": "Working on your change",
+    "step": {
+      "thinking": "Thinking…",
+      "starting": "Getting started…",
+      "writing": "Writing a message…",
+      "helpers": "Waiting on helpers…"
+    },
+    "queued": "Your change is next in line",
+    "done": "Your change is ready",
+    "reload": "Play it",
+    "failed": "That change didn't go through",
+    "blocked": "You're out of credits",
+    "getCredits": "Get credits",
+    "ideas": {
+      "night": "Make it night",
+      "enemies": "Add more enemies",
+      "faster": "Make the player faster",
+      "score": "Add a score counter"
+    },
+    "dockShow": "Change this game",
+    "dockHide": "Hide the change box",
+    "dockWorking": "Change this game (building)",
+    "dockTooltip": "Change",
+    "showChat": "Show chat",
+    "hideChat": "Hide chat",
+    "barSetting": "“Ask for a change” bar"
+  },
+  "signupCard": {
+    "title": "Make your own version of this game",
+    "cta": "Sign up",
+    "close": "Close"
+  }
+}

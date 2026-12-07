@@ -1,0 +1,120 @@
+{
+  "url": "https://ridgedrift.netlify.app/",
+  "final_url": "https://ridgedrift.netlify.app/",
+  "slug": "ridgedrift",
+  "title": "Neon Ridge Drift",
+  "description": "",
+  "captured_at": "2026-12-07T04:17:51.994956+00:00",
+  "assets": {
+    "https://ridgedrift.netlify.app/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=UTF-8",
+      "size": 1301,
+      "status": 200
+    },
+    "https://ridgedrift.netlify.app/assets/index-DphR9_nM.css": {
+      "path": "assets/index-DphR9_nM.css",
+      "content_type": "text/css; charset=UTF-8",
+      "size": 10238,
+      "status": 200
+    },
+    "https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&display=swap": {
+      "path": "_remote/fonts.googleapis.com/css2__q_family_Orbitron_wght_500_700_900_family_Rajdhani_wght_500_600_700_display_swap",
+      "content_type": "text/css; charset=utf-8",
+      "size": 4896,
+      "status": 200
+    },
+    "https://ridgedrift.netlify.app/assets/index-Bvvx3jbz.js": {
+      "path": "assets/index-Bvvx3jbz.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 726221,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/rajdhani/v17/LDI2apCSOBg7S-QT7pbYF_Oreec.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/rajdhani/v17/LDI2apCSOBg7S-QT7pbYF_Oreec.woff2",
+      "content_type": "font/woff2",
+      "size": 15732,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/rajdhani/v17/LDI2apCSOBg7S-QT7pb0EPOreec.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/rajdhani/v17/LDI2apCSOBg7S-QT7pb0EPOreec.woff2",
+      "content_type": "font/woff2",
+      "size": 15084,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/orbitron/v35/yMJRMIlzdpvBhQQL_Qq7dy0.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/orbitron/v35/yMJRMIlzdpvBhQQL_Qq7dy0.woff2",
+      "content_type": "font/woff2",
+      "size": 11800,
+      "status": 200
+    },
+    "https://ridgedrift.netlify.app/assets/images/logo.png": {
+      "path": "assets/images/logo.png",
+      "content_type": "image/png",
+      "size": 992520,
+      "status": 200
+    },
+    "https://ridgedrift.netlify.app/assets/models/building-a.glb": {
+      "path": "assets/models/building-a.glb",
+      "content_type": "application/octet-stream",
+      "size": 1116956,
+      "status": 200
+    },
+    "https://ridgedrift.netlify.app/assets/models/building-c.glb": {
+      "path": "assets/models/building-c.glb",
+      "content_type": "application/octet-stream",
+      "size": 1103092,
+      "status": 200
+    },
+    "https://ridgedrift.netlify.app/assets/models/building-b.glb": {
+      "path": "assets/models/building-b.glb",
+      "content_type": "application/octet-stream",
+      "size": 1132868,
+      "status": 200
+    },
+    "https://ridgedrift.netlify.app/assets/images/logo-alpha.png": {
+      "path": "assets/images/logo-alpha.png",
+      "content_type": "image/png",
+      "size": 1227178,
+      "status": 200
+    },
+    "https://ridgedrift.netlify.app/assets/images/asphalt.png": {
+      "path": "assets/images/asphalt.png",
+      "content_type": "image/png",
+      "size": 1783294,
+      "status": 200
+    },
+    "https://ridgedrift.netlify.app/assets/models/rival.glb": {
+      "path": "assets/models/rival.glb",
+      "content_type": "application/octet-stream",
+      "size": 2768092,
+      "status": 200
+    },
+    "https://ridgedrift.netlify.app/assets/models/rival2.glb": {
+      "path": "assets/models/rival2.glb",
+      "content_type": "application/octet-stream",
+      "size": 3058448,
+      "status": 200
+    },
+    "https://ridgedrift.netlify.app/assets/models/hero.glb": {
+      "path": "assets/models/hero.glb",
+      "content_type": "application/octet-stream",
+      "size": 3320548,
+      "status": 200
+    },
+    "https://ridgedrift.netlify.app/assets/images/sky-panorama.png": {
+      "path": "assets/images/sky-panorama.png",
+      "content_type": "image/png",
+      "size": 3744973,
+      "status": 200
+    },
+    "https://ridgedrift.netlify.app/assets/images/billboards.png": {
+      "path": "assets/images/billboards.png",
+      "content_type": "image/png",
+      "size": 5495339,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

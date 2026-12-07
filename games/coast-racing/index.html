@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄昏海岸公路</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0d12; overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100vh; }
+  #hud {
+    position: fixed; right: 34px; bottom: 28px; text-align: right;
+    color: rgba(255, 248, 236, 0.92); pointer-events: none; user-select: none;
+    font-family: "SF Mono", "Menlo", "Consolas", "DejaVu Sans Mono", monospace;
+    font-variant-numeric: tabular-nums; text-shadow: 0 1px 10px rgba(0, 0, 0, 0.45);
+  }
+  #spd { font-size: 54px; font-weight: 300; line-height: 1; letter-spacing: 1px; }
+  #spd small { font-size: 13px; opacity: 0.6; margin-left: 6px; letter-spacing: 2px; }
+  #lap { font-size: 17px; margin-top: 8px; opacity: 0.85; letter-spacing: 1.5px; }
+</style>
+</head>
+<body>
+<div id="hud"><div id="spd"><span id="spdNum">0</span><small>km/h</small></div><div id="lap">0:00.000</div></div>
+
+<!-- 经典 script，按依赖顺序加载；全部离线、全部程序化生成 -->
+<script src="lib/three.min.js"></script>
+<script src="js/rng.js"></script>
+<script src="js/geo.js"></script>
+<script src="js/textures.js"></script>
+<script src="js/track.js"></script>
+<script src="js/terrain.js"></script>
+<script src="js/sky.js"></script>
+<script src="js/ocean.js"></script>
+<script src="js/road.js"></script>
+<script src="js/props.js"></script>
+<script src="js/car.js"></script>
+<script src="js/effects.js"></script>
+<script src="js/camera.js"></script>
+<script src="js/post.js"></script>
+<script src="js/hud.js"></script>
+<script src="js/main.js"></script>
+<!-- Cloudflare Pages Analytics --><script defer src='./_remote/static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "00c8045290674041b2986402df0a3f44"}'></script><!-- Cloudflare Pages Analytics --><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a660b6add94969d1',t:'MTc5NjYxNjk3Mg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='./_offline-stub.js',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

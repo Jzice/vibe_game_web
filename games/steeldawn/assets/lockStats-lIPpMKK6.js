@@ -1,0 +1,1 @@
+var e={used:!1,raw:null,dropped:0,reset(){this.used=!1,this.raw=null,this.dropped=0}};export{e as t};

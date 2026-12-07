@@ -1,0 +1,8 @@
+<script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>{"token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwbGF5ZXJJZCI6InBseV8xN2JlNDZmZDEyMTljYTBiIiwiZ2FtZUlkIjoiNDViNDQ0NmQtODY4Ni00YjZiLTliZTktNTg4MGY3NTRjZWMyIiwiaXNMaW5rZWQiOmZhbHNlLCJ0ZXNhbmFVc2VySWQiOm51bGwsInJhaWwiOiJ0ZXNhbmEiLCJtcCI6dHJ1ZSwid29ybGQiOiJnYW1lLTIwMjYwOTI3LTBhMDQwNmViIiwiYnVpbGQiOiI3N2U0ODI3ZmNkZTciLCJpYXQiOjE3OTY2MTg0OTcsImV4cCI6MTc5NjYyNTY5N30.plPQcTiIUVPDfZtasEpLM8e6D8luqJrK3w8Qk6vwn4M","endpoint":"https://d3cbjx3gy93tul.cloudfront.net","game_id":276338,"play_game_id":"45b4446d-8686-4b6b-9be9-5880f754cec2","multiplayer":true,"has_shop":false,"player":{"id":"ply_17be46fd1219ca0b","display_name":"nimblepuffin67","is_guest":true}}

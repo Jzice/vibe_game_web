@@ -1,0 +1,108 @@
+{
+  "url": "https://dustfalls.netlify.app/",
+  "final_url": "https://dustfalls.netlify.app/",
+  "slug": "dustfalls",
+  "title": "Dustfall",
+  "description": "",
+  "captured_at": "2026-12-07T04:44:34.487953+00:00",
+  "assets": {
+    "https://dustfalls.netlify.app/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=UTF-8",
+      "size": 1294,
+      "status": 200
+    },
+    "https://dustfalls.netlify.app/.netlify/scripts/hud?variant=public": {
+      "path": ".netlify/scripts/hud__q_variant_public",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 36372,
+      "status": 200
+    },
+    "https://dustfalls.netlify.app/assets/index-Ddq5_aul.css": {
+      "path": "assets/index-Ddq5_aul.css",
+      "content_type": "text/css; charset=UTF-8",
+      "size": 11886,
+      "status": 200
+    },
+    "https://dustfalls.netlify.app/assets/index-Da3mDYhM.js": {
+      "path": "assets/index-Da3mDYhM.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 804795,
+      "status": 200
+    },
+    "https://dustfalls.netlify.app/assets/rock_medium_1.glb": {
+      "path": "assets/rock_medium_1.glb",
+      "content_type": "application/octet-stream",
+      "size": 36216,
+      "status": 200
+    },
+    "https://dustfalls.netlify.app/assets/rock_medium_2.glb": {
+      "path": "assets/rock_medium_2.glb",
+      "content_type": "application/octet-stream",
+      "size": 32360,
+      "status": 200
+    },
+    "https://dustfalls.netlify.app/assets/rock_medium_3.glb": {
+      "path": "assets/rock_medium_3.glb",
+      "content_type": "application/octet-stream",
+      "size": 43056,
+      "status": 200
+    },
+    "https://dustfalls.netlify.app/assets/plant_7_big.glb": {
+      "path": "assets/plant_7_big.glb",
+      "content_type": "application/octet-stream",
+      "size": 57936,
+      "status": 200
+    },
+    "https://dustfalls.netlify.app/assets/fern_1.glb": {
+      "path": "assets/fern_1.glb",
+      "content_type": "application/octet-stream",
+      "size": 64784,
+      "status": 200
+    },
+    "https://dustfalls.netlify.app/assets/wolf.glb": {
+      "path": "assets/wolf.glb",
+      "content_type": "application/octet-stream",
+      "size": 118780,
+      "status": 200
+    },
+    "https://dustfalls.netlify.app/assets/bush_common.glb": {
+      "path": "assets/bush_common.glb",
+      "content_type": "application/octet-stream",
+      "size": 127216,
+      "status": 200
+    },
+    "https://dustfalls.netlify.app/assets/flower_3_group.glb": {
+      "path": "assets/flower_3_group.glb",
+      "content_type": "application/octet-stream",
+      "size": 124176,
+      "status": 200
+    },
+    "https://dustfalls.netlify.app/assets/pine_5.glb": {
+      "path": "assets/pine_5.glb",
+      "content_type": "application/octet-stream",
+      "size": 156972,
+      "status": 200
+    },
+    "https://dustfalls.netlify.app/assets/horse.glb": {
+      "path": "assets/horse.glb",
+      "content_type": "application/octet-stream",
+      "size": 294524,
+      "status": 200
+    },
+    "https://dustfalls.netlify.app/assets/commontree_5.glb": {
+      "path": "assets/commontree_5.glb",
+      "content_type": "application/octet-stream",
+      "size": 312688,
+      "status": 200
+    },
+    "https://dustfalls.netlify.app/assets/cow.glb": {
+      "path": "assets/cow.glb",
+      "content_type": "application/octet-stream",
+      "size": 331264,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

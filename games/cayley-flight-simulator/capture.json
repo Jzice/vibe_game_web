@@ -1,0 +1,301 @@
+{
+  "url": "https://lauramionel.github.io/cayley-flight-simulator/",
+  "final_url": "https://lauramionel.github.io/cayley-flight-simulator/",
+  "slug": "cayley-flight-simulator",
+  "title": "Cayley",
+  "description": "",
+  "captured_at": "2026-12-07T04:40:53.877074+00:00",
+  "assets": {
+    "https://lauramionel.github.io/cayley-flight-simulator/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 3282,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/main.js": {
+      "path": "js/main.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 38413,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/style.css": {
+      "path": "style.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 7140,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/audio.js": {
+      "path": "js/audio.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1067,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/cockpit.js": {
+      "path": "js/cockpit.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 39893,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/input.js": {
+      "path": "js/input.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5269,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/nav.js": {
+      "path": "js/nav.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 32594,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/scenery.js": {
+      "path": "js/scenery.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 47227,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/geo.js": {
+      "path": "js/geo.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1054,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/aircraft/index.js": {
+      "path": "js/aircraft/index.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 639,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/weather.js": {
+      "path": "js/weather.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9437,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/atmo.js": {
+      "path": "js/atmo.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7593,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/sky.js": {
+      "path": "js/sky.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4773,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/fdm.js": {
+      "path": "js/fdm.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 44901,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/render.js": {
+      "path": "js/render.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4436,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/terrain.js": {
+      "path": "js/terrain.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 28510,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/clouds.js": {
+      "path": "js/clouds.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 15015,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/config.js": {
+      "path": "js/config.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2573,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/systems.js": {
+      "path": "js/systems.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 13030,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/aircraft.js": {
+      "path": "js/aircraft.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 26787,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/airports.js": {
+      "path": "js/airports.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 10365,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/aircraft/sr22.js": {
+      "path": "js/aircraft/sr22.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5903,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/aircraft/c172s.js": {
+      "path": "js/aircraft/c172s.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3566,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/vendor/three.module.js": {
+      "path": "vendor/three.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 648961,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/aircraft/c152.js": {
+      "path": "js/aircraft/c152.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6045,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/aircraft/ask21.js": {
+      "path": "js/aircraft/ask21.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5542,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/mvt.js": {
+      "path": "js/mvt.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6177,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/aircraft/c182t.js": {
+      "path": "js/aircraft/c182t.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5807,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/aircraft/extra300.js": {
+      "path": "js/aircraft/extra300.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6220,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/aircraft/pa28.js": {
+      "path": "js/aircraft/pa28.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6108,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/aircraft/dr400.js": {
+      "path": "js/aircraft/dr400.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6342,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/aircraft/j3.js": {
+      "path": "js/aircraft/j3.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5792,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/runway-paint.js": {
+      "path": "js/runway-paint.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11723,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/js/glass-rain.js": {
+      "path": "js/glass-rain.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7394,
+      "status": 200
+    },
+    "https://lauramionel.github.io/cayley-flight-simulator/vendor/three.core.js": {
+      "path": "vendor/three.core.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1427497,
+      "status": 200
+    },
+    "https://davidmegginson.github.io/ourairports-data/navaids.csv": {
+      "path": "_remote/davidmegginson.github.io/ourairports-data/navaids.csv",
+      "content_type": "text/csv; charset=utf-8",
+      "size": 1524931,
+      "status": 200
+    },
+    "https://davidmegginson.github.io/ourairports-data/runways.csv": {
+      "path": "_remote/davidmegginson.github.io/ourairports-data/runways.csv",
+      "content_type": "text/csv; charset=utf-8",
+      "size": 4092764,
+      "status": 200
+    },
+    "https://tiles.openfreemap.org/planet": {
+      "path": "_remote/tiles.openfreemap.org/planet",
+      "content_type": "application/json",
+      "size": 19254,
+      "status": 200
+    },
+    "https://api.open-meteo.com/v1/forecast?latitude=46.219&longitude=7.327&hourly=temperature_2m,dew_point_2m,precipitation,snowfall,weather_code,cloud_cover_low,cloud_cover_mid,cloud_cover_high,pressure_msl,visibility,wind_speed_10m,wind_direction_10m,wind_gusts_10m,wind_speed_80m,wind_direction_80m,wind_speed_180m,wind_direction_180m,wind_speed_925hPa,wind_direction_925hPa,geopotential_height_925hPa,wind_speed_850hPa,wind_direction_850hPa,geopotential_height_850hPa,wind_speed_700hPa,wind_direction_700hPa,geopotential_height_700hPa,wind_speed_600hPa,wind_direction_600hPa,geopotential_height_600hPa,wind_speed_500hPa,wind_direction_500hPa,geopotential_height_500hPa&wind_speed_unit=ms&forecast_days=1&timezone=GMT": {
+      "path": "_remote/api.open-meteo.com/v1/forecast__q_latitude_46.219_longitude_7.327_hourly_temperature_2m_dew_point_2m_precipitation_snowfall_weather_code_cloud_cover_low_cloud_cover_mid_cloud_cover_high_pressure",
+      "content_type": "application/json; charset=utf-8",
+      "size": 6004,
+      "status": 200
+    },
+    "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/16/11.png": {
+      "path": "_remote/s3.amazonaws.com/elevation-tiles-prod/terrarium/5/16/11.png",
+      "content_type": "image/png",
+      "size": 87345,
+      "status": 200
+    }
+  },
+  "failures": [
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261122_124456_pt/14/8525/5814.pbf",
+      "error": "[WinError 183] 当文件已存在时，无法创建该文件。: 'cache\\\\raw\\\\cayley-flight-simulator\\\\_remote\\\\tiles.openfreemap.org\\\\planet'"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261122_124456_pt/14/8524/5815.pbf",
+      "error": "[WinError 183] 当文件已存在时，无法创建该文件。: 'cache\\\\raw\\\\cayley-flight-simulator\\\\_remote\\\\tiles.openfreemap.org\\\\planet'"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261122_124456_pt/14/8524/5813.pbf",
+      "error": "[WinError 183] 当文件已存在时，无法创建该文件。: 'cache\\\\raw\\\\cayley-flight-simulator\\\\_remote\\\\tiles.openfreemap.org\\\\planet'"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261122_124456_pt/14/8525/5813.pbf",
+      "error": "[WinError 183] 当文件已存在时，无法创建该文件。: 'cache\\\\raw\\\\cayley-flight-simulator\\\\_remote\\\\tiles.openfreemap.org\\\\planet'"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261122_124456_pt/14/8525/5815.pbf",
+      "error": "[WinError 183] 当文件已存在时，无法创建该文件。: 'cache\\\\raw\\\\cayley-flight-simulator\\\\_remote\\\\tiles.openfreemap.org\\\\planet'"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261122_124456_pt/14/8524/5814.pbf",
+      "error": "[WinError 183] 当文件已存在时，无法创建该文件。: 'cache\\\\raw\\\\cayley-flight-simulator\\\\_remote\\\\tiles.openfreemap.org\\\\planet'"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261122_124456_pt/14/8526/5814.pbf",
+      "error": "[WinError 183] 当文件已存在时，无法创建该文件。: 'cache\\\\raw\\\\cayley-flight-simulator\\\\_remote\\\\tiles.openfreemap.org\\\\planet'"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261122_124456_pt/14/8526/5815.pbf",
+      "error": "[WinError 183] 当文件已存在时，无法创建该文件。: 'cache\\\\raw\\\\cayley-flight-simulator\\\\_remote\\\\tiles.openfreemap.org\\\\planet'"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261122_124456_pt/14/8523/5815.pbf",
+      "error": "[WinError 183] 当文件已存在时，无法创建该文件。: 'cache\\\\raw\\\\cayley-flight-simulator\\\\_remote\\\\tiles.openfreemap.org\\\\planet'"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261122_124456_pt/14/8523/5814.pbf",
+      "error": "[WinError 183] 当文件已存在时，无法创建该文件。: 'cache\\\\raw\\\\cayley-flight-simulator\\\\_remote\\\\tiles.openfreemap.org\\\\planet'"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261122_124456_pt/14/8523/5813.pbf",
+      "error": "[WinError 183] 当文件已存在时，无法创建该文件。: 'cache\\\\raw\\\\cayley-flight-simulator\\\\_remote\\\\tiles.openfreemap.org\\\\planet'"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261122_124456_pt/14/8526/5813.pbf",
+      "error": "[WinError 183] 当文件已存在时，无法创建该文件。: 'cache\\\\raw\\\\cayley-flight-simulator\\\\_remote\\\\tiles.openfreemap.org\\\\planet'"
+    }
+  ],
+  "attempt": 1
+}

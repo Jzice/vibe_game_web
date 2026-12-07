@@ -1,0 +1,1 @@
+var e=[`settings`,`decks`,`campaign`,`training`,`coach`,`theater`,`skirmish`,`survival`,`lobby`,`workshopLab`],t=[`save`,`resume`,`replay`],n={docBytes:262144,fileBytes:8388608,files:{save:30,resume:1,replay:30}};export{e as n,t as r,n as t};

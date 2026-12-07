@@ -1,0 +1,240 @@
+{
+  "url": "https://steeldawn.fyi/",
+  "final_url": "https://steeldawn.fyi/",
+  "slug": "steeldawn",
+  "title": "STEELDAWN",
+  "description": "",
+  "captured_at": "2026-12-07T04:41:55.493075+00:00",
+  "assets": {
+    "https://steeldawn.fyi/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 3827,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/boot-D24pDviW.css": {
+      "path": "assets/boot-D24pDviW.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 35630,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/index-Dvu258y9.js": {
+      "path": "assets/index-Dvu258y9.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 3418,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/boot-Csj7-PhO.js": {
+      "path": "assets/boot-Csj7-PhO.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 26031,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/kit-DW_zGAKr.js": {
+      "path": "assets/kit-DW_zGAKr.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 37094,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/signal-BLgkLJbm.js": {
+      "path": "assets/signal-BLgkLJbm.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 704,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/online-laij_81w.js": {
+      "path": "assets/online-laij_81w.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 6340,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/storage-DqS6SB5P.js": {
+      "path": "assets/storage-DqS6SB5P.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 196635,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/launch-C6ZZoc6k.js": {
+      "path": "assets/launch-C6ZZoc6k.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 2950,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/src-C81uGxJi.js": {
+      "path": "assets/src-C81uGxJi.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 242,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/cloud-DobWog7x.js": {
+      "path": "assets/cloud-DobWog7x.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 6082,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/rolldown-runtime-DK3Fl9T5.js": {
+      "path": "assets/rolldown-runtime-DK3Fl9T5.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 158,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/local-AcQgvwrX.js": {
+      "path": "assets/local-AcQgvwrX.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 3573,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/session-CbMsX5uy.js": {
+      "path": "assets/session-CbMsX5uy.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 10483,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/resume-C4fOr5u_.js": {
+      "path": "assets/resume-C4fOr5u_.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 12089,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/lockStats-lIPpMKK6.js": {
+      "path": "assets/lockStats-lIPpMKK6.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 101,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/serverNews-BXLNiYR1.js": {
+      "path": "assets/serverNews-BXLNiYR1.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 1327,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/common-Dkb0q54l.js": {
+      "path": "assets/common-Dkb0q54l.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 3534,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/fullscreen-C7xFm2O1.js": {
+      "path": "assets/fullscreen-C7xFm2O1.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 1220,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/telemetry-DcjoMLXr.js": {
+      "path": "assets/telemetry-DcjoMLXr.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 2644,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/balance-z4L15MtU.js": {
+      "path": "assets/balance-z4L15MtU.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 41171,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/settings-BBGJX3Xi.js": {
+      "path": "assets/settings-BBGJX3Xi.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 5148,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/barlow-400-qiz4-Cze.woff2": {
+      "path": "assets/barlow-400-qiz4-Cze.woff2",
+      "content_type": "font/woff2",
+      "size": 22196,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/barlow-condensed-500-BgYH2mbd.woff2": {
+      "path": "assets/barlow-condensed-500-BgYH2mbd.woff2",
+      "content_type": "font/woff2",
+      "size": 21424,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/barlow-condensed-600-DepVgxBB.woff2": {
+      "path": "assets/barlow-condensed-600-DepVgxBB.woff2",
+      "content_type": "font/woff2",
+      "size": 22308,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/barlow-condensed-700-v1xN8_Wq.woff2": {
+      "path": "assets/barlow-condensed-700-v1xN8_Wq.woff2",
+      "content_type": "font/woff2",
+      "size": 22444,
+      "status": 200
+    },
+    "https://steeldawn.fyi/art/menu-bg.webp": {
+      "path": "art/menu-bg.webp",
+      "content_type": "image/webp",
+      "size": 219568,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/src-Cw6aSJMa.js": {
+      "path": "assets/src-Cw6aSJMa.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 550395,
+      "status": 200
+    },
+    "https://steeldawn.fyi/api/balance": {
+      "path": "api/balance",
+      "content_type": "application/json; charset=utf-8",
+      "size": 14,
+      "status": 200
+    },
+    "https://steeldawn.fyi/version.json": {
+      "path": "version.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 66,
+      "status": 200
+    },
+    "https://steeldawn.fyi/art/faction-helios.webp": {
+      "path": "art/faction-helios.webp",
+      "content_type": "image/webp",
+      "size": 21894,
+      "status": 200
+    },
+    "https://steeldawn.fyi/art/faction-frontier.webp": {
+      "path": "art/faction-frontier.webp",
+      "content_type": "image/webp",
+      "size": 32712,
+      "status": 200
+    },
+    "https://steeldawn.fyi/art/faction-skyward.webp": {
+      "path": "art/faction-skyward.webp",
+      "content_type": "image/webp",
+      "size": 16458,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/audio-DjZvwslF.js": {
+      "path": "assets/audio-DjZvwslF.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 19999,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/engine-Cbz2f2rs.js": {
+      "path": "assets/engine-Cbz2f2rs.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 33163,
+      "status": 200
+    },
+    "https://steeldawn.fyi/api/status": {
+      "path": "api/status",
+      "content_type": "application/json; charset=utf-8",
+      "size": 200,
+      "status": 200
+    },
+    "https://steeldawn.fyi/api/leaderboard?limit=10": {
+      "path": "api/leaderboard__q_limit_10",
+      "content_type": "application/json; charset=utf-8",
+      "size": 1069,
+      "status": 200
+    },
+    "https://steeldawn.fyi/assets/barlow-600-DILqtrty.woff2": {
+      "path": "assets/barlow-600-DILqtrty.woff2",
+      "content_type": "font/woff2",
+      "size": 22772,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

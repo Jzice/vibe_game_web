@@ -1,0 +1,1 @@
+const a=[.16,1,.3,1],o=[.4,0,1,1],c={backdrop:.2,enter:.26,exit:.16,slide:.3,reduced:.12},e={opacity:0,scale:.98,y:8},t={opacity:1,scale:1,y:0},s=()=>{},n={onUpdate:s};export{o as E,n as N,c as O,e as P,a,t as b};

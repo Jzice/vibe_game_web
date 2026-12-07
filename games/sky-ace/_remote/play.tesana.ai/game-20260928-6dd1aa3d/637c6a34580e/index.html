@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+<meta name="tesana-build" content="637c6a34580e">
+    <meta charset="utf-8" />
+    <script type="application/json" id="tesana-meta">{"title":"Sky Ace","isMobile":false,"orientation":"landscape","disableWatermark":true,"watermarkUrl":null,"logoUrl":"","posterUrl":"assets/ui/title_poster.webp","gameType":"3d","target":"web","playSdkVersion":"1.4.0","playSdkMajor":"v1"}</script>
+    <script src="./tesana-shell.js"></script>
+    <script src="../../../../_offline-stub.js"></script>
+    <script>window.Tesana||document.write('<scr'+'ipt src="./tesana-play.js"><\/scr'+'ipt>')</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no, maximum-scale=1">
+    <meta name="theme-color" content="#0a0f16" />
+    <title>Sky Ace</title>
+    <style>
+      html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #0a0f16; overflow: hidden; }
+      #game { position: relative; width: 100%; height: 100%; overflow: hidden; }
+      #game canvas.gl { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+    </style>
+    <script type="module" crossorigin src="./_app/index-Cc6GZFDK.js"></script>
+    <link rel="modulepreload" crossorigin href="./_app/three--pHyo8b_.js">
+    <link rel="stylesheet" crossorigin href="./_app/index-vb9UgdER.css">
+  </head>
+  <body>
+    <div id="game"></div>
+  </body>
+</html>

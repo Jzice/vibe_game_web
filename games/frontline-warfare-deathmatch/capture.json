@@ -1,0 +1,745 @@
+{
+  "url": "https://www.spawn.co/@robot/frontline-warfare-deathmatch",
+  "final_url": "https://www.spawn.co/@robot/frontline-warfare-deathmatch",
+  "slug": "frontline-warfare-deathmatch",
+  "title": "Frontline Warfare: Deathmatch | Spawn",
+  "description": "",
+  "captured_at": "2026-12-07T04:41:00.875135+00:00",
+  "assets": {
+    "https://www.spawn.co/face/SpawnBounce-a.25ac89c3.woff2": {
+      "path": "site/face/SpawnBounce-a.25ac89c3.woff2",
+      "content_type": "font/woff2",
+      "size": 3240,
+      "status": 200
+    },
+    "https://www.spawn.co/@robot/frontline-warfare-deathmatch": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 573842,
+      "status": 200
+    },
+    "https://wall.spawn.co/w/.p": {
+      "path": "_remote/wall.spawn.co/w/.p",
+      "content_type": "text/html; charset=utf-8",
+      "size": 1949,
+      "status": 200
+    },
+    "https://www.spawn.co/ground/v10-272-262-215-355-2/desktop.png": {
+      "path": "site/ground/v10-272-262-215-355-2/desktop.png",
+      "content_type": "image/png",
+      "size": 411,
+      "status": 200
+    },
+    "https://www.spawn.co/ground/v10-272-262-215-355-2/desktop-ramp.png": {
+      "path": "site/ground/v10-272-262-215-355-2/desktop-ramp.png",
+      "content_type": "image/png",
+      "size": 139,
+      "status": 200
+    },
+    "https://www.spawn.co/mark/spawn-in.9a41e0b0.png": {
+      "path": "site/mark/spawn-in.9a41e0b0.png",
+      "content_type": "image/png",
+      "size": 4437,
+      "status": 200
+    },
+    "https://www.spawn.co/ground/v10-64-64-190-190-1/desktop-ramp.png": {
+      "path": "site/ground/v10-64-64-190-190-1/desktop-ramp.png",
+      "content_type": "image/png",
+      "size": 139,
+      "status": 200
+    },
+    "https://www.spawn.co/ground/v10-64-64-190-190-1/desktop.png": {
+      "path": "site/ground/v10-64-64-190-190-1/desktop.png",
+      "content_type": "image/png",
+      "size": 447,
+      "status": 200
+    },
+    "https://www.spawn.co/_next/image?url=https%3A%2F%2Fspawnfile.io%2Fdev%2Fcharacter-assets%2F1794280826073-box-art-e83d8246-62b4-474f-8866-e1f802526660-boxed-1794280826073-x1536.webp%3Fv%3D2&w=640&q=75": {
+      "path": "site/_next/image__q_url_https_3A_2F_2Fspawnfile.io_2Fdev_2Fcharacter-assets_2F1794280826073-box-art-e83d8246-62b4-474f-8866-e1f802526660-boxed-1794280826073-x1536.webp_3Fv_3D2_w_64",
+      "content_type": "image/webp",
+      "size": 82346,
+      "status": 200
+    },
+    "https://www.spawn.co/_next/static/immutable/chunks/g4ewxj3tiu.css": {
+      "path": "site/_next/static/immutable/chunks/g4ewxj3tiu.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 291435,
+      "status": 200
+    },
+    "https://www.spawn.co/_next/static/immutable/chunks/lerzu2ct83.css": {
+      "path": "site/_next/static/immutable/chunks/lerzu2ct83.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 112,
+      "status": 200
+    },
+    "https://www.spawn.co/face/GeistPixel-Square-a.fc3ba6ae.woff2": {
+      "path": "site/face/GeistPixel-Square-a.fc3ba6ae.woff2",
+      "content_type": "font/woff2",
+      "size": 14160,
+      "status": 200
+    },
+    "https://www.spawn.co/_ready/early-plate.js?v=850cde80456190b4": {
+      "path": "site/_ready/early-plate.js__q_v_850cde80456190b4",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 523596,
+      "status": 200
+    },
+    "https://play.spawn.co/session/door": {
+      "path": "_remote/play.spawn.co/session/door",
+      "content_type": "text/html; charset=utf-8",
+      "size": 35,
+      "status": 200
+    },
+    "https://play.spawn.co/session/world%3Ada898c0c-6a73-42d6-ac8b-a50822624be5%40live?address=%40robot%2Ffrontline-warfare-deathmatch&siteTree=on&bootPack=narrow&siteSave=on&spawn-instrument=webdriver&siteRoad=page": {
+      "path": "_remote/play.spawn.co/session/world:da898c0c-6a73-42d6-ac8b-a50822624be5@live__q_address_40robot_2Ffrontline-warfare-deathmatch_siteTree_on_bootPack_narrow_siteSave_on_spawn-instrument_webdriver_siteRoad_page",
+      "content_type": "text/html; charset=utf-8",
+      "size": 204299,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/8aa3c8312685a449.js": {
+      "path": "_remote/play.spawn.co/v4/client/pool/8aa3c8312685a449.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 1270,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/c79c5fc6444bae11.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/c79c5fc6444bae11.mjs",
+      "content_type": "text/javascript",
+      "size": 2062,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/8470e5fcd747a5a5.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/8470e5fcd747a5a5.mjs",
+      "content_type": "text/javascript",
+      "size": 63,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/fba07244bc76a0fe.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/fba07244bc76a0fe.mjs",
+      "content_type": "text/javascript",
+      "size": 2253,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/d6ce4296f71f369c.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/d6ce4296f71f369c.mjs",
+      "content_type": "text/javascript",
+      "size": 1694,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/098404f8-c1e296687c9ae187.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/098404f8-c1e296687c9ae187.mjs",
+      "content_type": "text/javascript",
+      "size": 9258,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/46439bfed37d62f5.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/46439bfed37d62f5.mjs",
+      "content_type": "text/javascript",
+      "size": 4576,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/26df8601-7657a1b3856ca582.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/26df8601-7657a1b3856ca582.mjs",
+      "content_type": "text/javascript",
+      "size": 36709,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/3240200973cbf18e.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/3240200973cbf18e.mjs",
+      "content_type": "text/javascript",
+      "size": 1554,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/1b4b36f544a6dc61.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/1b4b36f544a6dc61.mjs",
+      "content_type": "text/javascript",
+      "size": 748,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/efbe309b-5485733b2dc8c897.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/efbe309b-5485733b2dc8c897.mjs",
+      "content_type": "text/javascript",
+      "size": 11025,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/be9268175393d1d4.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/be9268175393d1d4.mjs",
+      "content_type": "text/javascript",
+      "size": 558,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/8e7ec9505e17e67f.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/8e7ec9505e17e67f.mjs",
+      "content_type": "text/javascript",
+      "size": 5449,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/cd8d6bbaf03ae991.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/cd8d6bbaf03ae991.mjs",
+      "content_type": "text/javascript",
+      "size": 4148,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/a29abff0340d4aac.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/a29abff0340d4aac.mjs",
+      "content_type": "text/javascript",
+      "size": 3035,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/f60122b656c83468.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/f60122b656c83468.mjs",
+      "content_type": "text/javascript",
+      "size": 3821,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/e7e05b04-2081d5a84a6e8bec.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/e7e05b04-2081d5a84a6e8bec.mjs",
+      "content_type": "text/javascript",
+      "size": 8904,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/cd0aa571-ef92206e9f57143c.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/cd0aa571-ef92206e9f57143c.mjs",
+      "content_type": "text/javascript",
+      "size": 18293,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/26120b5caeab2a94.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/26120b5caeab2a94.mjs",
+      "content_type": "text/javascript",
+      "size": 179,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/ed3ce59291f2c38c.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/ed3ce59291f2c38c.mjs",
+      "content_type": "text/javascript",
+      "size": 3107,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/139b525f-8f57148e5dc0b7b5.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/139b525f-8f57148e5dc0b7b5.mjs",
+      "content_type": "text/javascript",
+      "size": 25400,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/f41c285c7fa781f3.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/f41c285c7fa781f3.mjs",
+      "content_type": "text/javascript",
+      "size": 3106,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/09639f1cb988e636.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/09639f1cb988e636.mjs",
+      "content_type": "text/javascript",
+      "size": 8073,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/26ceb10f-9f30bdea4f563524.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/26ceb10f-9f30bdea4f563524.mjs",
+      "content_type": "text/javascript",
+      "size": 29820,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/b5c2e61e68c2c043.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/b5c2e61e68c2c043.mjs",
+      "content_type": "text/javascript",
+      "size": 261,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/293d8b9f5b93292a.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/293d8b9f5b93292a.mjs",
+      "content_type": "text/javascript",
+      "size": 7915,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/7cb6b621af5715be.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/7cb6b621af5715be.mjs",
+      "content_type": "text/javascript",
+      "size": 246,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/1d880ee6-c89d28b6b9127c70.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/1d880ee6-c89d28b6b9127c70.mjs",
+      "content_type": "text/javascript",
+      "size": 42301,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/eceb74cf-1cf8905c219e51f2.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/eceb74cf-1cf8905c219e51f2.mjs",
+      "content_type": "text/javascript",
+      "size": 40239,
+      "status": 200
+    },
+    "https://www.spawn.co/site-tree/scans/ca70ae5e5c342f392eabd705e1c097d65963a30da56c35e484a4e02220d2c61c/ring-priced": {
+      "path": "site/site-tree/scans/ca70ae5e5c342f392eabd705e1c097d65963a30da56c35e484a4e02220d2c61c/ring-priced",
+      "content_type": "application/json; charset=utf-8",
+      "size": 38,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/b345af8a7a3e69a2.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/b345af8a7a3e69a2.mjs",
+      "content_type": "text/javascript",
+      "size": 5080,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/3a6345ca304e48bc.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/3a6345ca304e48bc.mjs",
+      "content_type": "text/javascript",
+      "size": 820,
+      "status": 200
+    },
+    "https://play.spawn.co/world-store/git/da898c0c6a7342d6ac8ba50822624be5/ui/ca70ae5e5c342f392eabd705e1c097d65963a30da56c35e484a4e02220d2c61c.css": {
+      "path": "_remote/play.spawn.co/world-store/git/da898c0c6a7342d6ac8ba50822624be5/ui/ca70ae5e5c342f392eabd705e1c097d65963a30da56c35e484a4e02220d2c61c.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 13725,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/47acba9fe9e1a52e.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/47acba9fe9e1a52e.mjs",
+      "content_type": "text/javascript",
+      "size": 198,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/20419b358d449bf3.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/20419b358d449bf3.mjs",
+      "content_type": "text/javascript",
+      "size": 233,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/d3cfda7a-eb54fbf1a63dbfc1.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/d3cfda7a-eb54fbf1a63dbfc1.mjs",
+      "content_type": "text/javascript",
+      "size": 17371,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/b7049934-c25817be7a8b7747.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/b7049934-c25817be7a8b7747.mjs",
+      "content_type": "text/javascript",
+      "size": 29331,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/6c6cfe9d-beaa500e16373861.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/6c6cfe9d-beaa500e16373861.mjs",
+      "content_type": "text/javascript",
+      "size": 52861,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/9d5c4347-935e4d5f60f8e3f3.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/9d5c4347-935e4d5f60f8e3f3.mjs",
+      "content_type": "text/javascript",
+      "size": 48044,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/787edaa2-2f0eade868123c54.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/787edaa2-2f0eade868123c54.mjs",
+      "content_type": "text/javascript",
+      "size": 48936,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/79b1b38f85a86ceb.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/79b1b38f85a86ceb.mjs",
+      "content_type": "text/javascript",
+      "size": 1485,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/bb6841aa-03691b7891b7b9ca.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/bb6841aa-03691b7891b7b9ca.mjs",
+      "content_type": "text/javascript",
+      "size": 17127,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/22d6357b6e3018f9.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/22d6357b6e3018f9.mjs",
+      "content_type": "text/javascript",
+      "size": 246,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/d7f98e0b2a1a6c01.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/d7f98e0b2a1a6c01.mjs",
+      "content_type": "text/javascript",
+      "size": 164,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/1a04d8d681692d81.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/1a04d8d681692d81.mjs",
+      "content_type": "text/javascript",
+      "size": 1073,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/4ec5eb3149fbb63f.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/4ec5eb3149fbb63f.mjs",
+      "content_type": "text/javascript",
+      "size": 1516,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/f3170478-f0ecc928c7d2f70a.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/f3170478-f0ecc928c7d2f70a.mjs",
+      "content_type": "text/javascript",
+      "size": 88937,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/0e3f342126df1a62.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/0e3f342126df1a62.mjs",
+      "content_type": "text/javascript",
+      "size": 2481,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/10ac441c9f63a030.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/10ac441c9f63a030.mjs",
+      "content_type": "text/javascript",
+      "size": 349,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/b9b9dc1cbe4eb581.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/b9b9dc1cbe4eb581.mjs",
+      "content_type": "text/javascript",
+      "size": 4072,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/3b1dafcd368ead7b.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/3b1dafcd368ead7b.mjs",
+      "content_type": "text/javascript",
+      "size": 7051,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/311be8166b11d252.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/311be8166b11d252.mjs",
+      "content_type": "text/javascript",
+      "size": 1076,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/0f4f547afc93f362.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/0f4f547afc93f362.mjs",
+      "content_type": "text/javascript",
+      "size": 2394,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/6d66a223-93bb8f7db14b1dbe.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/6d66a223-93bb8f7db14b1dbe.mjs",
+      "content_type": "text/javascript",
+      "size": 535025,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/405025997703b0d0.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/405025997703b0d0.mjs",
+      "content_type": "text/javascript",
+      "size": 6210,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/1303b167b8510e9a.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/1303b167b8510e9a.mjs",
+      "content_type": "text/javascript",
+      "size": 6321,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/sim-carry-6ff379f58f850fa6.json": {
+      "path": "_remote/play.spawn.co/v4/client/pool/sim-carry-6ff379f58f850fa6.json",
+      "content_type": "application/json",
+      "size": 30781,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/60d2a80e-e4bb3baebda5fe22.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/60d2a80e-e4bb3baebda5fe22.mjs",
+      "content_type": "text/javascript",
+      "size": 69316,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/479f607126e51385.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/479f607126e51385.mjs",
+      "content_type": "text/javascript",
+      "size": 146,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/2533ebf883a3120c.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/2533ebf883a3120c.mjs",
+      "content_type": "text/javascript",
+      "size": 6585,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/414058c0-525295542274824f.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/414058c0-525295542274824f.mjs",
+      "content_type": "text/javascript",
+      "size": 244987,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/59f7f44e-f574cac16fa23a35.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/59f7f44e-f574cac16fa23a35.mjs",
+      "content_type": "text/javascript",
+      "size": 15956,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/cffd6ea7-ee040951cc5457e6.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/cffd6ea7-ee040951cc5457e6.mjs",
+      "content_type": "text/javascript",
+      "size": 69361,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/e850766d-45be46eb46197db4.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/e850766d-45be46eb46197db4.mjs",
+      "content_type": "text/javascript",
+      "size": 16529,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/46610f31-273562884eeb0c3a.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/46610f31-273562884eeb0c3a.mjs",
+      "content_type": "text/javascript",
+      "size": 28504,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/1fd56d4a-3d53b4b3ac9cc16e.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/1fd56d4a-3d53b4b3ac9cc16e.mjs",
+      "content_type": "text/javascript",
+      "size": 917057,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/b01835d7-7cb51c5c033c6113.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/b01835d7-7cb51c5c033c6113.mjs",
+      "content_type": "text/javascript",
+      "size": 134320,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/ff9720bb44407484.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/ff9720bb44407484.mjs",
+      "content_type": "text/javascript",
+      "size": 7124,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/28eaa8f9-b515c748faff0989.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/28eaa8f9-b515c748faff0989.mjs",
+      "content_type": "text/javascript",
+      "size": 23545,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/f73b5419-69846cde0579226c.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/f73b5419-69846cde0579226c.mjs",
+      "content_type": "text/javascript",
+      "size": 28389,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/f512e14e-83440e84dd235ee4.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/f512e14e-83440e84dd235ee4.mjs",
+      "content_type": "text/javascript",
+      "size": 31511,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/8c262ba6-34f557122d8417f9.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/8c262ba6-34f557122d8417f9.mjs",
+      "content_type": "text/javascript",
+      "size": 10109,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/9ea24b35-9913cdc4bb2eba40.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/9ea24b35-9913cdc4bb2eba40.mjs",
+      "content_type": "text/javascript",
+      "size": 27885,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/6a7468a9-f711dcfd8bd6cf33.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/6a7468a9-f711dcfd8bd6cf33.mjs",
+      "content_type": "text/javascript",
+      "size": 14504,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/aabb4631-5d8cc6229abc27a1.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/aabb4631-5d8cc6229abc27a1.mjs",
+      "content_type": "text/javascript",
+      "size": 406166,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/7a8eadd9339c28b6.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/7a8eadd9339c28b6.mjs",
+      "content_type": "text/javascript",
+      "size": 197,
+      "status": 200
+    },
+    "https://www.spawn.co/kernel-witness": {
+      "path": "site/kernel-witness",
+      "content_type": "text/html; charset=utf-8",
+      "size": 392,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/14687fb3-dcecf55eeef54dd9.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/14687fb3-dcecf55eeef54dd9.mjs",
+      "content_type": "text/javascript",
+      "size": 10756,
+      "status": 200
+    },
+    "https://www.spawn.co/site-tree/boot/da898c0c6a7342d6ac8ba50822624be5/live/with/ring-priced": {
+      "path": "site/site-tree/boot/da898c0c6a7342d6ac8ba50822624be5/live/with/ring-priced",
+      "content_type": "application/octet-stream",
+      "size": 3567281,
+      "status": 200
+    },
+    "https://www.spawn.co/_ready/early-plate-wisp.js?v=850cde80456190b4": {
+      "path": "site/_ready/early-plate-wisp.js__q_v_850cde80456190b4",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 46064,
+      "status": 200
+    },
+    "https://play.spawn.co/world-store/worlds/da898c0c6a7342d6ac8ba50822624be5/arrival-census/ca70ae5e5c342f392eabd705e1c097d65963a30da56c35e484a4e02220d2c61c": {
+      "path": "_remote/play.spawn.co/world-store/worlds/da898c0c6a7342d6ac8ba50822624be5/arrival-census/ca70ae5e5c342f392eabd705e1c097d65963a30da56c35e484a4e02220d2c61c",
+      "content_type": "application/json",
+      "size": 1110,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/8bc4e792-30cadddb67ac8c46.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/8bc4e792-30cadddb67ac8c46.mjs",
+      "content_type": "text/javascript",
+      "size": 19947,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/8303320de18b06e6.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/8303320de18b06e6.mjs",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 138,
+      "status": 200
+    },
+    "https://play.spawn.co/world-store/values/3ca2f449ac12b3a4f5e926247078e604fbaecfd0fd969b0da5f1fe24fbed9ce7": {
+      "path": "_remote/play.spawn.co/world-store/values/3ca2f449ac12b3a4f5e926247078e604fbaecfd0fd969b0da5f1fe24fbed9ce7",
+      "content_type": "application/octet-stream",
+      "size": 8658,
+      "status": 200
+    },
+    "https://play.spawn.co/world-store/values/8cae675dc2d2319b15c72c9fa11d52e9678216d4c4a707c85271e9f6412d5002": {
+      "path": "_remote/play.spawn.co/world-store/values/8cae675dc2d2319b15c72c9fa11d52e9678216d4c4a707c85271e9f6412d5002",
+      "content_type": "application/octet-stream",
+      "size": 1204,
+      "status": 200
+    },
+    "https://play.spawn.co/world-store/values/3af95165afbc068962b6c89b233e465a17761409c752e424dd48e2ad654a2a01": {
+      "path": "_remote/play.spawn.co/world-store/values/3af95165afbc068962b6c89b233e465a17761409c752e424dd48e2ad654a2a01",
+      "content_type": "application/octet-stream",
+      "size": 1283,
+      "status": 200
+    },
+    "https://play.spawn.co/world-store/values/dc4aa7d8249ab37ea89528151bbffc32d82a772b419e28aa5a4dea6100887359": {
+      "path": "_remote/play.spawn.co/world-store/values/dc4aa7d8249ab37ea89528151bbffc32d82a772b419e28aa5a4dea6100887359",
+      "content_type": "application/octet-stream",
+      "size": 1411,
+      "status": 200
+    },
+    "https://play.spawn.co/world-store/values?world=da898c0c6a7342d6ac8ba50822624be5&ref=live&manifest=ca70ae5e5c342f392eabd705e1c097d65963a30da56c35e484a4e02220d2c61c": {
+      "path": "_remote/play.spawn.co/world-store/values__q_world_da898c0c6a7342d6ac8ba50822624be5_ref_live_manifest_ca70ae5e5c342f392eabd705e1c097d65963a30da56c35e484a4e02220d2c61c",
+      "content_type": "application/octet-stream",
+      "size": 125463,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/cd8d62080dba11ce.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/cd8d62080dba11ce.mjs",
+      "content_type": "text/javascript",
+      "size": 139,
+      "status": 200
+    },
+    "https://play.spawn.co/world-store/values/ca70ae5e5c342f392eabd705e1c097d65963a30da56c35e484a4e02220d2c61c": {
+      "path": "_remote/play.spawn.co/world-store/values/ca70ae5e5c342f392eabd705e1c097d65963a30da56c35e484a4e02220d2c61c",
+      "content_type": "application/octet-stream",
+      "size": 1394,
+      "status": 200
+    },
+    "https://www.spawn.co/ready-plate?to=https%3A%2F%2Fwww.spawn.co%2F%40robot%2Ffrontline-warfare-deathmatch&door=%7B%22scenario%22%3A%22graphics-wont-start%22%2C%22agent%22%3A%22Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F124.0.0.0%20Safari%2F537.36%22%2C%22machine%22%3A%22Win32%22%2C%22brave%22%3Afalse%2C%22hinted%22%3Atrue%2C%22ground%22%3A%22v10-64-64-190-190-1%22%2C%22platform%22%3A%22Windows%22%2C%22version%22%3A%2210.0%22%7D&sheet=8ae7da028a6065bb": {
+      "path": "site/ready-plate__q_to_https_3A_2F_2Fwww.spawn.co_2F_40robot_2Ffrontline-warfare-deathmatch_door_7B_22scenario_22_3A_22graphics-wont-start_22_2C_22agent_22_3A_22Mozilla_2F5.0_20_Wi",
+      "content_type": "text/html; charset=utf-8",
+      "size": 84359,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/b79e24ad-0dd3621e2ca91c1f.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/b79e24ad-0dd3621e2ca91c1f.mjs",
+      "content_type": "text/javascript",
+      "size": 47967,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/726479ddfad828f0.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/726479ddfad828f0.mjs",
+      "content_type": "text/javascript",
+      "size": 1795,
+      "status": 200
+    },
+    "https://play.spawn.co/v4/client/pool/b569d38ea4271a49.mjs": {
+      "path": "_remote/play.spawn.co/v4/client/pool/b569d38ea4271a49.mjs",
+      "content_type": "text/javascript",
+      "size": 3244,
+      "status": 200
+    },
+    "https://www.spawn.co/_next/static/immutable/chunks/iokat846jg.js": {
+      "path": "site/_next/static/immutable/chunks/iokat846jg.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1906,
+      "status": 200
+    }
+  },
+  "failures": [
+    {
+      "url": "https://www.spawn.co/api/session/grant",
+      "status": 403
+    },
+    {
+      "url": "https://play.spawn.co/v4/client/pool/9d5c4347-935e4d5f60f8e3f3.mjs?wave=whole",
+      "error": "net::ERR_CACHE_MISS"
+    },
+    {
+      "url": "https://play.spawn.co/v4/client/pool/c594a708-a4fd4e0ac984a2e2.mjs?wave=whole",
+      "error": "net::ERR_CACHE_MISS"
+    },
+    {
+      "url": "https://play.spawn.co/world-store/values/ca70ae5e5c342f392eabd705e1c097d65963a30da56c35e484a4e02220d2c61c",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://play.spawn.co/world-store/values/ca70ae5e5c342f392eabd705e1c097d65963a30da56c35e484a4e02220d2c61c",
+      "error": "Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier\nResponse body is not available for a response that was navigated away from. Read response.body"
+    },
+    {
+      "url": "https://play.spawn.co/v4/client/pool/e8a535b6a0984a05.mjs",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://play.spawn.co/v4/client/pool/e8a535b6a0984a05.mjs",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://play.spawn.co/v4/client/pool/e8a535b6a0984a05.mjs",
+      "error": "Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier\nResponse body is not available for a response that was navigated away from. Read response.body"
+    },
+    {
+      "url": "https://play.spawn.co/v4/client/pool/e8a535b6a0984a05.mjs",
+      "error": "Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier\nResponse body is not available for a response that was navigated away from. Read response.body"
+    },
+    {
+      "url": "https://play.spawn.co/v4/client/pool/9d5c4347-935e4d5f60f8e3f3.mjs",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://play.spawn.co/v4/client/pool/9d5c4347-935e4d5f60f8e3f3.mjs",
+      "error": "Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier\nResponse body is not available for a response that was navigated away from. Read response.body"
+    },
+    {
+      "url": "https://play.spawn.co/v4/client/pool/9f8a6830-5e1c3680f3580fe5.mjs",
+      "error": "Response.body: Target page, context or browser has been closed"
+    },
+    {
+      "url": "https://play.spawn.co/v4/client/pool/6693f96d-c47a0e5a5ac55952.mjs",
+      "error": "Response.body: Target page, context or browser has been closed"
+    },
+    {
+      "url": "https://play.spawn.co/v4/client/pool/f81c9654-6a56d03f5abe6007.mjs",
+      "error": "Response.body: Target page, context or browser has been closed"
+    },
+    {
+      "url": "https://play.spawn.co/v4/client/pool/6b955a52-28d6173bc2ed144c.mjs",
+      "error": "Response.body: Target page, context or browser has been closed"
+    },
+    {
+      "url": "https://play.spawn.co/v4/client/pool/4765ec0c-73aa28b41f1bc12a.mjs",
+      "error": "Response.body: Target page, context or browser has been closed"
+    },
+    {
+      "url": "https://play.spawn.co/v4/client/pool/da12981c-a4f1dab543519594.mjs",
+      "error": "Response.body: Target page, context or browser has been closed"
+    },
+    {
+      "url": "https://play.spawn.co/v4/client/pool/e10fbf56-1c2a241eb7e9c353.mjs",
+      "error": "Response.body: Target page, context or browser has been closed"
+    }
+  ],
+  "attempt": 1
+}

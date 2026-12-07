@@ -1,0 +1,36 @@
+{
+  "url": "https://winchxyz.github.io/tria-prima/",
+  "final_url": "https://winchxyz.github.io/tria-prima/",
+  "slug": "tria-prima",
+  "title": "Tria Prima",
+  "description": "",
+  "captured_at": "2026-12-07T04:42:22.934144+00:00",
+  "assets": {
+    "https://winchxyz.github.io/tria-prima/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 4102,
+      "status": 200
+    },
+    "https://winchxyz.github.io/tria-prima/assets/fonts/cormorant-garamond-latin-500-normal.woff2": {
+      "path": "assets/fonts/cormorant-garamond-latin-500-normal.woff2",
+      "content_type": "font/woff2",
+      "size": 20940,
+      "status": 200
+    },
+    "https://winchxyz.github.io/tria-prima/dist/game.js?v=bda85fabaa": {
+      "path": "dist/game.js__q_v_bda85fabaa",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1737585,
+      "status": 200
+    },
+    "https://winchxyz.github.io/tria-prima/assets/fonts/Inter.woff": {
+      "path": "assets/fonts/Inter.woff",
+      "content_type": "font/woff",
+      "size": 50924,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

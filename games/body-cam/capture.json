@@ -1,0 +1,637 @@
+{
+  "url": "https://tesana.com/game/body-cam/play",
+  "final_url": "https://tesana.com/game/body-cam/play",
+  "slug": "body-cam",
+  "title": "BODY-CAM - Play on Tesana",
+  "description": "",
+  "captured_at": "2026-12-07T04:41:19.922601+00:00",
+  "assets": {
+    "https://tesana.com/game/body-cam/play": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 31208,
+      "status": 200
+    },
+    "https://tesana.com/assets/index-DmUhLSwk.css": {
+      "path": "site/assets/index-DmUhLSwk.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 644084,
+      "status": 200
+    },
+    "https://tesana.com/fonts/sf-pro-latin.woff2": {
+      "path": "site/fonts/sf-pro-latin.woff2",
+      "content_type": "font/woff2",
+      "size": 119632,
+      "status": 200
+    },
+    "https://tesana.com/fonts/sf-pro-expanded-latin.woff2": {
+      "path": "site/fonts/sf-pro-expanded-latin.woff2",
+      "content_type": "font/woff2",
+      "size": 65068,
+      "status": 200
+    },
+    "https://tesana.com/logos/tessala-logo.svg": {
+      "path": "site/logos/tessala-logo.svg",
+      "content_type": "image/svg+xml",
+      "size": 2401,
+      "status": 200
+    },
+    "https://tesana.com/assets/vendor-query-Yd9d68wi.js": {
+      "path": "site/assets/vendor-query-Yd9d68wi.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 39578,
+      "status": 200
+    },
+    "https://tesana.com/assets/vendor-react-n80H7KbU.js": {
+      "path": "site/assets/vendor-react-n80H7KbU.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 165950,
+      "status": 200
+    },
+    "https://tesana.com/assets/vendor-fa-Cqn760Yl.js": {
+      "path": "site/assets/vendor-fa-Cqn760Yl.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 74082,
+      "status": 200
+    },
+    "https://tesana.com/assets/index-jruL9K12.js": {
+      "path": "site/assets/index-jruL9K12.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 639143,
+      "status": 200
+    },
+    "https://tesana.com/loading/tesana-loading-128-white.mp4": {
+      "path": "site/loading/tesana-loading-128-white.mp4",
+      "content_type": "video/mp4",
+      "size": 23953,
+      "status": 206
+    },
+    "https://tesana.com/assets/SharePage-5g3jFGVJ.js": {
+      "path": "site/assets/SharePage-5g3jFGVJ.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 34027,
+      "status": 200
+    },
+    "https://tesana.com/assets/publicGameMetadata-D8pvvrFg.js": {
+      "path": "site/assets/publicGameMetadata-D8pvvrFg.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 547,
+      "status": 200
+    },
+    "https://tesana.com/assets/useLocaleNavigate-Bj9RZuNR.js": {
+      "path": "site/assets/useLocaleNavigate-Bj9RZuNR.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 336,
+      "status": 200
+    },
+    "https://tesana.com/assets/playerFrame-B7JIx4Zj.js": {
+      "path": "site/assets/playerFrame-B7JIx4Zj.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 393,
+      "status": 200
+    },
+    "https://tesana.com/assets/Surface-B4KpMh1y.js": {
+      "path": "site/assets/Surface-B4KpMh1y.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 778,
+      "status": 200
+    },
+    "https://tesana.com/assets/motion-jiSOPBOj.js": {
+      "path": "site/assets/motion-jiSOPBOj.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 214,
+      "status": 200
+    },
+    "https://tesana.com/assets/Modal-zrjbYfqb.js": {
+      "path": "site/assets/Modal-zrjbYfqb.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5075,
+      "status": 200
+    },
+    "https://tesana.com/assets/Skeleton-C_L-VlCA.js": {
+      "path": "site/assets/Skeleton-C_L-VlCA.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 264,
+      "status": 200
+    },
+    "https://tesana.com/assets/level-HQUNXqhN.js": {
+      "path": "site/assets/level-HQUNXqhN.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1568,
+      "status": 200
+    },
+    "https://tesana.com/assets/Avatar-BNOqYM0B.js": {
+      "path": "site/assets/Avatar-BNOqYM0B.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1038,
+      "status": 200
+    },
+    "https://tesana.com/assets/text.recipe-Cvu_A046.js": {
+      "path": "site/assets/text.recipe-Cvu_A046.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1775,
+      "status": 200
+    },
+    "https://tesana.com/assets/SubmitVideoModal-BoNwxyNI.js": {
+      "path": "site/assets/SubmitVideoModal-BoNwxyNI.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6318,
+      "status": 200
+    },
+    "https://tesana.com/assets/ButtonContent-DKWk1iMz.js": {
+      "path": "site/assets/ButtonContent-DKWk1iMz.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3739,
+      "status": 200
+    },
+    "https://tesana.com/assets/Text-CnMy8O7N.js": {
+      "path": "site/assets/Text-CnMy8O7N.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 627,
+      "status": 200
+    },
+    "https://tesana.com/assets/organization-C_Pir_9j.js": {
+      "path": "site/assets/organization-C_Pir_9j.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3945,
+      "status": 200
+    },
+    "https://tesana.com/assets/Sheet-OL8DrCHR.js": {
+      "path": "site/assets/Sheet-OL8DrCHR.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6372,
+      "status": 200
+    },
+    "https://tesana.com/assets/overlayStack-PdekoU5h.js": {
+      "path": "site/assets/overlayStack-PdekoU5h.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2897,
+      "status": 200
+    },
+    "https://tesana.com/assets/usePublishingFeatures-DP83i4p1.js": {
+      "path": "site/assets/usePublishingFeatures-DP83i4p1.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 453,
+      "status": 200
+    },
+    "https://tesana.com/assets/moments-kfvUDdDE.js": {
+      "path": "site/assets/moments-kfvUDdDE.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1176,
+      "status": 200
+    },
+    "https://tesana.com/assets/useGamePlayTracking-DNKjr5f4.js": {
+      "path": "site/assets/useGamePlayTracking-DNKjr5f4.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6093,
+      "status": 200
+    },
+    "https://tesana.com/assets/languageChoice-BEXV3iCo.js": {
+      "path": "site/assets/languageChoice-BEXV3iCo.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 204,
+      "status": 200
+    },
+    "https://tesana.com/assets/CoinTopUpModal-BGBiUBkq.js": {
+      "path": "site/assets/CoinTopUpModal-BGBiUBkq.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7975,
+      "status": 200
+    },
+    "https://tesana.com/assets/index-Bxi0JFDk.js": {
+      "path": "site/assets/index-Bxi0JFDk.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1807,
+      "status": 200
+    },
+    "https://tesana.com/assets/GameFrame-rBtXXlkh.js": {
+      "path": "site/assets/GameFrame-rBtXXlkh.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 19461,
+      "status": 200
+    },
+    "https://tesana.com/assets/tv-VWQt5tHC.js": {
+      "path": "site/assets/tv-VWQt5tHC.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11950,
+      "status": 200
+    },
+    "https://tesana.com/assets/exploreHandoff-v--YVZu1.js": {
+      "path": "site/assets/exploreHandoff-v--YVZu1.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1292,
+      "status": 200
+    },
+    "https://tesana.com/assets/AuthShell-o0c7Soqh.js": {
+      "path": "site/assets/AuthShell-o0c7Soqh.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1702,
+      "status": 200
+    },
+    "https://tesana.com/assets/pendingReferral-B4JPXhl_.js": {
+      "path": "site/assets/pendingReferral-B4JPXhl_.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 311,
+      "status": 200
+    },
+    "https://tesana.com/assets/LaunchPromoClips-Cs80jE_g.js": {
+      "path": "site/assets/LaunchPromoClips-Cs80jE_g.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4558,
+      "status": 200
+    },
+    "https://tesana.com/assets/index-C0Tr3EwW.js": {
+      "path": "site/assets/index-C0Tr3EwW.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 23368,
+      "status": 200
+    },
+    "https://tesana.com/assets/gameChatApi-S4dc1TEK.js": {
+      "path": "site/assets/gameChatApi-S4dc1TEK.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1379,
+      "status": 200
+    },
+    "https://tesana.com/assets/vanitySite-B0egXp2F.js": {
+      "path": "site/assets/vanitySite-B0egXp2F.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 264,
+      "status": 200
+    },
+    "https://tesana.com/assets/productReports-DYYmOHhJ.js": {
+      "path": "site/assets/productReports-DYYmOHhJ.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7217,
+      "status": 200
+    },
+    "https://tesana.com/assets/promptBarSetting-C_i_9tXw.js": {
+      "path": "site/assets/promptBarSetting-C_i_9tXw.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1133,
+      "status": 200
+    },
+    "https://tesana.com/assets/Pressable-BuC2lSls.js": {
+      "path": "site/assets/Pressable-BuC2lSls.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2218,
+      "status": 200
+    },
+    "https://tesana.com/assets/useCanonicalPlayPath-Dl-7hsw9.js": {
+      "path": "site/assets/useCanonicalPlayPath-Dl-7hsw9.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1062,
+      "status": 200
+    },
+    "https://tesana.com/assets/Link-tLdMi_dw.js": {
+      "path": "site/assets/Link-tLdMi_dw.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1707,
+      "status": 200
+    },
+    "https://tesana.com/assets/AnyLink-CM8Uf1f_.js": {
+      "path": "site/assets/AnyLink-CM8Uf1f_.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 810,
+      "status": 200
+    },
+    "https://tesana.com/assets/playingNow-C9nQzhbb.js": {
+      "path": "site/assets/playingNow-C9nQzhbb.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 83,
+      "status": 200
+    },
+    "https://tesana.com/assets/makeCopy-CpJTpTzu.js": {
+      "path": "site/assets/makeCopy-CpJTpTzu.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 206,
+      "status": 200
+    },
+    "https://tesana.com/assets/arrow-up-from-bracket-CK0NAUJA.js": {
+      "path": "site/assets/arrow-up-from-bracket-CK0NAUJA.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 478,
+      "status": 200
+    },
+    "https://tesana.com/assets/bug-BjGKvn3t.js": {
+      "path": "site/assets/bug-BjGKvn3t.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 949,
+      "status": 200
+    },
+    "https://tesana.com/assets/flag-DUvNJlWO.js": {
+      "path": "site/assets/flag-DUvNJlWO.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 566,
+      "status": 200
+    },
+    "https://tesana.com/assets/appStores-Dcy-9dpE.js": {
+      "path": "site/assets/appStores-Dcy-9dpE.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 433,
+      "status": 200
+    },
+    "https://tesana.com/assets/DesktopGamePanel-CYSoWuf5.js": {
+      "path": "site/assets/DesktopGamePanel-CYSoWuf5.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1776,
+      "status": 200
+    },
+    "https://tesana.com/assets/useIsStaff-ByDJN5YV.js": {
+      "path": "site/assets/useIsStaff-ByDJN5YV.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 130,
+      "status": 200
+    },
+    "https://tesana.com/assets/MediaImage-BVRVsXVV.js": {
+      "path": "site/assets/MediaImage-BVRVsXVV.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3824,
+      "status": 200
+    },
+    "https://tesana.com/assets/sem-DNA5hDYz.js": {
+      "path": "site/assets/sem-DNA5hDYz.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 627,
+      "status": 200
+    },
+    "https://tesana.com/assets/PlayerShellBody-BOgHhJfM.js": {
+      "path": "site/assets/PlayerShellBody-BOgHhJfM.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 77744,
+      "status": 200
+    },
+    "https://tesana.com/assets/vendor-motion-VyGSTEd0.js": {
+      "path": "site/assets/vendor-motion-VyGSTEd0.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 134882,
+      "status": 200
+    },
+    "https://tesana.com/locales/en/common.json?v=01a1f82fdb": {
+      "path": "site/locales/en/common.json__q_v_01a1f82fdb",
+      "content_type": "application/json; charset=UTF-8",
+      "size": 11099,
+      "status": 200
+    },
+    "https://tesana.com/locales/en/nav.json?v=214cd59123": {
+      "path": "site/locales/en/nav.json__q_v_214cd59123",
+      "content_type": "application/json; charset=UTF-8",
+      "size": 10659,
+      "status": 200
+    },
+    "https://tesana.com/locales/en/auth.json?v=e8384557f6": {
+      "path": "site/locales/en/auth.json__q_v_e8384557f6",
+      "content_type": "application/json; charset=UTF-8",
+      "size": 19668,
+      "status": 200
+    },
+    "https://tesana.com/locales/en/checkout.json?v=d6ea37432b": {
+      "path": "site/locales/en/checkout.json__q_v_d6ea37432b",
+      "content_type": "application/json; charset=UTF-8",
+      "size": 41719,
+      "status": 200
+    },
+    "https://tesana.com/locales/en/play.json?v=761c864a35": {
+      "path": "site/locales/en/play.json__q_v_761c864a35",
+      "content_type": "application/json; charset=UTF-8",
+      "size": 6324,
+      "status": 200
+    },
+    "https://tesana.com/locales/en/game.json?v=346fc3ed42": {
+      "path": "site/locales/en/game.json__q_v_346fc3ed42",
+      "content_type": "application/json; charset=UTF-8",
+      "size": 89007,
+      "status": 200
+    },
+    "https://tesana.com/locales/en/social.json?v=23dc4a57c6": {
+      "path": "site/locales/en/social.json__q_v_23dc4a57c6",
+      "content_type": "application/json; charset=UTF-8",
+      "size": 1610,
+      "status": 200
+    },
+    "https://tesana.com/locales/en/earnings.json?v=898351c700": {
+      "path": "site/locales/en/earnings.json__q_v_898351c700",
+      "content_type": "application/json; charset=UTF-8",
+      "size": 15107,
+      "status": 200
+    },
+    "https://tesana.com/assets/unsafeHref-CEWKFxUJ.js": {
+      "path": "site/assets/unsafeHref-CEWKFxUJ.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 126,
+      "status": 200
+    },
+    "https://tesana.com/assets/Button-EOCc8ze8.js": {
+      "path": "site/assets/Button-EOCc8ze8.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 899,
+      "status": 200
+    },
+    "https://tesana.com/assets/KitOptions-B8rMbNAM.js": {
+      "path": "site/assets/KitOptions-B8rMbNAM.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 666,
+      "status": 200
+    },
+    "https://tesana.com/assets/Input-BH5BW6vc.js": {
+      "path": "site/assets/Input-BH5BW6vc.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3954,
+      "status": 200
+    },
+    "https://tesana.com/assets/useFullscreen-CfsAzsjZ.js": {
+      "path": "site/assets/useFullscreen-CfsAzsjZ.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1346,
+      "status": 200
+    },
+    "https://tesana.com/assets/panelLook-aH3ym77Z.js": {
+      "path": "site/assets/panelLook-aH3ym77Z.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 229,
+      "status": 200
+    },
+    "https://tesana.com/assets/message-lines-6yZgrhIS.js": {
+      "path": "site/assets/message-lines-6yZgrhIS.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 714,
+      "status": 200
+    },
+    "https://tesana.com/assets/panelLayout-CsWqNdsp.js": {
+      "path": "site/assets/panelLayout-CsWqNdsp.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 155,
+      "status": 200
+    },
+    "https://tesana.com/assets/PlayingNowBadge-B1BrKMth.js": {
+      "path": "site/assets/PlayingNowBadge-B1BrKMth.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 746,
+      "status": 200
+    },
+    "https://tesana.com/assets/useGameChatSocket-DmRq7hGh.js": {
+      "path": "site/assets/useGameChatSocket-DmRq7hGh.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 10734,
+      "status": 200
+    },
+    "https://tesana.com/assets/PlayerShellContext-AxocmPfV.js": {
+      "path": "site/assets/PlayerShellContext-AxocmPfV.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 328,
+      "status": 200
+    },
+    "https://tesana.com/assets/AuthPanel-CYLRw4Eq.js": {
+      "path": "site/assets/AuthPanel-CYLRw4Eq.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 14959,
+      "status": 200
+    },
+    "https://tesana.com/assets/MakeCopy-uRcRKqQK.js": {
+      "path": "site/assets/MakeCopy-uRcRKqQK.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2058,
+      "status": 200
+    },
+    "https://tesana.com/assets/useMediaQuery-CrGAYBjH.js": {
+      "path": "site/assets/useMediaQuery-CrGAYBjH.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 448,
+      "status": 200
+    },
+    "https://tesana.com/assets/legacyPlayTracked-BDc0-haz.js": {
+      "path": "site/assets/legacyPlayTracked-BDc0-haz.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 73,
+      "status": 200
+    },
+    "https://tesana.com/assets/playIntent-eoMUn4UF.js": {
+      "path": "site/assets/playIntent-eoMUn4UF.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 503,
+      "status": 200
+    },
+    "https://tesana.com/assets/IconButton-CxVfvAKR.js": {
+      "path": "site/assets/IconButton-CxVfvAKR.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 715,
+      "status": 200
+    },
+    "https://tesana.com/assets/useDismissedFlag-BMpy6FLN.js": {
+      "path": "site/assets/useDismissedFlag-BMpy6FLN.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 248,
+      "status": 200
+    },
+    "https://tesana.com/assets/icon-button.recipe-DeGZvS0-.js": {
+      "path": "site/assets/icon-button.recipe-DeGZvS0-.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2078,
+      "status": 200
+    },
+    "https://tesana.com/assets/useFocusTrap-DVYfqI6r.js": {
+      "path": "site/assets/useFocusTrap-DVYfqI6r.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 667,
+      "status": 200
+    },
+    "https://tesana.com/assets/pendingCompanyInvite-BmzoYG8e.js": {
+      "path": "site/assets/pendingCompanyInvite-BmzoYG8e.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 893,
+      "status": 200
+    },
+    "https://tesana.com/assets/useEarlyGameRead-BWknTQr9.js": {
+      "path": "site/assets/useEarlyGameRead-BWknTQr9.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 372,
+      "status": 200
+    },
+    "https://tesana.com/assets/Media-D-K3ZMWs.js": {
+      "path": "site/assets/Media-D-K3ZMWs.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2391,
+      "status": 200
+    },
+    "https://tesana.com/assets/index-BgIJ0XSR.js": {
+      "path": "site/assets/index-BgIJ0XSR.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2994,
+      "status": 200
+    },
+    "https://tesana.com/api/users/experiments/active/?anon_id=faaf9c87-6374-478c-81b5-0b0fcebf5c38": {
+      "path": "site/api/users/experiments/active/__q_anon_id_faaf9c87-6374-478c-81b5-0b0fcebf5c38",
+      "content_type": "application/json",
+      "size": 261,
+      "status": 200
+    },
+    "https://tesana.com/api/games/launch-promo/?placement=dashboard": {
+      "path": "site/api/games/launch-promo/__q_placement_dashboard",
+      "content_type": "application/json",
+      "size": 14,
+      "status": 200
+    },
+    "https://tesana.com/api/games/launch-promo/?placement=pill": {
+      "path": "site/api/games/launch-promo/__q_placement_pill",
+      "content_type": "application/json",
+      "size": 14,
+      "status": 200
+    },
+    "https://tesana.com/api/play/features/": {
+      "path": "site/api/play/features/index.html",
+      "content_type": "application/json",
+      "size": 124,
+      "status": 200
+    },
+    "https://tesana.com/api/games/public/slug/body-cam/": {
+      "path": "site/api/games/public/slug/body-cam/index.html",
+      "content_type": "application/json",
+      "size": 6726,
+      "status": 200
+    },
+    "https://tesana.com/logos/tessala-icon-svg.svg": {
+      "path": "site/logos/tessala-icon-svg.svg",
+      "content_type": "image/svg+xml",
+      "size": 2848,
+      "status": 200
+    },
+    "https://tesana.com/api/games/276352/play/start/": {
+      "path": "site/api/games/276352/play/start/index.html",
+      "content_type": "application/json",
+      "size": 156,
+      "status": 200
+    },
+    "https://tesana.com/api/play/playing-now/?ids=d19e7e64-1953-4292-acc8-85a68c3f68e9": {
+      "path": "site/api/play/playing-now/__q_ids_d19e7e64-1953-4292-acc8-85a68c3f68e9",
+      "content_type": "application/json",
+      "size": 42,
+      "status": 200
+    },
+    "https://tesana.com/api/play/guest-session/": {
+      "path": "site/api/play/guest-session/index.html",
+      "content_type": "application/json",
+      "size": 655,
+      "status": 200
+    },
+    "https://tesana.com/api/payments/game-purchase/check/276352/": {
+      "path": "site/api/payments/game-purchase/check/276352/index.html",
+      "content_type": "application/json",
+      "size": 309,
+      "status": 200
+    }
+  },
+  "failures": [
+    {
+      "url": "https://tesana.com/loading/tesana-loading-128-black.mp4",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tesana.com/loading/tesana-loading-128-black.mp4",
+      "error": "Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier\nResponse body is not available for a response that was navigated away from. Read response.body"
+    },
+    {
+      "url": "https://tesana.com/cdn-cgi/image/width=160,quality=80,format=auto,fit=scale-down/https://cdn.tesana.ai/one-tap/assets/avatar_102.webp",
+      "error": "[WinError 123] 文件名、目录名或卷标语法不正确。: 'cache\\\\raw\\\\body-cam\\\\site\\\\cdn-cgi\\\\image\\\\width=160,quality=80,format=auto,fit=scale-down\\\\https:\\\\cdn.tesana.ai\\\\one-tap\\\\assets'"
+    }
+  ],
+  "attempt": 1
+}

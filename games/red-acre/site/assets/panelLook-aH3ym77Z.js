@@ -1,0 +1,1 @@
+const r="theme-dark bg-background/94",o=`rounded-md border border-white/10 ${r} text-on-scrim`,e="shrink-0 border-t border-border px-4 pt-3 pb-4",d="shrink-0 border-t border-border px-4 py-2";export{d as P,e as a,r as b,o as c};

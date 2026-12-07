@@ -1,0 +1,9 @@
+{
+  "url": "https://destroy.spritefusion.com/",
+  "slug": "destroy",
+  "title": "",
+  "description": "",
+  "assets": {},
+  "failures": [],
+  "error": "Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://destroy.spritefusion.com/\", waiting until \"domcontentloaded\"\n"
+}

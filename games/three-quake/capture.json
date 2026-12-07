@@ -1,0 +1,299 @@
+{
+  "url": "https://mrdoob.github.io/three-quake/",
+  "final_url": "https://mrdoob.github.io/three-quake/",
+  "slug": "three-quake",
+  "title": "Three.js Quake",
+  "description": "",
+  "captured_at": "2026-12-07T04:41:48.343617+00:00",
+  "assets": {
+    "https://mrdoob.github.io/three-quake/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 1382,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/main.js": {
+      "path": "main.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3211,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/common.js": {
+      "path": "src/common.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 14899,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/sys.js": {
+      "path": "src/sys.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2301,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/client.js": {
+      "path": "src/client.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9882,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/pak.js": {
+      "path": "src/pak.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8815,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/server.js": {
+      "path": "src/server.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8717,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/gl_rmain.js": {
+      "path": "src/gl_rmain.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 41368,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/webxr.js": {
+      "path": "src/webxr.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8769,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/host.js": {
+      "path": "src/host.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 20018,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/vid.js": {
+      "path": "src/vid.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9270,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/cmd.js": {
+      "path": "src/cmd.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11878,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/gl_draw.js": {
+      "path": "src/gl_draw.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 26172,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/protocol.js": {
+      "path": "src/protocol.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7563,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/quakedef.js": {
+      "path": "src/quakedef.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5387,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/cvar.js": {
+      "path": "src/cvar.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5789,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/chase.js": {
+      "path": "src/chase.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3428,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/gl_mesh.js": {
+      "path": "src/gl_mesh.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 21975,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/gl_rlight.js": {
+      "path": "src/gl_rlight.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11625,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/gl_model.js": {
+      "path": "src/gl_model.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 76577,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/sv_user.js": {
+      "path": "src/sv_user.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 17614,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/r_part.js": {
+      "path": "src/r_part.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 17674,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/anorm_dots.js": {
+      "path": "src/anorm_dots.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 26851,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/console.js": {
+      "path": "src/console.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 16935,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/net_main.js": {
+      "path": "src/net_main.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 19758,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/view.js": {
+      "path": "src/view.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 26141,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/mathlib.js": {
+      "path": "src/mathlib.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11573,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/snd_dma.js": {
+      "path": "src/snd_dma.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 24084,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/in_web.js": {
+      "path": "src/in_web.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 22574,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/render.js": {
+      "path": "src/render.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7835,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/glquake.js": {
+      "path": "src/glquake.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9084,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/menu.js": {
+      "path": "src/menu.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 59900,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/pr_edict.js": {
+      "path": "src/pr_edict.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 27886,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/cl_main.js": {
+      "path": "src/cl_main.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 31182,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/sv_main.js": {
+      "path": "src/sv_main.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 44196,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/gl_refrag.js": {
+      "path": "src/gl_refrag.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6182,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/sv_phys.js": {
+      "path": "src/sv_phys.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 39797,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/gl_screen.js": {
+      "path": "src/gl_screen.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 18731,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/keys.js": {
+      "path": "src/keys.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 20163,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/zone.js": {
+      "path": "src/zone.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6663,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/host_cmd.js": {
+      "path": "src/host_cmd.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 29476,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/wad.js": {
+      "path": "src/wad.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3914,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/cd_audio.js": {
+      "path": "src/cd_audio.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7521,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/gl_rmisc.js": {
+      "path": "src/gl_rmisc.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9459,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/sbar.js": {
+      "path": "src/sbar.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 26966,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/gl_rsurf.js": {
+      "path": "src/gl_rsurf.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 77714,
+      "status": 200
+    },
+    "https://mrdoob.github.io/three-quake/src/progs.js": {
+      "path": "src/progs.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9982,
+      "status": 200
+    }
+  },
+  "failures": [
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.183.0/build/three.module.js",
+      "error": "net::ERR_CONNECTION_RESET"
+    }
+  ],
+  "attempt": 1
+}

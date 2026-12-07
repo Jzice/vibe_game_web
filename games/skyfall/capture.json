@@ -1,0 +1,9 @@
+{
+  "url": "https://github.com/a7ul/skyfall/",
+  "slug": "skyfall",
+  "title": "",
+  "description": "",
+  "assets": {},
+  "failures": [],
+  "error": "Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://github.com/a7ul/skyfall/\", waiting until \"domcontentloaded\"\n"
+}

@@ -1,0 +1,299 @@
+{
+  "url": "https://jzice.github.io/golden_hour_web",
+  "final_url": "https://jzice.github.io/golden_hour_web/",
+  "slug": "golden-hour",
+  "title": "暮色酒店",
+  "description": "",
+  "captured_at": "2026-12-07T04:16:08.624775+00:00",
+  "assets": {
+    "https://jzice.github.io/golden_hour_web/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 100300,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/pvp.css": {
+      "path": "client/pvp.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 11108,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/i18n-zh.js": {
+      "path": "i18n-zh.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 28582,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/bootstrap.js": {
+      "path": "client/bootstrap.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8408,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/touch-controls.css": {
+      "path": "client/touch-controls.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 43602,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/startup-cache.js": {
+      "path": "client/startup-cache.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 10777,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/touch-controls.js": {
+      "path": "client/touch-controls.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 19123,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/startup-geometry.js": {
+      "path": "client/startup-geometry.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8074,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/webgl-context.js": {
+      "path": "client/webgl-context.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8589,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/runtime-diagnostics.js": {
+      "path": "client/runtime-diagnostics.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3709,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/performance-policy.js": {
+      "path": "client/performance-policy.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2266,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/desktop-input.js": {
+      "path": "client/desktop-input.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3185,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/touch-input.js": {
+      "path": "client/touch-input.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1569,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/input-devices.js": {
+      "path": "client/input-devices.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5618,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/touch-layout.js": {
+      "path": "client/touch-layout.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4151,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/gamepad-controls.js": {
+      "path": "client/gamepad-controls.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8795,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/assets/grips.json": {
+      "path": "assets/grips.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 25088,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/assets/armoury.json": {
+      "path": "assets/armoury.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 749191,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/dist/game.js": {
+      "path": "dist/game.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2810154,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/telemetry.js": {
+      "path": "client/telemetry.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7945,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/pvp.js": {
+      "path": "client/pvp.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 33493,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/assets/operators.bin": {
+      "path": "assets/operators.bin",
+      "content_type": "application/octet-stream",
+      "size": 10078584,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/online-results.js": {
+      "path": "client/online-results.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 484,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/online-kills.js": {
+      "path": "client/online-kills.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2386,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/simulation.js": {
+      "path": "client/simulation.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6910,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/touch-settings.js": {
+      "path": "client/touch-settings.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11177,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/toy-menu.js": {
+      "path": "client/toy-menu.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 10441,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/engine.js": {
+      "path": "client/engine.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 31366,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/input-settings.js": {
+      "path": "client/input-settings.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4619,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/training-kills.js": {
+      "path": "client/training-kills.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1719,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/toy-weapons.js": {
+      "path": "client/toy-weapons.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11138,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/native-progress.js": {
+      "path": "client/native-progress.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5107,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/voice.js": {
+      "path": "client/voice.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2863,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/peer.js": {
+      "path": "client/peer.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4123,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/net.js": {
+      "path": "client/net.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 17987,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/host/room.js": {
+      "path": "host/room.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7520,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/lobby.js": {
+      "path": "client/lobby.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7713,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/api-config.js": {
+      "path": "client/api-config.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2508,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/qr.js": {
+      "path": "client/qr.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2656,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/toy-account.js": {
+      "path": "client/toy-account.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 23122,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/emote.js": {
+      "path": "client/emote.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2025,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/host/sim.js": {
+      "path": "host/sim.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 27004,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/webrtc.js": {
+      "path": "client/webrtc.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 10611,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/host/protocol.js": {
+      "path": "host/protocol.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4405,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/pointer-lock.js": {
+      "path": "client/pointer-lock.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1337,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/locomotion.js": {
+      "path": "client/locomotion.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1972,
+      "status": 200
+    },
+    "https://jzice.github.io/golden_hour_web/client/progress-ledger.js": {
+      "path": "client/progress-ledger.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9002,
+      "status": 200
+    }
+  },
+  "failures": [
+    {
+      "url": "https://jzice.github.io/golden_hour_web",
+      "error": "Response.body: Response body is unavailable for redirect responses"
+    }
+  ],
+  "attempt": 1
+}

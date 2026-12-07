@@ -1,0 +1,1 @@
+var e={keyboard:`Keyboard`,controller:`Controller`,phone:`Phone`,wheel:`Wheel`},t=Object.keys(e),n=e=>e===`keyboard`?`keyboard`:e===`gamepad`?`controller`:e===`wheel`?`wheel`:e===`touch`||e===`phone`?`phone`:null;export{e as n,n as r,t};

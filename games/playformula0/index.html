@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FormulaZero - Race a hybrid-era race car in your browser</title>
+    <meta name="description" content="Drive a 2026-spec hybrid race car around a legendary Italian circuit, right in your browser. Real physics, energy strategy and a global time-trial leaderboard. Free, no download." />
+    <meta name="theme-color" content="#0a0d12" />
+    <link rel="canonical" href="./index.html" />
+    <link rel="alternate" hreflang="en" href="./index.html" />
+    <link rel="alternate" hreflang="zh-CN" href="./index.htmlzh/" />
+    <link rel="alternate" hreflang="x-default" href="./index.html" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./_offline-stub.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="./_offline-stub.png" />
+    <link rel="apple-touch-icon" href="./_offline-stub.png" />
+    <link rel="manifest" href="./_offline-stub.json" />
+    <link rel="preload" as="image" href="./loader-bg.webp" type="image/webp" fetchpriority="high" />
+
+    <!-- Social previews -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="FormulaZero" />
+    <meta property="og:url" content="./index.html" />
+    <meta property="og:title" content="FormulaZero - Race a hybrid-era race car in your browser" />
+    <meta property="og:description" content="Real physics, energy strategy and a global time-trial leaderboard. Set your fastest lap. Free, no download." />
+    <meta property="og:image" content="./index.htmlog-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A black and teal hybrid-era race car on the start straight in front of a packed grandstand, with the FormulaZero title" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="FormulaZero - Race a hybrid-era race car in your browser" />
+    <meta name="twitter:description" content="Real physics, energy strategy and a global time-trial leaderboard. Set your fastest lap. Free, no download." />
+    <meta name="twitter:image" content="./index.htmlog-image.jpg" />
+    <meta name="twitter:image:alt" content="A black and teal hybrid-era race car on the start straight in front of a packed grandstand, with the FormulaZero title" />
+    <link rel="stylesheet" href="./fonts/saira.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "./index.html#website",
+            "name": "FormulaZero",
+            "alternateName": ["Formula Zero", "playformula0"],
+            "url": "./index.html"
+          },
+          {
+            "@type": "VideoGame",
+            "@id": "./index.html#game",
+            "name": "FormulaZero",
+            "url": "./index.html",
+            "genre": ["Racing", "Racing simulation", "Time trial"],
+            "gamePlatform": "Web browser",
+            "browserRequirements": "Requires JavaScript and WebGL 2",
+            "playMode": ["SinglePlayer", "MultiPlayer"],
+            "isAccessibleForFree": true,
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+            "isPartOf": { "@id": "./index.html#website" }
+          }
+        ]
+      }
+    </script>
+    <!-- Phones get the landing from the very first frame (no loading screen first). Mirrors isTouchDevice(). -->
+    <script>
+      (function () {
+        try {
+          var force = new URLSearchParams(location.search).get('touch');
+          var phone = force !== null ? force === '1'
+            : matchMedia('(pointer: coarse)').matches && (navigator.maxTouchPoints > 0 || 'ontouchstart' in window);
+          var playing = false;
+          try { playing = sessionStorage.getItem('fs.phonePlayAnyway.v1') === '1'; } catch (e) {}
+          var q = new URLSearchParams(location.search);
+          if (q.get('play') === '1') playing = true; // link from the in-app browser page
+          // The home screen comes first instead (it asks phones once they pick a track). Mirrors homeFirst in main.ts.
+          var flag = '1';
+          var homeOn = !(flag === '0' || flag === 'false') || q.has('home');
+          var special = q.get('map') === 'pad' || q.has('trailer'); // these keep the old phone landing
+          var home = homeOn && !q.get('mode') && !special; // an invite (?room=) opens the menu at its race room
+          // Phones on a direct link (or invite) get the laptop note over the same backdrop (main.ts linkNote), not the old landing.
+          var linkNote = phone && !playing && homeOn && !home && !special;
+          if (home || linkNote) document.documentElement.classList.add('home-first'); // the loader shows the home's backdrop
+          if (phone && !playing && !home && !linkNote) document.documentElement.classList.add('phone-first');
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/main-B4519alB.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+    <link rel="modulepreload" crossorigin href="./assets/rules-BH81svEw.js">
+    <link rel="modulepreload" crossorigin href="./assets/html-mMJvz6AN.js">
+    <link rel="modulepreload" crossorigin href="./assets/inputs-DKcwXiY-.js">
+    <link rel="modulepreload" crossorigin href="./assets/leaderboard-COqDMFlZ.js">
+    <link rel="modulepreload" crossorigin href="./assets/dist-YsYPr2ps.js">
+    <link rel="modulepreload" crossorigin href="./assets/link-BdjS1mXH.js">
+    <link rel="modulepreload" crossorigin href="./assets/online-CvOss6Tg.js">
+    <link rel="stylesheet" crossorigin href="./assets/main-DMFi4SAw.css">
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <!-- Phone landing: static so it paints instantly; src/game/phoneLanding.ts wires the buttons and live data. -->
+    <div id="phone-landing" class="phone-landing">
+      <div class="pl-card">
+        <div class="pl-mark">FORMULA<b>ZERO</b></div>
+        <div class="pl-sub"><strong>Plays best on a laptop</strong><span>Built for keyboard or controller</span></div>
+        <div class="pl-online hidden"><i></i><span></span></div>
+        <div class="pl-send-wrap"><button class="pl-send" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8.5L12 4l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 13v5.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Send to my laptop</span></button></div>
+        <button class="pl-play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg><span>Play on phone</span></button>
+        <a class="pl-pad" href="/pad.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6.5" width="19" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="12" r="1" fill="currentColor"/></svg><span>Use this phone as a controller</span></a>
+        <div class="pl-board loading"><div class="pl-board-head"><span>LEADERBOARD</span><small></small></div><div class="pl-spin" role="status" aria-label="Loading leaderboard"></div><ol></ol></div>
+        <a class="pl-legal" href="/privacy.html">Privacy</a>
+      </div>
+    </div>
+    <!-- Loading screen: inline so it shows instantly, before the game code downloads. -->
+    <div id="loader" role="status" aria-live="polite">
+      <style>#loader{z-index:50;color:#eef2f5;background-color:#05070a;background-image:radial-gradient(#05070a8c,#05070ae0 75%),linear-gradient(#05070a59,#05070a59),url(/loader-bg.webp);background-position:62% 55%;background-size:cover;place-items:center;font-family:Saira Semi Condensed,Saira Fallback,system-ui,-apple-system,Segoe UI,sans-serif;transition:opacity .6s;display:grid;position:fixed;inset:0}#loader.ld-done{opacity:0;pointer-events:none}#loader .ld-card{text-align:center;-webkit-backdrop-filter:blur(6px);background:#0a0e14db;width:min(440px,88vw);padding:30px 30px 26px;box-shadow:inset 0 3px #00c2b8}#loader .ld-mark{letter-spacing:.04em;font-size:clamp(34px,7vw,54px);font-weight:700;line-height:1}#loader .ld-mark b{color:#00c2b8;font-weight:700}#loader .ld-sub{letter-spacing:.2em;color:#00c2b8;margin-top:12px;font-size:12px;font-weight:700}#loader .ld-track{background:#ffffff1a;height:6px;margin-top:30px;overflow:hidden}#loader .ld-fill{transform-origin:0;background:#00c2b8;height:100%;transition:transform .35s;transform:scaleX(0)}#loader .ld-status{letter-spacing:.14em;text-transform:uppercase;color:#eef2f5b3;font-variant-numeric:tabular-nums;margin-top:12px;font-size:12px;font-weight:700}#loader .ld-about{color:#eef2f58c;border-top:1px solid #ffffff12;margin:22px 0 0;padding-top:18px;font-size:13px;line-height:1.5}#loader.ld-failed .ld-track{display:none}#loader.ld-failed .ld-status{letter-spacing:.02em;color:#eef2f5;margin-top:34px;font-size:16px;line-height:1.5}#loader .ld-legal{text-align:center;font-size:12px;position:absolute;bottom:14px;left:0;right:0}#loader .ld-legal a{letter-spacing:.22em;text-transform:uppercase;color:#eef2f58c;font-size:11px;font-weight:700;text-decoration:none}html.home-first #loader{background-image:none}html.home-first #loader:before{content:"";z-index:-1;background:linear-gradient(#05070a8c,#05070ab8),url(/home/background-blur.webp) 60% 40%/cover no-repeat;position:fixed;inset:0}html.home-first #loader:not(.ld-failed) .ld-card,html.home-first #loader .ld-legal{display:none}html.home-first #loader:not(.ld-failed):after{content:"";border:3px solid #ffffff29;border-top-color:#00c2b8;border-radius:50%;width:34px;height:34px;animation:.8s linear infinite ld-spin}@keyframes ld-spin{to{transform:rotate(360deg)}}#loader .ld-home-mark{letter-spacing:.06em;white-space:nowrap;font-size:20px;font-weight:700;display:none;position:absolute;top:22px;left:clamp(20px,3vw,40px)}#loader .ld-home-mark b{color:#00c2b8;font-weight:700}html.home-first #loader .ld-home-mark{display:block}@media (width<=640px){#loader .ld-home-mark{top:18px;left:clamp(20px,5vw,80px)}}@media (height<=600px) and (width>=641px){#loader .ld-home-mark{font-size:17px;top:13.8px;left:max(clamp(14px,3vw,40px),50vw - 520px)}}@media (height<=600px) and (width>=641px) and (width<=760px){#loader .ld-home-mark{font-size:15px}}</style>
+      <div class="ld-home-mark" aria-hidden="true">FORMULA<b>ZERO</b></div>
+      <div class="ld-card">
+        <div class="ld-mark">FORMULA<b>ZERO</b></div>
+        <div class="ld-sub">TIME TRIAL</div>
+        <div class="ld-track"><div class="ld-fill"></div></div>
+        <div class="ld-status">Loading</div>
+        <p class="ld-about">A free browser racing game: drive a hybrid race car against the clock and post your lap to a global leaderboard.</p>
+      </div>
+      <div class="ld-legal"><a href="/privacy.html">Privacy</a></div>
+    </div>
+    <noscript>
+      <p>FormulaZero is a free browser racing game. Drive a hybrid race car with real physics and energy strategy, set a lap time and post it to a global time-trial leaderboard. It needs JavaScript and WebGL.</p>
+      <p><a href="/privacy.html">Privacy policy</a></p>
+    </noscript>
+    <div id="hud"></div>
+  </body>
+</html>

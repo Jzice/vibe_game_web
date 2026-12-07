@@ -1,0 +1,8 @@
+<script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>{"token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwbGF5ZXJJZCI6InBseV82ZWZhYmM2NTVhNDE0YTNmIiwiZ2FtZUlkIjoiYmEwNWEwMDItMWM4MS00Mzc5LWI4ZmItMDdkYmEwZGJkZGNkIiwiaXNMaW5rZWQiOmZhbHNlLCJ0ZXNhbmFVc2VySWQiOm51bGwsInJhaWwiOiJ0ZXNhbmEiLCJtcCI6dHJ1ZSwid29ybGQiOiJnYW1lLTIwMjYwOTI3LWMxMzU0ZmQ5IiwiYnVpbGQiOiI1NDZiODJlMTI1MTQiLCJpYXQiOjE3OTY2MTg0ODcsImV4cCI6MTc5NjYyNTY4N30.LwHt5MbWyGrQtfWwQ9gRrcEaDWmztZMPoJK9uMP0NI8","endpoint":"https://d3cbjx3gy93tul.cloudfront.net","game_id":276336,"play_game_id":"ba05a002-1c81-4379-b8fb-07dba0dbddcd","multiplayer":true,"has_shop":false,"player":{"id":"ply_6efabc655a414a3f","display_name":"sunnymagpie25","is_guest":true}}

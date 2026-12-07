@@ -1,0 +1,360 @@
+{
+  "navbar": {
+    "studio": "Studio",
+    "dashboard": "Dashboard",
+    "myGames": "My Games",
+    "pricing": "Pricing",
+    "viewPricing": "View pricing",
+    "logOut": "Log out",
+    "logIn": "Log in",
+    "getStarted": "Get Started",
+    "createGame": "Create Game",
+    "signedInAs": "Signed in as <strong>{{username}}</strong>",
+    "toggleMenu": "Toggle menu"
+  },
+  "landingNav": {
+    "solutions": "Solutions",
+    "genres": "Genres",
+    "resources": "Resources",
+    "games": "Games",
+    "pricing": "Pricing",
+    "openTesana": "Open Tesana",
+    "logIn": "Log in",
+    "signUp": "Sign up",
+    "back": "Back",
+    "darkMode": "Dark mode",
+    "lightMode": "Light mode",
+    "language": "Language",
+    "switchToMode": "Switch to {{mode}} mode",
+    "solutionItems": {
+      "indieDevs": {
+        "title": "Indie Devs",
+        "description": "Build an entire game in days"
+      },
+      "gameStudios": {
+        "title": "Game Studios",
+        "description": "Build internal prototypes in minutes"
+      },
+      "digitalArtists": {
+        "title": "Digital Artists",
+        "description": "Design playable worlds, not mockups"
+      },
+      "schools": {
+        "title": "Schools",
+        "description": "AI game development for schools"
+      }
+    },
+    "genreItems": {
+      "fps": {
+        "title": "FPS Games",
+        "description": "Build first-person shooters"
+      },
+      "adventure": {
+        "title": "Adventure Games",
+        "description": "Create story-driven worlds"
+      },
+      "strategy": {
+        "title": "Strategy Games",
+        "description": "Design tactical experiences"
+      },
+      "rts": {
+        "title": "RTS Games",
+        "description": "Build real-time strategy games"
+      },
+      "roguelike": {
+        "title": "Roguelike Games",
+        "description": "Create procedural challenges"
+      },
+      "puzzle": {
+        "title": "Puzzle Games",
+        "description": "Design brain-teasing mechanics"
+      },
+      "mobile": {
+        "title": "Mobile Games",
+        "description": "Build games for mobile"
+      }
+    },
+    "resourceItems": {
+      "about": {
+        "title": "About",
+        "description": "Learn about Tesana"
+      },
+      "research": {
+        "title": "Research",
+        "description": "Our approach to game AI"
+      },
+      "blog": {
+        "title": "Blog",
+        "description": "Updates, guides, and stories"
+      },
+      "faq": {
+        "title": "FAQ",
+        "description": "Frequently asked questions"
+      },
+      "changelog": {
+        "title": "Changelog",
+        "description": "See what we shipped recently"
+      },
+      "help": {
+        "title": "Help Center",
+        "description": "Guides and documentation for using Tesana"
+      },
+      "docs": {
+        "title": "Documentation",
+        "description": "Full guides: building, credits, publishing"
+      }
+    },
+    "banner": {
+      "featuredIn": "Tesana featured in",
+      "inShort": "In",
+      "readHere": "Read here",
+      "dismiss": "Dismiss banner"
+    },
+    "resourcePromo": {
+      "introducing-loop": "Our latest build mode"
+    },
+    "enterprise": "Enterprise",
+    "makerItems": {
+      "puzzle": {
+        "title": "Puzzle game maker",
+        "description": "Make a puzzle game with AI"
+      },
+      "adventure": {
+        "title": "Adventure game maker",
+        "description": "Make an adventure game with AI"
+      },
+      "mobile": {
+        "title": "Mobile game maker",
+        "description": "Make a game for phones"
+      },
+      "3d": {
+        "title": "3D game maker",
+        "description": "Make a 3D game with AI"
+      },
+      "horror": {
+        "title": "Horror game maker",
+        "description": "Make a horror game with AI"
+      },
+      "idle-clicker": {
+        "title": "Idle game maker",
+        "description": "Make an idle or clicker game"
+      },
+      "card": {
+        "title": "Card game maker",
+        "description": "Make a card game with AI"
+      },
+      "2d": {
+        "title": "2D game maker",
+        "description": "Make a 2D game with AI"
+      },
+      "fighting": {
+        "title": "Fighting game maker",
+        "description": "Make a fighting game with AI"
+      },
+      "platformer": {
+        "title": "Platformer game maker",
+        "description": "Make a platformer game with AI"
+      },
+      "multiplayer": {
+        "title": "Multiplayer game maker",
+        "description": "Make a multiplayer game with AI"
+      },
+      "sandbox": {
+        "title": "Sandbox game maker",
+        "description": "Make a sandbox game with AI"
+      },
+      "arcade": {
+        "title": "Arcade game maker",
+        "description": "Make an arcade game with AI"
+      },
+      "rpg": {
+        "title": "RPG game maker",
+        "description": "Make an RPG game with AI"
+      },
+      "visual-novel": {
+        "title": "Visual novel maker",
+        "description": "Make a visual novel with AI"
+      },
+      "text-adventure": {
+        "title": "Text adventure maker",
+        "description": "Make a text adventure with AI"
+      },
+      "interactive-story": {
+        "title": "Interactive story maker",
+        "description": "Make an interactive story with AI"
+      },
+      "create": {
+        "title": "AI game maker",
+        "description": "Make your own game"
+      }
+    }
+  },
+  "sidebar": {
+    "home": "Home",
+    "personal": "Personal",
+    "community": "Community",
+    "dashboard": "Dashboard",
+    "myGames": "My games",
+    "pricing": "Pricing",
+    "download": "Download",
+    "viewProfile": "Profile",
+    "profile": "Profile",
+    "earn": "Earn",
+    "explore": "Explore",
+    "favorites": "Favorites",
+    "following": "Following",
+    "getFreeCredits": "Get free credits",
+    "shareTesanaEarn": "Share Tesana and earn",
+    "upgradeToPro": "Upgrade to Pro",
+    "planName": "{{tier}} plan",
+    "creditsLeft": "{{count}} credits left",
+    "getCreditsTooltip": "Get more credits",
+    "unlockBenefits": "Unlock more benefits",
+    "support": "Support",
+    "gettingStarted": "Getting started",
+    "help": "Help",
+    "docs": "Docs",
+    "collapseSidebar": "Collapse sidebar",
+    "closeMenu": "Close menu",
+    "discord": "Discord",
+    "notifications": "Notifications",
+    "buildAnyGame": "Build any game you imagine",
+    "staff": "Staff",
+    "curation": "Curation",
+    "godview": "God View",
+    "marketplace": "Marketplace",
+    "goBack": "Go back",
+    "logOut": "Log out",
+    "searchSettings": "Search settings",
+    "search": "Search",
+    "noSettingsFound": "No settings found",
+    "sectionAccount": "Account",
+    "sectionCredits": "Credits",
+    "sectionPayments": "Payments",
+    "sectionSupport": "Support",
+    "sectionPerformance": "Performance",
+    "sectionStorefront": "Storefront",
+    "sectionDistribution": "Publishing",
+    "sectionGeneral": "General",
+    "accountSecurity": "Account & Security",
+    "preferences": "Preferences",
+    "devicesApps": "Devices & apps",
+    "plansCredits": "Plans & credits",
+    "usage": "Usage",
+    "billing": "Billing",
+    "creatorEarnings": "Creator earnings",
+    "gameAnalytics": "Analytics",
+    "gameMonetization": "Monetization",
+    "gameInformation": "Game information",
+    "gameMedia": "Media",
+    "gameAppearance": "Appearance",
+    "gameExports": "Exports",
+    "gameSteam": "Steam",
+    "gamePreferences": "Preferences",
+    "coins": "Coins",
+    "companyMembers": "Members",
+    "companyUsage": "Company usage",
+    "companyBilling": "Company billing",
+    "companyPolicies": "Policies",
+    "companyAudit": "Audit log",
+    "companyPlan": "{{org}} · {{tier}}",
+    "play": "Play"
+  },
+  "siteFooter": {
+    "tagline": "AI-powered platform that turns a simple text prompt into a fully playable game in minutes.",
+    "product": "Product",
+    "templates": "Templates",
+    "dashboard": "Dashboard",
+    "myGames": "My Games",
+    "company": "Company",
+    "about": "About",
+    "research": "Research",
+    "download": "Download",
+    "helpCenter": "Help center",
+    "gettingStarted": "Getting started",
+    "socials": "Socials",
+    "careers": "Careers",
+    "contact": "Contact",
+    "support": "Support",
+    "discordCommunity": "Discord Community",
+    "legal": "Legal",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "allRightsReserved": "© {{year}} Onetap. All rights reserved.",
+    "makeAGame": "Make a game",
+    "playFreeGames": "Play free games",
+    "features": "Features",
+    "occasions": {
+      "games-to-play-when-bored": "Games to play when bored",
+      "chromebook-games": "Chromebook games",
+      "free-games-no-download": "Free games with no download",
+      "games-without-ads": "Games without ads"
+    },
+    "featureLinks": {
+      "all": "All features",
+      "ai-sound-effects": "AI sound effects",
+      "game-idea-generator": "Game idea generator",
+      "ai-sprites": "AI sprites",
+      "no-code-game-maker": "No-code game maker"
+    }
+  },
+  "themeSwitcher": {
+    "label": "Theme",
+    "system": "System theme",
+    "light": "Light theme",
+    "dark": "Dark theme"
+  },
+  "landingFooter": {
+    "readyToBuild": "Ready to build?",
+    "turnIdeasIntoReality": "Turn your game ideas into reality.",
+    "tryTesanaNow": "Try Tesana now.",
+    "getStarted": "Get started",
+    "copyright": "2026 Dreamsands, Inc.",
+    "openTesana": "Open Tesana",
+    "makeFirstGame": "Make your first game",
+    "blog": "Blog",
+    "caseStudies": "Case studies",
+    "gameAds": "Game ads",
+    "pricing": "Pricing",
+    "earn": "Earn",
+    "faq": "FAQ",
+    "docs": "Docs",
+    "contact": "Contact",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "changelog": "Changelog",
+    "enterprise": "Enterprise"
+  },
+  "publicNav": {
+    "play": "Play",
+    "create": "Create",
+    "primary": "Main navigation",
+    "accountMenu": "Account menu"
+  },
+  "accountMenu": {
+    "profile": "Profile",
+    "settings": "Settings",
+    "getCredits": "Get credits",
+    "lightMode": "Light mode",
+    "darkMode": "Dark mode",
+    "discord": "Join Discord",
+    "signOut": "Sign out",
+    "tryRedesign": "Try the redesign"
+  },
+  "appPromo": {
+    "close": "Close",
+    "open": "Open",
+    "notNow": "Not now",
+    "popup": {
+      "title": "Get the full mobile experience",
+      "body": "Explore millions of free games, or build your own in the Tesana app"
+    },
+    "banner": {
+      "label": "Get the Tesana app",
+      "title": "Get the Tesana app",
+      "ratings": "{{count}} ratings",
+      "rated": "Rated {{value}} out of 5 from {{count}} ratings",
+      "trusted": "Trusted by <b>400,000 builders</b>"
+    }
+  }
+}

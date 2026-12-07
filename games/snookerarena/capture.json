@@ -1,0 +1,71 @@
+{
+  "url": "https://snookerarena.netlify.app/",
+  "final_url": "https://snookerarena.netlify.app/",
+  "slug": "snookerarena",
+  "title": "Championship Snooker Arena · 9-Ball",
+  "description": "",
+  "captured_at": "2026-12-07T04:18:59.788299+00:00",
+  "assets": {
+    "https://snookerarena.netlify.app/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=UTF-8",
+      "size": 2027,
+      "status": 200
+    },
+    "https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&display=swap": {
+      "path": "_remote/fonts.googleapis.com/css2__q_family_Oswald_wght_400_600_700_display_swap",
+      "content_type": "text/css; charset=utf-8",
+      "size": 5988,
+      "status": 200
+    },
+    "https://snookerarena.netlify.app/assets/index-y97CAlnW.css": {
+      "path": "assets/index-y97CAlnW.css",
+      "content_type": "text/css; charset=UTF-8",
+      "size": 9217,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/oswald/v57/TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlWHYg.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/oswald/v57/TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlWHYg.woff2",
+      "content_type": "font/woff2",
+      "size": 21472,
+      "status": 200
+    },
+    "https://snookerarena.netlify.app/assets/index-BMTiczQX.js": {
+      "path": "assets/index-BMTiczQX.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 942925,
+      "status": 200
+    },
+    "https://snookerarena.netlify.app/assets/textures/wood-walnut.png": {
+      "path": "assets/textures/wood-walnut.png",
+      "content_type": "image/png",
+      "size": 5805365,
+      "status": 200
+    },
+    "https://snookerarena.netlify.app/assets/textures/wall-art.png": {
+      "path": "assets/textures/wall-art.png",
+      "content_type": "image/png",
+      "size": 5255327,
+      "status": 200
+    },
+    "https://snookerarena.netlify.app/assets/models/trophy.glb": {
+      "path": "assets/models/trophy.glb",
+      "content_type": "application/octet-stream",
+      "size": 2293996,
+      "status": 200
+    },
+    "https://snookerarena.netlify.app/assets/models/cue-rack.glb": {
+      "path": "assets/models/cue-rack.glb",
+      "content_type": "application/octet-stream",
+      "size": 3079400,
+      "status": 200
+    }
+  },
+  "failures": [
+    {
+      "url": "https://snookerarena.netlify.app/assets/textures/felt-baize.png",
+      "status": 404
+    }
+  ],
+  "attempt": 1
+}

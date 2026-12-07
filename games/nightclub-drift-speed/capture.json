@@ -1,0 +1,462 @@
+{
+  "url": "https://vibegamer.io/zh/game/nightclub-drift-speed",
+  "final_url": "https://vibegamer.io/zh/game/nightclub-drift-speed",
+  "slug": "nightclub-drift-speed",
+  "title": "NightClub: Drift & Speed 游戏：免费在线玩 + 实况视频 | VibeGamer",
+  "description": "",
+  "captured_at": "2026-12-07T04:17:28.880287+00:00",
+  "assets": {
+    "https://vibegamer.io/_next/static/media/237858b39a32779d-s.p.2cyn07wtgehh0.woff2": {
+      "path": "site/_next/static/media/237858b39a32779d-s.p.2cyn07wtgehh0.woff2",
+      "content_type": "font/woff2",
+      "size": 22320,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/media/3382ae7d1c882f43-s.p.0we3rzhp_h228.woff2": {
+      "path": "site/_next/static/media/3382ae7d1c882f43-s.p.0we3rzhp_h228.woff2",
+      "content_type": "font/woff2",
+      "size": 4168,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/media/cabb10e1d7cbc7c1-s.p.10u7vx61f1ie7.woff2": {
+      "path": "site/_next/static/media/cabb10e1d7cbc7c1-s.p.10u7vx61f1ie7.woff2",
+      "content_type": "font/woff2",
+      "size": 8292,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/media/3084de8c06b4aa35-s.p.44izq0ia6orkf.woff2": {
+      "path": "site/_next/static/media/3084de8c06b4aa35-s.p.44izq0ia6orkf.woff2",
+      "content_type": "font/woff2",
+      "size": 9732,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/media/ab56636924653a94-s.p.3cik_s2si-ft-.woff2": {
+      "path": "site/_next/static/media/ab56636924653a94-s.p.3cik_s2si-ft-.woff2",
+      "content_type": "font/woff2",
+      "size": 9464,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/media/edb5f85793adc1bb-s.p.1gepa_7fcx9fm.woff2": {
+      "path": "site/_next/static/media/edb5f85793adc1bb-s.p.1gepa_7fcx9fm.woff2",
+      "content_type": "font/woff2",
+      "size": 6772,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/media/c442f25284480cdf-s.p.451yigaaz_4mg.woff2": {
+      "path": "site/_next/static/media/c442f25284480cdf-s.p.451yigaaz_4mg.woff2",
+      "content_type": "font/woff2",
+      "size": 9752,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/media/9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2": {
+      "path": "site/_next/static/media/9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2",
+      "content_type": "font/woff2",
+      "size": 21688,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/chunks/393azn7lsmn8g.css": {
+      "path": "site/_next/static/chunks/393azn7lsmn8g.css",
+      "content_type": "text/css; charset=UTF-8",
+      "size": 125682,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/media/77b28ce38026b284-s.p.0fuxtgzazslqx.woff2": {
+      "path": "site/_next/static/media/77b28ce38026b284-s.p.0fuxtgzazslqx.woff2",
+      "content_type": "font/woff2",
+      "size": 4116,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/media/34c58fc38e31639a-s.p.1s123piy9_v1m.woff2": {
+      "path": "site/_next/static/media/34c58fc38e31639a-s.p.1s123piy9_v1m.woff2",
+      "content_type": "font/woff2",
+      "size": 9552,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/chunks/2ce0he4oj2hpy.css": {
+      "path": "site/_next/static/chunks/2ce0he4oj2hpy.css",
+      "content_type": "text/css; charset=UTF-8",
+      "size": 32759,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/media/2537dffe910bb2e4-s.p.28efgb-r-zxeb.woff2": {
+      "path": "site/_next/static/media/2537dffe910bb2e4-s.p.28efgb-r-zxeb.woff2",
+      "content_type": "font/woff2",
+      "size": 166152,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2": {
+      "path": "site/_next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2",
+      "content_type": "font/woff2",
+      "size": 27272,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/media/92b6de9cb55945e2-s.p.2eksvhm1z0jwa.woff2": {
+      "path": "site/_next/static/media/92b6de9cb55945e2-s.p.2eksvhm1z0jwa.woff2",
+      "content_type": "font/woff2",
+      "size": 18924,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/media/6354d0e4141bb269-s.p.0uri4t8jwwgpt.woff2": {
+      "path": "site/_next/static/media/6354d0e4141bb269-s.p.0uri4t8jwwgpt.woff2",
+      "content_type": "font/woff2",
+      "size": 31368,
+      "status": 200
+    },
+    "https://vibegamer.io/zh/game/nightclub-drift-speed": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 637829,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/chunks/145lybl54xpvc.js": {
+      "path": "site/_next/static/chunks/145lybl54xpvc.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 35048,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/chunks/2ouzk801hux45.js": {
+      "path": "site/_next/static/chunks/2ouzk801hux45.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 248,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/chunks/3oochrsl3wex0.js": {
+      "path": "site/_next/static/chunks/3oochrsl3wex0.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 14002,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/chunks/0_as3ea4uwlhd.js": {
+      "path": "site/_next/static/chunks/0_as3ea4uwlhd.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 5597,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/chunks/3m3ztfx_-v362.js": {
+      "path": "site/_next/static/chunks/3m3ztfx_-v362.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 213,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/chunks/1jrmh6rg3nxqw.js": {
+      "path": "site/_next/static/chunks/1jrmh6rg3nxqw.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 29269,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/chunks/10500wri28ko4.js": {
+      "path": "site/_next/static/chunks/10500wri28ko4.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 31991,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/chunks/turbopack-077hmtqrhcoji.js": {
+      "path": "site/_next/static/chunks/turbopack-077hmtqrhcoji.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 11199,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/chunks/3zwsv7o3t1p0n.js": {
+      "path": "site/_next/static/chunks/3zwsv7o3t1p0n.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 45378,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/chunks/00szrxmgte-ho.js": {
+      "path": "site/_next/static/chunks/00szrxmgte-ho.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 34294,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/chunks/07q4424glfm21.js": {
+      "path": "site/_next/static/chunks/07q4424glfm21.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 40072,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/chunks/3h2q0hhvkrxuh.js": {
+      "path": "site/_next/static/chunks/3h2q0hhvkrxuh.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 35661,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/chunks/0-ql9ez6flf2o.js": {
+      "path": "site/_next/static/chunks/0-ql9ez6flf2o.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 169325,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/chunks/0m07v52tjj1np.js": {
+      "path": "site/_next/static/chunks/0m07v52tjj1np.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 239057,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/chunks/2u4_bjzglmfu5.js": {
+      "path": "site/_next/static/chunks/2u4_bjzglmfu5.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 356298,
+      "status": 200
+    },
+    "https://vibegamer.io/ingest/static/1.447.1/exception-autocapture.js": {
+      "path": "site/ingest/static/1.447.1/exception-autocapture.js",
+      "content_type": "application/javascript",
+      "size": 17831,
+      "status": 200
+    },
+    "https://vibegamer.io/ingest/static/1.447.1/tracing-headers.js": {
+      "path": "site/ingest/static/1.447.1/tracing-headers.js",
+      "content_type": "application/javascript",
+      "size": 4713,
+      "status": 200
+    },
+    "https://vibegamer.io/ingest/array/phc_BqLhYNTyd2fDYh7bWnAf56GkDmLWUaDGQbqwTJfrdLYc/config.js": {
+      "path": "site/ingest/array/phc_BqLhYNTyd2fDYh7bWnAf56GkDmLWUaDGQbqwTJfrdLYc/config.js",
+      "content_type": "application/javascript",
+      "size": 815,
+      "status": 200
+    },
+    "https://vibegamer.io/ingest/static/1.447.1/surveys.js": {
+      "path": "site/ingest/static/1.447.1/surveys.js",
+      "content_type": "application/javascript",
+      "size": 143949,
+      "status": 200
+    },
+    "https://vibegamer.io/zh/my-games?_rsc=hicYKLM6dumQFmIs": {
+      "path": "site/zh/my-games__q__rsc_hicYKLM6dumQFmIs",
+      "content_type": "text/x-component",
+      "size": 2104,
+      "status": 200
+    },
+    "https://vibegamer.io/api/events": {
+      "path": "site/api/events",
+      "content_type": "application/json",
+      "size": 29,
+      "status": 200
+    },
+    "https://vibegamer.io/zh/maker/story91_?_rsc=hicYKLM6dumQFmIs": {
+      "path": "site/zh/maker/story91___q__rsc_hicYKLM6dumQFmIs",
+      "content_type": "text/x-component",
+      "size": 2195,
+      "status": 200
+    },
+    "https://vibegamer.io/zh?_rsc=hicYKLM6dumQFmIs": {
+      "path": "site/zh__q__rsc_hicYKLM6dumQFmIs",
+      "content_type": "text/x-component",
+      "size": 2053,
+      "status": 200
+    },
+    "https://vibegamer.io/zh/blog/claude-fable-5-2-games?_rsc=hicYKLM6dumQFmIs": {
+      "path": "site/zh/blog/claude-fable-5-2-games__q__rsc_hicYKLM6dumQFmIs",
+      "content_type": "text/x-component",
+      "size": 2206,
+      "status": 200
+    },
+    "https://vibegamer.io/zh/play/nightclub-drift-speed?_rsc=hicYKLM6dumQFmIs": {
+      "path": "site/zh/play/nightclub-drift-speed__q__rsc_hicYKLM6dumQFmIs",
+      "content_type": "text/x-component",
+      "size": 2205,
+      "status": 200
+    },
+    "https://cdn.vibegamer.io/submissions/b0d0809d-78dd-4a6b-b406-56a0fb0f95f1-nightclub-drift-speed-thumb.jpg": {
+      "path": "_remote/cdn.vibegamer.io/submissions/b0d0809d-78dd-4a6b-b406-56a0fb0f95f1-nightclub-drift-speed-thumb.jpg",
+      "content_type": "image/jpeg",
+      "size": 90260,
+      "status": 200
+    },
+    "https://vibegamer.io/zh/games/driving?_rsc=hicYKLM6dumQFmIs": {
+      "path": "site/zh/games/driving__q__rsc_hicYKLM6dumQFmIs",
+      "content_type": "text/x-component",
+      "size": 2191,
+      "status": 200
+    },
+    "https://vibegamer.io/zh/games/racing?_rsc=hicYKLM6dumQFmIs": {
+      "path": "site/zh/games/racing__q__rsc_hicYKLM6dumQFmIs",
+      "content_type": "text/x-component",
+      "size": 2190,
+      "status": 200
+    },
+    "https://cdn.vibegamer.io/submissions/edf8429e-aeb3-4f79-b2e7-bbd260143186-nightclub-drift-speed-shot-1.jpg": {
+      "path": "_remote/cdn.vibegamer.io/submissions/edf8429e-aeb3-4f79-b2e7-bbd260143186-nightclub-drift-speed-shot-1.jpg",
+      "content_type": "image/jpeg",
+      "size": 199072,
+      "status": 200
+    },
+    "https://vibegamer.io/zh/games/3d?_rsc=hicYKLM6dumQFmIs": {
+      "path": "site/zh/games/3d__q__rsc_hicYKLM6dumQFmIs",
+      "content_type": "text/x-component",
+      "size": 2186,
+      "status": 200
+    },
+    "https://vibegamer.io/zh?_rsc=Yq5SoBu5ZOvf7WFp": {
+      "path": "site/zh__q__rsc_Yq5SoBu5ZOvf7WFp",
+      "content_type": "text/x-component",
+      "size": 74487,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/chunks/2vogqkwkyd3_m.js": {
+      "path": "site/_next/static/chunks/2vogqkwkyd3_m.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 35582,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/chunks/0zuqz-moh6xp5.js": {
+      "path": "site/_next/static/chunks/0zuqz-moh6xp5.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 22019,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/chunks/0mltaq-0yc-bx.js": {
+      "path": "site/_next/static/chunks/0mltaq-0yc-bx.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 42413,
+      "status": 200
+    },
+    "https://cdn.vibegamer.io/submissions/3d72aa7e-acc5-47d9-abe6-1cc164596c04-nightclub-drift-speed-cover.jpg": {
+      "path": "_remote/cdn.vibegamer.io/submissions/3d72aa7e-acc5-47d9-abe6-1cc164596c04-nightclub-drift-speed-cover.jpg",
+      "content_type": "image/jpeg",
+      "size": 345561,
+      "status": 200
+    },
+    "https://vibegamer.io/zh/my-games?_rsc=_jPVtqV8KSDyPBoF": {
+      "path": "site/zh/my-games__q__rsc__jPVtqV8KSDyPBoF",
+      "content_type": "text/x-component",
+      "size": 8061,
+      "status": 200
+    },
+    "https://cdn.vibegamer.io/submissions/f05e4f17-0ee0-4ab7-a13b-fcdc488de0f1-nightclub-drift-speed-shot-2.jpg": {
+      "path": "_remote/cdn.vibegamer.io/submissions/f05e4f17-0ee0-4ab7-a13b-fcdc488de0f1-nightclub-drift-speed-shot-2.jpg",
+      "content_type": "image/jpeg",
+      "size": 195810,
+      "status": 200
+    },
+    "https://cdn.vibegamer.io/submissions/095d7a32-8100-433e-89ec-6e9b4e30445f-nightclub-drift-speed-trailer-poster.jpg": {
+      "path": "_remote/cdn.vibegamer.io/submissions/095d7a32-8100-433e-89ec-6e9b4e30445f-nightclub-drift-speed-trailer-poster.jpg",
+      "content_type": "image/jpeg",
+      "size": 98762,
+      "status": 200
+    },
+    "https://vibegamer.io/_next/static/chunks/2hleg3s33j_ts.js": {
+      "path": "site/_next/static/chunks/2hleg3s33j_ts.js",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 9268,
+      "status": 200
+    },
+    "https://vibegamer.io/zh?_rsc=TroN_ow2fo4778Qk": {
+      "path": "site/zh__q__rsc_TroN_ow2fo4778Qk",
+      "content_type": "text/x-component",
+      "size": 1622018,
+      "status": 200
+    },
+    "https://cdn.vibegamer.io/submissions/396fbc65-bfe7-4b3a-ae4a-222ab1b01069-nightclub-drift-speed-shot-6.jpg": {
+      "path": "_remote/cdn.vibegamer.io/submissions/396fbc65-bfe7-4b3a-ae4a-222ab1b01069-nightclub-drift-speed-shot-6.jpg",
+      "content_type": "image/jpeg",
+      "size": 262345,
+      "status": 200
+    },
+    "https://cdn.vibegamer.io/submissions/54f330b8-5fc1-420b-8908-96fbe5b95b58-nightclub-drift-speed-shot-4.jpg": {
+      "path": "_remote/cdn.vibegamer.io/submissions/54f330b8-5fc1-420b-8908-96fbe5b95b58-nightclub-drift-speed-shot-4.jpg",
+      "content_type": "image/jpeg",
+      "size": 266663,
+      "status": 200
+    },
+    "https://cdn.vibegamer.io/submissions/40df5a05-784c-46a5-a029-101a24dcce0e-nightclub-drift-speed-shot-3.jpg": {
+      "path": "_remote/cdn.vibegamer.io/submissions/40df5a05-784c-46a5-a029-101a24dcce0e-nightclub-drift-speed-shot-3.jpg",
+      "content_type": "image/jpeg",
+      "size": 142381,
+      "status": 200
+    },
+    "https://cdn.vibegamer.io/submissions/672279b3-849b-4316-976f-7a3b8c7539da-nightclub-drift-speed-shot-5.jpg": {
+      "path": "_remote/cdn.vibegamer.io/submissions/672279b3-849b-4316-976f-7a3b8c7539da-nightclub-drift-speed-shot-5.jpg",
+      "content_type": "image/jpeg",
+      "size": 224950,
+      "status": 200
+    },
+    "https://cdn.vibegamer.io/submissions/d62ff784-c124-4062-99a7-20d7516c1575-desk-racer-thumb.jpg": {
+      "path": "_remote/cdn.vibegamer.io/submissions/d62ff784-c124-4062-99a7-20d7516c1575-desk-racer-thumb.jpg",
+      "content_type": "image/jpeg",
+      "size": 94714,
+      "status": 200
+    },
+    "https://cdn.vibegamer.io/submissions/e1145a9d-e1d1-4d1d-8943-4a4667cc8fbb-snowdrift-thumb.webp": {
+      "path": "_remote/cdn.vibegamer.io/submissions/e1145a9d-e1d1-4d1d-8943-4a4667cc8fbb-snowdrift-thumb.webp",
+      "content_type": "image/webp",
+      "size": 36386,
+      "status": 200
+    },
+    "https://cdn.vibegamer.io/submissions/1e70b63b-ae5f-4b92-923d-bbbd9fdf71ff-tokyo-night-gp-thumb.jpg": {
+      "path": "_remote/cdn.vibegamer.io/submissions/1e70b63b-ae5f-4b92-923d-bbbd9fdf71ff-tokyo-night-gp-thumb.jpg",
+      "content_type": "image/jpeg",
+      "size": 89718,
+      "status": 200
+    },
+    "https://cdn.vibegamer.io/submissions/24e0829f-92ae-4609-b8f4-cdbfd882263c-horizon-run-thumb.webp": {
+      "path": "_remote/cdn.vibegamer.io/submissions/24e0829f-92ae-4609-b8f4-cdbfd882263c-horizon-run-thumb.webp",
+      "content_type": "image/webp",
+      "size": 90082,
+      "status": 200
+    },
+    "https://cdn.vibegamer.io/submissions/569e595a-c48c-4170-9a46-87bda832f177-heat-thumb.jpg": {
+      "path": "_remote/cdn.vibegamer.io/submissions/569e595a-c48c-4170-9a46-87bda832f177-heat-thumb.jpg",
+      "content_type": "image/jpeg",
+      "size": 86429,
+      "status": 200
+    },
+    "https://cdn.vibegamer.io/submissions/ba9f8436-dd9b-46e0-a2a9-0a9f67881e5e-maad-maxxing-thumb.jpg": {
+      "path": "_remote/cdn.vibegamer.io/submissions/ba9f8436-dd9b-46e0-a2a9-0a9f67881e5e-maad-maxxing-thumb.jpg",
+      "content_type": "image/jpeg",
+      "size": 83445,
+      "status": 200
+    },
+    "https://cdn.vibegamer.io/submissions/f2e1cf91-b7e3-4674-bd4c-aff24b0fa842-red-clay-chase-thumb.webp": {
+      "path": "_remote/cdn.vibegamer.io/submissions/f2e1cf91-b7e3-4674-bd4c-aff24b0fa842-red-clay-chase-thumb.webp",
+      "content_type": "image/webp",
+      "size": 62520,
+      "status": 200
+    },
+    "https://cdn.vibegamer.io/submissions/caad0ea2-2ab1-4201-b8ae-296de4e5374a-cloud-pass-thumb.jpg": {
+      "path": "_remote/cdn.vibegamer.io/submissions/caad0ea2-2ab1-4201-b8ae-296de4e5374a-cloud-pass-thumb.jpg",
+      "content_type": "image/jpeg",
+      "size": 138434,
+      "status": 200
+    },
+    "https://cdn.vibegamer.io/submissions/c87855f7-d7d3-496c-9379-121b40766c9a-sanhattan-thumb.webp": {
+      "path": "_remote/cdn.vibegamer.io/submissions/c87855f7-d7d3-496c-9379-121b40766c9a-sanhattan-thumb.webp",
+      "content_type": "image/webp",
+      "size": 45496,
+      "status": 200
+    },
+    "https://cdn.vibegamer.io/submissions/b8ae4d68-44ad-4d30-9827-28e683ec4646-neon-coast-thumb.jpg": {
+      "path": "_remote/cdn.vibegamer.io/submissions/b8ae4d68-44ad-4d30-9827-28e683ec4646-neon-coast-thumb.jpg",
+      "content_type": "image/jpeg",
+      "size": 59274,
+      "status": 200
+    },
+    "https://cdn.vibegamer.io/submissions/bb2a12c7-6776-4b1b-ace9-66b334b92424-crosstown-thumb.jpg": {
+      "path": "_remote/cdn.vibegamer.io/submissions/bb2a12c7-6776-4b1b-ace9-66b334b92424-crosstown-thumb.jpg",
+      "content_type": "image/jpeg",
+      "size": 108259,
+      "status": 200
+    },
+    "https://cdn.vibegamer.io/submissions/700cd113-4a1e-49cb-bca7-5f4b854af8dd-ramayana-thumb.jpg": {
+      "path": "_remote/cdn.vibegamer.io/submissions/700cd113-4a1e-49cb-bca7-5f4b854af8dd-ramayana-thumb.jpg",
+      "content_type": "image/jpeg",
+      "size": 204929,
+      "status": 200
+    },
+    "https://cdn.vibegamer.io/submissions/563b6747-b494-4489-aa34-e98611ed7a41-small-magic-thumb.jpg": {
+      "path": "_remote/cdn.vibegamer.io/submissions/563b6747-b494-4489-aa34-e98611ed7a41-small-magic-thumb.jpg",
+      "content_type": "image/jpeg",
+      "size": 99591,
+      "status": 200
+    },
+    "https://cdn.vibegamer.io/submissions/b1633242-123a-4283-ab62-bcc01ff170d9-saltline-thumb.jpg": {
+      "path": "_remote/cdn.vibegamer.io/submissions/b1633242-123a-4283-ab62-bcc01ff170d9-saltline-thumb.jpg",
+      "content_type": "image/jpeg",
+      "size": 70345,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}
