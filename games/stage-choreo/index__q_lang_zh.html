@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+  <meta name="robots" content="noindex, indexifembedded">
+
+
+
+  <meta charset="utf-8" /><script src="./site/landing-assets/3d-games/_site/latest/inject.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title>Stage Choreographer</title>
+  <style>@font-face{font-family:Abril;src:url(./site/landing-assets/3d-games/stage-choreo/latest/fonts/abril-fatface.woff2)format("woff2");font-display:swap}@font-face{font-family:Fredoka;src:url(./site/landing-assets/3d-games/stage-choreo/latest/fonts/fredoka.woff2)format("woff2");font-weight:400 700;font-display:swap}@font-face{font-family:ZCOOL KuaiLe;src:url(./site/landing-assets/3d-games/stage-choreo/latest/fonts/zcool-kuaile.woff2)format("woff2");font-display:swap}</style>
+  <script type="importmap">{
+  "imports": {
+    "three": "./site/landing-assets/3d-games/_vendor/three@0.187.0/three.webgpu.js",
+    "three/webgpu": "./site/landing-assets/3d-games/_vendor/three@0.187.0/three.webgpu.js",
+    "three/tsl": "./site/landing-assets/3d-games/_vendor/three@0.187.0/three.tsl.js",
+    "cannon-es": "../../_vendor/cannon-es@0.20.0/cannon-es.js",
+    "rapier": "../../_vendor/rapier3d-compat@0.21.0/rapier.mjs",
+    "postprocessing": "../../_vendor/postprocessing@6.39.6/index.js",
+    "n8ao": "../../_vendor/n8ao@2.0.1/N8AO.js",
+    "three/examples/jsm/postprocessing/Pass.js": "../../_vendor/three@0.187.0/Pass.js"
+  }
+}</script>
+  <script type="module" crossorigin src="./site/landing-assets/3d-games/stage-choreo/latest/assets/index-CQ2-0aqA.js"></script>
+  <link rel="stylesheet" crossorigin href="./site/landing-assets/3d-games/stage-choreo/latest/assets/index-F0p28ilr.css">
+</head>
+<body>
+  <div id="loading">
+    <div class="ticket load-ticket">
+      <div class="stub-top" data-zh="今晚演出">Tonight's Show</div>
+      <h1 class="logo"><span data-zh="舞台">Stage</span><b data-zh="编舞">Choreographer</b></h1>
+      <div class="load-track"><i id="load-bar"></i></div>
+      <small id="load-text" data-zh="正在挂幕布…">Hanging the curtains…</small>
+    </div>
+  </div>
+
+  <!-- title: pick tonight's music -->
+  <div id="title" class="overlay" hidden>
+    <div class="programme">
+      <div class="stub-top" data-zh="玩具剧场 · 节目单">The Toy Theatre · Programme</div>
+      <h1 class="logo big"><span data-zh="舞台">Stage</span><b data-zh="编舞">Choreographer</b></h1>
+      <p class="sub" data-zh="把动作卡排到三位舞者的时间轴上，选好灯光和队形，拉开大幕赢得掌声！">Put move cards on three dancers' timelines, set the lights and formations, then raise the curtain and win the crowd!</p>
+      <div class="songs" id="songs"></div>
+      <label class="easy"><input type="checkbox" id="easy" checked /> <span data-zh="简单模式：卡片吸附到每两拍，“帮我排”随时可用">Easy mode: cards snap to every 2 beats, "Help me" always on hand</span></label>
+    </div>
+  </div>
+
+  <!-- top bar -->
+  <div id="topbar" hidden>
+    <div class="badge"><b id="song-name"></b><span id="flowers-best"></span></div>
+    <div class="tools">
+      <button id="btn-wishes" class="round" title="Audience wishes" data-zh-title="观众心愿"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7Z" /></svg><i id="wish-count">0/3</i></button>
+      <button id="btn-sound" class="round" title="Sound" data-zh-title="声音"><svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6L8 10H4Zm12-1a4 4 0 0 1 0 6m2-9a8 8 0 0 1 0 12" /></svg></button>
+      <button id="btn-pause" class="round" title="Pause (Esc)" data-zh-title="暂停（Esc）"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" /></svg></button>
+    </div>
+  </div>
+
+  <div id="coach" hidden><span id="coach-text"></span></div>
+  <div id="toast" hidden></div>
+
+  <!-- the choreographer's desk: controls, the timeline and the move cards -->
+  <div id="desk" hidden>
+    <div class="desk-row controls">
+      <button id="btn-help" class="btn gold" title="Fill this bar with a pattern" data-zh-title="自动排好这一小节"><span class="ico">✦</span><span data-zh="帮我排">Help me</span></button>
+      <button id="btn-rehearse" class="btn cream"><span class="ico" id="rehearse-ico">▶</span><span id="rehearse-label" data-zh="预演">Rehearse</span></button>
+      <button id="btn-show" class="btn red"><span class="ico">✿</span><span data-zh="拉开大幕">Raise the curtain</span></button>
+      <button id="wish-strip" class="wish-strip" title="Audience wishes" data-zh-title="观众心愿"><span class="star">★</span><span id="wish-strip-text"></span></button>
+      <span class="beat-readout" id="beat-readout"></span>
+    </div>
+    <div id="timeline-wrap">
+      <div id="timeline">
+        <div class="tl-head" id="tl-head"></div>
+        <div class="tl-tracks" id="tl-tracks"></div>
+        <div id="playhead"><i></i></div>
+      </div>
+    </div>
+    <div id="card-pop" hidden>
+      <button id="pop-swap" data-zh="换动作">Swap</button>
+      <button id="pop-del" data-zh="删除">Delete</button>
+    </div>
+    <div class="desk-row palette-row">
+      <div id="palette"></div>
+    </div>
+  </div>
+
+  <!-- the show's progress strip while the curtain is up -->
+  <div id="showbar" hidden>
+    <div class="show-progress"><i id="show-fill"></i></div>
+    <button id="btn-stop" class="btn cream small"><span data-zh="停止演出">Stop the show</span></button>
+  </div>
+
+  <div id="wishes" class="overlay dim" hidden>
+    <div class="ticket panel">
+      <div class="stub-top" data-zh="观众心愿">Audience Wishes</div>
+      <ul id="wish-list"></ul>
+      <p class="note" data-zh="在演出中完成心愿，解锁新动作和新演出服。">Grant them in a show to unlock new moves and costumes.</p>
+      <button class="btn red" id="wishes-close" data-zh="好的">Got it</button>
+    </div>
+  </div>
+
+  <div id="pause" class="overlay dim" hidden>
+    <div class="ticket panel">
+      <div class="stub-top" data-zh="中场休息">Intermission</div>
+      <button class="btn red" id="btn-resume" data-zh="继续">Resume</button>
+      <button class="btn cream" id="btn-clear" data-zh="清空时间轴">Clear the timeline</button>
+      <button class="btn cream" id="btn-songs" data-zh="换一首曲子">Choose another song</button>
+    </div>
+  </div>
+
+  <div id="result" class="overlay" hidden>
+    <div class="ticket panel result">
+      <div class="stub-top" id="result-top"></div>
+      <div class="flowers" id="result-flowers"></div>
+      <h2 id="result-title"></h2>
+      <ul id="result-reasons"></ul>
+      <p class="tip" id="result-tip"></p>
+      <div id="result-wishes"></div>
+      <div class="result-buttons">
+        <button class="btn red" id="btn-again" data-zh="继续编舞">Keep choreographing</button>
+        <button class="btn cream" id="btn-next" data-zh="换一首曲子">Another song</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="rotate-hint" hidden></div>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+  <meta name="robots" content="noindex, indexifembedded">
+
+<meta charset="utf-8"><script src="./site/landing-assets/3d-games/_site/latest/inject.js"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title data-zh="山海异兽">Myth Beast Hunt</title>
+<link rel="icon" href="favicon.svg">
+<style>@font-face{font-family:EB Garamond;src:url(./site/landing-assets/3d-games/myth-beast-hunt/latest/fonts/eb-garamond.woff2)format("woff2");font-weight:400 800;font-display:swap}@font-face{font-family:Ma Shan Zheng;src:url(./site/landing-assets/3d-games/myth-beast-hunt/latest/fonts/ma-shan-zheng.woff2)format("woff2");font-display:swap}@font-face{font-family:Noto Serif SC;src:url(./site/landing-assets/3d-games/myth-beast-hunt/latest/fonts/noto-serif-sc.woff2)format("woff2");font-display:swap}</style>
+  <script type="module" crossorigin src="./site/landing-assets/3d-games/myth-beast-hunt/latest/assets/index-D6PBO70F.js"></script>
+  <link rel="stylesheet" crossorigin href="./site/landing-assets/3d-games/myth-beast-hunt/latest/assets/index-BXVRnKD4.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+
+<div id="hud" class="hidden">
+  <div id="boss">
+    <div class="boss-name"><span id="boss-name" data-zh="琅角 · 金穴之山的异兽">Langjiao · Beast of the Golden Cave</span><span id="phase"></span></div>
+    <div class="bar boss-bar"><i id="boss-lag"></i><i id="boss-hp"></i><b style="left:33.33%"></b><b style="left:66.67%"></b></div>
+    <div id="boss-num"></div>
+  </div>
+  <div id="me">
+    <div class="me-row"><span class="label" data-zh="气血">Vitality</span><span id="me-num"></span></div>
+    <div class="bar me-bar"><i id="me-lag"></i><i id="me-hp"></i></div>
+    <div class="me-row"><span id="dew"></span><span id="timer"></span></div>
+  </div>
+  <div id="skills">
+    <div class="skill" id="seal-skill"><svg viewBox="0 0 40 40"><circle class="track" cx="20" cy="20" r="17"></circle><circle id="seal-ring" class="ring" cx="20" cy="20" r="17"></circle></svg><span class="glyph">画</span><span id="seal-cd" class="cd"></span><kbd class="desk">E</kbd></div>
+    <div class="skill-label" data-zh="入画印">Mural Seal</div>
+  </div>
+  <div id="lock" class="hidden"></div>
+  <div id="banner" class="hidden"><h2 id="banner-big"></h2><p id="banner-small"></p></div>
+  <p id="hint"></p>
+  <div id="popups"></div>
+  <button class="round" id="pause-btn" title="Pause" data-zh-title="暂停" aria-label="Pause">II</button>
+</div>
+
+<div id="touch" class="hidden">
+  <div id="stick-zone"><div id="stick"><i id="knob"></i></div></div>
+  <div id="pad">
+    <button id="t-light" class="tb big" data-zh="斩">Strike</button>
+    <button id="t-heavy" class="tb" data-zh="重击">Heavy</button>
+    <button id="t-dodge" class="tb" data-zh="翻滚">Roll</button>
+    <button id="t-seal" class="tb seal" data-zh="入画印">Seal</button>
+    <button id="t-heal" class="tb small" data-zh="莲露">Dew</button>
+    <button id="t-lock" class="tb small" data-zh="锁定">Lock</button>
+  </div>
+</div>
+
+<section id="title" class="screen hidden">
+  <div class="card title-card">
+    <h1 class="logo"><span class="zh-logo">山海异兽</span><span class="en-logo">Myth Beast Hunt</span></h1>
+    <p class="lore" data-zh="“又西三百里，曰金穴之山。有兽焉，其状如虎而牛首，一角，青文而金爪，其鸣如击磬，名曰琅角。”——它从壁画里走了出来。">“Three hundred li further west is the Mountain of the Golden Cave. A beast lives there, shaped like a tiger with an ox's head and a single horn, azure-striped and gold-clawed; it cries like a struck stone chime. Its name is Langjiao.” — and it has stepped out of the mural.</p>
+    <p class="tagline" data-zh="以长刀与入画印，在三个阶段里击败琅角。">Bring it down through three phases with your glaive and the Mural Seal.</p>
+    <button class="big" id="play" data-zh="入窟迎战">Enter the cave</button>
+    <ul class="controls" id="controls"></ul>
+    <p class="best" id="best"></p>
+  </div>
+</section>
+
+<section id="pause" class="screen hidden">
+  <div class="card">
+    <h2 data-zh="暂停">Paused</h2>
+    <button class="big" id="resume" data-zh="继续">Resume</button>
+    <button id="restart" data-zh="重新挑战">Restart the fight</button>
+    <button id="quit" data-zh="返回标题">Back to title</button>
+  </div>
+</section>
+
+<section id="result" class="screen hidden">
+  <div class="card result-card">
+    <p class="grade" id="grade"></p>
+    <h2 id="result-title"></h2>
+    <p id="result-sub"></p>
+    <dl id="result-rows"></dl>
+    <button class="big" id="again" data-zh="再战一次">Fight again</button>
+    <button id="to-title" data-zh="返回标题">Back to title</button>
+  </div>
+</section>
+
+<button class="round" id="mute" title="Sound" data-zh-title="声音" aria-label="Sound">♪</button>
+
+<div id="loading">
+  <h1 class="logo"><span class="zh-logo">山海异兽</span><span class="en-logo">Myth Beast Hunt</span></h1>
+  <div class="loading-track"><i id="load-bar"></i></div>
+  <p id="load-text" data-zh="正在描摹壁画……">Painting the cave walls…</p>
+</div>
+</body>
+</html>

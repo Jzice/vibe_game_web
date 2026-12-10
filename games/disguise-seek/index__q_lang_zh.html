@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+  <meta name="robots" content="noindex, indexifembedded">
+
+  <meta charset="utf-8" /><script src="./site/landing-assets/3d-games/_site/latest/inject.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title data-zh="变身捉迷藏">Disguise Seek</title>
+  <link rel="icon" href="favicon.png" />
+  <style>@font-face{font-family:Patrick Hand;src:url(./site/landing-assets/3d-games/disguise-seek/latest/fonts/patrick-hand.woff2)format("woff2");font-display:swap}@font-face{font-family:ZCOOL KuaiLe;src:url(./site/landing-assets/3d-games/disguise-seek/latest/fonts/zcool-kuaile.woff2)format("woff2");font-display:swap}</style>
+  <script type="module" crossorigin src="./site/landing-assets/3d-games/disguise-seek/latest/assets/index-Dxmf-k3F.js"></script>
+  <link rel="stylesheet" crossorigin href="./site/landing-assets/3d-games/disguise-seek/latest/assets/index-DvMRQ9S4.css">
+</head>
+<body>
+  <!-- wobbly crayon edges -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <filter id="crayon"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="5" /><feDisplacementMap in="SourceGraphic" scale="4" /></filter>
+  </svg>
+
+  <div id="loading">
+    <div class="sticky yellow tilt-l">
+      <h1 class="logo"><span data-zh="变身">Disguise</span> <span data-zh="捉迷藏">Seek</span></h1>
+      <div class="load-track"><i id="load-bar"></i></div>
+      <small id="load-text" data-zh="正在把家里收拾好…">Tidying up the house…</small>
+    </div>
+  </div>
+
+  <div id="title" class="overlay" hidden>
+    <div class="board">
+      <div class="sticky yellow head tilt-l">
+        <h1 class="logo"><span data-zh="变身">Disguise</span> <span data-zh="捉迷藏">Seek</span></h1>
+        <p class="sub" data-zh="你是一团会变身的毛线小精灵，毛线被扔得到处都是。家人回来找你了：变成房间里本来就有的东西，等没人看的时候冲出去把毛线拿回来，再马上变身。">You're a little yarn sprite whose yarn is scattered all over the house. The family is home and looking for you: become something that belongs in the room, then dash for your yarn when nobody is looking and change again.</p>
+      </div>
+      <div id="levels" class="levels"></div>
+      <div class="row">
+        <label class="easy sticky blue tilt-r"><input type="checkbox" id="easy" checked /> <span data-zh="简单模式：地上画出家人的视线，变身前显示合不合适，起疑更慢">Easy mode: see where the family looks, see what fits before you change, slower "./index__q_lang_zh.html"</span></label>
+        <button id="btn-play" class="crayon-btn big" data-zh="开始！">Play!</button>
+      </div>
+      <div class="howto">
+        <div class="keys-desktop">
+          <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> <i data-zh="移动">move</i></span>
+          <span><kbd>E</kbd> <i data-zh="变身，再按">change, then</i> <kbd>1</kbd>–<kbd>4</kbd></span>
+          <span><kbd>Q</kbd> <i data-zh="变回来">change back</i></span>
+          <span><i data-zh="拖动鼠标转镜头">drag the mouse to look around</i></span>
+        </div>
+        <div class="keys-touch" data-zh="左边拖动走路，右边拖动转镜头；点“变身”选一样东西，点“变回”溜走。">Drag on the left to move, drag on the right to look around; tap Change to pick a thing, Back to slip away.</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="hud" hidden>
+    <div id="level-tag" class="tag"><b id="level-name"></b><span id="timer-label"></span><span id="timer">0:00</span></div>
+    <div id="tools">
+      <button id="btn-sound" class="icon" title="Sound" data-zh-title="声音"><svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6L8 10H4Zm12-1a4 4 0 0 1 0 6m2-9a8 8 0 0 1 0 12" /></svg></button>
+      <button id="btn-pause" class="icon" title="Pause (Esc)" data-zh-title="暂停（Esc）"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" /></svg></button>
+    </div>
+    <div id="goal-tag" class="tag"><span id="yarn-count"></span><span id="charge-dots" class="dots" hidden></span></div>
+    <div id="form-tag" class="tag" hidden><span id="form-label"></span></div>
+  </div>
+
+  <div id="marks"></div>
+  <div id="hint" class="note"><span></span></div>
+  <div id="prompt"><span id="prompt-text"></span></div>
+  <div id="toast"></div>
+
+  <div id="picker" hidden>
+    <div class="picker-title" data-zh="变成什么？">Turn into…</div>
+    <div id="cards" class="cards"></div>
+    <div class="picker-foot"><span class="desk-only" data-zh="按 1–4 选择，E 取消">press 1–4, or E to cancel</span><button id="btn-pick-cancel" class="crayon-btn ghost small" data-zh="取消">Cancel</button></div>
+  </div>
+
+  <div id="touch" hidden>
+    <div id="stick-zone"><div id="stick"><i></i></div></div>
+    <div id="look-zone"></div>
+    <button id="btn-change" class="touch-btn"><span data-zh="变身">Change</span></button>
+    <button id="btn-back" class="touch-btn small"><span data-zh="变回">Back</span></button>
+  </div>
+
+  <div id="pause" class="overlay" hidden>
+    <div class="sticky yellow tilt-r">
+      <h2 data-zh="暂停">Paused</h2>
+      <div class="actions col">
+        <button id="btn-resume" class="crayon-btn" data-zh="继续">Resume</button>
+        <button id="btn-restart" class="crayon-btn alt" data-zh="重新开始这个房间">Restart the room</button>
+        <button id="btn-quit" class="crayon-btn ghost" data-zh="回到首页">Back to the rooms</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="result" class="overlay" hidden>
+    <div class="sticky yellow tilt-l">
+      <h2 id="result-title"></h2>
+      <p id="result-text" class="sub"></p>
+      <ul id="result-stickers" class="stickers"></ul>
+      <div class="actions">
+        <button id="btn-next" class="crayon-btn" data-zh="下一个房间">Next room</button>
+        <button id="btn-again" class="crayon-btn alt" data-zh="再来一次">Try again</button>
+        <button id="btn-home" class="crayon-btn ghost" data-zh="所有房间">All rooms</button>
+      </div>
+    </div>
+  </div>
+
+  <small id="backend"></small>
+</body>
+</html>

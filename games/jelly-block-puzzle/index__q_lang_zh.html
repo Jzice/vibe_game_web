@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+  <meta name="robots" content="noindex, indexifembedded">
+
+
+
+<meta charset="utf-8"><script src="./site/landing-assets/3d-games/_site/latest/inject.js"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title data-zh="果冻方块工厂">Jelly Block Puzzle</title>
+<style>@font-face{font-family:Fredoka;src:url(./site/landing-assets/3d-games/jelly-block-puzzle/latest/fonts/fredoka.woff2)format("woff2");font-weight:400 700;font-display:swap}@font-face{font-family:ZCOOL KuaiLe;src:url(./site/landing-assets/3d-games/jelly-block-puzzle/latest/fonts/zcool-kuaile.woff2)format("woff2");font-display:swap}</style>
+  <script type="importmap">{
+  "imports": {
+    "three": "./site/landing-assets/3d-games/_vendor/three@0.187.0/three.webgpu.js",
+    "three/webgpu": "./site/landing-assets/3d-games/_vendor/three@0.187.0/three.webgpu.js",
+    "three/tsl": "./site/landing-assets/3d-games/_vendor/three@0.187.0/three.tsl.js",
+    "cannon-es": "../../_vendor/cannon-es@0.20.0/cannon-es.js",
+    "rapier": "../../_vendor/rapier3d-compat@0.21.0/rapier.mjs",
+    "postprocessing": "../../_vendor/postprocessing@6.39.6/index.js",
+    "n8ao": "../../_vendor/n8ao@2.0.1/N8AO.js",
+    "three/examples/jsm/postprocessing/Pass.js": "../../_vendor/three@0.187.0/Pass.js"
+  }
+}</script>
+  <script type="module" crossorigin src="./site/landing-assets/3d-games/jelly-block-puzzle/latest/assets/index-DPP-e1ut.js"></script>
+  <link rel="stylesheet" crossorigin href="./site/landing-assets/3d-games/jelly-block-puzzle/latest/assets/index-DQnUhUmS.css">
+</head>
+<body>
+<div id="hud" hidden>
+  <div id="score-card" class="sign">
+    <small data-zh="得分">Score</small>
+    <b id="score">0</b>
+    <span id="best-line"><span data-zh="最高">Best</span> <span id="best">0</span></span>
+  </div>
+  <div id="combo" class="sign" hidden>
+    <small data-zh="连击">Combo</small>
+    <b>×<span id="combo-n">1</span></b>
+    <span id="combo-pips"><i></i><i></i><i></i></span>
+  </div>
+  <button id="rules-btn" class="sign" title="How to play" data-zh-title="玩法说明" aria-label="How to play" data-zh-aria="玩法说明">?</button>
+  <button id="mute" class="sign" title="Sound on / off" data-zh-title="声音开关" aria-label="Sound on / off" data-zh-aria="声音开关">♪</button>
+</div>
+<div id="jar-tag" class="tag" hidden><span id="jar-n">0</span>/<span id="jar-cap">16</span><em id="jar-count"></em></div>
+<div id="hint" hidden data-zh="把方块拖进托盘，填满一整行或一整列就会做成糖果！">Drag blocks onto the tray. Fill a whole row or column to wrap it into candy!</div>
+<div id="nudge" hidden></div>
+<div id="fx"></div>
+<div id="rules" hidden></div>
+<div id="overlay">
+  <div class="panel">
+    <h1 class="logo"><span data-zh="果冻方块工厂">Jelly Block Puzzle</span></h1>
+    <div class="bar"><i id="bar"></i></div>
+    <small id="load-text" data-zh="正在加载…">Loading…</small>
+  </div>
+</div>
+</body>
+</html>

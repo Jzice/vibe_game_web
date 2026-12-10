@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+  <meta name="robots" content="noindex, indexifembedded">
+
+<meta charset="utf-8"><script src="./site/landing-assets/3d-games/_site/latest/inject.js"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title data-zh="天台三分赛">Rooftop Threes</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>@font-face{font-family:Bungee;src:url(./site/landing-assets/3d-games/rooftop-threes/latest/fonts/bungee.woff2)format("woff2");font-display:swap}@font-face{font-family:ZCOOL KuaiLe;src:url(./site/landing-assets/3d-games/rooftop-threes/latest/fonts/zcool-kuaile.woff2)format("woff2");font-display:swap}</style>
+  <script type="module" crossorigin src="./site/landing-assets/3d-games/rooftop-threes/latest/assets/index-BhadioR0.js"></script>
+  <link rel="stylesheet" crossorigin href="./site/landing-assets/3d-games/rooftop-threes/latest/assets/index-DJ36LIAT.css">
+</head>
+<body>
+<div id="ring" class="hidden" aria-hidden="true"><i id="ring-zone"></i><i id="ring-target"></i><i id="ring-live"></i></div>
+<div id="callout" class="hidden" role="status" aria-live="polite"><b id="callout-big"></b><span id="callout-small"></span></div>
+
+<div id="hud" class="hidden">
+  <div class="board">
+    <div class="cell score"><small data-zh="得分">SCORE</small><b class="digits"><span id="hud-score">0</span><i>/</i><span id="hud-target">12</span></b></div>
+    <div class="cell clock"><small data-zh="时间">TIME</small><b class="digits" id="hud-clock">60</b></div>
+    <div class="cell wind"><small data-zh="风">WIND</small><b class="digits" id="hud-wind">0</b></div>
+  </div>
+  <div id="racks" class="racks" aria-hidden="true"></div>
+  <button id="deep-btn"></button>
+  <button class="aim" id="aim-left" title="Aim left" data-zh-title="向左瞄" aria-label="Aim left">◀</button>
+  <button class="aim" id="aim-right" title="Aim right" data-zh-title="向右瞄" aria-label="Aim right">▶</button>
+  <button class="round" id="pause-btn" title="Pause" data-zh-title="暂停" aria-label="Pause"><span class="pause-icon"></span></button>
+  <p id="hint" class="hint"></p>
+</div>
+
+<section id="title" class="screen hidden">
+  <div class="sheet title-sheet">
+    <p class="kicker" id="title-kicker" data-zh="黄金时刻 · 天台联赛">Golden hour · Rooftop league</p>
+    <h1 class="logo" data-zh="天台三分赛">Rooftop Threes</h1>
+    <p class="tagline" data-zh="五个球架，一分钟，一片天台。按住起跳，在最高点松手，把整个天台点亮。">Five racks, one minute, one rooftop. Hold to rise, let go at the top of the jump, and light up the roof.</p>
+    <button class="big" id="play" data-zh="开始">Play</button>
+    <div id="rounds" class="rounds"></div>
+    <div class="title-row">
+      <button id="easy-btn"></button>
+      <button id="title-sound"></button>
+    </div>
+    <p class="controls" id="controls"></p>
+  </div>
+</section>
+
+<section id="pause" class="screen hidden">
+  <div class="sheet small">
+    <h2 data-zh="暂停">Time out</h2>
+    <button class="big" id="resume" data-zh="继续">Resume</button>
+    <button id="restart" data-zh="重打这一轮">Restart this round</button>
+    <button id="quit" data-zh="返回标题">Back to title</button>
+    <button id="sound"></button>
+  </div>
+</section>
+
+<section id="result" class="screen hidden">
+  <div class="sheet result-sheet">
+    <p class="kicker" id="result-kicker"></p>
+    <h2 id="result-title"></h2>
+    <div id="result-stars" class="stars" aria-hidden="true"></div>
+    <div id="result-racks" class="racks sheet-racks" aria-hidden="true"></div>
+    <ul id="result-lines"></ul>
+    <div id="result-new" class="new hidden"><img id="new-img" alt=""><p><small data-zh="天台新成员">New on the roof</small><b id="new-name"></b></p></div>
+    <button class="big" id="next"></button>
+    <button id="retry"></button>
+    <button id="to-title" data-zh="返回标题">Back to title</button>
+  </div>
+</section>
+
+<div id="loading">
+  <div class="loader-ball" aria-hidden="true"></div>
+  <h1 class="logo" data-zh="天台三分赛">Rooftop Threes</h1>
+  <div class="loading-track"><i id="loading-bar"></i></div>
+  <p id="loading-text" data-zh="正在给篮球打气……">Pumping up the basketballs…</p>
+</div>
+</body>
+</html>

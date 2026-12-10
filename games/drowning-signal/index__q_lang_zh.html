@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+  <meta name="robots" content="noindex, indexifembedded">
+
+<meta charset="utf-8"><script src="./site/landing-assets/3d-games/_site/latest/inject.js"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title data-zh="回头无岸">The Drowning Signal</title>
+  <script type="module" crossorigin src="./site/landing-assets/3d-games/drowning-signal/latest/assets/index-BiSd_3lw.js"></script>
+  <link rel="stylesheet" crossorigin href="./site/landing-assets/3d-games/drowning-signal/latest/assets/index-DQFbIrJ1.css">
+</head>
+<body>
+
+<div id="vignette"></div>
+
+<div id="hud" class="hidden">
+  <div id="stats" class="plate">
+    <div class="stat" data-k="hunger"><img class="ico" src="./site/landing-assets/3d-games/drowning-signal/latest/icons/hunger.webp" alt=""><div class="bar"><i></i></div><b></b></div>
+    <div class="stat" data-k="stamina"><img class="ico" src="./site/landing-assets/3d-games/drowning-signal/latest/icons/stamina.webp" alt=""><div class="bar"><i></i></div><b></b></div>
+    <div class="stat" data-k="temp"><img class="ico" src="./site/landing-assets/3d-games/drowning-signal/latest/icons/temp.webp" alt=""><div class="bar temp"><span class="band"></span><span class="needle"></span></div><b></b></div>
+    <div class="stat" data-k="health"><img class="ico" src="./site/landing-assets/3d-games/drowning-signal/latest/icons/health.webp" alt=""><div class="bar"><i></i></div><b></b></div>
+    <div class="stat" data-k="sanity"><img class="ico" src="./site/landing-assets/3d-games/drowning-signal/latest/icons/perks/nightVision.webp" alt=""><div class="bar"><i></i></div><b></b></div>
+    <div id="crew-rows"></div>
+    <div class="stat hull" data-k="hull"><img class="ico" src="./site/landing-assets/3d-games/drowning-signal/latest/icons/raft.webp" alt=""><div class="bar"><i></i></div><b></b><small id="hull-note"></small></div>
+  </div>
+  <div id="clock" class="plate">
+    <div class="dial"><span class="hand"></span></div>
+    <div class="clock-text"><b id="day-label"></b><small id="phase-label"></small></div>
+    <img id="weather" class="ico hidden" src="./site/landing-assets/3d-games/drowning-signal/latest/icons/rain.webp" alt="">
+  </div>
+  <!-- the broadcast, each dawn under the clock; a tap plays it again -->
+  <button id="radio" class="plate hidden"><small data-zh="收音机">Radio</small><span id="radio-text"></span></button>
+  <div id="top-right">
+    <div id="fort" class="plate"><small data-zh="堡垒">Fortress</small><b id="fort-name"></b></div>
+    <button id="pause-btn" class="round" title="Pause" data-zh-title="暂停" aria-label="Pause"><span></span><span></span></button>
+  </div>
+  <div id="side">
+    <div id="quest" class="plate">
+      <small id="quest-step"></small>
+      <b id="quest-title"></b>
+      <p id="quest-why"></p>
+      <div id="quest-progress" class="bar"><i></i></div>
+      <p id="quest-reward"></p>
+      <button id="quest-go" class="hidden"></button>
+    </div>
+    <div id="enc" class="plate hidden">
+      <small data-zh="海上遭遇">Out on the water</small>
+      <b id="enc-title"></b>
+      <p id="enc-why"></p>
+      <div id="enc-timer" class="bar"><i></i></div>
+      <p id="enc-meta"></p>
+    </div>
+  </div>
+  <div id="enc-arrow" class="hidden"><span></span><b></b></div>
+  <div id="perks"></div>
+
+  <div id="bag" class="plate"></div>
+  <div id="act">
+    <button id="btn-pack" class="act" title="Backpack (I)" data-zh-title="背包（I）"><img class="ico" src="./site/landing-assets/3d-games/drowning-signal/latest/icons/pack.webp" alt=""><span data-zh="背包">Pack</span></button>
+    <button id="btn-chart" class="act" title="Sea chart (M)" data-zh-title="海图（M）"><img class="ico" src="./site/landing-assets/3d-games/drowning-signal/latest/icons/helm.webp" alt=""><span data-zh="海图">Chart</span></button>
+    <button id="btn-build" class="act" title="Build (B)" data-zh-title="建造（B）"><img class="ico" src="./site/landing-assets/3d-games/drowning-signal/latest/icons/build.webp" alt=""><span data-zh="建造">Build</span></button>
+    <button id="btn-eat" class="act" title="Eat (E)" data-zh-title="吃东西（E）"><img class="ico" src="./site/landing-assets/3d-games/drowning-signal/latest/icons/eat.webp" alt=""><span data-zh="吃">Eat</span></button>
+    <button id="btn-bandage" class="act hidden" title="Bandage (H)" data-zh-title="绷带（H）"><img class="ico" src="./site/landing-assets/3d-games/drowning-signal/latest/icons/bandage.webp" alt=""><span data-zh="包扎">Heal</span></button>
+    <button id="btn-clothes" class="act hidden" title="Clothes (C)" data-zh-title="衣服（C）"><img class="ico" src="./site/landing-assets/3d-games/drowning-signal/latest/icons/clothes.webp" alt=""><span id="clothes-label"></span></button>
+    <button id="btn-helm" class="act hidden" title="Leave the helm (F)" data-zh-title="离开舵轮（F）"><img class="ico" src="./site/landing-assets/3d-games/drowning-signal/latest/icons/helm.webp" alt=""><span data-zh="下舵">Let go</span></button>
+    <button id="btn-douse" class="act hidden" title="Splash yourself with sea water (Q)" data-zh-title="往身上泼海水降温（Q）"><img class="ico" src="./site/landing-assets/3d-games/drowning-signal/latest/icons/douse.webp" alt=""><span data-zh="泼水">Cool off</span></button>
+    <button id="btn-sleep" class="act hidden" title="Sleep (Z)" data-zh-title="睡觉（Z）"><img class="ico" src="./site/landing-assets/3d-games/drowning-signal/latest/icons/sleep.webp" alt=""><span id="sleep-label">Sleep</span></button>
+  </div>
+  <div id="hint" class="hidden"></div>
+  <div id="banner" class="hidden"><small id="banner-kicker"></small><b id="banner-text"></b></div>
+  <div id="placing" class="plate hidden"><span id="placing-text"></span><button id="placing-rotate" class="hidden" data-zh="旋转">Rotate</button><button id="placing-cancel" data-zh="取消">Cancel</button></div>
+</div>
+<div id="pops"></div>
+<div id="sheet" class="hidden"></div>
+<div id="food" class="hidden"></div>
+<div id="tip" class="hidden"></div>
+<button id="prompt" class="hidden"></button>
+<div id="craft-ring" class="hidden"><i></i></div>
+<!-- the player's thoughts: the tutorial (src/tutorial.js) -->
+<div id="thought" class="hidden"><p id="thought-line"></p><p id="thought-hint" class="hidden"></p></div>
+<div id="thought-mark" class="hidden"></div>
+<div id="talk" class="hidden">
+  <img id="talk-art" class="hidden" alt="" onerror="this.dataset.failed=this.dataset.src;this.classList.add('hidden')">
+  <div class="talk-box plate">
+    <div id="talk-side" class="hidden"></div>
+    <div id="talk-name"></div>
+    <p id="talk-text"></p>
+    <div id="talk-choices"></div>
+    <span id="talk-more" class="hidden">▼</span>
+  </div>
+</div>
+
+<section id="build" class="screen hidden">
+  <div class="panel wide">
+    <p class="kicker" id="build-bench"></p>
+    <h2 data-zh="建造与制作">Build and craft</h2>
+    <div id="recipes"></div>
+    <div class="build-foot">
+      <button id="build-edit" data-zh="整理 / 拆除">Rearrange / dismantle</button>
+      <button id="build-close" data-zh="关闭">Close</button>
+    </div>
+  </div>
+</section>
+
+<section id="pack" class="screen hidden">
+  <div class="panel wide">
+    <p class="kicker" data-zh="穿戴与物资">Gear and supplies</p>
+    <h2 data-zh="背包">Backpack</h2>
+    <div id="pack-gear"></div>
+    <div class="tier-head" data-zh="物资">Supplies</div>
+    <div id="pack-items"></div>
+    <button id="pack-close" data-zh="关闭">Close</button>
+  </div>
+</section>
+
+<!-- the sea chart: today's leg toward Haven, and the way come so far -->
+<section id="chart" class="screen hidden">
+  <div class="panel wide">
+    <p class="kicker" id="chart-kicker"></p>
+    <h2 data-zh="海图">Sea chart</h2>
+    <div id="chart-map"><svg id="chart-route" viewBox="0 0 1000 563" preserveAspectRatio="none" aria-hidden="true"></svg><ol id="chart-track"></ol></div>
+    <p id="chart-hint"></p>
+    <div id="chart-options"></div>
+    <button id="chart-close" data-zh="关闭">Close</button>
+  </div>
+</section>
+
+<!-- the Tide-Singers' raft alongside: their trades for relics -->
+<section id="trade" class="screen hidden">
+  <div class="panel wide">
+    <p class="kicker" data-zh="潮歌者">The Tide-Singers</p>
+    <h2 id="trade-line"></h2>
+    <div id="trade-offers"></div>
+    <button id="trade-leave" data-zh="不换，让他们走">Let them go</button>
+  </div>
+</section>
+
+<!-- a bench upgrade: the plans it unlocks, turned over one by one -->
+<section id="unlock" class="screen hidden">
+  <div class="panel wide">
+    <p class="kicker" data-zh="解锁了新图纸">New plans</p>
+    <h2 id="unlock-title"></h2>
+    <div id="unlock-cards"></div>
+    <div class="unlock-buttons"><button id="unlock-build" class="primary" data-zh="去建造">Build</button><button id="unlock-close" data-zh="继续">Continue</button></div>
+  </div>
+</section>
+
+<section id="perk" class="screen hidden">
+  <div class="panel wide">
+    <p class="kicker" id="perk-kicker"></p>
+    <h2 data-zh="选一个词条">Pick a trait</h2>
+    <div id="perk-cards"></div>
+  </div>
+</section>
+
+<section id="title" class="screen hidden">
+  <div class="panel title-panel">
+    <p class="kicker" data-zh="第一章">Chapter One</p>
+    <h1 class="logo" data-zh="回头无岸">The Drowning Signal</h1>
+    <p class="tagline" data-zh="三块木板，一个钩子。海一直在涨，收音机说，北边还有陆地。">Three planks and a hook. The sea keeps rising, and the radio says there is still land to the north.</p>
+    <ul class="how">
+      <li><img class="ico" src="./site/landing-assets/3d-games/drowning-signal/latest/icons/plank.webp" alt=""><span data-zh="钩住漂来的东西。">Hook what drifts by.</span></li>
+      <li><img class="ico" src="./site/landing-assets/3d-games/drowning-signal/latest/icons/build.webp" alt=""><span data-zh="天黑前生好火。">Light a fire before dark.</span></li>
+      <li><img class="ico" src="./site/landing-assets/3d-games/drowning-signal/latest/icons/temp.webp" alt=""><span data-zh="饿、冷、热，还有夜里的东西，都能要你的命。">Hunger, cold, heat, and what comes at night: any of them can kill you.</span></li>
+      <li><img class="ico" src="./site/landing-assets/3d-games/drowning-signal/latest/icons/sleep.webp" alt=""><span data-zh="往北十天，就是港湾。">Ten days north lies Haven.</span></li>
+    </ul>
+    <p id="move-how" class="small-how"></p>
+    <button class="big hidden" id="continue"></button>
+    <button class="big" id="play" data-zh="出海">Set sail</button>
+    <button id="story-btn" class="link hidden" data-zh="重看开场故事">Watch the opening again</button>
+    <p id="best" class="best"></p>
+  </div>
+</section>
+
+<section id="slots" class="screen hidden">
+  <div class="panel">
+    <h2 id="slots-title"></h2>
+    <p id="slots-ask" class="hidden"></p>
+    <button id="slot-0"></button>
+    <button id="slot-1"></button>
+    <button id="slot-2"></button>
+    <button class="big hidden" id="slot-overwrite" data-zh="覆盖，开新的一局">Overwrite and start</button>
+    <button class="link" id="slots-back" data-zh="返回">Back</button>
+  </div>
+</section>
+
+<!-- the shot after the film: black to fade from, and the letterbox bars, over the 3D view -->
+<div id="flash"></div>
+<!-- the end of the chapter: black, a few lines typed out of it, then the card -->
+<section id="ending" class="hidden">
+  <div id="ending-lines"></div>
+  <div id="ending-card" class="hidden">
+    <p class="kicker" id="ending-kicker"></p>
+    <h2 id="ending-title"></h2>
+    <p id="ending-line"></p>
+    <dl id="ending-stats"></dl>
+    <p id="ending-soon"></p>
+    <button class="big" id="ending-again" data-zh="再出海">Sail again</button>
+  </div>
+</section>
+<div id="lurk-fx"><b></b><i></i><i></i></div>
+
+<!-- the opening: the panels played as a film (src/opening.js) -->
+<section id="intro" class="screen hidden">
+  <div class="film">
+    <div class="shot"><div class="pic"><img alt=""><canvas class="ripple" width="1672" height="941"></canvas><div class="spots"></div></div></div>
+    <div class="shot"><div class="pic"><img alt=""><canvas class="ripple" width="1672" height="941"></canvas><div class="spots"></div></div></div>
+    <div class="film-fog"><i></i><i></i></div>
+    <div class="film-rain"></div>
+    <div class="film-static"></div>
+    <div class="film-grain"></div>
+    <div class="film-vignette"></div>
+    <div class="film-black on"></div>
+    <div class="film-title"><div class="logo"><img id="film-logo" alt="" hidden><h1></h1></div><p></p><div class="drips"></div></div>
+  </div>
+  <div class="bars"><i></i><i></i></div>
+  <p id="story-cap"></p>
+  <div class="film-buttons">
+    <button id="story-mute" data-zh-title="声音" title="Sound"></button>
+    <button id="story-skip" data-zh="跳过">Skip</button>
+  </div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <!-- the drawn title: only a slow waver, as if under a skin of water -->
+    <filter id="film-waver" x="-5%" y="-10%" width="110%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.008 0.04" numOctaves="1" seed="5">
+        <animate attributeName="baseFrequency" dur="10s" values="0.008 0.04;0.011 0.05;0.008 0.04" repeatCount="indefinite" />
+      </feTurbulence>
+      <feDisplacementMap in="SourceGraphic" scale="5" />
+    </filter>
+    <!-- the title: letters seen through a film of water, slowly wavering, their edges eaten -->
+    <filter id="film-wet" x="-10%" y="-20%" width="120%" height="160%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012 0.05" numOctaves="2" seed="7" result="n">
+        <animate attributeName="baseFrequency" dur="9s" values="0.012 0.05;0.016 0.06;0.012 0.05" repeatCount="indefinite" />
+      </feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="7" result="d" />
+      <feTurbulence type="turbulence" baseFrequency="0.9" numOctaves="1" seed="2" result="grit" />
+      <feColorMatrix in="grit" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.5" result="holes" />
+      <feComposite in="d" in2="holes" operator="in" />
+    </filter>
+  </svg>
+</section>
+
+<!-- first-run guide: one stat at a time, its row lit up and a card beside it -->
+<section id="guide" class="hidden">
+  <div class="guide-card">
+    <p class="kicker" id="guide-step"></p>
+    <h2><img id="guide-icon" class="ico" src="./site/landing-assets/3d-games/drowning-signal/latest/icons/hunger.webp" alt=""><span id="guide-name"></span></h2>
+    <p id="guide-text"></p>
+    <div class="guide-nav">
+      <button id="guide-skip" data-zh="跳过">Skip</button>
+      <button id="guide-next"></button>
+    </div>
+  </div>
+</section>
+
+<section id="pause" class="screen hidden">
+  <div class="panel">
+    <h2 data-zh="暂停">Paused</h2>
+    <button class="big" id="resume" data-zh="继续">Resume</button>
+    <button id="guide-btn" data-zh="数值说明">What the numbers mean</button>
+    <button id="restart" data-zh="重新开始">Restart</button>
+  </div>
+</section>
+
+<section id="result" class="screen hidden">
+  <div class="panel">
+    <p class="kicker" id="result-kicker"></p>
+    <h2 id="result-title"></h2>
+    <p id="result-text"></p>
+    <dl id="result-stats"></dl>
+    <p id="result-blueprints" class="best"></p>
+    <button class="big" id="again" data-zh="再出海">Sail again</button>
+  </div>
+</section>
+
+<section id="loading" class="screen">
+  <div class="loader">
+    <p class="loader-name" data-zh="回头无岸">The Drowning Signal</p>
+    <div class="loader-bar"><i id="load-bar"></i></div>
+    <p id="load-text" data-zh="正在加载…">Loading…</p>
+  </div>
+</section>
+
+</body>
+</html>

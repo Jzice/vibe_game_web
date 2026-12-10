@@ -1,0 +1,114 @@
+{
+  "url": "https://cdn.meshy.cn/landing-assets/3d-games/myth-beast-hunt/latest/index.html?lang=zh",
+  "final_url": "https://cdn.meshy.cn/landing-assets/3d-games/myth-beast-hunt/latest/index.html?lang=zh",
+  "slug": "myth-beast-hunt",
+  "title": "山海异兽",
+  "description": "",
+  "captured_at": "2026-12-09T22:02:36.957229+00:00",
+  "assets": {
+    "https://cdn.meshy.cn/landing-assets/3d-games/myth-beast-hunt/latest/index.html?lang=zh": {
+      "path": "index__q_lang_zh.html",
+      "content_type": "text/html",
+      "size": 4944,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_site/latest/inject.js": {
+      "path": "site/landing-assets/3d-games/_site/latest/inject.js",
+      "content_type": "text/javascript",
+      "size": 8218,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/myth-beast-hunt/latest/assets/index-BXVRnKD4.css": {
+      "path": "site/landing-assets/3d-games/myth-beast-hunt/latest/assets/index-BXVRnKD4.css",
+      "content_type": "text/css",
+      "size": 9165,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/myth-beast-hunt/latest/assets/index-D6PBO70F.js": {
+      "path": "site/landing-assets/3d-games/myth-beast-hunt/latest/assets/index-D6PBO70F.js",
+      "content_type": "text/javascript",
+      "size": 1027105,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/myth-beast-hunt/latest/fonts/ma-shan-zheng.woff2": {
+      "path": "site/landing-assets/3d-games/myth-beast-hunt/latest/fonts/ma-shan-zheng.woff2",
+      "content_type": "font/woff2",
+      "size": 102748,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/myth-beast-hunt/latest/fonts/eb-garamond.woff2": {
+      "path": "site/landing-assets/3d-games/myth-beast-hunt/latest/fonts/eb-garamond.woff2",
+      "content_type": "font/woff2",
+      "size": 108548,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/myth-beast-hunt/latest/models/stupa.glb": {
+      "path": "site/landing-assets/3d-games/myth-beast-hunt/latest/models/stupa.glb",
+      "content_type": "model/gltf-binary",
+      "size": 49116,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/myth-beast-hunt/latest/models/beast.glb": {
+      "path": "site/landing-assets/3d-games/myth-beast-hunt/latest/models/beast.glb",
+      "content_type": "model/gltf-binary",
+      "size": 171388,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/myth-beast-hunt/latest/models/glaive.glb": {
+      "path": "site/landing-assets/3d-games/myth-beast-hunt/latest/models/glaive.glb",
+      "content_type": "model/gltf-binary",
+      "size": 46240,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/myth-beast-hunt/latest/models/banner.glb": {
+      "path": "site/landing-assets/3d-games/myth-beast-hunt/latest/models/banner.glb",
+      "content_type": "model/gltf-binary",
+      "size": 41424,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/myth-beast-hunt/latest/models/hero.glb": {
+      "path": "site/landing-assets/3d-games/myth-beast-hunt/latest/models/hero.glb",
+      "content_type": "model/gltf-binary",
+      "size": 203172,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/myth-beast-hunt/latest/models/lamp.glb": {
+      "path": "site/landing-assets/3d-games/myth-beast-hunt/latest/models/lamp.glb",
+      "content_type": "model/gltf-binary",
+      "size": 50076,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/myth-beast-hunt/latest/models/rocks.glb": {
+      "path": "site/landing-assets/3d-games/myth-beast-hunt/latest/models/rocks.glb",
+      "content_type": "model/gltf-binary",
+      "size": 35996,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/myth-beast-hunt/latest/models/ding.glb": {
+      "path": "site/landing-assets/3d-games/myth-beast-hunt/latest/models/ding.glb",
+      "content_type": "model/gltf-binary",
+      "size": 58060,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/myth-beast-hunt/latest/models/anims.glb": {
+      "path": "site/landing-assets/3d-games/myth-beast-hunt/latest/models/anims.glb",
+      "content_type": "model/gltf-binary",
+      "size": 376992,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/myth-beast-hunt/latest/textures/mural.webp": {
+      "path": "site/landing-assets/3d-games/myth-beast-hunt/latest/textures/mural.webp",
+      "content_type": "image/webp",
+      "size": 311752,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/myth-beast-hunt/latest/fonts/noto-serif-sc.woff2": {
+      "path": "site/landing-assets/3d-games/myth-beast-hunt/latest/fonts/noto-serif-sc.woff2",
+      "content_type": "font/woff2",
+      "size": 86692,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

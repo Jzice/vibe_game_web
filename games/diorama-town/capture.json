@@ -1,0 +1,222 @@
+{
+  "url": "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/index.html?lang=zh",
+  "final_url": "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/index.html?lang=zh",
+  "slug": "diorama-town",
+  "title": "微缩小镇",
+  "description": "",
+  "captured_at": "2026-12-09T22:05:11.998361+00:00",
+  "assets": {
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/index.html?lang=zh": {
+      "path": "index__q_lang_zh.html",
+      "content_type": "text/html",
+      "size": 6292,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_site/latest/inject.js": {
+      "path": "site/landing-assets/3d-games/_site/latest/inject.js",
+      "content_type": "text/javascript",
+      "size": 8218,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/assets/index-Dw6NflSL.css": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/assets/index-Dw6NflSL.css",
+      "content_type": "text/css",
+      "size": 14341,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/assets/index-U64_jbQ5.js": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/assets/index-U64_jbQ5.js",
+      "content_type": "text/javascript",
+      "size": 181864,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_vendor/three@0.187.0/three.webgpu.js": {
+      "path": "site/landing-assets/3d-games/_vendor/three@0.187.0/three.webgpu.js",
+      "content_type": "text/javascript",
+      "size": 444452,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_vendor/three@0.187.0/three.tsl.js": {
+      "path": "site/landing-assets/3d-games/_vendor/three@0.187.0/three.tsl.js",
+      "content_type": "text/javascript",
+      "size": 311122,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_vendor/three@0.187.0/three.core.js": {
+      "path": "site/landing-assets/3d-games/_vendor/three@0.187.0/three.core.js",
+      "content_type": "text/javascript",
+      "size": 390810,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/fonts/patrick-hand.woff2": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/fonts/patrick-hand.woff2",
+      "content_type": "font/woff2",
+      "size": 30216,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/fonts/zcool-kuaile.woff2": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/fonts/zcool-kuaile.woff2",
+      "content_type": "font/woff2",
+      "size": 37500,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/tree-round.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/tree-round.glb",
+      "content_type": "model/gltf-binary",
+      "size": 61420,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/tree-pine.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/tree-pine.glb",
+      "content_type": "model/gltf-binary",
+      "size": 57620,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/bench.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/bench.glb",
+      "content_type": "model/gltf-binary",
+      "size": 55928,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/cottage-thatch.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/cottage-thatch.glb",
+      "content_type": "model/gltf-binary",
+      "size": 177088,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/bridge.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/bridge.glb",
+      "content_type": "model/gltf-binary",
+      "size": 84340,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/cottage-red.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/cottage-red.glb",
+      "content_type": "model/gltf-binary",
+      "size": 209688,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/cottage-blue.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/cottage-blue.glb",
+      "content_type": "model/gltf-binary",
+      "size": 204568,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/flower-bed.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/flower-bed.glb",
+      "content_type": "model/gltf-binary",
+      "size": 87720,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/windmill.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/windmill.glb",
+      "content_type": "model/gltf-binary",
+      "size": 151596,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/flower-shop.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/flower-shop.glb",
+      "content_type": "model/gltf-binary",
+      "size": 190084,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/train-car.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/train-car.glb",
+      "content_type": "model/gltf-binary",
+      "size": 94568,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/lighthouse.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/lighthouse.glb",
+      "content_type": "model/gltf-binary",
+      "size": 152164,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/villager-grandma.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/villager-grandma.glb",
+      "content_type": "model/gltf-binary",
+      "size": 122248,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/train-loco.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/train-loco.glb",
+      "content_type": "model/gltf-binary",
+      "size": 120368,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/market-stall.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/market-stall.glb",
+      "content_type": "model/gltf-binary",
+      "size": 99256,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/lamp-post.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/lamp-post.glb",
+      "content_type": "model/gltf-binary",
+      "size": 51584,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/water-mill.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/water-mill.glb",
+      "content_type": "model/gltf-binary",
+      "size": 190568,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/anims.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/anims.glb",
+      "content_type": "model/gltf-binary",
+      "size": 216960,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/balloon.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/balloon.glb",
+      "content_type": "model/gltf-binary",
+      "size": 109672,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/bakery.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/bakery.glb",
+      "content_type": "model/gltf-binary",
+      "size": 204252,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/clock-tower.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/clock-tower.glb",
+      "content_type": "model/gltf-binary",
+      "size": 166380,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/fountain.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/fountain.glb",
+      "content_type": "model/gltf-binary",
+      "size": 105916,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/station.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/station.glb",
+      "content_type": "model/gltf-binary",
+      "size": 175204,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/sailboat.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/sailboat.glb",
+      "content_type": "model/gltf-binary",
+      "size": 113384,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/villager-kid.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/villager-kid.glb",
+      "content_type": "model/gltf-binary",
+      "size": 133628,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/diorama-town/latest/models/villager-baker.glb": {
+      "path": "site/landing-assets/3d-games/diorama-town/latest/models/villager-baker.glb",
+      "content_type": "model/gltf-binary",
+      "size": 119908,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

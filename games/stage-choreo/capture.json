@@ -1,0 +1,180 @@
+{
+  "url": "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/index.html?lang=zh",
+  "final_url": "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/index.html?lang=zh",
+  "slug": "stage-choreo",
+  "title": "舞台编舞",
+  "description": "",
+  "captured_at": "2026-12-09T22:00:23.224063+00:00",
+  "assets": {
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/index.html?lang=zh": {
+      "path": "index__q_lang_zh.html",
+      "content_type": "text/html",
+      "size": 6713,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_site/latest/inject.js": {
+      "path": "site/landing-assets/3d-games/_site/latest/inject.js",
+      "content_type": "text/javascript",
+      "size": 8218,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/assets/index-F0p28ilr.css": {
+      "path": "site/landing-assets/3d-games/stage-choreo/latest/assets/index-F0p28ilr.css",
+      "content_type": "text/css",
+      "size": 18722,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/assets/index-CQ2-0aqA.js": {
+      "path": "site/landing-assets/3d-games/stage-choreo/latest/assets/index-CQ2-0aqA.js",
+      "content_type": "text/javascript",
+      "size": 178757,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/fonts/abril-fatface.woff2": {
+      "path": "site/landing-assets/3d-games/stage-choreo/latest/fonts/abril-fatface.woff2",
+      "content_type": "font/woff2",
+      "size": 12872,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_vendor/three@0.187.0/three.tsl.js": {
+      "path": "site/landing-assets/3d-games/_vendor/three@0.187.0/three.tsl.js",
+      "content_type": "text/javascript",
+      "size": 311122,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_vendor/three@0.187.0/three.webgpu.js": {
+      "path": "site/landing-assets/3d-games/_vendor/three@0.187.0/three.webgpu.js",
+      "content_type": "text/javascript",
+      "size": 444452,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/fonts/fredoka.woff2": {
+      "path": "site/landing-assets/3d-games/stage-choreo/latest/fonts/fredoka.woff2",
+      "content_type": "font/woff2",
+      "size": 28120,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_vendor/three@0.187.0/three.core.js": {
+      "path": "site/landing-assets/3d-games/_vendor/three@0.187.0/three.core.js",
+      "content_type": "text/javascript",
+      "size": 390810,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/fonts/zcool-kuaile.woff2": {
+      "path": "site/landing-assets/3d-games/stage-choreo/latest/fonts/zcool-kuaile.woff2",
+      "content_type": "font/woff2",
+      "size": 38188,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/models/footlight.glb": {
+      "path": "site/landing-assets/3d-games/stage-choreo/latest/models/footlight.glb",
+      "content_type": "model/gltf-binary",
+      "size": 44468,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/models/hiphop.glb": {
+      "path": "site/landing-assets/3d-games/stage-choreo/latest/models/hiphop.glb",
+      "content_type": "model/gltf-binary",
+      "size": 156768,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/models/easel.glb": {
+      "path": "site/landing-assets/3d-games/stage-choreo/latest/models/easel.glb",
+      "content_type": "model/gltf-binary",
+      "size": 62504,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/models/seat.glb": {
+      "path": "site/landing-assets/3d-games/stage-choreo/latest/models/seat.glb",
+      "content_type": "model/gltf-binary",
+      "size": 74492,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/models/spotlight.glb": {
+      "path": "site/landing-assets/3d-games/stage-choreo/latest/models/spotlight.glb",
+      "content_type": "model/gltf-binary",
+      "size": 125148,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/models/kid.glb": {
+      "path": "site/landing-assets/3d-games/stage-choreo/latest/models/kid.glb",
+      "content_type": "model/gltf-binary",
+      "size": 119144,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/models/mirrorball.glb": {
+      "path": "site/landing-assets/3d-games/stage-choreo/latest/models/mirrorball.glb",
+      "content_type": "model/gltf-binary",
+      "size": 148172,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/models/rack.glb": {
+      "path": "site/landing-assets/3d-games/stage-choreo/latest/models/rack.glb",
+      "content_type": "model/gltf-binary",
+      "size": 95328,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/models/bouquet.glb": {
+      "path": "site/landing-assets/3d-games/stage-choreo/latest/models/bouquet.glb",
+      "content_type": "model/gltf-binary",
+      "size": 83060,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/models/ballerina.glb": {
+      "path": "site/landing-assets/3d-games/stage-choreo/latest/models/ballerina.glb",
+      "content_type": "model/gltf-binary",
+      "size": 141704,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/models/audience-anims.glb": {
+      "path": "site/landing-assets/3d-games/stage-choreo/latest/models/audience-anims.glb",
+      "content_type": "model/gltf-binary",
+      "size": 100916,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/models/grandpa.glb": {
+      "path": "site/landing-assets/3d-games/stage-choreo/latest/models/grandpa.glb",
+      "content_type": "model/gltf-binary",
+      "size": 107832,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/models/musicstand.glb": {
+      "path": "site/landing-assets/3d-games/stage-choreo/latest/models/musicstand.glb",
+      "content_type": "model/gltf-binary",
+      "size": 77136,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/models/prompter.glb": {
+      "path": "site/landing-assets/3d-games/stage-choreo/latest/models/prompter.glb",
+      "content_type": "model/gltf-binary",
+      "size": 97712,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/models/proscenium.glb": {
+      "path": "site/landing-assets/3d-games/stage-choreo/latest/models/proscenium.glb",
+      "content_type": "model/gltf-binary",
+      "size": 222008,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/models/disco.glb": {
+      "path": "site/landing-assets/3d-games/stage-choreo/latest/models/disco.glb",
+      "content_type": "model/gltf-binary",
+      "size": 165444,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/models/curtain.glb": {
+      "path": "site/landing-assets/3d-games/stage-choreo/latest/models/curtain.glb",
+      "content_type": "model/gltf-binary",
+      "size": 191724,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/stage-choreo/latest/models/anims.glb": {
+      "path": "site/landing-assets/3d-games/stage-choreo/latest/models/anims.glb",
+      "content_type": "model/gltf-binary",
+      "size": 464564,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

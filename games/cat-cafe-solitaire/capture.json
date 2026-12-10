@@ -1,0 +1,108 @@
+{
+  "url": "https://cdn.meshy.cn/landing-assets/3d-games/cat-cafe-solitaire/latest/index.html?lang=zh",
+  "final_url": "https://cdn.meshy.cn/landing-assets/3d-games/cat-cafe-solitaire/latest/index.html?lang=zh",
+  "slug": "cat-cafe-solitaire",
+  "title": "猫咪咖啡馆纸牌",
+  "description": "",
+  "captured_at": "2026-12-09T22:06:46.355715+00:00",
+  "assets": {
+    "https://cdn.meshy.cn/landing-assets/3d-games/cat-cafe-solitaire/latest/index.html?lang=zh": {
+      "path": "index__q_lang_zh.html",
+      "content_type": "text/html",
+      "size": 8659,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_site/latest/inject.js": {
+      "path": "site/landing-assets/3d-games/_site/latest/inject.js",
+      "content_type": "text/javascript",
+      "size": 8218,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/cat-cafe-solitaire/latest/assets/index-B5pwdUzo.css": {
+      "path": "site/landing-assets/3d-games/cat-cafe-solitaire/latest/assets/index-B5pwdUzo.css",
+      "content_type": "text/css",
+      "size": 9715,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/cat-cafe-solitaire/latest/assets/index-Y5_FhKWu.js": {
+      "path": "site/landing-assets/3d-games/cat-cafe-solitaire/latest/assets/index-Y5_FhKWu.js",
+      "content_type": "text/javascript",
+      "size": 122687,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_vendor/three@0.187.0/three.webgpu.js": {
+      "path": "site/landing-assets/3d-games/_vendor/three@0.187.0/three.webgpu.js",
+      "content_type": "text/javascript",
+      "size": 444452,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_vendor/three@0.187.0/three.core.js": {
+      "path": "site/landing-assets/3d-games/_vendor/three@0.187.0/three.core.js",
+      "content_type": "text/javascript",
+      "size": 390810,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_vendor/three@0.187.0/three.tsl.js": {
+      "path": "site/landing-assets/3d-games/_vendor/three@0.187.0/three.tsl.js",
+      "content_type": "text/javascript",
+      "size": 311122,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/cat-cafe-solitaire/latest/fonts/fredoka.woff2": {
+      "path": "site/landing-assets/3d-games/cat-cafe-solitaire/latest/fonts/fredoka.woff2",
+      "content_type": "font/woff2",
+      "size": 27880,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/cat-cafe-solitaire/latest/models/cat_tree.glb": {
+      "path": "site/landing-assets/3d-games/cat-cafe-solitaire/latest/models/cat_tree.glb",
+      "content_type": "model/gltf-binary",
+      "size": 77332,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/cat-cafe-solitaire/latest/models/lamp.glb": {
+      "path": "site/landing-assets/3d-games/cat-cafe-solitaire/latest/models/lamp.glb",
+      "content_type": "model/gltf-binary",
+      "size": 70236,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/cat-cafe-solitaire/latest/models/teacup.glb": {
+      "path": "site/landing-assets/3d-games/cat-cafe-solitaire/latest/models/teacup.glb",
+      "content_type": "model/gltf-binary",
+      "size": 80884,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/cat-cafe-solitaire/latest/models/calico.glb": {
+      "path": "site/landing-assets/3d-games/cat-cafe-solitaire/latest/models/calico.glb",
+      "content_type": "model/gltf-binary",
+      "size": 88912,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/cat-cafe-solitaire/latest/models/pastry_stand.glb": {
+      "path": "site/landing-assets/3d-games/cat-cafe-solitaire/latest/models/pastry_stand.glb",
+      "content_type": "model/gltf-binary",
+      "size": 79640,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/cat-cafe-solitaire/latest/models/barista.glb": {
+      "path": "site/landing-assets/3d-games/cat-cafe-solitaire/latest/models/barista.glb",
+      "content_type": "model/gltf-binary",
+      "size": 490836,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/cat-cafe-solitaire/latest/courts.webp": {
+      "path": "site/landing-assets/3d-games/cat-cafe-solitaire/latest/courts.webp",
+      "content_type": "image/webp",
+      "size": 105638,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/cat-cafe-solitaire/latest/assets/dealer-worker-EqNl0Cxa.js": {
+      "path": "site/landing-assets/3d-games/cat-cafe-solitaire/latest/assets/dealer-worker-EqNl0Cxa.js",
+      "content_type": "text/javascript",
+      "size": 4051,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

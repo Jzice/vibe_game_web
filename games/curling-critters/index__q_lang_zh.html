@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+  <meta name="robots" content="noindex, indexifembedded">
+
+
+
+  <meta charset="utf-8" /><script src="./site/landing-assets/3d-games/_site/latest/inject.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title data-zh="冰壶小动物">Curling Critters</title>
+  <style>@font-face{font-family:Fredoka;src:url(./site/landing-assets/3d-games/curling-critters/latest/fonts/fredoka.woff2)format("woff2");font-weight:400 700;font-display:swap}@font-face{font-family:ZCOOL KuaiLe;src:url(./site/landing-assets/3d-games/curling-critters/latest/fonts/zcool-kuaile.woff2)format("woff2");font-display:swap}</style>
+  <script type="importmap">{
+  "imports": {
+    "three": "./site/landing-assets/3d-games/_vendor/three@0.187.0/three.webgpu.js",
+    "three/webgpu": "./site/landing-assets/3d-games/_vendor/three@0.187.0/three.webgpu.js",
+    "three/tsl": "./site/landing-assets/3d-games/_vendor/three@0.187.0/three.tsl.js",
+    "cannon-es": "../../_vendor/cannon-es@0.20.0/cannon-es.js",
+    "rapier": "../../_vendor/rapier3d-compat@0.21.0/rapier.mjs",
+    "postprocessing": "../../_vendor/postprocessing@6.39.6/index.js",
+    "n8ao": "../../_vendor/n8ao@2.0.1/N8AO.js",
+    "three/examples/jsm/postprocessing/Pass.js": "../../_vendor/three@0.187.0/Pass.js"
+  }
+}</script>
+  <script type="module" crossorigin src="./site/landing-assets/3d-games/curling-critters/latest/assets/index-BzKc8rwq.js"></script>
+  <link rel="stylesheet" crossorigin href="./site/landing-assets/3d-games/curling-critters/latest/assets/index-D5asZVQw.css">
+</head>
+<body>
+  <div id="loading">
+    <div class="sign">
+      <h1 class="logo"><span data-zh="冰壶小动物">Curling Critters</span></h1>
+      <div class="load-track"><i id="load-bar"></i></div>
+      <small id="load-text" data-zh="正在加载…">Loading…</small>
+    </div>
+  </div>
+
+  <div id="hud" hidden>
+    <div id="board">
+      <div class="team blue"><b class="name" data-zh="蓝围巾">Blue</b><span class="pts" id="pts-blue">0</span><div class="dots" id="dots-blue"></div></div>
+      <div class="mid"><small id="end-label"></small><span id="turn-label"></span><em id="lying"></em></div>
+      <div class="team red"><b class="name" data-zh="红围巾">Red</b><span class="pts" id="pts-red">0</span><div class="dots" id="dots-red"></div></div>
+    </div>
+    <div id="tools">
+      <button id="btn-sound" class="icon" title="Sound" data-zh-title="音效"><svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6L8 10H4Zm12-1a4 4 0 0 1 0 6m2-9a8 8 0 0 1 0 12" /></svg></button>
+      <button id="btn-pause" class="icon" title="Pause (Esc)" data-zh-title="暂停（Esc）"><svg viewBox="0 0 24 24"><path d="M9 5v14M15 5v14" /></svg></button>
+    </div>
+    <div id="roster" hidden></div>
+    <div id="meter" hidden><div class="fill" id="meter-fill"></div><div class="band" id="meter-band"><span data-zh="大本营">House</span></div><small id="meter-label"></small></div>
+    <button id="skill-btn" hidden></button>
+    <div id="hint" role="status"></div>
+  </div>
+
+  <div id="banner"><span></span></div>
+
+  <div id="title" class="overlay" hidden>
+    <div class="panel">
+      <h1 class="logo"><span data-zh="冰壶小动物">Curling Critters</span></h1>
+      <p class="sub" data-zh="冬日庙会的冰湖上，蓝围巾队和红围巾队轮流把小动物滑向靶心。">At the winter festival, two teams of scarf-wearing critters take turns sliding toward the target on a frozen lake.</p>
+      <ol class="how">
+        <li><b data-zh="往后拉">Pull back</b><span data-zh="按住往后拖，松手就滑出去。拉得越远，滑得越远。">Drag back and let go. The farther you pull, the farther it slides.</span></li>
+        <li><b data-zh="点一下">Tap</b><span data-zh="滑行中点一下屏幕，用出它的技能。">Tap while it slides to use its skill.</span></li>
+        <li><b data-zh="抢靶心">Claim the target</b><span data-zh="每局结束时，离靶心最近的一队得分。">After each end, the team nearest the centre scores.</span></li>
+      </ol>
+      <div class="group">
+        <b data-zh="对手">Rival</b>
+        <div class="chips" id="opt-level">
+          <button data-v="0" data-zh="轻松">Easy</button>
+          <button data-v="1" data-zh="普通">Normal</button>
+          <button data-v="2" data-zh="高手">Hard</button>
+        </div>
+      </div>
+      <div class="actions"><button id="btn-play" class="primary" data-zh="开始比赛">Play</button></div>
+    </div>
+  </div>
+
+  <div id="end-panel" class="overlay soft" hidden>
+    <div class="panel small">
+      <h2 id="end-title"></h2>
+      <table class="scores" id="end-table"></table>
+      <div class="actions"><button id="btn-next" class="primary" data-zh="下一局">Next end</button></div>
+    </div>
+  </div>
+
+  <div id="pause" class="overlay" hidden>
+    <div class="panel small">
+      <h2 data-zh="暂停">Paused</h2>
+      <div class="actions column">
+        <button id="btn-resume" class="primary" data-zh="继续">Resume</button>
+        <button id="btn-restart" data-zh="重新开始">Restart match</button>
+        <button id="btn-quit" class="ghost" data-zh="回到标题">Back to title</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="result" class="overlay" hidden>
+    <div class="panel">
+      <h1 class="logo small"><span id="result-title"></span></h1>
+      <p class="sub" id="result-sub"></p>
+      <table class="scores" id="result-table"></table>
+      <div class="actions">
+        <button id="btn-again" class="primary" data-zh="再来一场">Play again</button>
+        <button id="btn-home" class="ghost" data-zh="回到标题">Title</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,108 @@
+{
+  "url": "https://cdn.meshy.cn/landing-assets/3d-games/jelly-block-puzzle/latest/index.html?lang=zh",
+  "final_url": "https://cdn.meshy.cn/landing-assets/3d-games/jelly-block-puzzle/latest/index.html?lang=zh",
+  "slug": "jelly-block-puzzle",
+  "title": "果冻方块工厂",
+  "description": "",
+  "captured_at": "2026-12-09T22:06:00.480921+00:00",
+  "assets": {
+    "https://cdn.meshy.cn/landing-assets/3d-games/jelly-block-puzzle/latest/index.html?lang=zh": {
+      "path": "index__q_lang_zh.html",
+      "content_type": "text/html",
+      "size": 2712,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/jelly-block-puzzle/latest/assets/index-DQnUhUmS.css": {
+      "path": "site/landing-assets/3d-games/jelly-block-puzzle/latest/assets/index-DQnUhUmS.css",
+      "content_type": "text/css",
+      "size": 6662,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_site/latest/inject.js": {
+      "path": "site/landing-assets/3d-games/_site/latest/inject.js",
+      "content_type": "text/javascript",
+      "size": 8218,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/jelly-block-puzzle/latest/assets/index-DPP-e1ut.js": {
+      "path": "site/landing-assets/3d-games/jelly-block-puzzle/latest/assets/index-DPP-e1ut.js",
+      "content_type": "text/javascript",
+      "size": 122389,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_vendor/three@0.187.0/three.tsl.js": {
+      "path": "site/landing-assets/3d-games/_vendor/three@0.187.0/three.tsl.js",
+      "content_type": "text/javascript",
+      "size": 311122,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_vendor/three@0.187.0/three.webgpu.js": {
+      "path": "site/landing-assets/3d-games/_vendor/three@0.187.0/three.webgpu.js",
+      "content_type": "text/javascript",
+      "size": 444452,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_vendor/three@0.187.0/three.core.js": {
+      "path": "site/landing-assets/3d-games/_vendor/three@0.187.0/three.core.js",
+      "content_type": "text/javascript",
+      "size": 390810,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/jelly-block-puzzle/latest/models/arm.glb": {
+      "path": "site/landing-assets/3d-games/jelly-block-puzzle/latest/models/arm.glb",
+      "content_type": "model/gltf-binary",
+      "size": 101328,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/jelly-block-puzzle/latest/models/jar.glb": {
+      "path": "site/landing-assets/3d-games/jelly-block-puzzle/latest/models/jar.glb",
+      "content_type": "model/gltf-binary",
+      "size": 72828,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/jelly-block-puzzle/latest/models/candy.glb": {
+      "path": "site/landing-assets/3d-games/jelly-block-puzzle/latest/models/candy.glb",
+      "content_type": "model/gltf-binary",
+      "size": 35492,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/jelly-block-puzzle/latest/models/lamp.glb": {
+      "path": "site/landing-assets/3d-games/jelly-block-puzzle/latest/models/lamp.glb",
+      "content_type": "model/gltf-binary",
+      "size": 38044,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/jelly-block-puzzle/latest/models/robot.glb": {
+      "path": "site/landing-assets/3d-games/jelly-block-puzzle/latest/models/robot.glb",
+      "content_type": "model/gltf-binary",
+      "size": 118540,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/jelly-block-puzzle/latest/models/gumball.glb": {
+      "path": "site/landing-assets/3d-games/jelly-block-puzzle/latest/models/gumball.glb",
+      "content_type": "model/gltf-binary",
+      "size": 83232,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/jelly-block-puzzle/latest/models/lollipop.glb": {
+      "path": "site/landing-assets/3d-games/jelly-block-puzzle/latest/models/lollipop.glb",
+      "content_type": "model/gltf-binary",
+      "size": 41392,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/jelly-block-puzzle/latest/fonts/fredoka.woff2": {
+      "path": "site/landing-assets/3d-games/jelly-block-puzzle/latest/fonts/fredoka.woff2",
+      "content_type": "font/woff2",
+      "size": 27880,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/jelly-block-puzzle/latest/fonts/zcool-kuaile.woff2": {
+      "path": "site/landing-assets/3d-games/jelly-block-puzzle/latest/fonts/zcool-kuaile.woff2",
+      "content_type": "font/woff2",
+      "size": 19732,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

@@ -1,0 +1,276 @@
+{
+  "url": "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/index.html?lang=zh",
+  "final_url": "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/index.html?lang=zh",
+  "slug": "disguise-seek",
+  "title": "变身捉迷藏",
+  "description": "",
+  "captured_at": "2026-12-09T21:59:20.579170+00:00",
+  "assets": {
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/index.html?lang=zh": {
+      "path": "index__q_lang_zh.html",
+      "content_type": "text/html",
+      "size": 5998,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/assets/index-DvMRQ9S4.css": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/assets/index-DvMRQ9S4.css",
+      "content_type": "text/css",
+      "size": 14601,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_site/latest/inject.js": {
+      "path": "site/landing-assets/3d-games/_site/latest/inject.js",
+      "content_type": "text/javascript",
+      "size": 8218,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/assets/index-Dxmf-k3F.js": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/assets/index-Dxmf-k3F.js",
+      "content_type": "text/javascript",
+      "size": 1045103,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/fonts/patrick-hand.woff2": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/fonts/patrick-hand.woff2",
+      "content_type": "font/woff2",
+      "size": 30232,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/fonts/zcool-kuaile.woff2": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/fonts/zcool-kuaile.woff2",
+      "content_type": "font/woff2",
+      "size": 38032,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/vase.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/vase.glb",
+      "content_type": "model/gltf-binary",
+      "size": 108552,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/potted-plant.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/potted-plant.glb",
+      "content_type": "model/gltf-binary",
+      "size": 71284,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/side-table.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/side-table.glb",
+      "content_type": "model/gltf-binary",
+      "size": 49764,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/picture-frame.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/picture-frame.glb",
+      "content_type": "model/gltf-binary",
+      "size": 60008,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/book-stack.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/book-stack.glb",
+      "content_type": "model/gltf-binary",
+      "size": 79216,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/boots.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/boots.glb",
+      "content_type": "model/gltf-binary",
+      "size": 62600,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/cushion.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/cushion.glb",
+      "content_type": "model/gltf-binary",
+      "size": 50100,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/sofa.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/sofa.glb",
+      "content_type": "model/gltf-binary",
+      "size": 112012,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/table-lamp.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/table-lamp.glb",
+      "content_type": "model/gltf-binary",
+      "size": 105996,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/armchair.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/armchair.glb",
+      "content_type": "model/gltf-binary",
+      "size": 73596,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/floor-lamp.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/floor-lamp.glb",
+      "content_type": "model/gltf-binary",
+      "size": 86616,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/fish-tank.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/fish-tank.glb",
+      "content_type": "model/gltf-binary",
+      "size": 94584,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/umbrella.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/umbrella.glb",
+      "content_type": "model/gltf-binary",
+      "size": 107796,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/mom.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/mom.glb",
+      "content_type": "model/gltf-binary",
+      "size": 150136,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/sprite.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/sprite.glb",
+      "content_type": "model/gltf-binary",
+      "size": 98252,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/coat-rack.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/coat-rack.glb",
+      "content_type": "model/gltf-binary",
+      "size": 79904,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/fan.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/fan.glb",
+      "content_type": "model/gltf-binary",
+      "size": 79848,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/guitar.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/guitar.glb",
+      "content_type": "model/gltf-binary",
+      "size": 101868,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/bookshelf.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/bookshelf.glb",
+      "content_type": "model/gltf-binary",
+      "size": 221444,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/anims.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/anims.glb",
+      "content_type": "model/gltf-binary",
+      "size": 287648,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/bed.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/bed.glb",
+      "content_type": "model/gltf-binary",
+      "size": 119144,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/brother.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/brother.glb",
+      "content_type": "model/gltf-binary",
+      "size": 145232,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/kitchen-counter.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/kitchen-counter.glb",
+      "content_type": "model/gltf-binary",
+      "size": 118828,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/dog.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/dog.glb",
+      "content_type": "model/gltf-binary",
+      "size": 81864,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/soccer-ball.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/soccer-ball.glb",
+      "content_type": "model/gltf-binary",
+      "size": 54264,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/alarm-clock.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/alarm-clock.glb",
+      "content_type": "model/gltf-binary",
+      "size": 82364,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/cooking-pot.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/cooking-pot.glb",
+      "content_type": "model/gltf-binary",
+      "size": 69488,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/kettle.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/kettle.glb",
+      "content_type": "model/gltf-binary",
+      "size": 84536,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/desk.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/desk.glb",
+      "content_type": "model/gltf-binary",
+      "size": 103768,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/cake.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/cake.glb",
+      "content_type": "model/gltf-binary",
+      "size": 83892,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/teddy.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/teddy.glb",
+      "content_type": "model/gltf-binary",
+      "size": 62968,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/dining-table.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/dining-table.glb",
+      "content_type": "model/gltf-binary",
+      "size": 153752,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/sister.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/sister.glb",
+      "content_type": "model/gltf-binary",
+      "size": 155680,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/basket.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/basket.glb",
+      "content_type": "model/gltf-binary",
+      "size": 117460,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/trash-can.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/trash-can.glb",
+      "content_type": "model/gltf-binary",
+      "size": 77564,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/globe.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/globe.glb",
+      "content_type": "model/gltf-binary",
+      "size": 83744,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/dad.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/dad.glb",
+      "content_type": "model/gltf-binary",
+      "size": 142952,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/disguise-seek/latest/models/toy-car.glb": {
+      "path": "site/landing-assets/3d-games/disguise-seek/latest/models/toy-car.glb",
+      "content_type": "model/gltf-binary",
+      "size": 78764,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

@@ -1,0 +1,498 @@
+{
+  "url": "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/index.html?lang=zh",
+  "final_url": "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/index.html?lang=zh",
+  "slug": "drowning-signal",
+  "title": "回头无岸",
+  "description": "",
+  "captured_at": "2026-12-09T22:03:25.344488+00:00",
+  "assets": {
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/index.html?lang=zh": {
+      "path": "index__q_lang_zh.html",
+      "content_type": "text/html",
+      "size": 14552,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_site/latest/inject.js": {
+      "path": "site/landing-assets/3d-games/_site/latest/inject.js",
+      "content_type": "text/javascript",
+      "size": 8218,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/build.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/build.webp",
+      "content_type": "image/webp",
+      "size": 5520,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/stamina.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/stamina.webp",
+      "content_type": "image/webp",
+      "size": 4472,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/hunger.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/hunger.webp",
+      "content_type": "image/webp",
+      "size": 5746,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/helm.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/helm.webp",
+      "content_type": "image/webp",
+      "size": 9366,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/sleep.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/sleep.webp",
+      "content_type": "image/webp",
+      "size": 7152,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/rain.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/rain.webp",
+      "content_type": "image/webp",
+      "size": 5968,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/bandage.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/bandage.webp",
+      "content_type": "image/webp",
+      "size": 7084,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/temp.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/temp.webp",
+      "content_type": "image/webp",
+      "size": 3980,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/perks/nightVision.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/perks/nightVision.webp",
+      "content_type": "image/webp",
+      "size": 9196,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/eat.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/eat.webp",
+      "content_type": "image/webp",
+      "size": 7888,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/raft.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/raft.webp",
+      "content_type": "image/webp",
+      "size": 6828,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/douse.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/douse.webp",
+      "content_type": "image/webp",
+      "size": 8170,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/plank.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/plank.webp",
+      "content_type": "image/webp",
+      "size": 6694,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/pack.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/pack.webp",
+      "content_type": "image/webp",
+      "size": 10266,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/clothes.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/clothes.webp",
+      "content_type": "image/webp",
+      "size": 7594,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/assets/index-DQFbIrJ1.css": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/assets/index-DQFbIrJ1.css",
+      "content_type": "text/css",
+      "size": 45752,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/health.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/health.webp",
+      "content_type": "image/webp",
+      "size": 4070,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/assets/index-BiSd_3lw.js": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/assets/index-BiSd_3lw.js",
+      "content_type": "text/javascript",
+      "size": 1256616,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/ui/grain.svg": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/ui/grain.svg",
+      "content_type": "image/svg+xml",
+      "size": 310,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/oar.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/oar.glb",
+      "content_type": "model/gltf-binary",
+      "size": 52288,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/crate.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/crate.glb",
+      "content_type": "model/gltf-binary",
+      "size": 38408,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/tile.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/tile.glb",
+      "content_type": "model/gltf-binary",
+      "size": 73840,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/net.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/net.glb",
+      "content_type": "model/gltf-binary",
+      "size": 72004,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/bench3.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/bench3.glb",
+      "content_type": "model/gltf-binary",
+      "size": 73392,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/campfire.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/campfire.glb",
+      "content_type": "model/gltf-binary",
+      "size": 92788,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/stone.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/stone.glb",
+      "content_type": "model/gltf-binary",
+      "size": 33404,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/shark.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/shark.glb",
+      "content_type": "model/gltf-binary",
+      "size": 86880,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/coconut.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/coconut.glb",
+      "content_type": "model/gltf-binary",
+      "size": 33244,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/bench1.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/bench1.glb",
+      "content_type": "model/gltf-binary",
+      "size": 60160,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/bench2.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/bench2.glb",
+      "content_type": "model/gltf-binary",
+      "size": 74396,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/deck.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/deck.glb",
+      "content_type": "model/gltf-binary",
+      "size": 68660,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/roof.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/roof.glb",
+      "content_type": "model/gltf-binary",
+      "size": 74940,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/lantern.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/lantern.glb",
+      "content_type": "model/gltf-binary",
+      "size": 47700,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/lighthouse.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/lighthouse.glb",
+      "content_type": "model/gltf-binary",
+      "size": 87508,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/player.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/player.glb",
+      "content_type": "model/gltf-binary",
+      "size": 151824,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/spikes.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/spikes.glb",
+      "content_type": "model/gltf-binary",
+      "size": 74944,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/wall.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/wall.glb",
+      "content_type": "model/gltf-binary",
+      "size": 67760,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/gull.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/gull.glb",
+      "content_type": "model/gltf-binary",
+      "size": 39296,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/bottle.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/bottle.glb",
+      "content_type": "model/gltf-binary",
+      "size": 35748,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/rack.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/rack.glb",
+      "content_type": "model/gltf-binary",
+      "size": 83344,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/cultist.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/cultist.glb",
+      "content_type": "model/gltf-binary",
+      "size": 150892,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/planks.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/planks.glb",
+      "content_type": "model/gltf-binary",
+      "size": 38456,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/sailor.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/sailor.glb",
+      "content_type": "model/gltf-binary",
+      "size": 101060,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/buoy.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/buoy.glb",
+      "content_type": "model/gltf-binary",
+      "size": 62484,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/fish.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/fish.glb",
+      "content_type": "model/gltf-binary",
+      "size": 38860,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/cistern.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/cistern.glb",
+      "content_type": "model/gltf-binary",
+      "size": 64928,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/barrel.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/barrel.glb",
+      "content_type": "model/gltf-binary",
+      "size": 31064,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/helm.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/helm.glb",
+      "content_type": "model/gltf-binary",
+      "size": 82312,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/cultraft.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/cultraft.glb",
+      "content_type": "model/gltf-binary",
+      "size": 65528,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/hook.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/hook.glb",
+      "content_type": "model/gltf-binary",
+      "size": 31460,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/shade.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/shade.glb",
+      "content_type": "model/gltf-binary",
+      "size": 72868,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/carpenter.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/carpenter.glb",
+      "content_type": "model/gltf-binary",
+      "size": 145804,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/island.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/island.glb",
+      "content_type": "model/gltf-binary",
+      "size": 55392,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/anims2.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/anims2.glb",
+      "content_type": "model/gltf-binary",
+      "size": 146736,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/wreck.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/wreck.glb",
+      "content_type": "model/gltf-binary",
+      "size": 64980,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/sail.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/sail.glb",
+      "content_type": "model/gltf-binary",
+      "size": 73584,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/fisherman.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/fisherman.glb",
+      "content_type": "model/gltf-binary",
+      "size": 107848,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/anims.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/anims.glb",
+      "content_type": "model/gltf-binary",
+      "size": 199524,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/cloth.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/cloth.webp",
+      "content_type": "image/webp",
+      "size": 6298,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/rope.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/rope.webp",
+      "content_type": "image/webp",
+      "size": 8448,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/stone.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/stone.webp",
+      "content_type": "image/webp",
+      "size": 6078,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/fishDried.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/fishDried.webp",
+      "content_type": "image/webp",
+      "size": 5422,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/fishCooked.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/fishCooked.webp",
+      "content_type": "image/webp",
+      "size": 5380,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/coconut.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/coconut.webp",
+      "content_type": "image/webp",
+      "size": 9478,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/fish.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/fish.webp",
+      "content_type": "image/webp",
+      "size": 5074,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/icons/scrap.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/icons/scrap.webp",
+      "content_type": "image/webp",
+      "size": 5676,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/story/2.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/story/2.webp",
+      "content_type": "image/webp",
+      "size": 277964,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/story/5.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/story/5.webp",
+      "content_type": "image/webp",
+      "size": 312548,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/story/4.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/story/4.webp",
+      "content_type": "image/webp",
+      "size": 487482,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/story/1.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/story/1.webp",
+      "content_type": "image/webp",
+      "size": 315842,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/story/3.webp": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/story/3.webp",
+      "content_type": "image/webp",
+      "size": 479608,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/radio.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/radio.glb",
+      "content_type": "model/gltf-binary",
+      "size": 26560,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/tentacle.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/tentacle.glb",
+      "content_type": "model/gltf-binary",
+      "size": 126916,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/gramophone.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/gramophone.glb",
+      "content_type": "model/gltf-binary",
+      "size": 135368,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/haven.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/haven.glb",
+      "content_type": "model/gltf-binary",
+      "size": 240020,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/watcher.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/watcher.glb",
+      "content_type": "model/gltf-binary",
+      "size": 186840,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/ballista.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/ballista.glb",
+      "content_type": "model/gltf-binary",
+      "size": 159128,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/skeleton.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/skeleton.glb",
+      "content_type": "model/gltf-binary",
+      "size": 160436,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/drowning-signal/latest/models/creature.glb": {
+      "path": "site/landing-assets/3d-games/drowning-signal/latest/models/creature.glb",
+      "content_type": "model/gltf-binary",
+      "size": 134500,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+  <meta name="robots" content="noindex, indexifembedded">
+
+
+
+  <meta charset="utf-8" /><script src="./site/landing-assets/3d-games/_site/latest/inject.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <title data-zh="小小王国棋">Little Kingdom Chess</title>
+  <style>@font-face{font-family:LXGW WenKai;src:url(./site/landing-assets/3d-games/little-kingdom-chess/latest/fonts/lxgw-wenkai.woff2)format("woff2");font-display:swap}</style>
+  <script type="importmap">{
+  "imports": {
+    "three": "./site/landing-assets/3d-games/_vendor/three@0.187.0/three.webgpu.js",
+    "three/webgpu": "./site/landing-assets/3d-games/_vendor/three@0.187.0/three.webgpu.js",
+    "three/tsl": "./site/landing-assets/3d-games/_vendor/three@0.187.0/three.tsl.js",
+    "cannon-es": "../../_vendor/cannon-es@0.20.0/cannon-es.js",
+    "rapier": "../../_vendor/rapier3d-compat@0.21.0/rapier.mjs",
+    "postprocessing": "../../_vendor/postprocessing@6.39.6/index.js",
+    "n8ao": "../../_vendor/n8ao@2.0.1/N8AO.js",
+    "three-mesh-bvh": "../../_vendor/three-mesh-bvh@0.9.18/index.module.js",
+    "phaser": "../../_vendor/phaser@4.2.1/phaser.esm.js",
+    "@colyseus/sdk": "../../_vendor/sdk@0.18.9/index.mjs",
+    "three/examples/jsm/postprocessing/Pass.js": "../../_vendor/three@0.187.0/Pass.js"
+  }
+}</script>
+  <script type="module" crossorigin src="./site/landing-assets/3d-games/little-kingdom-chess/latest/assets/index-D2xsL3Be.js"></script>
+  <link rel="stylesheet" crossorigin href="./site/landing-assets/3d-games/little-kingdom-chess/latest/assets/index-Cuuh78IJ.css">
+</head>
+<body>
+  <div id="loading">
+    <h1 class="logo" data-zh="小小王国棋">Little Kingdom Chess</h1>
+    <div class="load-track"><i id="load-bar"></i></div>
+    <small id="load-text" data-zh="正在加载…">Loading…</small>
+  </div>
+
+  <div id="hud" hidden>
+    <div id="turn" class="pill"><i class="dot"></i><span id="turn-text"></span></div>
+    <div id="tools">
+      <button id="btn-undo" class="icon" title="Undo" data-zh-title="悔棋"><svg viewBox="0 0 24 24"><path d="M9 7 4 12l5 5M4 12h11a5 5 0 0 1 0 10h-3" /></svg></button>
+      <button id="btn-flip" class="icon" title="Turn the board" data-zh-title="转动视角"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-14 5.3M4 12a8 8 0 0 1 14-5.3M18 3v4h-4M6 21v-4h4" /></svg></button>
+      <button id="btn-cine" class="icon" title="Close-up camera on captures" data-zh-title="吃子时镜头特写"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="13" height="10" rx="2" /><path d="m16 11 5-3v8l-5-3" /></svg></button>
+      <button id="btn-sound" class="icon" title="Sound" data-zh-title="音效"><svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6L8 10H4Zm12-1a4 4 0 0 1 0 6m2-9a8 8 0 0 1 0 12" /></svg></button>
+      <button id="btn-music" class="icon" title="Music" data-zh-title="音乐"><svg viewBox="0 0 24 24"><path d="M9 18V6l10-2v12" /><circle cx="6.5" cy="18" r="2.5" /><circle cx="16.5" cy="16" r="2.5" /></svg></button>
+      <button id="btn-menu" class="icon" title="Menu" data-zh-title="菜单"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" /></svg></button>
+    </div>
+    <div id="trays">
+      <div class="tray" id="tray-w"></div>
+      <div class="tray" id="tray-b"></div>
+    </div>
+    <div id="log" hidden>
+      <button id="log-head" title="Show or hide the moves" data-zh-title="展开或收起棋谱"><b data-zh="棋谱">Moves</b><span id="log-count"></span><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></svg></button>
+      <ol id="moves"></ol>
+    </div>
+  </div>
+
+  <div id="banner"><span></span></div>
+  <div id="hint" role="status"></div>
+
+  <div id="menu" class="overlay" hidden>
+    <div class="panel">
+      <h1 class="logo" data-zh="小小王国棋">Little Kingdom Chess</h1>
+      <p class="sub" data-zh="会动的国际象棋：小兵列队行军，骑士策马飞奔，法师挥杖施法。">A chess set that comes alive: soldiers march, knights gallop, wizards cast spells.</p>
+      <div class="group">
+        <b data-zh="对手">Opponent</b>
+        <div class="chips" id="opt-mode">
+          <button data-v="ai" data-zh="电脑">Computer</button>
+          <button data-v="local" data-zh="双人同屏">Two players</button>
+        </div>
+      </div>
+      <div class="group ai-only">
+        <b data-zh="难度">Difficulty</b>
+        <div class="chips" id="opt-level">
+          <button data-v="0" data-zh="轻松">Easy</button>
+          <button data-v="1" data-zh="普通">Normal</button>
+          <button data-v="2" data-zh="困难">Hard</button>
+        </div>
+      </div>
+      <div class="group ai-only">
+        <b data-zh="你执">You play</b>
+        <div class="chips" id="opt-side">
+          <button data-v="w" data-zh="浅蓝（先走）">Pale blue (first)</button>
+          <button data-v="b" data-zh="深青">Deep teal</button>
+          <button data-v="r" data-zh="随机">Random</button>
+        </div>
+      </div>
+      <div class="actions">
+        <button id="btn-resume" class="ghost" hidden data-zh="继续对局">Resume</button>
+        <button id="btn-start" class="primary" data-zh="开始新对局">New game</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="promo" class="overlay" hidden>
+    <div class="panel">
+      <h2 data-zh="小兵升变为">Promote the soldier to</h2>
+      <div class="chips big" id="promo-pick">
+        <button data-v="q" data-zh="王后">Queen</button>
+        <button data-v="r" data-zh="战车">Chariot</button>
+        <button data-v="b" data-zh="法师">Wizard</button>
+        <button data-v="n" data-zh="骑士">Knight</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="over" class="overlay" hidden>
+    <div class="panel">
+      <h2 id="over-title"></h2>
+      <p id="over-text" class="sub"></p>
+      <div class="actions">
+        <button id="btn-review" class="ghost" data-zh="看看棋盘">Look at the board</button>
+        <button id="btn-again" class="primary" data-zh="再来一局">Play again</button>
+      </div>
+    </div>
+  </div>
+
+  <small id="backend"></small>
+</body>
+</html>

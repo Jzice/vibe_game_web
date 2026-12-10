@@ -1,0 +1,162 @@
+{
+  "url": "https://cdn.meshy.cn/landing-assets/3d-games/curling-critters/latest/index.html?lang=zh",
+  "final_url": "https://cdn.meshy.cn/landing-assets/3d-games/curling-critters/latest/index.html?lang=zh",
+  "slug": "curling-critters",
+  "title": "冰壶小动物",
+  "description": "",
+  "captured_at": "2026-12-09T22:04:21.289486+00:00",
+  "assets": {
+    "https://cdn.meshy.cn/landing-assets/3d-games/curling-critters/latest/index.html?lang=zh": {
+      "path": "index__q_lang_zh.html",
+      "content_type": "text/html",
+      "size": 5464,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/curling-critters/latest/assets/index-BzKc8rwq.js": {
+      "path": "site/landing-assets/3d-games/curling-critters/latest/assets/index-BzKc8rwq.js",
+      "content_type": "text/javascript",
+      "size": 134251,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/curling-critters/latest/assets/index-D5asZVQw.css": {
+      "path": "site/landing-assets/3d-games/curling-critters/latest/assets/index-D5asZVQw.css",
+      "content_type": "text/css",
+      "size": 11669,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_site/latest/inject.js": {
+      "path": "site/landing-assets/3d-games/_site/latest/inject.js",
+      "content_type": "text/javascript",
+      "size": 8218,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_vendor/three@0.187.0/three.tsl.js": {
+      "path": "site/landing-assets/3d-games/_vendor/three@0.187.0/three.tsl.js",
+      "content_type": "text/javascript",
+      "size": 311122,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_vendor/three@0.187.0/three.core.js": {
+      "path": "site/landing-assets/3d-games/_vendor/three@0.187.0/three.core.js",
+      "content_type": "text/javascript",
+      "size": 390810,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_vendor/three@0.187.0/three.webgpu.js": {
+      "path": "site/landing-assets/3d-games/_vendor/three@0.187.0/three.webgpu.js",
+      "content_type": "text/javascript",
+      "size": 444452,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/curling-critters/latest/fonts/fredoka.woff2": {
+      "path": "site/landing-assets/3d-games/curling-critters/latest/fonts/fredoka.woff2",
+      "content_type": "font/woff2",
+      "size": 27880,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/curling-critters/latest/fonts/zcool-kuaile.woff2": {
+      "path": "site/landing-assets/3d-games/curling-critters/latest/fonts/zcool-kuaile.woff2",
+      "content_type": "font/woff2",
+      "size": 26564,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/curling-critters/latest/models/penguin.glb": {
+      "path": "site/landing-assets/3d-games/curling-critters/latest/models/penguin.glb",
+      "content_type": "model/gltf-binary",
+      "size": 149872,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/curling-critters/latest/models/snowman.glb": {
+      "path": "site/landing-assets/3d-games/curling-critters/latest/models/snowman.glb",
+      "content_type": "model/gltf-binary",
+      "size": 90256,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/curling-critters/latest/models/polar-bear.glb": {
+      "path": "site/landing-assets/3d-games/curling-critters/latest/models/polar-bear.glb",
+      "content_type": "model/gltf-binary",
+      "size": 147716,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/curling-critters/latest/models/puffin.glb": {
+      "path": "site/landing-assets/3d-games/curling-critters/latest/models/puffin.glb",
+      "content_type": "model/gltf-binary",
+      "size": 148588,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/curling-critters/latest/models/cocoa-mug.glb": {
+      "path": "site/landing-assets/3d-games/curling-critters/latest/models/cocoa-mug.glb",
+      "content_type": "model/gltf-binary",
+      "size": 32812,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/curling-critters/latest/models/barrel-crates.glb": {
+      "path": "site/landing-assets/3d-games/curling-critters/latest/models/barrel-crates.glb",
+      "content_type": "model/gltf-binary",
+      "size": 88596,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/curling-critters/latest/models/walrus.glb": {
+      "path": "site/landing-assets/3d-games/curling-critters/latest/models/walrus.glb",
+      "content_type": "model/gltf-binary",
+      "size": 118888,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/curling-critters/latest/models/scoreboard.glb": {
+      "path": "site/landing-assets/3d-games/curling-critters/latest/models/scoreboard.glb",
+      "content_type": "model/gltf-binary",
+      "size": 92984,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/curling-critters/latest/models/lantern-post.glb": {
+      "path": "site/landing-assets/3d-games/curling-critters/latest/models/lantern-post.glb",
+      "content_type": "model/gltf-binary",
+      "size": 73552,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/curling-critters/latest/models/snow-fox.glb": {
+      "path": "site/landing-assets/3d-games/curling-critters/latest/models/snow-fox.glb",
+      "content_type": "model/gltf-binary",
+      "size": 101452,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/curling-critters/latest/models/pine-tree.glb": {
+      "path": "site/landing-assets/3d-games/curling-critters/latest/models/pine-tree.glb",
+      "content_type": "model/gltf-binary",
+      "size": 74620,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/curling-critters/latest/models/gift-stall.glb": {
+      "path": "site/landing-assets/3d-games/curling-critters/latest/models/gift-stall.glb",
+      "content_type": "model/gltf-binary",
+      "size": 216480,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/curling-critters/latest/models/cocoa-stall.glb": {
+      "path": "site/landing-assets/3d-games/curling-critters/latest/models/cocoa-stall.glb",
+      "content_type": "model/gltf-binary",
+      "size": 196944,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/curling-critters/latest/models/arctic-hare.glb": {
+      "path": "site/landing-assets/3d-games/curling-critters/latest/models/arctic-hare.glb",
+      "content_type": "model/gltf-binary",
+      "size": 150664,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/curling-critters/latest/models/seal.glb": {
+      "path": "site/landing-assets/3d-games/curling-critters/latest/models/seal.glb",
+      "content_type": "model/gltf-binary",
+      "size": 138136,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/curling-critters/latest/models/snowy-owl.glb": {
+      "path": "site/landing-assets/3d-games/curling-critters/latest/models/snowy-owl.glb",
+      "content_type": "model/gltf-binary",
+      "size": 156376,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

@@ -1,0 +1,150 @@
+{
+  "url": "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/index.html?lang=zh",
+  "final_url": "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/index.html?lang=zh",
+  "slug": "rooftop-threes",
+  "title": "天台三分赛",
+  "description": "",
+  "captured_at": "2026-12-09T22:01:08.955488+00:00",
+  "assets": {
+    "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/index.html?lang=zh": {
+      "path": "index__q_lang_zh.html",
+      "content_type": "text/html",
+      "size": 4113,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/assets/index-DJ36LIAT.css": {
+      "path": "site/landing-assets/3d-games/rooftop-threes/latest/assets/index-DJ36LIAT.css",
+      "content_type": "text/css",
+      "size": 11618,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_site/latest/inject.js": {
+      "path": "site/landing-assets/3d-games/_site/latest/inject.js",
+      "content_type": "text/javascript",
+      "size": 8218,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/assets/index-BhadioR0.js": {
+      "path": "site/landing-assets/3d-games/rooftop-threes/latest/assets/index-BhadioR0.js",
+      "content_type": "text/javascript",
+      "size": 1285124,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/fonts/bungee.woff2": {
+      "path": "site/landing-assets/3d-games/rooftop-threes/latest/fonts/bungee.woff2",
+      "content_type": "font/woff2",
+      "size": 23736,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/fonts/zcool-kuaile.woff2": {
+      "path": "site/landing-assets/3d-games/rooftop-threes/latest/fonts/zcool-kuaile.woff2",
+      "content_type": "font/woff2",
+      "size": 27544,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/models/ball.glb": {
+      "path": "site/landing-assets/3d-games/rooftop-threes/latest/models/ball.glb",
+      "content_type": "model/gltf-binary",
+      "size": 72920,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/models/shooter.glb": {
+      "path": "site/landing-assets/3d-games/rooftop-threes/latest/models/shooter.glb",
+      "content_type": "model/gltf-binary",
+      "size": 206304,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/models/ac.glb": {
+      "path": "site/landing-assets/3d-games/rooftop-threes/latest/models/ac.glb",
+      "content_type": "model/gltf-binary",
+      "size": 55476,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/models/ball-gold.glb": {
+      "path": "site/landing-assets/3d-games/rooftop-threes/latest/models/ball-gold.glb",
+      "content_type": "model/gltf-binary",
+      "size": 75096,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/models/planter.glb": {
+      "path": "site/landing-assets/3d-games/rooftop-threes/latest/models/planter.glb",
+      "content_type": "model/gltf-binary",
+      "size": 86540,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/models/hut.glb": {
+      "path": "site/landing-assets/3d-games/rooftop-threes/latest/models/hut.glb",
+      "content_type": "model/gltf-binary",
+      "size": 96236,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/models/anims.glb": {
+      "path": "site/landing-assets/3d-games/rooftop-threes/latest/models/anims.glb",
+      "content_type": "model/gltf-binary",
+      "size": 268656,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/models/sofa.glb": {
+      "path": "site/landing-assets/3d-games/rooftop-threes/latest/models/sofa.glb",
+      "content_type": "model/gltf-binary",
+      "size": 80280,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/models/water-tower.glb": {
+      "path": "site/landing-assets/3d-games/rooftop-threes/latest/models/water-tower.glb",
+      "content_type": "model/gltf-binary",
+      "size": 142268,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/models/pigeon.glb": {
+      "path": "site/landing-assets/3d-games/rooftop-threes/latest/models/pigeon.glb",
+      "content_type": "model/gltf-binary",
+      "size": 52052,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/models/cat.glb": {
+      "path": "site/landing-assets/3d-games/rooftop-threes/latest/models/cat.glb",
+      "content_type": "model/gltf-binary",
+      "size": 68704,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/models/rack.glb": {
+      "path": "site/landing-assets/3d-games/rooftop-threes/latest/models/rack.glb",
+      "content_type": "model/gltf-binary",
+      "size": 74772,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/models/trophy.glb": {
+      "path": "site/landing-assets/3d-games/rooftop-threes/latest/models/trophy.glb",
+      "content_type": "model/gltf-binary",
+      "size": 57668,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/models/boombox.glb": {
+      "path": "site/landing-assets/3d-games/rooftop-threes/latest/models/boombox.glb",
+      "content_type": "model/gltf-binary",
+      "size": 78904,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/models/rider.glb": {
+      "path": "site/landing-assets/3d-games/rooftop-threes/latest/models/rider.glb",
+      "content_type": "model/gltf-binary",
+      "size": 149420,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/models/grill.glb": {
+      "path": "site/landing-assets/3d-games/rooftop-threes/latest/models/grill.glb",
+      "content_type": "model/gltf-binary",
+      "size": 60484,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/rooftop-threes/latest/models/nana.glb": {
+      "path": "site/landing-assets/3d-games/rooftop-threes/latest/models/nana.glb",
+      "content_type": "model/gltf-binary",
+      "size": 127168,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

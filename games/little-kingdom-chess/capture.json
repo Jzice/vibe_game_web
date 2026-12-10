@@ -1,0 +1,204 @@
+{
+  "url": "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/index.html?lang=zh",
+  "final_url": "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/index.html?lang=zh",
+  "slug": "little-kingdom-chess",
+  "title": "小小王国棋",
+  "description": "",
+  "captured_at": "2026-12-09T22:01:53.131820+00:00",
+  "assets": {
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/index.html?lang=zh": {
+      "path": "index__q_lang_zh.html",
+      "content_type": "text/html",
+      "size": 5884,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_site/latest/inject.js": {
+      "path": "site/landing-assets/3d-games/_site/latest/inject.js",
+      "content_type": "text/javascript",
+      "size": 8218,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/assets/index-Cuuh78IJ.css": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/assets/index-Cuuh78IJ.css",
+      "content_type": "text/css",
+      "size": 8444,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/assets/index-D2xsL3Be.js": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/assets/index-D2xsL3Be.js",
+      "content_type": "text/javascript",
+      "size": 131251,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_vendor/three@0.187.0/three.tsl.js": {
+      "path": "site/landing-assets/3d-games/_vendor/three@0.187.0/three.tsl.js",
+      "content_type": "text/javascript",
+      "size": 311122,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_vendor/three@0.187.0/three.webgpu.js": {
+      "path": "site/landing-assets/3d-games/_vendor/three@0.187.0/three.webgpu.js",
+      "content_type": "text/javascript",
+      "size": 444452,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/_vendor/three@0.187.0/three.core.js": {
+      "path": "site/landing-assets/3d-games/_vendor/three@0.187.0/three.core.js",
+      "content_type": "text/javascript",
+      "size": 390810,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/fonts/lxgw-wenkai.woff2": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/fonts/lxgw-wenkai.woff2",
+      "content_type": "font/woff2",
+      "size": 62412,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/bishop_light.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/bishop_light.glb",
+      "content_type": "model/gltf-binary",
+      "size": 177932,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/mushrooms.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/mushrooms.glb",
+      "content_type": "model/gltf-binary",
+      "size": 33804,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/rider_light.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/rider_light.glb",
+      "content_type": "model/gltf-binary",
+      "size": 179784,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/prop_staff.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/prop_staff.glb",
+      "content_type": "model/gltf-binary",
+      "size": 33372,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/king_light.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/king_light.glb",
+      "content_type": "model/gltf-binary",
+      "size": 180196,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/pawn_light.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/pawn_light.glb",
+      "content_type": "model/gltf-binary",
+      "size": 168124,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/rock.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/rock.glb",
+      "content_type": "model/gltf-binary",
+      "size": 24316,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/prop_scepter.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/prop_scepter.glb",
+      "content_type": "model/gltf-binary",
+      "size": 35828,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/tree.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/tree.glb",
+      "content_type": "model/gltf-binary",
+      "size": 75060,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/tent_dark.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/tent_dark.glb",
+      "content_type": "model/gltf-binary",
+      "size": 81276,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/ride.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/ride.glb",
+      "content_type": "model/gltf-binary",
+      "size": 70780,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/rider_dark.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/rider_dark.glb",
+      "content_type": "model/gltf-binary",
+      "size": 170028,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/king_dark.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/king_dark.glb",
+      "content_type": "model/gltf-binary",
+      "size": 204700,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/prop_sword.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/prop_sword.glb",
+      "content_type": "model/gltf-binary",
+      "size": 37592,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/queen_light.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/queen_light.glb",
+      "content_type": "model/gltf-binary",
+      "size": 189076,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/queen_dark.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/queen_dark.glb",
+      "content_type": "model/gltf-binary",
+      "size": 185564,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/tent_light.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/tent_light.glb",
+      "content_type": "model/gltf-binary",
+      "size": 91592,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/tower_dark.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/tower_dark.glb",
+      "content_type": "model/gltf-binary",
+      "size": 139108,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/bishop_dark.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/bishop_dark.glb",
+      "content_type": "model/gltf-binary",
+      "size": 169348,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/pawn_dark.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/pawn_dark.glb",
+      "content_type": "model/gltf-binary",
+      "size": 170436,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/horse_dark.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/horse_dark.glb",
+      "content_type": "model/gltf-binary",
+      "size": 222512,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/horse_light.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/horse_light.glb",
+      "content_type": "model/gltf-binary",
+      "size": 217564,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/tower_light.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/tower_light.glb",
+      "content_type": "model/gltf-binary",
+      "size": 137604,
+      "status": 200
+    },
+    "https://cdn.meshy.cn/landing-assets/3d-games/little-kingdom-chess/latest/models/anims.glb": {
+      "path": "site/landing-assets/3d-games/little-kingdom-chess/latest/models/anims.glb",
+      "content_type": "model/gltf-binary",
+      "size": 803324,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}
