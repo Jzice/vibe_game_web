@@ -1,0 +1,60 @@
+{
+  "url": "https://kevintngo.github.io/ashgate/",
+  "final_url": "https://kevintngo.github.io/ashgate/",
+  "slug": "ashgate",
+  "title": "Ashgate",
+  "description": "A turn-based adventure in a reactor at night: one mechanic, one glaive, one lever.",
+  "captured_at": "2026-12-13T14:07:47.156219+00:00",
+  "assets": {
+    "https://kevintngo.github.io/ashgate/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 3642,
+      "status": 200
+    },
+    "https://kevintngo.github.io/ashgate/assets/index-D8hMywr2.css": {
+      "path": "assets/index-D8hMywr2.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 71831,
+      "status": 200
+    },
+    "https://kevintngo.github.io/ashgate/assets/index-EBNQyka0.js": {
+      "path": "assets/index-EBNQyka0.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1054854,
+      "status": 200
+    },
+    "https://kevintngo.github.io/ashgate/assets/krona-one-latin-400-normal-lxbkZ9Cr.woff2": {
+      "path": "assets/krona-one-latin-400-normal-lxbkZ9Cr.woff2",
+      "content_type": "font/woff2",
+      "size": 10416,
+      "status": 200
+    },
+    "https://kevintngo.github.io/ashgate/assets/stages/reactor/stage.json": {
+      "path": "assets/stages/reactor/stage.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 8901,
+      "status": 200
+    },
+    "https://kevintngo.github.io/ashgate/assets/ibm-plex-sans-condensed-latin-600-normal-CRd5VyFf.woff2": {
+      "path": "assets/ibm-plex-sans-condensed-latin-600-normal-CRd5VyFf.woff2",
+      "content_type": "font/woff2",
+      "size": 19816,
+      "status": 200
+    },
+    "https://kevintngo.github.io/ashgate/assets/models/crate.glb": {
+      "path": "assets/models/crate.glb",
+      "content_type": "model/gltf-binary",
+      "size": 356960,
+      "status": 200
+    },
+    "https://kevintngo.github.io/ashgate/assets/ibm-plex-sans-condensed-latin-500-normal-BqaLkUoX.woff2": {
+      "path": "assets/ibm-plex-sans-condensed-latin-500-normal-BqaLkUoX.woff2",
+      "content_type": "font/woff2",
+      "size": 19952,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

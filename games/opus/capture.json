@@ -1,0 +1,63 @@
+{
+  "url": "https://modelbehavioryt.github.io/fable-vs-opus-block-game/opus/",
+  "final_url": "https://modelbehavioryt.github.io/fable-vs-opus-block-game/opus/",
+  "slug": "opus",
+  "title": "Blockhaven",
+  "description": "",
+  "captured_at": "2026-12-10T05:35:53.421331+00:00",
+  "assets": {
+    "https://modelbehavioryt.github.io/fable-vs-opus-block-game/opus/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 15391,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/fable-vs-opus-block-game/touch.js": {
+      "path": "site/fable-vs-opus-block-game/touch.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 16706,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/fable-vs-opus-block-game/opus/js/main.js": {
+      "path": "js/main.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 143603,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/fable-vs-opus-block-game/opus/js/mobs.js": {
+      "path": "js/mobs.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 42028,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/fable-vs-opus-block-game/opus/js/blocks.js": {
+      "path": "js/blocks.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 79206,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/fable-vs-opus-block-game/opus/js/audio.js": {
+      "path": "js/audio.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8295,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/fable-vs-opus-block-game/opus/js/world.js": {
+      "path": "js/world.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 46686,
+      "status": 200
+    }
+  },
+  "failures": [
+    {
+      "url": "https://cdn.jsdelivr.net/npm/@fontsource/vt323@5.0.12/index.css",
+      "error": "net::ERR_CONNECTION_RESET"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "error": "net::ERR_CONNECTION_RESET"
+    }
+  ],
+  "attempt": 1
+}

@@ -67,5 +67,9 @@
       "status": 404
     }
   ],
-  "attempt": 1
+  "attempt": 1,
+  "entry": "index.html",
+  "localized_at": "2026-12-13T22:28:12.604372",
+  "rewrite_count": 1,
+  "stub_count": 4
 }

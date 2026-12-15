@@ -1,0 +1,265 @@
+{
+  "url": "https://aiarcade.games/play/graveyard-shift",
+  "final_url": "https://aiarcade.games/play/graveyard-shift",
+  "slug": "graveyard-shift",
+  "title": "Graveyard Shift Game – Play Online Free, Guide & Prompt",
+  "description": "Round-based zombie survival at a roadside diner and gas station: board the windows, earn points, buy guns off the wall and get the power back on.",
+  "captured_at": "2026-12-10T04:53:21.062838+00:00",
+  "assets": {
+    "https://aiarcade.games/_next/static/chunks/webpack-b8e1e74fcc0052ca.js": {
+      "path": "site/_next/static/chunks/webpack-b8e1e74fcc0052ca.js",
+      "content_type": "text/javascript",
+      "size": 3409,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/css/65c1e3535c707a09.css": {
+      "path": "site/_next/static/css/65c1e3535c707a09.css",
+      "content_type": "text/css",
+      "size": 55487,
+      "status": 200
+    },
+    "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2193909574232300": {
+      "path": "_remote/pagead2.googlesyndication.com/pagead/js/adsbygoogle.js__q_client_ca-pub-2193909574232300",
+      "content_type": "text/javascript; charset=UTF-8",
+      "size": 170363,
+      "status": 200
+    },
+    "https://www.googletagmanager.com/gtm.js?id=GTM-THK9CVJC": {
+      "path": "_remote/www.googletagmanager.com/gtm.js__q_id_GTM-THK9CVJC",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 556077,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/2619-3c9e02e22d10480a.js": {
+      "path": "site/_next/static/chunks/2619-3c9e02e22d10480a.js",
+      "content_type": "text/javascript",
+      "size": 8538,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/4bd1b696-f785427dddbba9fb.js": {
+      "path": "site/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "content_type": "text/javascript",
+      "size": 173020,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/1255-b84741b894bb9354.js": {
+      "path": "site/_next/static/chunks/1255-b84741b894bb9354.js",
+      "content_type": "text/javascript",
+      "size": 174134,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/main-app-9b9797db8d5ecc90.js": {
+      "path": "site/_next/static/chunks/main-app-9b9797db8d5ecc90.js",
+      "content_type": "text/javascript",
+      "size": 560,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/app/layout-bf2711b1ddab8f7f.js": {
+      "path": "site/_next/static/chunks/app/layout-bf2711b1ddab8f7f.js",
+      "content_type": "text/javascript",
+      "size": 13656,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/8889-1095d28bd9ed6690.js": {
+      "path": "site/_next/static/chunks/8889-1095d28bd9ed6690.js",
+      "content_type": "text/javascript",
+      "size": 6502,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/9344-9b894580c7d480f1.js": {
+      "path": "site/_next/static/chunks/9344-9b894580c7d480f1.js",
+      "content_type": "text/javascript",
+      "size": 44814,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/app/play/%5Bslug%5D/page-038c43f495330339.js": {
+      "path": "site/_next/static/chunks/app/play/[slug]/page-038c43f495330339.js",
+      "content_type": "text/javascript",
+      "size": 139,
+      "status": 200
+    },
+    "https://aiarcade.games/play/graveyard-shift": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 164315,
+      "status": 200
+    },
+    "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612080101/show_ads_impl_fy2021.js?bust=122882478": {
+      "path": "_remote/pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612080101/show_ads_impl_fy2021.js__q_bust_122882478",
+      "content_type": "text/javascript; charset=UTF-8",
+      "size": 541749,
+      "status": 200
+    },
+    "https://aiarcade.games/submit?_rsc=N6M5J6h7eOWzlChO": {
+      "path": "site/submit__q__rsc_N6M5J6h7eOWzlChO",
+      "content_type": "text/x-component",
+      "size": 132,
+      "status": 200
+    },
+    "https://aiarcade.games/?_rsc=N6M5J6h7eOWzlChO": {
+      "path": "site/__q__rsc_N6M5J6h7eOWzlChO",
+      "content_type": "text/x-component",
+      "size": 6875,
+      "status": 200
+    },
+    "https://aiarcade.games/make?_rsc=N6M5J6h7eOWzlChO": {
+      "path": "site/make__q__rsc_N6M5J6h7eOWzlChO",
+      "content_type": "text/x-component",
+      "size": 5745,
+      "status": 200
+    },
+    "https://analytics.privakit.ai/js/pa-53gta_hVParBmgSIWYu5K.js": {
+      "path": "_remote/analytics.privakit.ai/js/pa-53gta_hVParBmgSIWYu5K.js",
+      "content_type": "application/javascript",
+      "size": 6200,
+      "status": 200
+    },
+    "https://googleads.g.doubleclick.net/pagead/html/r20261209/r20190131/zrt_lookup_fy2021.html": {
+      "path": "_remote/googleads.g.doubleclick.net/pagead/html/r20261209/r20190131/zrt_lookup_fy2021.html",
+      "content_type": "text/html; charset=UTF-8",
+      "size": 9395,
+      "status": 200
+    },
+    "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-2193909574232300&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1796878393&plat=3%3A16%2C4%3A16%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Faiarcade.games%2Fplay%2Fgraveyard-shift&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTAuMCIsIng4NiIsIiIsIjE1MS4wLjc5MjIuMzQiLG51bGwsMCxudWxsLCI2NCIsW1siTm90PUE_QnJhbmQiLCI5OS4wLjAuMCJdLFsiSGVhZGxlc3NDaHJvbWUiLCIxNTEuMC43OTIyLjM0Il0sWyJDaHJvbWl1bSIsIjE1MS4wLjc5MjIuMzQiXV0sMF0.&dt=1796878392813&bpp=6&bdt=475&idt=625&shv=r20261209&mjsv=m202612080101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=7881175565829&frm=20&pv=2&u_tz=480&u_his=2&u_h=720&u_w=1280&u_ah=720&u_aw=1280&u_cd=24&u_sd=1&dmc=32&adx=-12245933&ady=-12245933&biw=1280&bih=720&scr_x=0&scr_y=0&eid=95411883%2C95412251%2C122882478&oid=2&pvsid=1632050119831803&tmod=1190857026&uas=0&nvt=1&fsapi=1&fc=1920&brdim=0%2C0%2C0%2C0%2C1280%2C0%2C1280%2C720%2C1280%2C720&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&pgls=CAk.&ifi=1&uci=a!1&fsb=1&dtd=659": {
+      "path": "_remote/googleads.g.doubleclick.net/pagead/ads__q_client_ca-pub-2193909574232300_output_html_adk_1812271804_adf_3025194257_abgtt_6_lmt_1796878393_plat_3_3A16_2C4_3A16_2C9_3A32_2C16_3A8388608_2C17_3A32_2C24_3A32",
+      "content_type": "text/html; charset=UTF-8",
+      "size": 603,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/game-ngmd0o.jpg": {
+      "path": "site/thumbs/game-ngmd0o.jpg",
+      "content_type": "image/jpeg",
+      "size": 69663,
+      "status": 200
+    },
+    "https://aiarcade.games/api/like/graveyard-shift": {
+      "path": "site/api/like/graveyard-shift",
+      "content_type": "application/json",
+      "size": 25,
+      "status": 200
+    },
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092": {
+      "path": "_remote/static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "content_type": "text/javascript;charset=UTF-8",
+      "size": 31853,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/what-the-water-keeps.jpg": {
+      "path": "site/thumbs/what-the-water-keeps.jpg",
+      "content_type": "image/jpeg",
+      "size": 67440,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/mothlight.jpg": {
+      "path": "site/thumbs/mothlight.jpg",
+      "content_type": "image/jpeg",
+      "size": 71565,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/qingyun-sword-flight.jpg": {
+      "path": "site/thumbs/qingyun-sword-flight.jpg",
+      "content_type": "image/jpeg",
+      "size": 72527,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/pocket-soccer-3d.jpg": {
+      "path": "site/thumbs/pocket-soccer-3d.jpg",
+      "content_type": "image/jpeg",
+      "size": 54452,
+      "status": 200
+    },
+    "https://aiarcade.games/play/graveyard-shift/stats?_rsc=N6M5J6h7eOWzlChO": {
+      "path": "stats__q__rsc_N6M5J6h7eOWzlChO",
+      "content_type": "text/x-component",
+      "size": 3407,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/chongqing.jpg": {
+      "path": "site/thumbs/chongqing.jpg",
+      "content_type": "image/jpeg",
+      "size": 355633,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/black-tide-hdab0j.jpg": {
+      "path": "site/thumbs/black-tide-hdab0j.jpg",
+      "content_type": "image/jpeg",
+      "size": 209811,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/saltline-fable-5-2-fps.jpg": {
+      "path": "site/thumbs/saltline-fable-5-2-fps.jpg",
+      "content_type": "image/jpeg",
+      "size": 234202,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/last-watch-0fbngp.jpg": {
+      "path": "site/thumbs/last-watch-0fbngp.jpg",
+      "content_type": "image/jpeg",
+      "size": 293452,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/dead-summer.jpg": {
+      "path": "site/thumbs/dead-summer.jpg",
+      "content_type": "image/jpeg",
+      "size": 266055,
+      "status": 200
+    },
+    "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261209&st=env&sjk=1632050119831803": {
+      "path": "_remote/ep1.adtrafficquality.google/getconfig/sodar__q_sv_200_tid_gda_tv_r20261209_st_env_sjk_1632050119831803",
+      "content_type": "application/json; charset=UTF-8",
+      "size": 18774,
+      "status": 200
+    },
+    "https://aiarcade.games/cdn-cgi/rum?": {
+      "path": "site/cdn-cgi/rum",
+      "content_type": "text/plain",
+      "size": 0,
+      "status": 204
+    },
+    "https://ep2.adtrafficquality.google/sodar/sodar2.js": {
+      "path": "_remote/ep2.adtrafficquality.google/sodar/sodar2.js",
+      "content_type": "text/javascript",
+      "size": 22418,
+      "status": 200
+    },
+    "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html": {
+      "path": "_remote/ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+      "content_type": "text/html",
+      "size": 15280,
+      "status": 200
+    },
+    "https://pagead2.googlesyndication.com/bg/sN_1sgh4cM0AeAIPmX4hm9W2Az5UXR-OelvmUNfaKwE.js": {
+      "path": "_remote/pagead2.googlesyndication.com/bg/sN_1sgh4cM0AeAIPmX4hm9W2Az5UXR-OelvmUNfaKwE.js",
+      "content_type": "text/javascript",
+      "size": 65259,
+      "status": 200
+    },
+    "https://ep2.adtrafficquality.google/generate_204?9E_mRg": {
+      "path": "_remote/ep2.adtrafficquality.google/generate_204__q_9E_mRg",
+      "content_type": "",
+      "size": 0,
+      "status": 204
+    },
+    "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261209&jk=1632050119831803&bg=!lJell_XNAAakQ1O-hEM7AEcBdsCQk8zRyoAbyGIZK3xshO2ocEipD31nHr8FZSc0g74hG5N6gzlij7EZFf9_lzw8Dp5YGMBA-zCcAGY1LV5d-Qg951_GUAIAAACzUgAAAARoAQd-ADfpRrwegVBhgV9BInkXY99PFPPArlV9ioH1kqTERM-Q2mAqpQiivMNxvlZJ6Sk9IolI3QydrGMnmQKUJN5StthVv7xa71YuBDdaLXJ5HS1yECHX3R0KKMQCQUE_cxEMEOT_j3Rh1iTQLFk9LNANhIUrfRG0Qb95K8TRb63BCMIPvQxQi3H_yIV1V4ppsiPz_4nw22AoCGMx1qixF5vNjvnmLFxXjJ4A4H5Nr9djJAMWVmHX6ht_E5isQLdKeTf7jFscIkOE4BZ2aQFm_jW64DuQkX0RsVIhFteKXN8p1wDzuB7lzhUswlwz0wKLS54VEZSNqxW-vYr2Z9S4yCUbIUj3U9Z4gVE2t57bhGUwAHuCDDmUEkNNboN0D8hnOIAr4sjF_qHnbFzABtbFEYZeGg_i7TXnz8XPQQt_3ccUaYCAa08gIRMXdCMdqC3CUAbg8qGKqWwytWslH8Apl270gKjp9arp-RxzQi_5ZwLxxWvhCb8g-Oxz_oohe-ChPWQFw1WmbEDsSKRSKa_IahqCjtnWKcMUfnNn4gVf56r9vRgD7hUMiwJ9Ej4P9iraLPxckuBLpB3AsD95b8cZlP4a5bcFoTHvDp_t8Kz3hcXYDU-sed4hZaukfgHFIJfaDRNEO_LE9z25-9__rPP9B80l0TzGzd3KwFwL7MywFnxoE0UaP_KY2vU5YSG45PGlR5Af0TcYJVZRKBa5JIW8edX-27LVEzEo_uPRb9h0pEpJyDPKZ30ahLGaCvO0aobQKZXjGdhYShzDK7w_0kwk8Jw_Fxy5EePFARkJ_knUUYKjLWGGkysD-Bhf2SnWdyG1A9tUIBp6Wz3NR37ZmGUeyiBvCZkt9I_D6Oo7qGy6RS-0T73Ym0-0l_tDoJ0xoXUG_R56FBGMCoRiKCUYWa5FJJsJw5wtKsMhl2zuzuXY0t5q_uQpfDkmZV1QhXZjerEjvcws": {
+      "path": "_remote/ep1.adtrafficquality.google/pagead/sodar__q_id_sodar2_v_257_t_2_li_gda_r20261209_jk_1632050119831803_bg_lJell_XNAAakQ1O-hEM7AEcBdsCQk8zRyoAbyGIZK3xshO2ocEipD31nHr8FZSc0g74hG5N6gzlij7EZFf9_lzw8Dp5YGMBA-zCc",
+      "content_type": "image/",
+      "size": 0,
+      "status": 204
+    }
+  },
+  "failures": [
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-BN7PK2LRMR&gtm=45He6c81h1v9286800428za208zd9286800428xf1&_p=1796878392623&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1485453756.1796878393&frm=0&ngs=1&pscdl=noapi&rcb=4&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120385423~121049589~124706729~124706737&sid=1796878392&sct=1&seg=0&dl=https%3A%2F%2Faiarcade.games%2Fplay%2Fgraveyard-shift&dt=Graveyard%20Shift%20Game%20%E2%80%93%20Play%20Online%20Free%2C%20Guide%20%26%20Prompt&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=1992",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-BN7PK2LRMR&gtm=45He6c81h1v9286800428za208zd9286800428xf1&_p=1796878392623&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1485453756.1796878393&frm=0&ngs=1&pscdl=noapi&rcb=4&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120385423~121049589~124706729~124706737&sid=1796878392&sct=1&seg=0&dl=https%3A%2F%2Faiarcade.games%2Fplay%2Fgraveyard-shift&dt=Graveyard%20Shift%20Game%20%E2%80%93%20Play%20Online%20Free%2C%20Guide%20%26%20Prompt&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=1992",
+      "error": "Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier\nResponse body is not available for a response that was navigated away from. Read response.body"
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api2/aframe",
+      "error": "net::ERR_CONNECTION_RESET"
+    }
+  ],
+  "attempt": 1
+}

@@ -1,0 +1,114 @@
+{
+  "url": "https://eddizege.github.io/nightshift/",
+  "final_url": "https://eddizege.github.io/nightshift/",
+  "slug": "nightshift",
+  "title": "NIGHTSHIFT — Survive the Midnight",
+  "description": "NIGHTSHIFT: Survive the Midnight — High-speed photorealistic midnight rain highway racing in your browser.",
+  "captured_at": "2026-12-10T05:32:46.130726+00:00",
+  "assets": {
+    "https://eddizege.github.io/nightshift/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 13777,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift/assets/index-CEGTHB7I.css": {
+      "path": "assets/index-CEGTHB7I.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 14693,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift/assets/index-BlgW3PW_.js": {
+      "path": "assets/index-BlgW3PW_.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 194006,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift/assets/three-TEI0RL-M.js": {
+      "path": "assets/three-TEI0RL-M.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 530176,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift/assets/rapier-DpxwuBBO.js": {
+      "path": "assets/rapier-DpxwuBBO.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2056492,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift/assets/hdri/night_bridge_1k.hdr": {
+      "path": "assets/hdri/night_bridge_1k.hdr",
+      "content_type": "application/octet-stream",
+      "size": 1442264,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift/assets/models/traffic_sedan.glb": {
+      "path": "assets/models/traffic_sedan.glb",
+      "content_type": "model/gltf-binary",
+      "size": 143640,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift/assets/models/traffic_tanker.glb": {
+      "path": "assets/models/traffic_tanker.glb",
+      "content_type": "model/gltf-binary",
+      "size": 218304,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift/assets/models/traffic_truck.glb": {
+      "path": "assets/models/traffic_truck.glb",
+      "content_type": "model/gltf-binary",
+      "size": 204896,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift/assets/models/traffic_suv.glb": {
+      "path": "assets/models/traffic_suv.glb",
+      "content_type": "model/gltf-binary",
+      "size": 135956,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift/assets/models/player_car.glb": {
+      "path": "assets/models/player_car.glb",
+      "content_type": "model/gltf-binary",
+      "size": 2602008,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift/assets/textures/asphalt/asphalt_arm.jpg": {
+      "path": "assets/textures/asphalt/asphalt_arm.jpg",
+      "content_type": "image/jpeg",
+      "size": 296770,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift/assets/textures/asphalt/asphalt_diff.jpg": {
+      "path": "assets/textures/asphalt/asphalt_diff.jpg",
+      "content_type": "image/jpeg",
+      "size": 731707,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift/assets/textures/asphalt/asphalt_nor.jpg": {
+      "path": "assets/textures/asphalt/asphalt_nor.jpg",
+      "content_type": "image/jpeg",
+      "size": 1240122,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift/assets/textures/concrete/concrete_diff.jpg": {
+      "path": "assets/textures/concrete/concrete_diff.jpg",
+      "content_type": "image/jpeg",
+      "size": 598800,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift/assets/textures/concrete/concrete_nor.jpg": {
+      "path": "assets/textures/concrete/concrete_nor.jpg",
+      "content_type": "image/jpeg",
+      "size": 734532,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift/assets/textures/concrete/concrete_arm.jpg": {
+      "path": "assets/textures/concrete/concrete_arm.jpg",
+      "content_type": "image/jpeg",
+      "size": 509499,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

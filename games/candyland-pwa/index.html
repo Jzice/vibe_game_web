@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Gabriel's Sweet Town</title>
+<meta name="description" content="A cosy, ad-free pretend-play town starring Gabriel. Dress up characters, cook, play and explore. Works offline.">
+<meta name="theme-color" content="#ff8fc7">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sweet Town">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- Title -->
+  <section id="title" class="screen show">
+    <div class="title-sky"></div>
+    <div id="title-floaters" aria-hidden="true"></div>
+    <div class="title-card">
+      <div class="logo" aria-label="Gabriel's Sweet Town">
+        <span class="logo-top">Gabriel's</span>
+        <span class="logo-main">Sweet Town</span>
+      </div>
+      <button id="btn-play" class="big-btn" aria-label="Play">▶ Play</button>
+      <p class="title-note">No ads · Works offline · Saves on this device</p>
+    </div>
+    <div id="title-hero" aria-hidden="true"></div>
+    <button id="btn-install" class="pill-btn install" hidden>⬇️ Install</button>
+  </section>
+
+  <!-- Town map -->
+  <section id="map" class="screen">
+    <div id="map-art"></div>
+    <div class="hud top-left"><div class="brand"><span>Gabriel's</span> Sweet Town</div></div>
+    <div class="hud top-right">
+      <button class="hud-btn" id="btn-people" aria-label="Characters">👫</button>
+      <button class="hud-btn" id="btn-settings" aria-label="Settings">⚙️</button>
+    </div>
+    <button class="hud-btn map-arrow left" id="map-left" aria-label="Scroll left" hidden>◀️</button>
+    <button class="hud-btn map-arrow right" id="map-right" aria-label="More places">▶️</button>
+    <div class="map-hint">Tap a place to play! Swipe for more ➡️</div>
+  </section>
+
+  <!-- Play scene -->
+  <section id="scene" class="screen">
+    <div id="viewport"><div id="world"></div></div>
+    <div class="hud top-left">
+      <button class="hud-btn" id="btn-map" aria-label="Back to town">🗺️</button>
+      <div class="scene-name" id="scene-name"></div>
+    </div>
+    <div class="hud top-right">
+      <button class="hud-btn" id="btn-tidy" aria-label="Tidy up">🧹</button>
+      <button class="hud-btn" id="btn-pack" aria-label="Backpack">🎒<span class="badge" id="pack-count" hidden></span></button>
+    </div>
+    <div id="pack-panel" class="panel" hidden></div>
+    <div class="hud bottom-left">
+      <button class="hud-btn" id="btn-cast" aria-label="Characters">👫</button>
+    </div>
+    <div id="tray" class="tray" hidden></div>
+    <div id="toast" class="toast" hidden></div>
+  </section>
+
+  <!-- Character studio -->
+  <section id="editor" class="screen overlay">
+    <header class="ed-top">
+      <div id="ed-roster" class="ed-roster"></div>
+      <button id="ed-done" class="pill-btn ok">✔ Done</button>
+    </header>
+    <div class="ed-body">
+      <div class="ed-stage">
+        <div id="ed-preview" class="ed-preview"></div>
+        <input id="ed-name" class="ed-name" maxlength="12" autocomplete="off" autocapitalize="words" spellcheck="false" aria-label="Name">
+        <div class="ed-actions">
+          <button id="ed-dice" class="hud-btn" aria-label="Surprise me">🎲</button>
+          <button id="ed-delete" class="hud-btn" aria-label="Remove character">🗑️</button>
+        </div>
+      </div>
+      <div class="ed-side">
+        <nav id="ed-tabs" class="ed-tabs"></nav>
+        <div id="ed-options" class="ed-options"></div>
+      </div>
+    </div>
+    <div id="ed-new" class="modal" hidden>
+      <div class="modal-card">
+        <h2>Who's joining?</h2>
+        <div class="new-grid" id="ed-new-grid"></div>
+        <button class="pill-btn" id="ed-new-cancel">Cancel</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Settings -->
+  <div id="settings" class="modal" hidden>
+    <div class="modal-card">
+      <h2>Settings</h2>
+      <div class="set-row"><span>🔊 Sounds</span><button class="switch" id="set-sfx" role="switch"></button></div>
+      <div class="set-row"><span>🎵 Music</span><button class="switch" id="set-music" role="switch"></button></div>
+      <div class="set-row" id="set-install-row" hidden><span>📲 Add to home screen</span><button class="pill-btn" id="set-install">Install</button></div>
+      <div class="set-row"><span>🧽 Start over</span><button class="pill-btn danger" id="set-reset">Hold to reset</button></div>
+      <p class="fine">Made for Gabriel. No ads, no accounts, no tracking: everything stays on this device and the game works without internet.</p>
+      <button class="pill-btn ok" id="set-close">Done</button>
+    </div>
+  </div>
+
+  <!-- Talking typer (the laptop in the speech room) -->
+  <div id="typer" class="typer" hidden>
+    <div class="ty-top">
+      <button class="pill-btn" id="ty-close">✔ Done</button>
+      <div class="ty-word" id="ty-word"><span id="ty-text" aria-live="polite"></span></div>
+      <button class="ty-say" id="ty-say" aria-label="Say it"></button>
+    </div>
+    <div class="ty-keys" id="ty-keys"></div>
+  </div>
+
+  <div id="rotate" aria-hidden="true"><div class="rotate-phone">📱</div><p>Turn your device sideways to play</p></div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

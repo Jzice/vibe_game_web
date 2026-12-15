@@ -1,0 +1,24 @@
+{
+  "url": "https://kevintngo.github.io/pocketling/",
+  "final_url": "https://kevintngo.github.io/pocketling/",
+  "slug": "pocketling",
+  "title": "Pocketling",
+  "description": "A glossy pocket toy that lives in your browser, with a little monster on its screen to feed, play with and put to bed.",
+  "captured_at": "2026-12-13T14:07:25.704101+00:00",
+  "assets": {
+    "https://kevintngo.github.io/pocketling/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 3335,
+      "status": 200
+    },
+    "https://kevintngo.github.io/pocketling/assets/index-DmMaO4-x.js": {
+      "path": "assets/index-DmMaO4-x.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 775009,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

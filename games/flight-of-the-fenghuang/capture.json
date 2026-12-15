@@ -1,0 +1,18 @@
+{
+  "url": "https://yc-e.github.io/flight-of-the-fenghuang/",
+  "final_url": "https://yc-e.github.io/flight-of-the-fenghuang/",
+  "slug": "flight-of-the-fenghuang",
+  "title": "Flight of the Fenghuang",
+  "description": "",
+  "captured_at": "2026-12-10T06:11:05.390085+00:00",
+  "assets": {
+    "https://yc-e.github.io/flight-of-the-fenghuang/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 1012401,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

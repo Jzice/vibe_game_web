@@ -1,0 +1,60 @@
+{
+  "url": "https://oorbitproductivity-oss.github.io/horizon-run/v1/",
+  "final_url": "https://oorbitproductivity-oss.github.io/horizon-run/v1/",
+  "slug": "v1",
+  "title": "Horizon Run",
+  "description": "",
+  "captured_at": "2026-12-10T14:58:55.571794+00:00",
+  "assets": {
+    "https://oorbitproductivity-oss.github.io/horizon-run/v1/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 1841,
+      "status": 200
+    },
+    "https://oorbitproductivity-oss.github.io/horizon-run/v1/src/main.js": {
+      "path": "src/main.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11899,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1314681,
+      "status": 200
+    },
+    "https://oorbitproductivity-oss.github.io/horizon-run/v1/src/road.js": {
+      "path": "src/road.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5212,
+      "status": 200
+    },
+    "https://oorbitproductivity-oss.github.io/horizon-run/v1/src/hud.js": {
+      "path": "src/hud.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 12643,
+      "status": 200
+    },
+    "https://oorbitproductivity-oss.github.io/horizon-run/v1/src/world.js": {
+      "path": "src/world.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 21094,
+      "status": 200
+    },
+    "https://oorbitproductivity-oss.github.io/horizon-run/v1/src/traffic.js": {
+      "path": "src/traffic.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 16724,
+      "status": 200
+    },
+    "https://oorbitproductivity-oss.github.io/horizon-run/v1/src/car.js": {
+      "path": "src/car.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 25859,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

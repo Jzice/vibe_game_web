@@ -143,5 +143,9 @@
       "error": "[WinError 123] 文件名、目录名或卷标语法不正确。: 'cache\\\\raw\\\\coast-racing\\\\site\\\\cdn-cgi\\\\challenge-platform\\\\h\\\\g\\\\jsd\\\\oneshot\\\\8eb8d769d22a\\\\0.09562071047455445:1796614648:zT6w0OpHyDyQ74dkxP7QBUwhJpBTrImNhNBwSGVe"
     }
   ],
-  "attempt": 1
+  "attempt": 1,
+  "entry": "index.html",
+  "localized_at": "2026-12-13T22:26:59.685865",
+  "rewrite_count": 2,
+  "stub_count": 3
 }

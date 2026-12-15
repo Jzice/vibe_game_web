@@ -1,0 +1,90 @@
+{
+  "url": "https://kostikoneuro.github.io/astra-6-2-solo/5-hamsters/?lang=ru",
+  "final_url": "https://kostikoneuro.github.io/astra-6-2-solo/5-hamsters/?lang=ru",
+  "slug": "5-hamsters",
+  "title": "Колония хомяков · GPT-6.2 Astra",
+  "description": "3D-клетка Sunflower Hollow: хомяки сами едят, пьют, бегают в колесе, рождаются, стареют и умирают. Клик по хомяку - имя, возраст, потребности и камера за ним. Пауза, скорость до ×4, журнал колонии и режиссёрская камера.",
+  "captured_at": "2026-12-10T05:21:58.503796+00:00",
+  "assets": {
+    "https://kostikoneuro.github.io/astra-6-2-solo/5-hamsters/?lang=ru": {
+      "path": "index__q_lang_ru.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 11693,
+      "status": 200
+    },
+    "https://fonts.googleapis.com/css2?family=Unbounded:wght@800&family=Manrope:wght@500;700;800&display=swap": {
+      "path": "_remote/fonts.googleapis.com/css2__q_family_Unbounded_wght_800_family_Manrope_wght_500_700_800_display_swap",
+      "content_type": "text/css; charset=utf-8",
+      "size": 8389,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/astra-6-2-solo/assets/site.css": {
+      "path": "site/astra-6-2-solo/assets/site.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 13067,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/astra-6-2-solo/assets/lang.js": {
+      "path": "site/astra-6-2-solo/assets/lang.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1165,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggOxSuXd.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggOxSuXd.woff2",
+      "content_type": "font/woff2",
+      "size": 14352,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSg.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSg.woff2",
+      "content_type": "font/woff2",
+      "size": 24532,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/unbounded/v12/Yq6F-LOTXCb04q32xlpat-6uR42XTqtG65j2447Ngc6L.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/unbounded/v12/Yq6F-LOTXCb04q32xlpat-6uR42XTqtG65j2447Ngc6L.woff2",
+      "content_type": "font/woff2",
+      "size": 13156,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/unbounded/v12/Yq6F-LOTXCb04q32xlpat-6uR42XTqtG65j244rNgQ.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/unbounded/v12/Yq6F-LOTXCb04q32xlpat-6uR42XTqtG65j244rNgQ.woff2",
+      "content_type": "font/woff2",
+      "size": 21828,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/astra-6-2-solo/media/icons/hamster.png": {
+      "path": "site/astra-6-2-solo/media/icons/hamster.png",
+      "content_type": "image/png",
+      "size": 55213,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/astra-6-2-solo/media/icons/folder.png": {
+      "path": "site/astra-6-2-solo/media/icons/folder.png",
+      "content_type": "image/png",
+      "size": 47300,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/astra-6-2-solo/media/icons/plane.png": {
+      "path": "site/astra-6-2-solo/media/icons/plane.png",
+      "content_type": "image/png",
+      "size": 36522,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/astra-6-2-solo/media/t5.jpg": {
+      "path": "site/astra-6-2-solo/media/t5.jpg",
+      "content_type": "image/jpeg",
+      "size": 132899,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/astra-6-2-solo/media/colony.mp4": {
+      "path": "site/astra-6-2-solo/media/colony.mp4",
+      "content_type": "video/mp4",
+      "size": 1066588,
+      "status": 206
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

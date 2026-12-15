@@ -1,0 +1,234 @@
+{
+  "url": "https://jambocoder159.github.io/ai-game-duel/#r2-fable",
+  "final_url": "https://jambocoder159.github.io/ai-game-duel/#r2-fable",
+  "slug": "ai-game-duel-4",
+  "title": "兩個 AI 做的遊戲 對決兩回合",
+  "description": "GPT-6.2 Astra 對 Claude Fable 5.2，兩回合遊戲對決：第一回合《夕陽郵航》，第二回合照 GG-skills v4.0 做《Lantern Drift》天燈漂流。同一頁切換著玩。",
+  "captured_at": "2026-12-10T05:28:44.415372+00:00",
+  "assets": {
+    "https://jambocoder159.github.io/ai-game-duel/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 3685,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/app.js": {
+      "path": "app.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5818,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/styles.css": {
+      "path": "styles.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 3867,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/index.html": {
+      "path": "versions/r2-fable/index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 524,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/assets/index-svWSO3l8.css": {
+      "path": "versions/r2-fable/assets/index-svWSO3l8.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 7491,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/assets/index-Dy1Y3fsh.js": {
+      "path": "versions/r2-fable/assets/index-Dy1Y3fsh.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 244205,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/config/generalConfiguration.json": {
+      "path": "versions/r2-fable/config/generalConfiguration.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 42,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/config/asset-manifest.json": {
+      "path": "versions/r2-fable/config/asset-manifest.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 2809,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/config/language/zh-tw.json": {
+      "path": "versions/r2-fable/config/language/zh-tw.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 528,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/audio/sfx_star_collect.mp3": {
+      "path": "versions/r2-fable/common/audio/sfx_star_collect.mp3",
+      "content_type": "audio/mp3",
+      "size": 8820,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/audio/sfx_flame_out.mp3": {
+      "path": "versions/r2-fable/common/audio/sfx_flame_out.mp3",
+      "content_type": "audio/mp3",
+      "size": 16761,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/audio/sfx_spark_collect.mp3": {
+      "path": "versions/r2-fable/common/audio/sfx_spark_collect.mp3",
+      "content_type": "audio/mp3",
+      "size": 8402,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/config/language/ja.json": {
+      "path": "versions/r2-fable/config/language/ja.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 568,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/config/language/zh-cn.json": {
+      "path": "versions/r2-fable/config/language/zh-cn.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 525,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/audio/sfx_rain_hit.mp3": {
+      "path": "versions/r2-fable/common/audio/sfx_rain_hit.mp3",
+      "content_type": "audio/mp3",
+      "size": 4640,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/audio/sfx_ui_press.mp3": {
+      "path": "versions/r2-fable/common/audio/sfx_ui_press.mp3",
+      "content_type": "audio/mp3",
+      "size": 5058,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/config/language/en.json": {
+      "path": "versions/r2-fable/config/language/en.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 516,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/audio/sfx_crash.mp3": {
+      "path": "versions/r2-fable/common/audio/sfx_crash.mp3",
+      "content_type": "audio/mp3",
+      "size": 5894,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/audio/sfx_ui_hover.mp3": {
+      "path": "versions/r2-fable/common/audio/sfx_ui_hover.mp3",
+      "content_type": "audio/mp3",
+      "size": 1714,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/audio/sfx_result.mp3": {
+      "path": "versions/r2-fable/common/audio/sfx_result.mp3",
+      "content_type": "audio/mp3",
+      "size": 23448,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/audio/bgm_base.mp3": {
+      "path": "versions/r2-fable/common/audio/bgm_base.mp3",
+      "content_type": "audio/mp3",
+      "size": 1446443,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/textures/deco_spark.webp": {
+      "path": "versions/r2-fable/common/textures/deco_spark.webp",
+      "content_type": "image/webp",
+      "size": 13470,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/textures/deco_star.webp": {
+      "path": "versions/r2-fable/common/textures/deco_star.webp",
+      "content_type": "image/webp",
+      "size": 12846,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/textures/bg_base.webp": {
+      "path": "versions/r2-fable/common/textures/bg_base.webp",
+      "content_type": "image/webp",
+      "size": 202436,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/textures/deco_lantern.webp": {
+      "path": "versions/r2-fable/common/textures/deco_lantern.webp",
+      "content_type": "image/webp",
+      "size": 53072,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/textures/deco_bird.webp": {
+      "path": "versions/r2-fable/common/textures/deco_bird.webp",
+      "content_type": "image/webp",
+      "size": 22472,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/textures/deco_wire.webp": {
+      "path": "versions/r2-fable/common/textures/deco_wire.webp",
+      "content_type": "image/webp",
+      "size": 91346,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/textures/panel_base.webp": {
+      "path": "versions/r2-fable/common/textures/panel_base.webp",
+      "content_type": "image/webp",
+      "size": 114640,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/textures/deco_eave.webp": {
+      "path": "versions/r2-fable/common/textures/deco_eave.webp",
+      "content_type": "image/webp",
+      "size": 133170,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/textures/logo_base.webp": {
+      "path": "versions/r2-fable/common/textures/logo_base.webp",
+      "content_type": "image/webp",
+      "size": 146940,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/textures/deco_cloud.webp": {
+      "path": "versions/r2-fable/common/textures/deco_cloud.webp",
+      "content_type": "image/webp",
+      "size": 77710,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/textures/panel_gauge.webp": {
+      "path": "versions/r2-fable/common/textures/panel_gauge.webp",
+      "content_type": "image/webp",
+      "size": 31450,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/textures/panel_height.webp": {
+      "path": "versions/r2-fable/common/textures/panel_height.webp",
+      "content_type": "image/webp",
+      "size": 29432,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/textures/panel_wish.webp": {
+      "path": "versions/r2-fable/common/textures/panel_wish.webp",
+      "content_type": "image/webp",
+      "size": 25932,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/textures/panel_button.webp": {
+      "path": "versions/r2-fable/common/textures/panel_button.webp",
+      "content_type": "image/webp",
+      "size": 67564,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/textures/panel_tab.webp": {
+      "path": "versions/r2-fable/common/textures/panel_tab.webp",
+      "content_type": "image/webp",
+      "size": 31190,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/common/textures/icon_arrow.webp": {
+      "path": "versions/r2-fable/common/textures/icon_arrow.webp",
+      "content_type": "image/webp",
+      "size": 20756,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

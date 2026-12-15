@@ -1,0 +1,180 @@
+{
+  "url": "https://eddizege.github.io/nightshift-fable/",
+  "final_url": "https://eddizege.github.io/nightshift-fable/",
+  "slug": "nightshift-fable",
+  "title": "NIGHTSHIFT — Survive the Midnight",
+  "description": "NIGHTSHIFT: Survive the Midnight. A cinematic rain-soaked highway driving game that runs in your browser.",
+  "captured_at": "2026-12-10T05:32:17.285903+00:00",
+  "assets": {
+    "https://eddizege.github.io/nightshift-fable/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 1790,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/main-Cf0SZRV1.css": {
+      "path": "assets/main-Cf0SZRV1.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 28818,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/main-CP4ZQMcJ.js": {
+      "path": "assets/main-CP4ZQMcJ.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 604655,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/three-BuFZTjLb.js": {
+      "path": "assets/three-BuFZTjLb.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 749630,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/textures/asphalt_albedo.webp": {
+      "path": "assets/textures/asphalt_albedo.webp",
+      "content_type": "image/webp",
+      "size": 1279144,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/textures/asphalt_normal.webp": {
+      "path": "assets/textures/asphalt_normal.webp",
+      "content_type": "image/webp",
+      "size": 2672530,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/textures/asphalt_rough.webp": {
+      "path": "assets/textures/asphalt_rough.webp",
+      "content_type": "image/webp",
+      "size": 784908,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/rapier-Ct8Isipz.js": {
+      "path": "assets/rapier-Ct8Isipz.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4332821,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/fonts/inter-latin-var.woff2": {
+      "path": "assets/fonts/inter-latin-var.woff2",
+      "content_type": "font/woff2",
+      "size": 48256,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/models/player_car.glb": {
+      "path": "assets/models/player_car.glb",
+      "content_type": "model/gltf-binary",
+      "size": 1996000,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/fonts/saira-latin-var.woff2": {
+      "path": "assets/fonts/saira-latin-var.woff2",
+      "content_type": "font/woff2",
+      "size": 98912,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/models/traffic/traffic.glb": {
+      "path": "assets/models/traffic/traffic.glb",
+      "content_type": "model/gltf-binary",
+      "size": 1170804,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/textures/noise_fbm_512.png": {
+      "path": "assets/textures/noise_fbm_512.png",
+      "content_type": "image/png",
+      "size": 209385,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/textures/noise_rgba.png": {
+      "path": "assets/textures/noise_rgba.png",
+      "content_type": "image/png",
+      "size": 258862,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/textures/grunge_mask.webp": {
+      "path": "assets/textures/grunge_mask.webp",
+      "content_type": "image/webp",
+      "size": 51946,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/textures/concrete_normal.webp": {
+      "path": "assets/textures/concrete_normal.webp",
+      "content_type": "image/webp",
+      "size": 642244,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/textures/metal_galv_albedo.webp": {
+      "path": "assets/textures/metal_galv_albedo.webp",
+      "content_type": "image/webp",
+      "size": 15956,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/textures/concrete_panel_albedo.webp": {
+      "path": "assets/textures/concrete_panel_albedo.webp",
+      "content_type": "image/webp",
+      "size": 322126,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/textures/concrete_panel_normal.webp": {
+      "path": "assets/textures/concrete_panel_normal.webp",
+      "content_type": "image/webp",
+      "size": 209228,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/textures/concrete_panel_rough.webp": {
+      "path": "assets/textures/concrete_panel_rough.webp",
+      "content_type": "image/webp",
+      "size": 73468,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/textures/concrete_rough.webp": {
+      "path": "assets/textures/concrete_rough.webp",
+      "content_type": "image/webp",
+      "size": 62690,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/textures/concrete_albedo.webp": {
+      "path": "assets/textures/concrete_albedo.webp",
+      "content_type": "image/webp",
+      "size": 169092,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/textures/metal_galv_normal.webp": {
+      "path": "assets/textures/metal_galv_normal.webp",
+      "content_type": "image/webp",
+      "size": 2466,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/textures/metal_corrugated_albedo.webp": {
+      "path": "assets/textures/metal_corrugated_albedo.webp",
+      "content_type": "image/webp",
+      "size": 49010,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/textures/metal_galv_rough.webp": {
+      "path": "assets/textures/metal_galv_rough.webp",
+      "content_type": "image/webp",
+      "size": 13006,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/textures/metal_corrugated_normal.webp": {
+      "path": "assets/textures/metal_corrugated_normal.webp",
+      "content_type": "image/webp",
+      "size": 56722,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/textures/metal_corrugated_rough.webp": {
+      "path": "assets/textures/metal_corrugated_rough.webp",
+      "content_type": "image/webp",
+      "size": 2502,
+      "status": 200
+    },
+    "https://eddizege.github.io/nightshift-fable/assets/textures/asphalt2_normal.webp": {
+      "path": "assets/textures/asphalt2_normal.webp",
+      "content_type": "image/webp",
+      "size": 596850,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

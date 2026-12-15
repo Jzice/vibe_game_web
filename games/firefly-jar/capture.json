@@ -1,0 +1,216 @@
+{
+  "url": "https://starknightt.github.io/firefly-jar/",
+  "final_url": "https://starknightt.github.io/firefly-jar/",
+  "slug": "firefly-jar",
+  "title": "Firefly Jar",
+  "description": "A summer evening when you were eight. Walk the meadow, catch twenty fireflies in a glass jar, then let them go.",
+  "captured_at": "2026-12-10T06:09:20.754262+00:00",
+  "assets": {
+    "https://starknightt.github.io/firefly-jar/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 12110,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/index-wgvlQHCZ.css": {
+      "path": "assets/index-wgvlQHCZ.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 10639,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/fonts/caveat-600.woff2": {
+      "path": "fonts/caveat-600.woff2",
+      "content_type": "font/woff2",
+      "size": 51220,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/fonts/fraunces-italic.woff2": {
+      "path": "fonts/fraunces-italic.woff2",
+      "content_type": "font/woff2",
+      "size": 45656,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/index-CgwI5Jht.js": {
+      "path": "assets/index-CgwI5Jht.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1061739,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/fraunces-latin-wght-normal-ukD16Tqj.woff2": {
+      "path": "assets/fraunces-latin-wght-normal-ukD16Tqj.woff2",
+      "content_type": "font/woff2",
+      "size": 36620,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/models/old_tyre/old_tyre.gltf": {
+      "path": "assets/models/old_tyre/old_tyre.gltf",
+      "content_type": "model/gltf+json",
+      "size": 2734,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/models/Rockingchair_01/Rockingchair_01.gltf": {
+      "path": "assets/models/Rockingchair_01/Rockingchair_01.gltf",
+      "content_type": "model/gltf+json",
+      "size": 2712,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/models/hands/left.glb": {
+      "path": "assets/models/hands/left.glb",
+      "content_type": "model/gltf-binary",
+      "size": 94572,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/models/hands/right.glb": {
+      "path": "assets/models/hands/right.glb",
+      "content_type": "model/gltf-binary",
+      "size": 94004,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/models/old_tyre/old_tyre.bin": {
+      "path": "assets/models/old_tyre/old_tyre.bin",
+      "content_type": "application/octet-stream",
+      "size": 84160,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/models/old_tyre/textures/old_tyre_diff_1k.jpg": {
+      "path": "assets/models/old_tyre/textures/old_tyre_diff_1k.jpg",
+      "content_type": "image/jpeg",
+      "size": 100797,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/models/Rockingchair_01/textures/Rockingchair_01_arm_1k.jpg": {
+      "path": "assets/models/Rockingchair_01/textures/Rockingchair_01_arm_1k.jpg",
+      "content_type": "image/jpeg",
+      "size": 61637,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/models/old_tyre/textures/old_tyre_arm_1k.jpg": {
+      "path": "assets/models/old_tyre/textures/old_tyre_arm_1k.jpg",
+      "content_type": "image/jpeg",
+      "size": 126300,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/models/old_tyre/textures/old_tyre_nor_gl_1k.jpg": {
+      "path": "assets/models/old_tyre/textures/old_tyre_nor_gl_1k.jpg",
+      "content_type": "image/jpeg",
+      "size": 240453,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/models/Rockingchair_01/textures/Rockingchair_01_nor_gl_1k.jpg": {
+      "path": "assets/models/Rockingchair_01/textures/Rockingchair_01_nor_gl_1k.jpg",
+      "content_type": "image/jpeg",
+      "size": 146964,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/models/Rockingchair_01/textures/Rockingchair_01_diff_1k.jpg": {
+      "path": "assets/models/Rockingchair_01/textures/Rockingchair_01_diff_1k.jpg",
+      "content_type": "image/jpeg",
+      "size": 70541,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/models/Rockingchair_01/Rockingchair_01.bin": {
+      "path": "assets/models/Rockingchair_01/Rockingchair_01.bin",
+      "content_type": "application/octet-stream",
+      "size": 391740,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/tex/leafy_grass/rough.jpg": {
+      "path": "assets/tex/leafy_grass/rough.jpg",
+      "content_type": "image/jpeg",
+      "size": 32182,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/tex/leafy_grass/nor_gl.jpg": {
+      "path": "assets/tex/leafy_grass/nor_gl.jpg",
+      "content_type": "image/jpeg",
+      "size": 779510,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/tex/jolcham_oak_bark_01/diffuse.jpg": {
+      "path": "assets/tex/jolcham_oak_bark_01/diffuse.jpg",
+      "content_type": "image/jpeg",
+      "size": 392211,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/tex/leafy_grass/diffuse.jpg": {
+      "path": "assets/tex/leafy_grass/diffuse.jpg",
+      "content_type": "image/jpeg",
+      "size": 276090,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/tex/weathered_planks/diffuse.jpg": {
+      "path": "assets/tex/weathered_planks/diffuse.jpg",
+      "content_type": "image/jpeg",
+      "size": 60331,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/tex/jolcham_oak_bark_01/rough.jpg": {
+      "path": "assets/tex/jolcham_oak_bark_01/rough.jpg",
+      "content_type": "image/jpeg",
+      "size": 46826,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/tex/weathered_planks/nor_gl.jpg": {
+      "path": "assets/tex/weathered_planks/nor_gl.jpg",
+      "content_type": "image/jpeg",
+      "size": 142687,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/tex/jolcham_oak_bark_01/nor_gl.jpg": {
+      "path": "assets/tex/jolcham_oak_bark_01/nor_gl.jpg",
+      "content_type": "image/jpeg",
+      "size": 1375229,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/tex/weathered_planks/rough.jpg": {
+      "path": "assets/tex/weathered_planks/rough.jpg",
+      "content_type": "image/jpeg",
+      "size": 11372,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/tex/wood_planks_grey/diffuse.jpg": {
+      "path": "assets/tex/wood_planks_grey/diffuse.jpg",
+      "content_type": "image/jpeg",
+      "size": 138177,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/tex/wood_planks_grey/nor_gl.jpg": {
+      "path": "assets/tex/wood_planks_grey/nor_gl.jpg",
+      "content_type": "image/jpeg",
+      "size": 137655,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/tex/roof_slates_02/rough.jpg": {
+      "path": "assets/tex/roof_slates_02/rough.jpg",
+      "content_type": "image/jpeg",
+      "size": 91462,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/tex/roof_slates_02/diffuse.jpg": {
+      "path": "assets/tex/roof_slates_02/diffuse.jpg",
+      "content_type": "image/jpeg",
+      "size": 166751,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/tex/wood_planks_grey/rough.jpg": {
+      "path": "assets/tex/wood_planks_grey/rough.jpg",
+      "content_type": "image/jpeg",
+      "size": 104831,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/tex/roof_slates_02/nor_gl.jpg": {
+      "path": "assets/tex/roof_slates_02/nor_gl.jpg",
+      "content_type": "image/jpeg",
+      "size": 500467,
+      "status": 200
+    },
+    "https://starknightt.github.io/firefly-jar/assets/tex/oak/leaf.png": {
+      "path": "assets/tex/oak/leaf.png",
+      "content_type": "image/png",
+      "size": 238115,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

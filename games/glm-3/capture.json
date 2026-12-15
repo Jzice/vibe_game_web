@@ -1,0 +1,162 @@
+{
+  "url": "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/",
+  "final_url": "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/",
+  "slug": "glm-3",
+  "title": "Cosmic Zoo — Intergalactic Wildlife Park",
+  "description": "",
+  "captured_at": "2026-12-13T14:06:32.610558+00:00",
+  "assets": {
+    "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 9559,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/src/main.js": {
+      "path": "src/main.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 19306,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/src/audio.js": {
+      "path": "src/audio.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6569,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/src/species.js": {
+      "path": "src/species.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 12635,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/src/creatures.js": {
+      "path": "src/creatures.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 14626,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/src/visitors.js": {
+      "path": "src/visitors.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11672,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/src/world.js": {
+      "path": "src/world.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 43448,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/src/aliens.js": {
+      "path": "src/aliens.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 26126,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/src/textures.js": {
+      "path": "src/textures.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11847,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/utils/BufferGeometryUtils.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/utils/BufferGeometryUtils.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 31768,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/utils/SkeletonUtils.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/utils/SkeletonUtils.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8802,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/GLTFLoader.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/GLTFLoader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 110273,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1314681,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/assets/models/pig.glb": {
+      "path": "assets/models/pig.glb",
+      "content_type": "model/gltf-binary",
+      "size": 300940,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/assets/models/snake.glb": {
+      "path": "assets/models/snake.glb",
+      "content_type": "model/gltf-binary",
+      "size": 216696,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/assets/models/wolf.glb": {
+      "path": "assets/models/wolf.glb",
+      "content_type": "model/gltf-binary",
+      "size": 986712,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/assets/models/husky.glb": {
+      "path": "assets/models/husky.glb",
+      "content_type": "model/gltf-binary",
+      "size": 927536,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/assets/models/stag.glb": {
+      "path": "assets/models/stag.glb",
+      "content_type": "model/gltf-binary",
+      "size": 1044172,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/assets/models/alpaca.glb": {
+      "path": "assets/models/alpaca.glb",
+      "content_type": "model/gltf-binary",
+      "size": 1053804,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/assets/models/fox.glb": {
+      "path": "assets/models/fox.glb",
+      "content_type": "model/gltf-binary",
+      "size": 960228,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/assets/models/cow.glb": {
+      "path": "assets/models/cow.glb",
+      "content_type": "model/gltf-binary",
+      "size": 1028584,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/assets/models/horse.glb": {
+      "path": "assets/models/horse.glb",
+      "content_type": "model/gltf-binary",
+      "size": 237360,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/assets/models/sheep.glb": {
+      "path": "assets/models/sheep.glb",
+      "content_type": "model/gltf-binary",
+      "size": 223324,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/assets/models/raccoon.glb": {
+      "path": "assets/models/raccoon.glb",
+      "content_type": "model/gltf-binary",
+      "size": 238560,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/assets/models/bunny.glb": {
+      "path": "assets/models/bunny.glb",
+      "content_type": "model/gltf-binary",
+      "size": 538360,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

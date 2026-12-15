@@ -1,0 +1,198 @@
+{
+  "url": "https://chomachomachoma.github.io/candyland_pwa/",
+  "final_url": "https://chomachomachoma.github.io/candyland_pwa/",
+  "slug": "candyland-pwa",
+  "title": "Gabriel's Sweet Town",
+  "description": "A cosy, ad-free pretend-play town starring Gabriel. Dress up characters, cook, play and explore. Works offline.",
+  "captured_at": "2026-12-10T05:04:54.778250+00:00",
+  "assets": {
+    "https://chomachomachoma.github.io/candyland_pwa/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 5714,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/main.js": {
+      "path": "js/main.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11107,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/css/style.css": {
+      "path": "css/style.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 30499,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/scene.js": {
+      "path": "js/scene.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 39200,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/avatar.js": {
+      "path": "js/avatar.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 31185,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/typer.js": {
+      "path": "js/typer.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4281,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/store.js": {
+      "path": "js/store.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7659,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/audio.js": {
+      "path": "js/audio.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 10017,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/map.js": {
+      "path": "js/map.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 17912,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/editor.js": {
+      "path": "js/editor.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9818,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/world/index.js": {
+      "path": "js/world/index.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1022,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/items.js": {
+      "path": "js/items.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 10226,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/fonts/fredoka.woff2": {
+      "path": "fonts/fredoka.woff2",
+      "content_type": "font/woff2",
+      "size": 29732,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/world/kit.js": {
+      "path": "js/world/kit.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4395,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/world/arcade.js": {
+      "path": "js/world/arcade.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 12895,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/world/therapy.js": {
+      "path": "js/world/therapy.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 10597,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/world/hospital.js": {
+      "path": "js/world/hospital.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8330,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/world/home.js": {
+      "path": "js/world/home.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 27290,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/world/park.js": {
+      "path": "js/world/park.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9964,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/world/school.js": {
+      "path": "js/world/school.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6538,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/world/playground.js": {
+      "path": "js/world/playground.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7970,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/world/market.js": {
+      "path": "js/world/market.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8674,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/world/zoo.js": {
+      "path": "js/world/zoo.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9318,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/world/beach.js": {
+      "path": "js/world/beach.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 10578,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/world/waterpark.js": {
+      "path": "js/world/waterpark.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 18280,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/world/donuts.js": {
+      "path": "js/world/donuts.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9847,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/world/grandma.js": {
+      "path": "js/world/grandma.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9693,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/world/pizza.js": {
+      "path": "js/world/pizza.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9191,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/world/museum.js": {
+      "path": "js/world/museum.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 13575,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/world/sweets.js": {
+      "path": "js/world/sweets.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 12491,
+      "status": 200
+    },
+    "https://chomachomachoma.github.io/candyland_pwa/js/world/bakery.js": {
+      "path": "js/world/bakery.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 12399,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

@@ -297,5 +297,9 @@
       "error": "[WinError 183] 当文件已存在时，无法创建该文件。: 'cache\\\\raw\\\\cayley-flight-simulator\\\\_remote\\\\tiles.openfreemap.org\\\\planet'"
     }
   ],
-  "attempt": 1
+  "attempt": 1,
+  "entry": "index.html",
+  "localized_at": "2026-12-13T22:27:30.208586",
+  "rewrite_count": 5,
+  "stub_count": 10
 }

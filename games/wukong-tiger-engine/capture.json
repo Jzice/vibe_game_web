@@ -1,0 +1,18 @@
+{
+  "url": "https://www.anxiangsir.com/wukong-tiger-engine/",
+  "final_url": "https://www.anxiangsir.com/wukong-tiger-engine/",
+  "slug": "wukong-tiger-engine",
+  "title": "黑神话：悟空 · 虎先锋",
+  "description": "WebGL 2 浏览器重制《黑神话：悟空》第二回卧虎寺虎先锋 Boss 战，支持三种棍法、法术变身与陪练模式，内置低画质和高画质资源。",
+  "captured_at": "2026-12-13T23:33:34.387868+00:00",
+  "assets": {
+    "https://www.anxiangsir.com/wukong-tiger-engine/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 5654,
+      "status": 200
+    }
+  },
+  "entry": "index.html",
+  "source_method": "anxiang-build"
+}

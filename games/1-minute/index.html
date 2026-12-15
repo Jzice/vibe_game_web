@@ -1,0 +1,40 @@
+<!DOCTYPE html><html><head><meta charset=utf-8><meta name=viewport content="width=device-width,user-scalable=no"><title>Turbo Critters</title><style>body{margin:0;background:#111;display:flex;justify-content:center;overflow:hidden;touch-action:none}canvas{height:100vh;aspect-ratio:9/16}</style></head><body><canvas id=c width=450 height=800></canvas><script>
+const c=document.getElementById('c'),g=c.getContext('2d'),K={};
+onkeydown=e=>{K[e.code]=1;if(state!='race'&&state!='count')init()};onkeyup=e=>K[e.code]=0;
+const P=[[0,0],[0,-600],[200,-900],[600,-900],[800,-600],[600,-300],[900,0],[900,500],[500,700],[100,500]],N=P.length;
+const names=['You','Zippo','Mossa','Bolt','Pixi','Rumble','Dash','Koko'],cols=['#f33','#3af','#3c3','#fc0','#f6c','#a6f','#f80','#fff'];
+let ks=[],state='title',t0=0,fin=[],tx=0,td=0;
+c.onpointerdown=e=>{if(state!='race'&&state!='count')init();td=1;tx=e.offsetX/c.clientWidth};c.onpointermove=e=>tx=e.offsetX/c.clientWidth;c.onpointerup=e=>td=0;
+function init(){ks=names.map((n,i)=>({n,i,x:(i%2)*50-25,y:60+i*35,a:-Math.PI/2,v:0,w:1,max:i?4.7+Math.random()*.8:5.2,col:cols[i],off:Math.random()*60-30,it:3,b:0}));fin=[];state='count';t0=performance.now()}
+let AC;function beep(f){try{AC=AC||new AudioContext();let o=AC.createOscillator(),v=AC.createGain();o.type='square';o.frequency.value=f;v.gain.value=.08;v.gain.linearRampToValueAtTime(0,AC.currentTime+.25);o.connect(v);v.connect(AC.destination);o.start();o.stop(AC.currentTime+.25)}catch(e){}}
+function sc(k){let p=P[k.w%N];return k.w*1e4-Math.hypot(p[0]-k.x,p[1]-k.y)}
+function step(k){let p=P[k.w%N],s=0,acc=1;
+if(k.i){let d=Math.atan2(p[1]+k.off-k.y,p[0]+k.off-k.x)-k.a;d=Math.atan2(Math.sin(d),Math.cos(d));s=Math.max(-1,Math.min(1,d*2))}
+else{s=(K.ArrowRight||K.KeyD?1:0)-(K.ArrowLeft||K.KeyA?1:0);if(td)s=tx<.4?-1:tx>.6?1:0;acc=!(K.ArrowDown||K.KeyS);
+if(K.Space&&s){k.ch=(k.ch||0)+1;s*=1.5}else{if(k.ch>40){k.b=60;beep(880)}k.ch=0}
+if(K.KeyE&&k.it>0&&!(k.b>0)){k.it--;k.b=90;beep(660)}}
+if(k.i&&Math.random()<.002)k.b=60;
+let mx=k.max;if(k.b>0){k.b--;mx+=2.2;k.v+=.2}
+k.v=Math.max(0,Math.min(mx,k.v+(acc?.07:-.15)));k.a+=s*.045*(k.v>.5);
+k.x+=Math.cos(k.a)*k.v;k.y+=Math.sin(k.a)*k.v;
+if(Math.hypot(p[0]-k.x,p[1]-k.y)<140)k.w++;
+if(k.w>3*N&&!k.f){k.f=1;fin.push(k);if(!k.i)state='done'}}
+function road(w,col,dash){g.lineWidth=w;g.strokeStyle=col;g.lineJoin='round';g.setLineDash(dash||[]);g.beginPath();P.forEach(p=>g.lineTo(p[0],p[1]));g.closePath();g.stroke()}
+function txt(s,y,z,col){g.font='bold '+z+'px sans-serif';g.textAlign='center';g.lineWidth=6;g.strokeStyle='#000';g.strokeText(s,225,y);g.fillStyle=col||'#fff';g.fillText(s,225,y)}
+function loop(){requestAnimationFrame(loop);let T=(performance.now()-t0)/1000;
+if(state=='race'||state=='done')ks.forEach(k=>k.f&&!k.i?0:step(k));
+if(state=='count'&&T>3)state='race';
+g.setTransform(1,0,0,1,0,0);g.fillStyle='#4b6';g.fillRect(0,0,450,800);
+if(state=='title'){txt('TURBO CRITTERS',300,44,'#fd0');txt('▶ START',450,40);txt('Arrows/WASD or touch sides',520,20);return}
+let m=ks[0];g.translate(225,600);g.rotate(-m.a-Math.PI/2);g.translate(-m.x,-m.y);
+road(190,'#e44',[30,30]);road(170,'#666');road(4,'#fff',[30,40]);g.setLineDash([]);
+g.fillStyle='#fff';g.fillRect(-85,-8,170,12);
+ks.forEach(k=>{g.save();g.translate(k.x,k.y);g.rotate(k.a);g.fillStyle='#222';g.fillRect(-16,-13,32,26);g.fillStyle=k.col;g.fillRect(-13,-9,28,18);g.restore()});
+g.setTransform(1,0,0,1,0,0);
+let o=[...fin,...ks.filter(k=>!k.f).sort((a,b)=>sc(b)-sc(a))],pl=o.indexOf(m)+1;
+txt('Place '+pl+'/8',40,28);txt('Lap '+Math.min(3,1+((m.w-1)/N|0))+'/3',75,24);
+txt('🍄x'+m.it+(m.ch>40?'  ⚡DRIFT READY':m.b>0?'  BOOST!':''),780,22,'#fd0');
+if(state=='count')txt(3-(T|0)||'GO',400,120,'#fd0');
+if(state=='done'){txt(pl==1?'YOU WIN!':'YOU LOSE',180,50,'#fd0');o.forEach((k,i)=>txt((i+1)+'. '+k.n,250+i*40,28,k.col));txt('Tap to restart',620,22)}}
+loop();
+</script></body></html>

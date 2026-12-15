@@ -1,0 +1,14 @@
+{
+  "url": "https://gemini-4-neon-3d-game-benchmark.vercel.app/",
+  "slug": "kurogane-iii",
+  "title": "",
+  "description": "",
+  "assets": {},
+  "failures": [
+    {
+      "url": "https://gemini-4-neon-3d-game-benchmark.vercel.app/",
+      "error": "net::ERR_CONNECTION_TIMED_OUT"
+    }
+  ],
+  "error": "Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://gemini-4-neon-3d-game-benchmark.vercel.app/\nCall log:\n  - navigating to \"https://gemini-4-neon-3d-game-benchmark.vercel.app/\", waiting until \"domcontentloaded\"\n"
+}

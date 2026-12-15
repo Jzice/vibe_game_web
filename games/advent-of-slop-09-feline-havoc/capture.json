@@ -1,0 +1,30 @@
+{
+  "url": "https://gkapusta.github.io/advent-of-slop-09-feline-havoc/",
+  "final_url": "https://gkapusta.github.io/advent-of-slop-09-feline-havoc/",
+  "slug": "advent-of-slop-09-feline-havoc",
+  "title": "O Tannenbonk",
+  "description": "You are a very long cat made of text. Knock the ornaments off an ASCII Christmas tree before the humans come home.",
+  "captured_at": "2026-12-13T14:07:56.422621+00:00",
+  "assets": {
+    "https://gkapusta.github.io/advent-of-slop-09-feline-havoc/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 1767,
+      "status": 200
+    },
+    "https://gkapusta.github.io/advent-of-slop-09-feline-havoc/assets/index-BtUowy71.css": {
+      "path": "assets/index-BtUowy71.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 1632,
+      "status": 200
+    },
+    "https://gkapusta.github.io/advent-of-slop-09-feline-havoc/assets/index-COWJbkY5.js": {
+      "path": "assets/index-COWJbkY5.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 20901,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

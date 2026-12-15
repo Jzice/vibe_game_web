@@ -1,0 +1,348 @@
+{
+  "url": "https://zhgarylu.github.io/everyday-game/metro/",
+  "final_url": "https://zhgarylu.github.io/everyday-game/metro/",
+  "slug": "metro",
+  "title": "回声 · 挤地铁",
+  "description": "",
+  "captured_at": "2026-12-10T05:10:11.769101+00:00",
+  "assets": {
+    "https://zhgarylu.github.io/everyday-game/metro/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 5736,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/game.js?t=1796879374420": {
+      "path": "game.js__q_t_1796879374420",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 30626,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/EffectComposer.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/EffectComposer.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4651,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/RenderPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/RenderPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1941,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/UnrealBloomPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/UnrealBloomPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 12410,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/build/three.module.js": {
+      "path": "site/everyday-game/vendor/three/build/three.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 691648,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/OutputPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/OutputPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2524,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/shaders/CopyShader.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/shaders/CopyShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 571,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/ShaderPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/ShaderPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1576,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/MaskPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/MaskPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2231,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/Pass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/Pass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1706,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/shaders/LuminosityHighPassShader.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/shaders/LuminosityHighPassShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1147,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/shaders/OutputShader.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/shaders/OutputShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1490,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/index.json": {
+      "path": "voice/index.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 2445,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v05.mp3": {
+      "path": "voice/v05.mp3",
+      "content_type": "audio/mp3",
+      "size": 5276,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v04.mp3": {
+      "path": "voice/v04.mp3",
+      "content_type": "audio/mp3",
+      "size": 4700,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v39.mp3": {
+      "path": "voice/v39.mp3",
+      "content_type": "audio/mp3",
+      "size": 9596,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v11.mp3": {
+      "path": "voice/v11.mp3",
+      "content_type": "audio/mp3",
+      "size": 5996,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v09.mp3": {
+      "path": "voice/v09.mp3",
+      "content_type": "audio/mp3",
+      "size": 9164,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v27.mp3": {
+      "path": "voice/v27.mp3",
+      "content_type": "audio/mp3",
+      "size": 6860,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v12.mp3": {
+      "path": "voice/v12.mp3",
+      "content_type": "audio/mp3",
+      "size": 8012,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v21.mp3": {
+      "path": "voice/v21.mp3",
+      "content_type": "audio/mp3",
+      "size": 5996,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v10.mp3": {
+      "path": "voice/v10.mp3",
+      "content_type": "audio/mp3",
+      "size": 8300,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v41.mp3": {
+      "path": "voice/v41.mp3",
+      "content_type": "audio/mp3",
+      "size": 6428,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v00.mp3": {
+      "path": "voice/v00.mp3",
+      "content_type": "audio/mp3",
+      "size": 8300,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v07.mp3": {
+      "path": "voice/v07.mp3",
+      "content_type": "audio/mp3",
+      "size": 5276,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v01.mp3": {
+      "path": "voice/v01.mp3",
+      "content_type": "audio/mp3",
+      "size": 9020,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v02.mp3": {
+      "path": "voice/v02.mp3",
+      "content_type": "audio/mp3",
+      "size": 3836,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v03.mp3": {
+      "path": "voice/v03.mp3",
+      "content_type": "audio/mp3",
+      "size": 5420,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v06.mp3": {
+      "path": "voice/v06.mp3",
+      "content_type": "audio/mp3",
+      "size": 5564,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v08.mp3": {
+      "path": "voice/v08.mp3",
+      "content_type": "audio/mp3",
+      "size": 6716,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v13.mp3": {
+      "path": "voice/v13.mp3",
+      "content_type": "audio/mp3",
+      "size": 8444,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v14.mp3": {
+      "path": "voice/v14.mp3",
+      "content_type": "audio/mp3",
+      "size": 9740,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v15.mp3": {
+      "path": "voice/v15.mp3",
+      "content_type": "audio/mp3",
+      "size": 10604,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v16.mp3": {
+      "path": "voice/v16.mp3",
+      "content_type": "audio/mp3",
+      "size": 9164,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v17.mp3": {
+      "path": "voice/v17.mp3",
+      "content_type": "audio/mp3",
+      "size": 8876,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v18.mp3": {
+      "path": "voice/v18.mp3",
+      "content_type": "audio/mp3",
+      "size": 8012,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v19.mp3": {
+      "path": "voice/v19.mp3",
+      "content_type": "audio/mp3",
+      "size": 8012,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v20.mp3": {
+      "path": "voice/v20.mp3",
+      "content_type": "audio/mp3",
+      "size": 10028,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v22.mp3": {
+      "path": "voice/v22.mp3",
+      "content_type": "audio/mp3",
+      "size": 8300,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v23.mp3": {
+      "path": "voice/v23.mp3",
+      "content_type": "audio/mp3",
+      "size": 6428,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v24.mp3": {
+      "path": "voice/v24.mp3",
+      "content_type": "audio/mp3",
+      "size": 7004,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v25.mp3": {
+      "path": "voice/v25.mp3",
+      "content_type": "audio/mp3",
+      "size": 8156,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v26.mp3": {
+      "path": "voice/v26.mp3",
+      "content_type": "audio/mp3",
+      "size": 6716,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v28.mp3": {
+      "path": "voice/v28.mp3",
+      "content_type": "audio/mp3",
+      "size": 6860,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v29.mp3": {
+      "path": "voice/v29.mp3",
+      "content_type": "audio/mp3",
+      "size": 8012,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v30.mp3": {
+      "path": "voice/v30.mp3",
+      "content_type": "audio/mp3",
+      "size": 8300,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v31.mp3": {
+      "path": "voice/v31.mp3",
+      "content_type": "audio/mp3",
+      "size": 7292,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v32.mp3": {
+      "path": "voice/v32.mp3",
+      "content_type": "audio/mp3",
+      "size": 7580,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v33.mp3": {
+      "path": "voice/v33.mp3",
+      "content_type": "audio/mp3",
+      "size": 9452,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v34.mp3": {
+      "path": "voice/v34.mp3",
+      "content_type": "audio/mp3",
+      "size": 9740,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v35.mp3": {
+      "path": "voice/v35.mp3",
+      "content_type": "audio/mp3",
+      "size": 6140,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v36.mp3": {
+      "path": "voice/v36.mp3",
+      "content_type": "audio/mp3",
+      "size": 6428,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v37.mp3": {
+      "path": "voice/v37.mp3",
+      "content_type": "audio/mp3",
+      "size": 8300,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v38.mp3": {
+      "path": "voice/v38.mp3",
+      "content_type": "audio/mp3",
+      "size": 9452,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/voice/v40.mp3": {
+      "path": "voice/v40.mp3",
+      "content_type": "audio/mp3",
+      "size": 8876,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

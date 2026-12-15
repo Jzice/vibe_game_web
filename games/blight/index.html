@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BLIGHT</title>
+    <style>html,body{color:#d5e2e4;background:#1d3038;height:100%;margin:0;font:12px/1.45 ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;overflow:hidden}canvas#view{cursor:grab;touch-action:none;outline:none;width:100vw;height:100vh;display:block}#hud{pointer-events:none;-webkit-user-select:none;user-select:none;position:fixed;inset:0}#hud.hidden{display:none}#hud .panel{-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);background:#0810149e;border:1px solid #8cc8d229;border-radius:8px;padding:12px 14px;position:absolute;top:14px}#hud .left{left:14px}#hud .right{min-width:250px;max-width:320px;right:14px}#hud h1{letter-spacing:.14em;text-transform:uppercase;color:#f0e2c4;margin:0 0 8px;font-size:13px}#hud h1 span{color:#6fb7c4;font-weight:400}#hud table{border-collapse:collapse}#hud td{vertical-align:top;padding:1px 10px 1px 0}#hud kbd{color:#f0e2c4;white-space:nowrap;background:#f0e2c414;border:1px solid #f0e2c433;border-radius:3px;padding:0 4px;font:11px ui-monospace,SFMono-Regular,Menlo,monospace}#hud .state{letter-spacing:.04em;color:#f0e2c4;margin-bottom:6px;font-size:24px;font-weight:600}#hud .row{justify-content:space-between;gap:14px;display:flex}#hud .row span{color:#7fa3ab}#hud .row b{text-align:right;font:500 11px ui-monospace,SFMono-Regular,Menlo,monospace}#hud .clips{border-top:1px solid #8cc8d229;margin-top:8px;padding-top:8px;font:11px ui-monospace,SFMono-Regular,Menlo,monospace}#hud .clips tr.ok td:last-child{color:#8fd6a0}#hud .clips tr.fb td:last-child{color:#e0c070}#hud .clips tr.missing td:last-child{color:#c97b6f}#hud .clips .raw{color:#7fa3ab;flex-wrap:wrap;gap:4px 10px;margin-top:6px;display:flex}#loading{z-index:20;background:radial-gradient(at 50% 38%,#1a262b 0%,#0b1114 62%,#06090b 100%);flex-direction:column;justify-content:flex-end;align-items:center;padding-bottom:12vh;transition:opacity .6s;display:flex;position:fixed;inset:0}#loading .title{letter-spacing:.34em;text-indent:.34em;text-transform:uppercase;color:#d9c9a3;opacity:.9;font:400 28px/1 Georgia,Times New Roman,serif;position:absolute;top:36vh}#loading .title small{letter-spacing:.3em;text-indent:.3em;text-align:center;color:#6f8f97;margin-top:14px;font:400 11px/1 ui-sans-serif,system-ui,sans-serif;display:block}#loading .label{letter-spacing:.08em;color:#9fb4b9;min-height:1.4em;margin-bottom:10px}#loading .bar{background:#8cc8d224;border-radius:2px;width:min(420px,60vw);height:3px;overflow:hidden}#loading .bar i{transform-origin:0;background:linear-gradient(90deg,#8a6a3a,#e6cf9a);height:100%;transition:transform .18s linear;display:block;transform:scaleX(0)}#loading .pct{color:#5f7c84;margin-top:8px;font:11px ui-monospace,SFMono-Regular,Menlo,monospace}#loading.done{opacity:0;pointer-events:none}#loading.error .label{color:#ff9c8c}#loading.error .bar,#loading.error .pct{display:none}</style>
+    <script type="module" crossorigin src="./assets/index-BzbwCJqH.js"></script>
+  </head>
+  <body>
+    <canvas id="view" tabindex="0"></canvas>
+    <div id="hud"></div>
+    <div id="loading"><div class="title">Blight<small>the siege gatehouse</small></div><div class="label">Loading…</div><div class="bar"><i></i></div><div class="pct">0%</div></div>
+  </body>
+</html>

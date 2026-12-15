@@ -1,0 +1,7 @@
+/* Porta única de estilos do Sistema de Design ViktorKav */
+@import "../tokens/tokens.css";
+@import "./base.css";
+@import "./superficies.css";
+@import "./movimento.css";
+@import "./vidro-liquido.css";
+@import "./componentes.css";

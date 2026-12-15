@@ -1,0 +1,78 @@
+{
+  "url": "https://jambocoder159.github.io/ai-game-duel/#fable",
+  "final_url": "https://jambocoder159.github.io/ai-game-duel/#r1-fable",
+  "slug": "ai-game-duel",
+  "title": "兩個 AI 做的遊戲 對決兩回合",
+  "description": "GPT-6.2 Astra 對 Claude Fable 5.2，兩回合遊戲對決：第一回合《夕陽郵航》，第二回合照 GG-skills v4.0 做《Lantern Drift》天燈漂流。同一頁切換著玩。",
+  "captured_at": "2026-12-10T05:16:11.347403+00:00",
+  "assets": {
+    "https://jambocoder159.github.io/ai-game-duel/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 3685,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/styles.css": {
+      "path": "styles.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 3867,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/app.js": {
+      "path": "app.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5818,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/fable/index.html": {
+      "path": "versions/fable/index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 1288,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/fable/style.css": {
+      "path": "versions/fable/style.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 2335,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/fable/game.js": {
+      "path": "versions/fable/game.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 25698,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/assets/player.png": {
+      "path": "assets/player.png",
+      "content_type": "image/png",
+      "size": 66082,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/assets/stamp.png": {
+      "path": "assets/stamp.png",
+      "content_type": "image/png",
+      "size": 35098,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/assets/cloud.png": {
+      "path": "assets/cloud.png",
+      "content_type": "image/png",
+      "size": 24337,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/assets/background.webp": {
+      "path": "assets/background.webp",
+      "content_type": "image/webp",
+      "size": 153462,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/assets/title.webp": {
+      "path": "assets/title.webp",
+      "content_type": "image/webp",
+      "size": 230468,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

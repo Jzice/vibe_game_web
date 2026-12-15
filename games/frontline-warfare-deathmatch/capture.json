@@ -741,5 +741,9 @@
       "error": "Response.body: Target page, context or browser has been closed"
     }
   ],
-  "attempt": 1
+  "attempt": 1,
+  "entry": "index.html",
+  "localized_at": "2026-12-13T22:27:39.492880",
+  "rewrite_count": 46,
+  "stub_count": 64
 }

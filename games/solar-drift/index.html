@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#211d20">
+  <meta name="description" content="SOLAR DRIFT. A golden-hour hover-bike time trial through a sandstone canyon.">
+  <title>SOLAR DRIFT — Mesa Circuit</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect rx='6' width='32' height='32' fill='%23211d20'/%3E%3Cpath d='M4 22 12 8h5L9 22zm8 0 8-14h8l-8 14z' fill='%23ffc247'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/index-BbEpzMXm.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CCI_Y3zY.css">
+</head>
+<body>
+  <main id="game" data-screen="title" aria-label="Solar Drift hover-bike time trial">
+    <canvas id="world" aria-label="Three-dimensional canyon race course"></canvas>
+    <canvas id="sand-lens" aria-hidden="true"></canvas>
+    <div class="shade"></div>
+    <div id="menus">
+      <div class="menu-bar">
+        <div class="menu-brand"><svg aria-hidden="true" viewBox="0 0 56 48"><path fill="currentColor" d="M2 40 20 8h7L9 40zm12 0L32 8h7L21 40zm12 0L44 8h9l-9 16H34l-3 5h10l-6 11z"/></svg><span id="menu-brand-text">MESA CIRCUIT</span></div>
+        <button class="back" id="back" hidden><span aria-hidden="true">‹</span> Title screen</button>
+      </div>
+      <section id="title-screen" aria-labelledby="title-wordmark">
+        <div class="cover">
+          <div class="kicker"><i></i> HOVER-BIKE TIME TRIAL</div>
+          <h1 id="title-wordmark">SOLAR<br><em>DRIFT</em></h1>
+          <button class="race-cta" id="pick" disabled><span id="pick-label">Loading canyon…</span> <kbd>ENTER ↵</kbd></button>
+        </div>
+        <div class="course-strip">
+          <svg viewBox="0 0 236 122" aria-hidden="true"><use href="#map-route"/></svg>
+          <div><span class="micro">COURSE</span><strong>Mesa Circuit</strong></div>
+          <div><span class="micro">DISTANCE</span><strong>1.58 <small>km</small></strong></div>
+          <div><span class="micro">GATES</span><strong>12</strong></div>
+        </div>
+      </section>
+      <section id="pilot-screen" hidden aria-label="Pilot select">
+        <div class="pilot-card">
+          <div class="card-head"><span class="micro">PILOT SELECT</span><span id="pilot-index">01 / 03</span></div>
+          <div aria-live="polite" aria-atomic="true"><h2 id="pilot-name">Vale</h2><p id="pilot-bio"></p><div class="mount-name"><span class="micro">BIKE</span> <strong id="bike-name"></strong></div></div>
+          <div class="card-controls"><button id="prev" class="arrow" aria-label="Previous pilot">←</button><div id="pilot-dots" aria-hidden="true"><i></i><i></i><i></i></div><button id="next" class="arrow" aria-label="Next pilot">→</button></div>
+          <button class="race-cta" id="ride">Ride <kbd>ENTER ↵</kbd></button>
+        </div>
+      </section>
+    </div>
+    <div id="race-ui" hidden>
+    <header>
+      <div class="brand">
+        <svg class="mark" viewBox="0 0 56 48" aria-hidden="true"><path fill="currentColor" d="M2 40 20 8h7L9 40zm12 0L32 8h7L21 40zm12 0L44 8h9l-9 16H34l-3 5h10l-6 11z"/></svg>
+        <div><h1>SOLAR DRIFT</h1><div class="course-name">MESA CIRCUIT <i></i> <span id="active-pilot">VALE</span></div></div>
+      </div>
+      <div class="timing"><div class="clock-block"><div class="label"><span class="clock-icon"></span> LAP TIME</div><div id="timer">00:00<span>.000</span></div></div>
+        <button id="pause" class="pause" aria-label="Pause ride" title="Pause (Esc)"><span></span><span></span></button>
+      </div>
+    </header>
+    <div id="gate-marker" aria-hidden="true"><div><b>01</b><span></span></div><i></i></div>
+    <div id="offscreen" hidden></div>
+    <div class="lower">
+      <section class="speed" aria-label="Bike telemetry"><div class="label"><span class="dial-icon">◒</span> VELOCITY</div><div class="speed-line"><strong id="speed">000</strong><span>KM/H</span></div>
+        <div class="revs"><i></i></div><div class="drive"><i></i><span id="drive">IDLE</span></div></section>
+      <section class="navigator" aria-label="Circuit map and checkpoints">
+        <div class="map-top"><span class="label">ROUTE MAP</span><span class="map-north">N ↗</span></div>
+        <svg id="map" viewBox="0 0 236 122" role="img" aria-label="Map of course, bike and next gate">
+          <g id="map-content"><path id="map-route"></path><g id="map-gates"></g><circle id="map-target" r="4"></circle><path id="map-bike" d="M0 -6 4.3 4.4 0 2.8 -4.3 4.4Z"></path></g>
+        </svg>
+        <div class="gate-line"><span class="label"><i class="flag-icon"></i> GATES</span><span><b id="count">00</b><em> / 12</em></span></div><div class="gate-bars"></div>
+      </section>
+    </div>
+    <div class="launch" id="launch"><span class="launch-line"></span>HOLD <kbd>W</kbd> TO LAUNCH<span class="launch-line"></span></div>
+    <footer class="bindings"><span><kbd>W</kbd> Thrust</span><span><kbd>S</kbd> Brake</span><span><kbd>A</kbd><kbd>D</kbd> Steer</span><span><kbd>SPACE</kbd> Drift</span><span><kbd>SHIFT</kbd> Boost</span><span><kbd>R</kbd> Retry</span></footer>
+    <div class="touch-controls"><button data-key="ArrowLeft" aria-label="Steer left">◀</button><button data-key="ArrowRight" aria-label="Steer right">▶</button><button data-key="Space">Drift</button><button data-key="ShiftLeft">Boost</button><button data-key="KeyS">Brake</button><button data-key="KeyW">Thrust</button></div>
+    <section id="overlay" hidden role="dialog" aria-labelledby="dialog-title" aria-live="polite"><div class="dialog">
+      <p>MESA CIRCUIT</p><h2 id="dialog-title">PAUSED</h2>
+      <dl id="lap-card" hidden>
+        <div><dt>Pilot</dt><dd id="result-pilot"></dd></div>
+        <div class="lap-time"><dt>Lap time</dt><dd id="result"></dd></div>
+        <div><dt>Personal best</dt><dd id="personal-best"></dd></div>
+      </dl>
+      <div class="actions"><button id="primary">Resume ride</button><button id="retry">Restart lap</button><button id="change-pilot">Change pilot</button></div>
+    </div></section>
+    </div>
+    <div id="error" hidden>WebGL 2 is required to ride. Enable graphics acceleration and reload.</div>
+  </main>
+</body>
+</html>

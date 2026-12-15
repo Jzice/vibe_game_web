@@ -1,0 +1,144 @@
+{
+  "url": "https://zhgarylu.github.io/everyday-game/ring/",
+  "final_url": "https://zhgarylu.github.io/everyday-game/ring/",
+  "slug": "ring",
+  "title": "回声 · 夜市套圈",
+  "description": "",
+  "captured_at": "2026-12-10T05:08:54.058997+00:00",
+  "assets": {
+    "https://zhgarylu.github.io/everyday-game/ring/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 5658,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/ring/game.js?t=1796879296615": {
+      "path": "game.js__q_t_1796879296615",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 30419,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/EffectComposer.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/EffectComposer.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4651,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/RenderPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/RenderPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1941,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/OutputPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/OutputPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2524,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/UnrealBloomPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/UnrealBloomPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 12410,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/shaders/CopyShader.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/shaders/CopyShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 571,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/ShaderPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/ShaderPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1576,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/MaskPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/MaskPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2231,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/Pass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/Pass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1706,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/build/three.module.js": {
+      "path": "site/everyday-game/vendor/three/build/three.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 691648,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/shaders/OutputShader.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/shaders/OutputShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1490,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/shaders/LuminosityHighPassShader.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/shaders/LuminosityHighPassShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1147,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/ring/voice/index.json": {
+      "path": "voice/index.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 437,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/ring/voice/v05.mp3": {
+      "path": "voice/v05.mp3",
+      "content_type": "audio/mp3",
+      "size": 5564,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/ring/voice/v02.mp3": {
+      "path": "voice/v02.mp3",
+      "content_type": "audio/mp3",
+      "size": 10028,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/ring/voice/v06.mp3": {
+      "path": "voice/v06.mp3",
+      "content_type": "audio/mp3",
+      "size": 5996,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/ring/voice/v00.mp3": {
+      "path": "voice/v00.mp3",
+      "content_type": "audio/mp3",
+      "size": 8444,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/ring/voice/v04.mp3": {
+      "path": "voice/v04.mp3",
+      "content_type": "audio/mp3",
+      "size": 4124,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/ring/voice/v01.mp3": {
+      "path": "voice/v01.mp3",
+      "content_type": "audio/mp3",
+      "size": 7436,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/ring/voice/v03.mp3": {
+      "path": "voice/v03.mp3",
+      "content_type": "audio/mp3",
+      "size": 7148,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/ring/voice/v07.mp3": {
+      "path": "voice/v07.mp3",
+      "content_type": "audio/mp3",
+      "size": 4988,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

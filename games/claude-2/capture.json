@@ -1,0 +1,18 @@
+{
+  "url": "https://modelbehavioryt.github.io/claude-vs-chatgpt-dash-game/claude/",
+  "final_url": "https://modelbehavioryt.github.io/claude-vs-chatgpt-dash-game/claude/",
+  "slug": "claude-2",
+  "title": "BEATBOUND",
+  "description": "",
+  "captured_at": "2026-12-10T05:48:03.838646+00:00",
+  "assets": {
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-dash-game/claude/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 87921,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

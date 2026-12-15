@@ -458,5 +458,9 @@
     }
   },
   "failures": [],
-  "attempt": 1
+  "attempt": 1,
+  "entry": "index.html",
+  "localized_at": "2026-12-13T22:27:12.967523",
+  "rewrite_count": 544,
+  "stub_count": 147
 }

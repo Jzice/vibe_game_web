@@ -1,0 +1,144 @@
+{
+  "url": "https://zhgarylu.github.io/everyday-game/smash/",
+  "final_url": "https://zhgarylu.github.io/everyday-game/smash/",
+  "slug": "smash",
+  "title": "回声 · 怒砸办公室",
+  "description": "",
+  "captured_at": "2026-12-10T05:07:36.935904+00:00",
+  "assets": {
+    "https://zhgarylu.github.io/everyday-game/smash/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 5839,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/smash/game.js?t=1796879219612": {
+      "path": "game.js__q_t_1796879219612",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 33035,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/RenderPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/RenderPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1941,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/EffectComposer.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/EffectComposer.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4651,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/UnrealBloomPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/UnrealBloomPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 12410,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/OutputPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/OutputPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2524,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/Pass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/Pass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1706,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/ShaderPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/ShaderPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1576,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/shaders/CopyShader.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/shaders/CopyShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 571,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/shaders/LuminosityHighPassShader.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/shaders/LuminosityHighPassShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1147,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/build/three.module.js": {
+      "path": "site/everyday-game/vendor/three/build/three.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 691648,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/MaskPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/MaskPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2231,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/shaders/OutputShader.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/shaders/OutputShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1490,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/smash/voice/index.json": {
+      "path": "voice/index.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 401,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/smash/voice/v02.mp3": {
+      "path": "voice/v02.mp3",
+      "content_type": "audio/mp3",
+      "size": 5564,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/smash/voice/v04.mp3": {
+      "path": "voice/v04.mp3",
+      "content_type": "audio/mp3",
+      "size": 6428,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/smash/voice/v00.mp3": {
+      "path": "voice/v00.mp3",
+      "content_type": "audio/mp3",
+      "size": 4124,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/smash/voice/v07.mp3": {
+      "path": "voice/v07.mp3",
+      "content_type": "audio/mp3",
+      "size": 8876,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/smash/voice/v03.mp3": {
+      "path": "voice/v03.mp3",
+      "content_type": "audio/mp3",
+      "size": 3260,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/smash/voice/v06.mp3": {
+      "path": "voice/v06.mp3",
+      "content_type": "audio/mp3",
+      "size": 5420,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/smash/voice/v05.mp3": {
+      "path": "voice/v05.mp3",
+      "content_type": "audio/mp3",
+      "size": 5132,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/smash/voice/v01.mp3": {
+      "path": "voice/v01.mp3",
+      "content_type": "audio/mp3",
+      "size": 3548,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

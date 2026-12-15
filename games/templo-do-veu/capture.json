@@ -1,0 +1,144 @@
+{
+  "url": "https://viktorkav.com.br/apoio/templo-do-veu/",
+  "final_url": "https://viktorkav.com.br/apoio/templo-do-veu/",
+  "slug": "templo-do-veu",
+  "title": "Templo do Véu · ViktorKav",
+  "description": "Atravesse o templo subterrâneo e enfrente o Guardião de 12 metros no jogo do vídeo da Tripo.",
+  "captured_at": "2026-12-10T15:00:38.150510+00:00",
+  "assets": {
+    "https://viktorkav.com.br/apoio/templo-do-veu/": {
+      "path": "index.html",
+      "content_type": "text/html",
+      "size": 8812,
+      "status": 200
+    },
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092": {
+      "path": "_remote/static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "content_type": "text/javascript;charset=UTF-8",
+      "size": 31853,
+      "status": 200
+    },
+    "https://viktorkav.com.br/css/portal-2035.css?v=2b3f56c8af": {
+      "path": "site/css/portal-2035.css__q_v_2b3f56c8af",
+      "content_type": "text/css",
+      "size": 9747,
+      "status": 200
+    },
+    "https://viktorkav.com.br/js/portal-2035.js?v=6fd4d5c7b0": {
+      "path": "site/js/portal-2035.js__q_v_6fd4d5c7b0",
+      "content_type": "application/javascript",
+      "size": 8269,
+      "status": 200
+    },
+    "https://viktorkav.com.br/ds/css/estilos.css?v=8f99379737": {
+      "path": "site/ds/css/estilos.css__q_v_8f99379737",
+      "content_type": "text/css",
+      "size": 231,
+      "status": 200
+    },
+    "https://viktorkav.com.br/apoio/apoio-pecas.css?v=e91686fa34": {
+      "path": "site/apoio/apoio-pecas.css__q_v_e91686fa34",
+      "content_type": "text/css",
+      "size": 3957,
+      "status": 200
+    },
+    "https://viktorkav.com.br/apoio/templo-do-veu/guardiao.webp": {
+      "path": "guardiao.webp",
+      "content_type": "image/webp",
+      "size": 100884,
+      "status": 200
+    },
+    "https://viktorkav.com.br/apoio/apoio.css?v=4904aa002d": {
+      "path": "site/apoio/apoio.css__q_v_4904aa002d",
+      "content_type": "text/css",
+      "size": 15407,
+      "status": 200
+    },
+    "https://viktorkav.com.br/ds/css/base.css": {
+      "path": "site/ds/css/base.css",
+      "content_type": "text/css",
+      "size": 3366,
+      "status": 200
+    },
+    "https://viktorkav.com.br/ds/css/componentes.css": {
+      "path": "site/ds/css/componentes.css",
+      "content_type": "text/css",
+      "size": 14289,
+      "status": 200
+    },
+    "https://viktorkav.com.br/ds/css/movimento.css": {
+      "path": "site/ds/css/movimento.css",
+      "content_type": "text/css",
+      "size": 6795,
+      "status": 200
+    },
+    "https://viktorkav.com.br/ds/css/superficies.css": {
+      "path": "site/ds/css/superficies.css",
+      "content_type": "text/css",
+      "size": 3759,
+      "status": 200
+    },
+    "https://viktorkav.com.br/ds/css/vidro-liquido.css": {
+      "path": "site/ds/css/vidro-liquido.css",
+      "content_type": "text/css",
+      "size": 2213,
+      "status": 200
+    },
+    "https://viktorkav.com.br/ds/tokens/tokens.css": {
+      "path": "site/ds/tokens/tokens.css",
+      "content_type": "text/css",
+      "size": 8981,
+      "status": 200
+    },
+    "https://viktorkav.com.br/ds/assets/marca/vk.svg": {
+      "path": "site/ds/assets/marca/vk.svg",
+      "content_type": "image/svg+xml",
+      "size": 16856,
+      "status": 200
+    },
+    "https://viktorkav.com.br/ds/assets/vidro-liquido/index.js": {
+      "path": "site/ds/assets/vidro-liquido/index.js",
+      "content_type": "application/javascript",
+      "size": 25908,
+      "status": 200
+    },
+    "https://viktorkav.com.br/ds/assets/fontes/plus-jakarta-sans-normal-latin.woff2": {
+      "path": "site/ds/assets/fontes/plus-jakarta-sans-normal-latin.woff2",
+      "content_type": "font/woff2",
+      "size": 27272,
+      "status": 200
+    },
+    "https://viktorkav.com.br/ds/assets/fontes/jetbrains-mono-vf.woff2": {
+      "path": "site/ds/assets/fontes/jetbrains-mono-vf.woff2",
+      "content_type": "font/woff2",
+      "size": 40480,
+      "status": 200
+    },
+    "https://viktorkav.com.br/cdn-cgi/rum?": {
+      "path": "site/cdn-cgi/rum",
+      "content_type": "text/plain",
+      "size": 0,
+      "status": 204
+    },
+    "https://viktorkav.com.br/ds/assets/vidro-liquido/glass-gather.js": {
+      "path": "site/ds/assets/vidro-liquido/glass-gather.js",
+      "content_type": "application/javascript",
+      "size": 26216,
+      "status": 200
+    },
+    "https://viktorkav.com.br/ds/assets/vidro-liquido/engine.js": {
+      "path": "site/ds/assets/vidro-liquido/engine.js",
+      "content_type": "application/javascript",
+      "size": 148968,
+      "status": 200
+    },
+    "https://viktorkav.com.br/ds/assets/vidro-liquido/dom-snapshot.js": {
+      "path": "site/ds/assets/vidro-liquido/dom-snapshot.js",
+      "content_type": "application/javascript",
+      "size": 38793,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

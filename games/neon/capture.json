@@ -1,0 +1,18 @@
+{
+  "url": "https://techkwon.github.io/neon-webgl-rematch/runs/ski/neon/",
+  "final_url": "https://techkwon.github.io/neon-webgl-rematch/runs/ski/neon/",
+  "slug": "neon",
+  "title": "CHAMONIX // MONT BLANC FREERIDE",
+  "description": "",
+  "captured_at": "2026-12-10T05:44:57.239212+00:00",
+  "assets": {
+    "https://techkwon.github.io/neon-webgl-rematch/runs/ski/neon/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 136969,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

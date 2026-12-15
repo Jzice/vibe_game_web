@@ -1,0 +1,378 @@
+{
+  "url": "https://kevintngo.github.io/last-lantern/",
+  "final_url": "https://kevintngo.github.io/last-lantern/",
+  "slug": "last-lantern",
+  "title": "The Last Lantern",
+  "description": "A hand-drawn tower defense game. Eight lands, eight casts of monsters, one flame to keep alight. Free to play in your browser, on phone or desktop.",
+  "captured_at": "2026-12-10T06:21:01.699713+00:00",
+  "assets": {
+    "https://kevintngo.github.io/last-lantern/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 2883,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/index-CSf3lN7-.css": {
+      "path": "assets/index-CSf3lN7-.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 22285,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/index-dPz-s-iD.js": {
+      "path": "assets/index-dPz-s-iD.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 951275,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/button.webp": {
+      "path": "assets/ui/button.webp",
+      "content_type": "image/webp",
+      "size": 32936,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/plank.webp": {
+      "path": "assets/ui/plank.webp",
+      "content_type": "image/webp",
+      "size": 39622,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/title_wide.webp": {
+      "path": "assets/ui/title_wide.webp",
+      "content_type": "image/webp",
+      "size": 524714,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/play.webp": {
+      "path": "assets/ui/icons/play.webp",
+      "content_type": "image/webp",
+      "size": 7890,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/music.webp": {
+      "path": "assets/ui/icons/music.webp",
+      "content_type": "image/webp",
+      "size": 11214,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/ember.webp": {
+      "path": "assets/ui/icons/ember.webp",
+      "content_type": "image/webp",
+      "size": 12142,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/lantern.webp": {
+      "path": "assets/ui/icons/lantern.webp",
+      "content_type": "image/webp",
+      "size": 9690,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/berkshire-swash-latin-400-normal-BqD_lFFb.woff2": {
+      "path": "assets/berkshire-swash-latin-400-normal-BqD_lFFb.woff2",
+      "content_type": "font/woff2",
+      "size": 17348,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/alegreya-latin-800-normal-BcufLBxY.woff2": {
+      "path": "assets/alegreya-latin-800-normal-BcufLBxY.woff2",
+      "content_type": "font/woff2",
+      "size": 24672,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/alegreya-latin-500-normal-C25lLdV_.woff2": {
+      "path": "assets/alegreya-latin-500-normal-C25lLdV_.woff2",
+      "content_type": "font/woff2",
+      "size": 24200,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/alegreya-latin-700-normal-Vpz_43wJ.woff2": {
+      "path": "assets/alegreya-latin-700-normal-Vpz_43wJ.woff2",
+      "content_type": "font/woff2",
+      "size": 24352,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/ribbon.webp": {
+      "path": "assets/ui/ribbon.webp",
+      "content_type": "image/webp",
+      "size": 47888,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/horn.webp": {
+      "path": "assets/ui/icons/horn.webp",
+      "content_type": "image/webp",
+      "size": 9076,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/watch.webp": {
+      "path": "assets/ui/icons/watch.webp",
+      "content_type": "image/webp",
+      "size": 15658,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/hourglass.webp": {
+      "path": "assets/ui/icons/hourglass.webp",
+      "content_type": "image/webp",
+      "size": 12632,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/sound.webp": {
+      "path": "assets/ui/icons/sound.webp",
+      "content_type": "image/webp",
+      "size": 11430,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/restart.webp": {
+      "path": "assets/ui/icons/restart.webp",
+      "content_type": "image/webp",
+      "size": 12638,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/home.webp": {
+      "path": "assets/ui/icons/home.webp",
+      "content_type": "image/webp",
+      "size": 10418,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/sword.webp": {
+      "path": "assets/ui/icons/sword.webp",
+      "content_type": "image/webp",
+      "size": 7436,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/coin.webp": {
+      "path": "assets/ui/icons/coin.webp",
+      "content_type": "image/webp",
+      "size": 11100,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/back.webp": {
+      "path": "assets/ui/icons/back.webp",
+      "content_type": "image/webp",
+      "size": 9384,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/pause.webp": {
+      "path": "assets/ui/icons/pause.webp",
+      "content_type": "image/webp",
+      "size": 9318,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/gear.webp": {
+      "path": "assets/ui/icons/gear.webp",
+      "content_type": "image/webp",
+      "size": 12216,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/fast.webp": {
+      "path": "assets/ui/icons/fast.webp",
+      "content_type": "image/webp",
+      "size": 9302,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/panel.webp": {
+      "path": "assets/ui/panel.webp",
+      "content_type": "image/webp",
+      "size": 261238,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/atlas/mech.webp": {
+      "path": "assets/atlas/mech.webp",
+      "content_type": "image/webp",
+      "size": 163664,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/atlas/wickguard.webp": {
+      "path": "assets/atlas/wickguard.webp",
+      "content_type": "image/webp",
+      "size": 764524,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/bag.webp": {
+      "path": "assets/ui/icons/bag.webp",
+      "content_type": "image/webp",
+      "size": 11806,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/atlas/towers.webp": {
+      "path": "assets/atlas/towers.webp",
+      "content_type": "image/webp",
+      "size": 736762,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/title_tall.webp": {
+      "path": "assets/ui/title_tall.webp",
+      "content_type": "image/webp",
+      "size": 388872,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/atlas/archer.webp": {
+      "path": "assets/atlas/archer.webp",
+      "content_type": "image/webp",
+      "size": 113912,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/atlas/lamplighter.webp": {
+      "path": "assets/atlas/lamplighter.webp",
+      "content_type": "image/webp",
+      "size": 861102,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/atlas/fx.webp": {
+      "path": "assets/atlas/fx.webp",
+      "content_type": "image/webp",
+      "size": 1409896,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/bolt.webp": {
+      "path": "assets/ui/icons/bolt.webp",
+      "content_type": "image/webp",
+      "size": 8722,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/bomb.webp": {
+      "path": "assets/ui/icons/bomb.webp",
+      "content_type": "image/webp",
+      "size": 9564,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/close.webp": {
+      "path": "assets/ui/icons/close.webp",
+      "content_type": "image/webp",
+      "size": 11242,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/bow.webp": {
+      "path": "assets/ui/icons/bow.webp",
+      "content_type": "image/webp",
+      "size": 11584,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/flag.webp": {
+      "path": "assets/ui/icons/flag.webp",
+      "content_type": "image/webp",
+      "size": 10100,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/lock.webp": {
+      "path": "assets/ui/icons/lock.webp",
+      "content_type": "image/webp",
+      "size": 10228,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/shield.webp": {
+      "path": "assets/ui/icons/shield.webp",
+      "content_type": "image/webp",
+      "size": 12132,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/star.webp": {
+      "path": "assets/ui/icons/star.webp",
+      "content_type": "image/webp",
+      "size": 10178,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/snuffer.webp": {
+      "path": "assets/ui/icons/snuffer.webp",
+      "content_type": "image/webp",
+      "size": 9588,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/up.webp": {
+      "path": "assets/ui/icons/up.webp",
+      "content_type": "image/webp",
+      "size": 7716,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/p_watchfires.webp": {
+      "path": "assets/ui/icons/p_watchfires.webp",
+      "content_type": "image/webp",
+      "size": 11124,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/p_bale.webp": {
+      "path": "assets/ui/icons/p_bale.webp",
+      "content_type": "image/webp",
+      "size": 14120,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/p_fork.webp": {
+      "path": "assets/ui/icons/p_fork.webp",
+      "content_type": "image/webp",
+      "size": 9394,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/p_icewall.webp": {
+      "path": "assets/ui/icons/p_icewall.webp",
+      "content_type": "image/webp",
+      "size": 12968,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/p_ferry.webp": {
+      "path": "assets/ui/icons/p_ferry.webp",
+      "content_type": "image/webp",
+      "size": 12532,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/p_sun.webp": {
+      "path": "assets/ui/icons/p_sun.webp",
+      "content_type": "image/webp",
+      "size": 10734,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/p_lens.webp": {
+      "path": "assets/ui/icons/p_lens.webp",
+      "content_type": "image/webp",
+      "size": 9320,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/p_vents.webp": {
+      "path": "assets/ui/icons/p_vents.webp",
+      "content_type": "image/webp",
+      "size": 9524,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/u_beehive.webp": {
+      "path": "assets/ui/icons/u_beehive.webp",
+      "content_type": "image/webp",
+      "size": 13820,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/u_heron.webp": {
+      "path": "assets/ui/icons/u_heron.webp",
+      "content_type": "image/webp",
+      "size": 10910,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/u_hearth.webp": {
+      "path": "assets/ui/icons/u_hearth.webp",
+      "content_type": "image/webp",
+      "size": 11144,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/u_harpoon.webp": {
+      "path": "assets/ui/icons/u_harpoon.webp",
+      "content_type": "image/webp",
+      "size": 12528,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/u_mirror.webp": {
+      "path": "assets/ui/icons/u_mirror.webp",
+      "content_type": "image/webp",
+      "size": 11662,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/u_quench.webp": {
+      "path": "assets/ui/icons/u_quench.webp",
+      "content_type": "image/webp",
+      "size": 10984,
+      "status": 200
+    },
+    "https://kevintngo.github.io/last-lantern/assets/ui/icons/u_orrery.webp": {
+      "path": "assets/ui/icons/u_orrery.webp",
+      "content_type": "image/webp",
+      "size": 13520,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

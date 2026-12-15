@@ -1,0 +1,840 @@
+{
+  "url": "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/index.html",
+  "final_url": "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/index.html",
+  "slug": "getting-there",
+  "title": "Getting there",
+  "description": "",
+  "captured_at": "2026-12-13T14:03:07.855027+00:00",
+  "assets": {
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/index.html": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 10650,
+      "status": 200
+    },
+    "https://play.tesana.ai/cdn-cgi/speculation": {
+      "path": "site/cdn-cgi/speculation",
+      "content_type": "application/speculationrules+json",
+      "size": 151,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/tesana-shell.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/tesana-shell.js",
+      "content_type": "text/javascript",
+      "size": 63096,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/main.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/main.js",
+      "content_type": "text/javascript",
+      "size": 67037,
+      "status": 200
+    },
+    "https://play.tesana.ai/sdk/v1/tesana-play.js": {
+      "path": "site/sdk/v1/tesana-play.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 258188,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/world.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/world.js",
+      "content_type": "text/javascript",
+      "size": 37501,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/gfx.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/gfx.js",
+      "content_type": "text/javascript",
+      "size": 86427,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/hud.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/hud.js",
+      "content_type": "text/javascript",
+      "size": 6623,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/interact.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/interact.js",
+      "content_type": "text/javascript",
+      "size": 5983,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/dogplay.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/dogplay.js",
+      "content_type": "text/javascript",
+      "size": 11067,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/levels.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/levels.js",
+      "content_type": "text/javascript",
+      "size": 39553,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/cartplay.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/cartplay.js",
+      "content_type": "text/javascript",
+      "size": 22403,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/audio.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/audio.js",
+      "content_type": "text/javascript",
+      "size": 145817,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/chars.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/chars.js",
+      "content_type": "text/javascript",
+      "size": 38210,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/vfx.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/vfx.js",
+      "content_type": "text/javascript",
+      "size": 15416,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/paint.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/paint.js",
+      "content_type": "text/javascript",
+      "size": 66535,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/vendor/three.module.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/vendor/three.module.js",
+      "content_type": "text/javascript",
+      "size": 650153,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l1_forest.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l1_forest.js",
+      "content_type": "text/javascript",
+      "size": 25793,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l2_meadow.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l2_meadow.js",
+      "content_type": "text/javascript",
+      "size": 17980,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l3_lake.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l3_lake.js",
+      "content_type": "text/javascript",
+      "size": 23868,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l4_canyon.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l4_canyon.js",
+      "content_type": "text/javascript",
+      "size": 23613,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l5_aurora.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l5_aurora.js",
+      "content_type": "text/javascript",
+      "size": 31393,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l6_cove.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l6_cove.js",
+      "content_type": "text/javascript",
+      "size": 40523,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l8_thaw.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l8_thaw.js",
+      "content_type": "text/javascript",
+      "size": 47510,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l7_moss.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l7_moss.js",
+      "content_type": "text/javascript",
+      "size": 68434,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l9_train.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l9_train.js",
+      "content_type": "text/javascript",
+      "size": 78825,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l10_mine.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l10_mine.js",
+      "content_type": "text/javascript",
+      "size": 62691,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l11_flight.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l11_flight.js",
+      "content_type": "text/javascript",
+      "size": 82717,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l12_balloon.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l12_balloon.js",
+      "content_type": "text/javascript",
+      "size": 77193,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l13_storm.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l13_storm.js",
+      "content_type": "text/javascript",
+      "size": 84818,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l14_fiesta.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l14_fiesta.js",
+      "content_type": "text/javascript",
+      "size": 86211,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l17_dunes.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l17_dunes.js",
+      "content_type": "text/javascript",
+      "size": 69556,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l15_venice.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l15_venice.js",
+      "content_type": "text/javascript",
+      "size": 71935,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l16_autumn.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l16_autumn.js",
+      "content_type": "text/javascript",
+      "size": 120067,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l18_kyoto.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l18_kyoto.js",
+      "content_type": "text/javascript",
+      "size": 104768,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l19_market.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l19_market.js",
+      "content_type": "text/javascript",
+      "size": 144298,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l20_karst.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l20_karst.js",
+      "content_type": "text/javascript",
+      "size": 110991,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l21_lavender.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l21_lavender.js",
+      "content_type": "text/javascript",
+      "size": 111648,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l22_clouds.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l22_clouds.js",
+      "content_type": "text/javascript",
+      "size": 131225,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l23_clock.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l23_clock.js",
+      "content_type": "text/javascript",
+      "size": 135159,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l24_monarch.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l24_monarch.js",
+      "content_type": "text/javascript",
+      "size": 141040,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l25_india.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l25_india.js",
+      "content_type": "text/javascript",
+      "size": 163181,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l26_egypt.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l26_egypt.js",
+      "content_type": "text/javascript",
+      "size": 107678,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l27_machu.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l27_machu.js",
+      "content_type": "text/javascript",
+      "size": 116882,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l28_rio.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l28_rio.js",
+      "content_type": "text/javascript",
+      "size": 157586,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/l29_china.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/l29_china.js",
+      "content_type": "text/javascript",
+      "size": 180080,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/kit.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/kit.js",
+      "content_type": "text/javascript",
+      "size": 8039,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/critters.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/critters.js",
+      "content_type": "text/javascript",
+      "size": 8742,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/life.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/life.js",
+      "content_type": "text/javascript",
+      "size": 10527,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/vendor/three.core.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/vendor/three.core.js",
+      "content_type": "text/javascript",
+      "size": 1086655,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/cat3d.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/cat3d.js",
+      "content_type": "text/javascript",
+      "size": 42592,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/game/chars3d.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/game/chars3d.js",
+      "content_type": "text/javascript",
+      "size": 121296,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/vendor/GLTFLoader.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/vendor/GLTFLoader.js",
+      "content_type": "text/javascript",
+      "size": 114957,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/vendor/SkeletonUtils.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/vendor/SkeletonUtils.js",
+      "content_type": "text/javascript",
+      "size": 11547,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/vendor/BufferGeometryUtils.js": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/vendor/BufferGeometryUtils.js",
+      "content_type": "text/javascript",
+      "size": 37633,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/h_head.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/h_head.webp",
+      "content_type": "image/webp",
+      "size": 22830,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/h_torso.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/h_torso.webp",
+      "content_type": "image/webp",
+      "size": 26712,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/cards/forest.jpg": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/cards/forest.jpg",
+      "content_type": "image/jpeg",
+      "size": 206501,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/h_pack.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/h_pack.webp",
+      "content_type": "image/webp",
+      "size": 30410,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/h_uarm.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/h_uarm.webp",
+      "content_type": "image/webp",
+      "size": 15962,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/h_farm.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/h_farm.webp",
+      "content_type": "image/webp",
+      "size": 17110,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/h_thigh.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/h_thigh.webp",
+      "content_type": "image/webp",
+      "size": 9410,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/h_shin.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/h_shin.webp",
+      "content_type": "image/webp",
+      "size": 13988,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/d_head.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/d_head.webp",
+      "content_type": "image/webp",
+      "size": 22832,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/d_body.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/d_body.webp",
+      "content_type": "image/webp",
+      "size": 20306,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/d_fup.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/d_fup.webp",
+      "content_type": "image/webp",
+      "size": 10886,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/d_tail.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/d_tail.webp",
+      "content_type": "image/webp",
+      "size": 14404,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/d_low.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/d_low.webp",
+      "content_type": "image/webp",
+      "size": 13602,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/d_hthigh.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/chars/d_hthigh.webp",
+      "content_type": "image/webp",
+      "size": 10608,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/chars3d/hiker.glb": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/chars3d/hiker.glb",
+      "content_type": "model/gltf-binary",
+      "size": 2023728,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/chars3d/dog.glb": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/chars3d/dog.glb",
+      "content_type": "model/gltf-binary",
+      "size": 1472732,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/lake/paddle.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/lake/paddle.webp",
+      "content_type": "image/webp",
+      "size": 5754,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/manifest.json": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/manifest.json",
+      "content_type": "application/json",
+      "size": 1524,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/pine0.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/pine0.webp",
+      "content_type": "image/webp",
+      "size": 98572,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/pine1.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/pine1.webp",
+      "content_type": "image/webp",
+      "size": 92728,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/pine2.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/pine2.webp",
+      "content_type": "image/webp",
+      "size": 99032,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/pine3.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/pine3.webp",
+      "content_type": "image/webp",
+      "size": 79616,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/pineb0.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/pineb0.webp",
+      "content_type": "image/webp",
+      "size": 68440,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/pineb1.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/pineb1.webp",
+      "content_type": "image/webp",
+      "size": 147712,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/pineb2.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/pineb2.webp",
+      "content_type": "image/webp",
+      "size": 75950,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/pineb3.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/pineb3.webp",
+      "content_type": "image/webp",
+      "size": 116756,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/leafy0.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/leafy0.webp",
+      "content_type": "image/webp",
+      "size": 203400,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/leafy1.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/leafy1.webp",
+      "content_type": "image/webp",
+      "size": 193858,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/leafy2.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/leafy2.webp",
+      "content_type": "image/webp",
+      "size": 84102,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/stump1.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/stump1.webp",
+      "content_type": "image/webp",
+      "size": 28886,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/stump0.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/stump0.webp",
+      "content_type": "image/webp",
+      "size": 272458,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/stump2.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/stump2.webp",
+      "content_type": "image/webp",
+      "size": 253862,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/stump3.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/stump3.webp",
+      "content_type": "image/webp",
+      "size": 261636,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/stump4.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/stump4.webp",
+      "content_type": "image/webp",
+      "size": 56478,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und2.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und2.webp",
+      "content_type": "image/webp",
+      "size": 54934,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und0.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und0.webp",
+      "content_type": "image/webp",
+      "size": 51086,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und1.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und1.webp",
+      "content_type": "image/webp",
+      "size": 49816,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und3.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und3.webp",
+      "content_type": "image/webp",
+      "size": 57332,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und4.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und4.webp",
+      "content_type": "image/webp",
+      "size": 23434,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und5.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und5.webp",
+      "content_type": "image/webp",
+      "size": 64298,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und6.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und6.webp",
+      "content_type": "image/webp",
+      "size": 43852,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und7.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und7.webp",
+      "content_type": "image/webp",
+      "size": 36914,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und9.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und9.webp",
+      "content_type": "image/webp",
+      "size": 23062,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm2.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm2.webp",
+      "content_type": "image/webp",
+      "size": 29262,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und8.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und8.webp",
+      "content_type": "image/webp",
+      "size": 21250,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und10.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und10.webp",
+      "content_type": "image/webp",
+      "size": 15776,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und11.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und11.webp",
+      "content_type": "image/webp",
+      "size": 16890,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und12.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/und12.webp",
+      "content_type": "image/webp",
+      "size": 27700,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm0.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm0.webp",
+      "content_type": "image/webp",
+      "size": 27778,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm1.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm1.webp",
+      "content_type": "image/webp",
+      "size": 27796,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm5.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm5.webp",
+      "content_type": "image/webp",
+      "size": 35208,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm3.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm3.webp",
+      "content_type": "image/webp",
+      "size": 29800,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm4.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm4.webp",
+      "content_type": "image/webp",
+      "size": 24068,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm6.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm6.webp",
+      "content_type": "image/webp",
+      "size": 35498,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm7.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm7.webp",
+      "content_type": "image/webp",
+      "size": 41544,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm8.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm8.webp",
+      "content_type": "image/webp",
+      "size": 35622,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm9.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm9.webp",
+      "content_type": "image/webp",
+      "size": 35096,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm10.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm10.webp",
+      "content_type": "image/webp",
+      "size": 32814,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm12.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm12.webp",
+      "content_type": "image/webp",
+      "size": 32256,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm11.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/sm11.webp",
+      "content_type": "image/webp",
+      "size": 27572,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/bank.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/bank.webp",
+      "content_type": "image/webp",
+      "size": 482128,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/trunk0.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/trunk0.webp",
+      "content_type": "image/webp",
+      "size": 201450,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/trunk1.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/trunk1.webp",
+      "content_type": "image/webp",
+      "size": 167030,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/trunk2.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/trunk2.webp",
+      "content_type": "image/webp",
+      "size": 201362,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/boughA.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/boughA.webp",
+      "content_type": "image/webp",
+      "size": 115888,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/boughB.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/boughB.webp",
+      "content_type": "image/webp",
+      "size": 121118,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/boughC.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/boughC.webp",
+      "content_type": "image/webp",
+      "size": 137282,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/fg0.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/fg0.webp",
+      "content_type": "image/webp",
+      "size": 98386,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/fg1.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/fg1.webp",
+      "content_type": "image/webp",
+      "size": 36670,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/fg2.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/fg2.webp",
+      "content_type": "image/webp",
+      "size": 98142,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/fg3.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/fg3.webp",
+      "content_type": "image/webp",
+      "size": 95860,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/fg4.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/fg4.webp",
+      "content_type": "image/webp",
+      "size": 86214,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/camp0.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/camp0.webp",
+      "content_type": "image/webp",
+      "size": 28844,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/camp1.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/camp1.webp",
+      "content_type": "image/webp",
+      "size": 5478,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/camp2.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/camp2.webp",
+      "content_type": "image/webp",
+      "size": 37946,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/camp3.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/camp3.webp",
+      "content_type": "image/webp",
+      "size": 20272,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/deer0.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/deer0.webp",
+      "content_type": "image/webp",
+      "size": 36902,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/deer2.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/deer2.webp",
+      "content_type": "image/webp",
+      "size": 37292,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/deer1.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/deer1.webp",
+      "content_type": "image/webp",
+      "size": 31082,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/deer3.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/deer3.webp",
+      "content_type": "image/webp",
+      "size": 33966,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/cliff.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/cliff.webp",
+      "content_type": "image/webp",
+      "size": 518166,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/deer4.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/deer4.webp",
+      "content_type": "image/webp",
+      "size": 30350,
+      "status": 200
+    },
+    "https://play.tesana.ai/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/vtr0.webp": {
+      "path": "site/game-20261113-6184ae4c/d9716ccb5ee8/art/forest/vtr0.webp",
+      "content_type": "image/webp",
+      "size": 97954,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

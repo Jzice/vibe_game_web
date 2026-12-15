@@ -1,0 +1,12 @@
+{
+  "name": "last-light-arcade-film",
+  "private": true,
+  "description": "Records the real games frame by frame and cuts them into the trailer",
+  "type": "module",
+  "scripts": {
+    "capture": "node tools/capture.mjs shots.mjs",
+    "score": "python3 audio/score.py",
+    "compose": "node tools/compose.mjs master"
+  },
+  "dependencies": { "playwright": "^1.65.0" }
+}

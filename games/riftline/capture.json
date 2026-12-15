@@ -1,0 +1,271 @@
+{
+  "url": "https://aiarcade.games/play/riftline",
+  "final_url": "https://aiarcade.games/play/riftline",
+  "slug": "riftline",
+  "title": "Riftline Game – Play Online Free, Guide & Prompt",
+  "description": "A fast hero shooter: twin pistols, a three-charge teleport and a three-second rewind. Practise against bots or duel a friend online. Play free, no download.",
+  "captured_at": "2026-12-10T04:53:06.625692+00:00",
+  "assets": {
+    "https://aiarcade.games/_next/static/css/65c1e3535c707a09.css": {
+      "path": "site/_next/static/css/65c1e3535c707a09.css",
+      "content_type": "text/css",
+      "size": 55487,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/webpack-b8e1e74fcc0052ca.js": {
+      "path": "site/_next/static/chunks/webpack-b8e1e74fcc0052ca.js",
+      "content_type": "text/javascript",
+      "size": 3409,
+      "status": 200
+    },
+    "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2193909574232300": {
+      "path": "_remote/pagead2.googlesyndication.com/pagead/js/adsbygoogle.js__q_client_ca-pub-2193909574232300",
+      "content_type": "text/javascript; charset=UTF-8",
+      "size": 170845,
+      "status": 200
+    },
+    "https://www.googletagmanager.com/gtm.js?id=GTM-THK9CVJC": {
+      "path": "_remote/www.googletagmanager.com/gtm.js__q_id_GTM-THK9CVJC",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 557543,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/main-app-9b9797db8d5ecc90.js": {
+      "path": "site/_next/static/chunks/main-app-9b9797db8d5ecc90.js",
+      "content_type": "text/javascript",
+      "size": 560,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/8889-1095d28bd9ed6690.js": {
+      "path": "site/_next/static/chunks/8889-1095d28bd9ed6690.js",
+      "content_type": "text/javascript",
+      "size": 6502,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/9344-9b894580c7d480f1.js": {
+      "path": "site/_next/static/chunks/9344-9b894580c7d480f1.js",
+      "content_type": "text/javascript",
+      "size": 44814,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/4bd1b696-f785427dddbba9fb.js": {
+      "path": "site/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "content_type": "text/javascript",
+      "size": 173020,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/1255-b84741b894bb9354.js": {
+      "path": "site/_next/static/chunks/1255-b84741b894bb9354.js",
+      "content_type": "text/javascript",
+      "size": 174134,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/2619-3c9e02e22d10480a.js": {
+      "path": "site/_next/static/chunks/2619-3c9e02e22d10480a.js",
+      "content_type": "text/javascript",
+      "size": 8538,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/app/play/%5Bslug%5D/page-038c43f495330339.js": {
+      "path": "site/_next/static/chunks/app/play/[slug]/page-038c43f495330339.js",
+      "content_type": "text/javascript",
+      "size": 139,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/app/layout-bf2711b1ddab8f7f.js": {
+      "path": "site/_next/static/chunks/app/layout-bf2711b1ddab8f7f.js",
+      "content_type": "text/javascript",
+      "size": 13656,
+      "status": 200
+    },
+    "https://aiarcade.games/play/riftline": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 157637,
+      "status": 200
+    },
+    "https://aiarcade.games/submit?_rsc=yj9Eqoswld-eEP-2": {
+      "path": "site/submit__q__rsc_yj9Eqoswld-eEP-2",
+      "content_type": "text/x-component",
+      "size": 132,
+      "status": 200
+    },
+    "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612090101/show_ads_impl_fy2021.js?bust=122882509": {
+      "path": "_remote/pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612090101/show_ads_impl_fy2021.js__q_bust_122882509",
+      "content_type": "text/javascript; charset=UTF-8",
+      "size": 538848,
+      "status": 200
+    },
+    "https://googleads.g.doubleclick.net/pagead/html/r20261209/r20190131/zrt_lookup_fy2021.html": {
+      "path": "_remote/googleads.g.doubleclick.net/pagead/html/r20261209/r20190131/zrt_lookup_fy2021.html",
+      "content_type": "text/html; charset=UTF-8",
+      "size": 9395,
+      "status": 200
+    },
+    "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-2193909574232300&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1796878378&plat=3%3A16%2C4%3A16%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Faiarcade.games%2Fplay%2Friftline&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTAuMCIsIng4NiIsIiIsIjE1MS4wLjc5MjIuMzQiLG51bGwsMCxudWxsLCI2NCIsW1siTm90PUE_QnJhbmQiLCI5OS4wLjAuMCJdLFsiSGVhZGxlc3NDaHJvbWUiLCIxNTEuMC43OTIyLjM0Il0sWyJDaHJvbWl1bSIsIjE1MS4wLjc5MjIuMzQiXV0sMF0.&dt=1796878378009&bpp=4&bdt=442&idt=536&shv=r20261209&mjsv=m202612090101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=616960959180&frm=20&pv=2&u_tz=480&u_his=2&u_h=720&u_w=1280&u_ah=720&u_aw=1280&u_cd=24&u_sd=1&dmc=32&adx=-12245933&ady=-12245933&biw=1280&bih=720&scr_x=0&scr_y=0&eid=95409937%2C95411877%2C95411884%2C95412251%2C95413116%2C42533294%2C122882509&oid=2&pvsid=1459458275684560&tmod=1985422498&uas=0&nvt=1&fsapi=1&fc=1920&brdim=0%2C0%2C0%2C0%2C1280%2C0%2C1280%2C720%2C1280%2C720&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&pgls=CAk.&ifi=1&uci=a!1&fsb=1&dtd=574": {
+      "path": "_remote/googleads.g.doubleclick.net/pagead/ads__q_client_ca-pub-2193909574232300_output_html_adk_1812271804_adf_3025194257_abgtt_6_lmt_1796878378_plat_3_3A16_2C4_3A16_2C9_3A32_2C16_3A8388608_2C17_3A32_2C24_3A32",
+      "content_type": "text/html; charset=UTF-8",
+      "size": 603,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/mothlight.jpg": {
+      "path": "site/thumbs/mothlight.jpg",
+      "content_type": "image/jpeg",
+      "size": 71565,
+      "status": 200
+    },
+    "https://aiarcade.games/?_rsc=yj9Eqoswld-eEP-2": {
+      "path": "site/__q__rsc_yj9Eqoswld-eEP-2",
+      "content_type": "text/x-component",
+      "size": 6875,
+      "status": 200
+    },
+    "https://aiarcade.games/make?_rsc=yj9Eqoswld-eEP-2": {
+      "path": "site/make__q__rsc_yj9Eqoswld-eEP-2",
+      "content_type": "text/x-component",
+      "size": 5745,
+      "status": 200
+    },
+    "https://aiarcade.games/api/like/riftline": {
+      "path": "site/api/like/riftline",
+      "content_type": "application/json",
+      "size": 25,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/pocket-soccer-3d.jpg": {
+      "path": "site/thumbs/pocket-soccer-3d.jpg",
+      "content_type": "image/jpeg",
+      "size": 54452,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/what-the-water-keeps.jpg": {
+      "path": "site/thumbs/what-the-water-keeps.jpg",
+      "content_type": "image/jpeg",
+      "size": 67440,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/qingyun-sword-flight.jpg": {
+      "path": "site/thumbs/qingyun-sword-flight.jpg",
+      "content_type": "image/jpeg",
+      "size": 72527,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/saltline-fable-5-2-fps.jpg": {
+      "path": "site/thumbs/saltline-fable-5-2-fps.jpg",
+      "content_type": "image/jpeg",
+      "size": 234202,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/hollowcore.jpg": {
+      "path": "site/thumbs/hollowcore.jpg",
+      "content_type": "image/jpeg",
+      "size": 208987,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/black-tide-hdab0j.jpg": {
+      "path": "site/thumbs/black-tide-hdab0j.jpg",
+      "content_type": "image/jpeg",
+      "size": 209811,
+      "status": 200
+    },
+    "https://aiarcade.games/play/riftline/stats?_rsc=yj9Eqoswld-eEP-2": {
+      "path": "stats__q__rsc_yj9Eqoswld-eEP-2",
+      "content_type": "text/x-component",
+      "size": 3358,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/graveyard-shift.jpg": {
+      "path": "site/thumbs/graveyard-shift.jpg",
+      "content_type": "image/jpeg",
+      "size": 195181,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/last-watch-0fbngp.jpg": {
+      "path": "site/thumbs/last-watch-0fbngp.jpg",
+      "content_type": "image/jpeg",
+      "size": 293452,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/chongqing.jpg": {
+      "path": "site/thumbs/chongqing.jpg",
+      "content_type": "image/jpeg",
+      "size": 355633,
+      "status": 200
+    },
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092": {
+      "path": "_remote/static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "content_type": "text/javascript;charset=UTF-8",
+      "size": 31853,
+      "status": 200
+    },
+    "https://aiarcade.games/models/claude-opus-5-5?_rsc=yj9Eqoswld-eEP-2": {
+      "path": "site/models/claude-opus-5-5__q__rsc_yj9Eqoswld-eEP-2",
+      "content_type": "text/x-component",
+      "size": 6304,
+      "status": 200
+    },
+    "https://analytics.privakit.ai/js/pa-53gta_hVParBmgSIWYu5K.js": {
+      "path": "_remote/analytics.privakit.ai/js/pa-53gta_hVParBmgSIWYu5K.js",
+      "content_type": "application/javascript",
+      "size": 6200,
+      "status": 200
+    },
+    "https://aiarcade.games/cdn-cgi/rum?": {
+      "path": "site/cdn-cgi/rum",
+      "content_type": "text/plain",
+      "size": 0,
+      "status": 204
+    },
+    "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261209&st=env&sjk=1459458275684560": {
+      "path": "_remote/ep1.adtrafficquality.google/getconfig/sodar__q_sv_200_tid_gda_tv_r20261209_st_env_sjk_1459458275684560",
+      "content_type": "application/json; charset=UTF-8",
+      "size": 18978,
+      "status": 200
+    },
+    "https://ep2.adtrafficquality.google/sodar/sodar2.js": {
+      "path": "_remote/ep2.adtrafficquality.google/sodar/sodar2.js",
+      "content_type": "text/javascript",
+      "size": 22418,
+      "status": 200
+    },
+    "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html": {
+      "path": "_remote/ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+      "content_type": "text/html",
+      "size": 15280,
+      "status": 200
+    },
+    "https://pagead2.googlesyndication.com/bg/sN_1sgh4cM0AeAIPmX4hm9W2Az5UXR-OelvmUNfaKwE.js": {
+      "path": "_remote/pagead2.googlesyndication.com/bg/sN_1sgh4cM0AeAIPmX4hm9W2Az5UXR-OelvmUNfaKwE.js",
+      "content_type": "text/javascript",
+      "size": 65259,
+      "status": 200
+    },
+    "https://ep2.adtrafficquality.google/generate_204?BpOzXg": {
+      "path": "_remote/ep2.adtrafficquality.google/generate_204__q_BpOzXg",
+      "content_type": "",
+      "size": 0,
+      "status": 204
+    },
+    "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261209&jk=1459458275684560&bg=!x8SlxKbNAAakQ1O-hEM7AEcBdsCQk4_WC9IWv72vNtwYgkG0vx9s6xk--PKM8yeL83UBoveDxOAxK6mX6HaL4BxjjQVc2_ajF_UUJU7wq8bDugwh4noVZAIAAACeUgAAAANoAQd-ADfRuasc4xKrZxA1_IjoAYcprXOYK9AosEUsuMrOinxAsGPeEHtZ39F1dIAadB-mg3eU9dojwgtgmQKidBDzCj1onAtaoDn0z0KyuxchiYZImhnbeowphb6-cz-DbPl2lENHEZAfD-4s5F1q64dHGnMQoOGMJTna09YzlZgYijreIuo3qUNTeO4EHs20SLibANmkdexXZVDkt-OzWDbcLVk95OtGmdcszyu7G1dxRdTluuwp0hyaBqjky0CpweKjdyjV8jFJhETN5bpf1dvBcpiNd_qOJp7YlZgsHbtbZHDlkoK3t4sM70P5ZNs3d-SK4ZerGGfOGdEn8HSpDT5CT5II0ZzsuRzaFIO0s7i7DV_x4w_txfc3ijwF_VFmE0kbO9m5jfPjnodDm123xGpnxc988qC4daxIGVH6DmnWjLbsgjdWTXaL2OCpJ4TkBi5Jj585iwPCMFjoniYVKBne1KFmH5cRomk_irxHG-DBrZkw4bMwzuJEHRhEj_51ckDafAaI2XJey-HFdiYYbQhT73e1W0RPlD1luVpUVnbgAt6xuZ3kl6fDoEah4GyTpC5ka_H_GyEsUZBAhlR0FptDyBiH1mfH647JSe7VLgCFTX53cs_bLUJCeuoNlr5p10UjQrFu9OhE5SNmO70IuFNP0emqljAj3sVNcsBTvwX73ETM6DpFIoijSNWN_mVSxUHE-DWQvNkE9MaZez_vWFUtoUobagC-xsQ64ads4BfaBqQNPWjLs9TmXbt1iCAI-h5AbhFaXHh2TbERyjremDkRL9hwF1e3k8Yfki4ZqZjUM0zWoVYd4o9tLQi_VWy31bc9aFuh9l8S0wZG_phAMCDFMQ_FSYS8kN5TGIDDBFt0FbhMvljZLLlqnsnN9q-ySrMV3Uid9HwZFwzeUCBVCyCoiWj0jvP-hjwTmBgxC8Dxi-P2WY4isydvYrE4_MjNX7C2Shhc7bnlD7m_ng8z5-0": {
+      "path": "_remote/ep1.adtrafficquality.google/pagead/sodar__q_id_sodar2_v_257_t_2_li_gda_r20261209_jk_1459458275684560_bg_x8SlxKbNAAakQ1O-hEM7AEcBdsCQk4_WC9IWv72vNtwYgkG0vx9s6xk--PKM8yeL83UBoveDxOAxK6mX6HaL4BxjjQVc2_ajF_UU",
+      "content_type": "image/",
+      "size": 0,
+      "status": 204
+    }
+  },
+  "failures": [
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-BN7PK2LRMR&gtm=45He6c90h2v9286800428za208zd9286800428xf1&_p=1796878377798&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=916133872.1796878378&frm=0&ngs=1&pscdl=noapi&rcb=14&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120385422~121049589~124664542~124706729~124706737~124896444&sid=1796878378&sct=1&seg=0&dl=https%3A%2F%2Faiarcade.games%2Fplay%2Friftline&dt=Riftline%20Game%20%E2%80%93%20Play%20Online%20Free%2C%20Guide%20%26%20Prompt&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=2358",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-BN7PK2LRMR&gtm=45He6c90h2v9286800428za208zd9286800428xf1&_p=1796878377798&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=916133872.1796878378&frm=0&ngs=1&pscdl=noapi&rcb=14&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120385422~121049589~124664542~124706729~124706737~124896444&sid=1796878378&sct=1&seg=0&dl=https%3A%2F%2Faiarcade.games%2Fplay%2Friftline&dt=Riftline%20Game%20%E2%80%93%20Play%20Online%20Free%2C%20Guide%20%26%20Prompt&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=2358",
+      "error": "Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier\nResponse body is not available for a response that was navigated away from. Read response.body"
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api2/aframe",
+      "error": "net::ERR_CONNECTION_RESET"
+    }
+  ],
+  "attempt": 1
+}

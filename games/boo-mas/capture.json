@@ -1,0 +1,174 @@
+{
+  "url": "https://robinduckett.github.io/boo-mas/",
+  "final_url": "https://robinduckett.github.io/boo-mas/",
+  "slug": "boo-mas",
+  "title": "Boo-mas — be the Christmas spirit. Literally.",
+  "description": "A tiny three.js game about a little ghost in a Santa hat, stringing fairy lights around a snow-globe planet before midnight. No image or audio assets — it's all code.",
+  "captured_at": "2026-12-10T05:16:42.900539+00:00",
+  "assets": {
+    "https://robinduckett.github.io/boo-mas/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 13910,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/css/style.css": {
+      "path": "css/style.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 44051,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/assets/fonts/fredoka-latin.woff2": {
+      "path": "assets/fonts/fredoka-latin.woff2",
+      "content_type": "font/woff2",
+      "size": 29704,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/src/main.js": {
+      "path": "src/main.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 67665,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/src/ghost.js": {
+      "path": "src/ghost.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 27738,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/src/sky.js": {
+      "path": "src/sky.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 15086,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/src/fx.js": {
+      "path": "src/fx.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 15413,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/src/world.js": {
+      "path": "src/world.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 50765,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/src/audio.js": {
+      "path": "src/audio.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 24838,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/src/garland.js": {
+      "path": "src/garland.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 10062,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/src/minimap.js": {
+      "path": "src/minimap.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 24298,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/src/utils.js": {
+      "path": "src/utils.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11707,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/src/wreath.js": {
+      "path": "src/wreath.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11197,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/src/materials.js": {
+      "path": "src/materials.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3594,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/src/humbugs.js": {
+      "path": "src/humbugs.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 20396,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/vendor/three/addons/postprocessing/ShaderPass.js": {
+      "path": "vendor/three/addons/postprocessing/ShaderPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3228,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/src/pickups.js": {
+      "path": "src/pickups.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7691,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/src/config.js": {
+      "path": "src/config.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9257,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/src/input.js": {
+      "path": "src/input.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9603,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/src/presents.js": {
+      "path": "src/presents.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5245,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/vendor/three/three.module.js": {
+      "path": "vendor/three/three.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 658900,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/src/ui.js": {
+      "path": "src/ui.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 21250,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/vendor/three/addons/postprocessing/UnrealBloomPass.js": {
+      "path": "vendor/three/addons/postprocessing/UnrealBloomPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 15397,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/vendor/three/addons/postprocessing/Pass.js": {
+      "path": "vendor/three/addons/postprocessing/Pass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4218,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/vendor/three/addons/shaders/CopyShader.js": {
+      "path": "vendor/three/addons/shaders/CopyShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 729,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/vendor/three/addons/shaders/LuminosityHighPassShader.js": {
+      "path": "vendor/three/addons/shaders/LuminosityHighPassShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1291,
+      "status": 200
+    },
+    "https://robinduckett.github.io/boo-mas/vendor/three/three.core.js": {
+      "path": "vendor/three/three.core.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1474799,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

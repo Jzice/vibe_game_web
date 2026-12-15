@@ -1,0 +1,41 @@
+{
+  "url": "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/claude/",
+  "final_url": "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/claude/",
+  "slug": "claude",
+  "title": "PALMERA HEAT",
+  "description": "",
+  "captured_at": "2026-12-10T05:47:25.209172+00:00",
+  "assets": {
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/claude/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 12214,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/claude/audio.js": {
+      "path": "audio.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 44686,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/claude/game.js": {
+      "path": "game.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 102328,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/claude/world.js": {
+      "path": "world.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 54635,
+      "status": 200
+    }
+  },
+  "failures": [
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "error": "net::ERR_CONNECTION_RESET"
+    }
+  ],
+  "attempt": 1
+}

@@ -1,0 +1,30 @@
+{
+  "url": "https://gkapusta.github.io/advent-of-slop-08-learning-languages/",
+  "final_url": "https://gkapusta.github.io/advent-of-slop-08-learning-languages/",
+  "slug": "advent-of-slop-08-learning-languages-3",
+  "title": "Ge mig sill!",
+  "description": "Learn Swedish kitchen words from Älgot, a moose who cooks the Christmas table. He asks in Swedish, you hand him the ingredient. He cooks whatever he gets, and Swedish has a word for it.",
+  "captured_at": "2026-12-13T14:03:04.361958+00:00",
+  "assets": {
+    "https://gkapusta.github.io/advent-of-slop-08-learning-languages/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 2066,
+      "status": 200
+    },
+    "https://gkapusta.github.io/advent-of-slop-08-learning-languages/assets/index-B3QxtetE.css": {
+      "path": "assets/index-B3QxtetE.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 5319,
+      "status": 200
+    },
+    "https://gkapusta.github.io/advent-of-slop-08-learning-languages/assets/index-DbVgzurx.js": {
+      "path": "assets/index-DbVgzurx.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 40045,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

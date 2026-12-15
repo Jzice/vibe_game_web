@@ -1,0 +1,30 @@
+{
+  "url": "https://advies-ruit.github.io/rolling-rob-fable/",
+  "final_url": "https://advies-ruit.github.io/rolling-rob-fable/",
+  "slug": "rolling-rob-fable",
+  "title": "Rolling Rob — Fable experiments",
+  "description": "",
+  "captured_at": "2026-12-10T06:11:44.956756+00:00",
+  "assets": {
+    "https://advies-ruit.github.io/rolling-rob-fable/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 2981,
+      "status": 200
+    },
+    "https://advies-ruit.github.io/rolling-rob-fable/docs/high.webp": {
+      "path": "docs/high.webp",
+      "content_type": "image/webp",
+      "size": 37986,
+      "status": 200
+    },
+    "https://advies-ruit.github.io/rolling-rob-fable/docs/medium.webp": {
+      "path": "docs/medium.webp",
+      "content_type": "image/webp",
+      "size": 32250,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

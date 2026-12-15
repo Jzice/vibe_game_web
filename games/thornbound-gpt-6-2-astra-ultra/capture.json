@@ -1,0 +1,66 @@
+{
+  "url": "https://chan-yuu.github.io/thornbound-gpt-6.2-astra-ultra/",
+  "final_url": "https://chan-yuu.github.io/thornbound-gpt-6.2-astra-ultra/",
+  "slug": "thornbound-gpt-6-2-astra-ultra",
+  "title": "荆棘誓约 · 黑棘森林",
+  "description": "",
+  "captured_at": "2026-12-10T05:37:12.568679+00:00",
+  "assets": {
+    "https://chan-yuu.github.io/thornbound-gpt-6.2-astra-ultra/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 7848,
+      "status": 200
+    },
+    "https://chan-yuu.github.io/thornbound-gpt-6.2-astra-ultra/characters.js": {
+      "path": "characters.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 19713,
+      "status": 200
+    },
+    "https://chan-yuu.github.io/thornbound-gpt-6.2-astra-ultra/art.js": {
+      "path": "art.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6033,
+      "status": 200
+    },
+    "https://chan-yuu.github.io/thornbound-gpt-6.2-astra-ultra/gameplay.js": {
+      "path": "gameplay.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 30585,
+      "status": 200
+    },
+    "https://chan-yuu.github.io/thornbound-gpt-6.2-astra-ultra/forest.js": {
+      "path": "forest.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 24078,
+      "status": 200
+    },
+    "https://chan-yuu.github.io/thornbound-gpt-6.2-astra-ultra/style.css": {
+      "path": "style.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 18216,
+      "status": 200
+    },
+    "https://chan-yuu.github.io/thornbound-gpt-6.2-astra-ultra/app.js": {
+      "path": "app.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 20367,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 338908,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.core.min.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.180.0/build/three.core.min.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 381124,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

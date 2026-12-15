@@ -1,0 +1,111 @@
+{
+  "url": "https://missioncontrol.dractec.com/",
+  "final_url": "https://missioncontrol.dractec.com/",
+  "slug": "t-minus",
+  "title": "T-Minus",
+  "description": "A cooperative space mission game for four players: plan a spacecraft, research technology, procure parts and negotiate support.",
+  "captured_at": "2026-12-10T05:02:43.189177+00:00",
+  "assets": {
+    "https://missioncontrol.dractec.com/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 1303,
+      "status": 200
+    },
+    "https://missioncontrol.dractec.com/fonts/fonts.css": {
+      "path": "fonts/fonts.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 831,
+      "status": 200
+    },
+    "https://missioncontrol.dractec.com/assets/index-BNtYp2eZ.css": {
+      "path": "assets/index-BNtYp2eZ.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 170624,
+      "status": 200
+    },
+    "https://missioncontrol.dractec.com/assets/index-DEQh-zOj.js": {
+      "path": "assets/index-DEQh-zOj.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 553605,
+      "status": 200
+    },
+    "https://missioncontrol.dractec.com/assets/title-earth-HXz_59q4.webp": {
+      "path": "assets/title-earth-HXz_59q4.webp",
+      "content_type": "image/webp",
+      "size": 104844,
+      "status": 200
+    },
+    "https://missioncontrol.dractec.com/fonts/google-1.ttf": {
+      "path": "fonts/google-1.ttf",
+      "content_type": "font/ttf",
+      "size": 143916,
+      "status": 200
+    },
+    "https://missioncontrol.dractec.com/fonts/google-3.ttf": {
+      "path": "fonts/google-3.ttf",
+      "content_type": "font/ttf",
+      "size": 324820,
+      "status": 200
+    },
+    "https://missioncontrol.dractec.com/fonts/google-2.ttf": {
+      "path": "fonts/google-2.ttf",
+      "content_type": "font/ttf",
+      "size": 143896,
+      "status": 200
+    },
+    "https://missioncontrol.dractec.com/fonts/google-4.ttf": {
+      "path": "fonts/google-4.ttf",
+      "content_type": "font/ttf",
+      "size": 325304,
+      "status": 200
+    },
+    "https://missioncontrol.dractec.com/audio/attention.mp3": {
+      "path": "audio/attention.mp3",
+      "content_type": "audio/mp3",
+      "size": 2204,
+      "status": 206
+    },
+    "https://missioncontrol.dractec.com/audio/confirmation.mp3": {
+      "path": "audio/confirmation.mp3",
+      "content_type": "audio/mp3",
+      "size": 1686,
+      "status": 206
+    },
+    "https://missioncontrol.dractec.com/audio/completion.mp3": {
+      "path": "audio/completion.mp3",
+      "content_type": "audio/mp3",
+      "size": 4706,
+      "status": 206
+    },
+    "https://missioncontrol.dractec.com/audio/setback.mp3": {
+      "path": "audio/setback.mp3",
+      "content_type": "audio/mp3",
+      "size": 4650,
+      "status": 206
+    },
+    "https://missioncontrol.dractec.com/audio/launch.mp3": {
+      "path": "audio/launch.mp3",
+      "content_type": "audio/mp3",
+      "size": 165931,
+      "status": 206
+    },
+    "https://missioncontrol.dractec.com/audio/achievement.mp3": {
+      "path": "audio/achievement.mp3",
+      "content_type": "audio/mp3",
+      "size": 216639,
+      "status": 206
+    }
+  },
+  "failures": [
+    {
+      "url": "https://missioncontrol.dractec.com/audio/music.mp3",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://missioncontrol.dractec.com/audio/music.mp3",
+      "error": "Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier\nResponse body is not available for a response that was navigated away from. Read response.body"
+    }
+  ],
+  "attempt": 1
+}

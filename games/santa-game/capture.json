@@ -1,0 +1,66 @@
+{
+  "url": "https://thestringtheories.github.io/Santa-Game/",
+  "final_url": "https://thestringtheories.github.io/Santa-Game/",
+  "slug": "santa-game",
+  "title": "Santa Express: Chimney Panic! · North Pole Arcade",
+  "description": "Fly Santa’s sleigh and drop presents down chimneys in 60 seconds. This 3D browser game started with one prompt to GPT-6.2 Astra.",
+  "captured_at": "2026-12-10T05:17:03.921660+00:00",
+  "assets": {
+    "https://thestringtheories.github.io/Santa-Game/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 7613,
+      "status": 200
+    },
+    "https://thestringtheories.github.io/Santa-Game/assets/index-C2zrz93F.css": {
+      "path": "assets/index-C2zrz93F.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 14939,
+      "status": 200
+    },
+    "https://thestringtheories.github.io/Santa-Game/assets/index-BnxX5UTd.js": {
+      "path": "assets/index-BnxX5UTd.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 66108,
+      "status": 200
+    },
+    "https://thestringtheories.github.io/Santa-Game/assets/three-core-CXoSBM52.js": {
+      "path": "assets/three-core-CXoSBM52.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 235718,
+      "status": 200
+    },
+    "https://thestringtheories.github.io/Santa-Game/assets/three-renderer-BeiaXv-p.js": {
+      "path": "assets/three-renderer-BeiaXv-p.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 352388,
+      "status": 200
+    },
+    "https://thestringtheories.github.io/Santa-Game/assets/barlow-latin-600-normal-DILqtrty.woff2": {
+      "path": "assets/barlow-latin-600-normal-DILqtrty.woff2",
+      "content_type": "font/woff2",
+      "size": 22772,
+      "status": 200
+    },
+    "https://thestringtheories.github.io/Santa-Game/assets/press-start-2p-latin-400-normal-_wFEWmAB.woff2": {
+      "path": "assets/press-start-2p-latin-400-normal-_wFEWmAB.woff2",
+      "content_type": "font/woff2",
+      "size": 12512,
+      "status": 200
+    },
+    "https://thestringtheories.github.io/Santa-Game/assets/barlow-latin-500-normal-BPAOfeC8.woff2": {
+      "path": "assets/barlow-latin-500-normal-BPAOfeC8.woff2",
+      "content_type": "font/woff2",
+      "size": 22008,
+      "status": 200
+    },
+    "https://thestringtheories.github.io/Santa-Game/assets/barlow-latin-700-normal-A9pxMQ4z.woff2": {
+      "path": "assets/barlow-latin-700-normal-A9pxMQ4z.woff2",
+      "content_type": "font/woff2",
+      "size": 22788,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

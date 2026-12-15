@@ -1,0 +1,71 @@
+{
+  "url": "https://modelbehavioryt.github.io/claude-ai-kart-racer/1-hour/",
+  "final_url": "https://modelbehavioryt.github.io/claude-ai-kart-racer/1-hour/",
+  "slug": "1-hour",
+  "title": "Turbo Pals Grand Prix",
+  "description": "",
+  "captured_at": "2026-12-10T05:50:01.468354+00:00",
+  "assets": {
+    "https://modelbehavioryt.github.io/claude-ai-kart-racer/1-hour/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 21152,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-ai-kart-racer/1-hour/js/game.js?v=7": {
+      "path": "js/game.js__q_v_7",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 89658,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-ai-kart-racer/1-hour/js/audio.js?v=5": {
+      "path": "js/audio.js__q_v_5",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8693,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/postprocessing/OutputPass.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/postprocessing/OutputPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2524,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/postprocessing/UnrealBloomPass.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/postprocessing/UnrealBloomPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 12406,
+      "status": 200
+    }
+  },
+  "failures": [
+    {
+      "url": "https://cdn.jsdelivr.net/npm/@fontsource/fredoka-one@4.5.10/files/fredoka-one-latin-400-normal.woff2",
+      "error": "net::ERR_CONNECTION_RESET"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/@fontsource/lilita-one/files/lilita-one-latin-400-normal.woff2",
+      "error": "net::ERR_CONNECTION_RESET"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js",
+      "error": "net::ERR_CONNECTION_RESET"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/loaders/GLTFLoader.js",
+      "error": "net::ERR_CONNECTION_RESET"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/loaders/RGBELoader.js",
+      "error": "net::ERR_CONNECTION_RESET"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/postprocessing/EffectComposer.js",
+      "error": "net::ERR_CONNECTION_RESET"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/postprocessing/RenderPass.js",
+      "error": "net::ERR_CONNECTION_RESET"
+    }
+  ],
+  "attempt": 1
+}

@@ -1,0 +1,72 @@
+{
+  "url": "https://rlorca.github.io/mall-action/gpt-6.2-astra-xhigh/",
+  "final_url": "https://rlorca.github.io/mall-action/gpt-6.2-astra-xhigh/",
+  "slug": "gpt-6-2-astra-xhigh",
+  "title": "Mall Action • FLICKERSOFT",
+  "description": "",
+  "captured_at": "2026-12-10T05:25:04.699208+00:00",
+  "assets": {
+    "https://rlorca.github.io/mall-action/gpt-6.2-astra-xhigh/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 1340,
+      "status": 200
+    },
+    "https://rlorca.github.io/mall-action/gpt-6.2-astra-xhigh/src/copy.js": {
+      "path": "src/copy.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6291,
+      "status": 200
+    },
+    "https://rlorca.github.io/mall-action/gpt-6.2-astra-xhigh/src/data.js": {
+      "path": "src/data.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1142,
+      "status": 200
+    },
+    "https://rlorca.github.io/mall-action/gpt-6.2-astra-xhigh/splash/studio.js": {
+      "path": "splash/studio.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 510,
+      "status": 200
+    },
+    "https://rlorca.github.io/mall-action/gpt-6.2-astra-xhigh/src/input.js": {
+      "path": "src/input.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2268,
+      "status": 200
+    },
+    "https://rlorca.github.io/mall-action/gpt-6.2-astra-xhigh/src/render.js": {
+      "path": "src/render.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 33753,
+      "status": 200
+    },
+    "https://rlorca.github.io/mall-action/gpt-6.2-astra-xhigh/src/main.js": {
+      "path": "src/main.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4368,
+      "status": 200
+    },
+    "https://rlorca.github.io/mall-action/gpt-6.2-astra-xhigh/src/audio.js": {
+      "path": "src/audio.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5957,
+      "status": 200
+    },
+    "https://rlorca.github.io/mall-action/gpt-6.2-astra-xhigh/src/art.js": {
+      "path": "src/art.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 15707,
+      "status": 200
+    },
+    "https://rlorca.github.io/mall-action/gpt-6.2-astra-xhigh/src/rules.js": {
+      "path": "src/rules.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 35791,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 3
+}

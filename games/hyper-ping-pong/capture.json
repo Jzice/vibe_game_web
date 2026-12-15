@@ -1,0 +1,84 @@
+{
+  "url": "https://danjitosaka.github.io/hyper-ping-pong/",
+  "final_url": "https://danjitosaka.github.io/hyper-ping-pong/",
+  "slug": "hyper-ping-pong",
+  "title": "HYPER PING PONG — 3D Pro Table Tennis",
+  "description": "",
+  "captured_at": "2026-12-13T14:08:49.247786+00:00",
+  "assets": {
+    "https://danjitosaka.github.io/hyper-ping-pong/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 120183,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/OutputPass.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/OutputPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2524,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/Pass.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/Pass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1706,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/RenderPass.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/RenderPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1941,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/UnrealBloomPass.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/UnrealBloomPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 12410,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/shaders/OutputShader.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/shaders/OutputShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1490,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/EffectComposer.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/EffectComposer.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4651,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/shaders/CopyShader.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/shaders/CopyShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 571,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/shaders/LuminosityHighPassShader.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/shaders/LuminosityHighPassShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1147,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/ShaderPass.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/ShaderPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1576,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/MaskPass.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/MaskPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2231,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1314681,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

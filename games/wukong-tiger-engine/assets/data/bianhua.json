@@ -1,0 +1,2291 @@
+{
+ "meta": {
+  "generator": "extract/B1Data/build_bianhua.py",
+  "units": "meters, seconds; times are montage seconds",
+  "clips": {
+   "form": "transform/psd_long.anims.json",
+   "spirit": "spirit/gycy_she.anims.json",
+   "snake": "spirit/gycy_shebang.anims.json",
+   "destinedOne": "player/bianhua.anims.json"
+  }
+ },
+ "transform": {
+  "spell": {
+   "id": 5019,
+   "name": "金岚",
+   "internalName": "【龙】",
+   "desc": "变身化作小黄龙",
+   "type": "BianShen",
+   "skillId": 10419,
+   "floatParam": [
+    100,
+    60,
+    1.25,
+    0.41666666,
+    19
+   ],
+   "source": "SpellDesc 5019 + ItemDesc 5019; FloatParam decoded by BUS_TransEnergyComp.OnSetEnergyInfo"
+  },
+  "energy": {
+   "max": 100,
+   "minConsume": 60,
+   "drainPerSec": 1.25,
+   "regenPerSec": 0.41666666,
+   "resId": 19,
+   "castNeedsFull": true,
+   "capAfterReturn": 40,
+   "sprintDrainPerSec": 0,
+   "rules": [
+    "FloatParam[0] TransEnergyMax, [1] EnergyMinConsume, [2] EnergyConsumeSpeed (/s while Transforming), [3] EnergyIncreaseSpeed (/s otherwise), [4] transformed ResID (FUStUnitTransCommDesc / FUStPlayerTransAttrDesc)",
+    "cast (BianShen) only when CurEnergy >= TransEnergyMax (BUIAUseSkillByType)",
+    "CurEnergy <= 0 while transformed -> EPlayerTransEndType.EnergyEmpty (BUS_TransEnergyComp.TickEndTrans), deferred while buff 20000 (变身通用-不退出变身) is on",
+    "returning keeps at most TransEnergyMax - EnergyMinConsume (BUS_TransPlayerDataBindComp attr 188) -> every transformation costs >= EnergyMinConsume",
+    "skills spend energy through CostPlayerTransEnergy effects (hits and montage triggers, effects below)",
+    "sprintDrainPerSec: RecoverAttr 188 < 0 on the birth buffs (none for this form)",
+    "resting refills to TransEnergyMax (BUS_PlayerRestComp) -> the fight starts full"
+   ]
+  },
+  "unitConf": {
+   "ID": 1900,
+   "TransType": "BattleUnit",
+   "TransBackSkillId": 19099,
+   "TransBackBeHit": 0,
+   "DrinkSkillId": 0,
+   "DeadDontTransback": 0
+  },
+  "unitComm": {
+   "ID": 19,
+   "BPPath": "/Game/00Main/Design/Units/Player/Unit_player_psd_long.Unit_player_psd_long_C",
+   "UnitBornSkillID": 19001,
+   "NewUnitBornSkillID": 10469,
+   "PossessBlendTime": 0.8,
+   "IsInheritBuffInSpawnNew": "Yes"
+  },
+  "activeStates": {
+   "one": 19001,
+   "two": 0
+  },
+  "cast": {
+   "skill": 10419,
+   "clip": "AM_wukong_trans_to_psd_long",
+   "swapAt": 0.5,
+   "hideAt": 0.4,
+   "rule": "buff 10419 on Remove: PlayerTrans 19 -> the swap; buff 22400 hides the Destined One"
+  },
+  "born": {
+   "skill": 19001,
+   "clip": "AM_player_psd_long_Transform",
+   "spec": {
+    "skill": 19001,
+    "clip": "AM_player_psd_long_Transform",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1901101": {
+      "type": "damage",
+      "damageMult": 0.75,
+      "flatDamage": 0,
+      "hitWeight": 1,
+      "armorBreak": 0.1,
+      "armorBreakLevel": "【主角】轻棍连招/0段蓄力",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 50,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1901101: Float[2]/10000 x Atk, Int[1]=21 -> AttackStiff HitWeight 1, Str[0]='【主角】轻棍连招/0段蓄力'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [
+     1901102
+    ],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19001; AM_player_psd_long_Transform hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   "heal": {
+    "attr": 151,
+    "ratio": true,
+    "value": 10000
+   },
+   "note": "landing slash + RecoverAttr 151 100% (form HP full)"
+  },
+  "back": {
+   "skill": 19099,
+   "clip": "AM_player_psd_long_Return",
+   "swapAt": 0.5,
+   "rule": "buff 19009 (invulnerable) on Remove: PlayerTrans 10"
+  },
+  "wukongReturn": {
+   "skill": 10469,
+   "clip": "AM_wukong_trans_from_psd_long",
+   "energy": {
+    "effect": 2200999,
+    "type": "RecoverAttr",
+    "int": [
+     0,
+     188,
+     1
+    ],
+    "float": [
+     200
+    ]
+   },
+   "note": "RecoverAttr 188 (CurEnergy) ratio of max after the return"
+  },
+  "endReasons": {
+   "castSpell": "press 变身 again (BUIAUseSkillByType: Transforming -> EPlayerTransEndType.CastSpell)",
+   "energyEmpty": "CurEnergy <= 0",
+   "hp": "form HP 0 -> HpTransBack (DeadDontTransback 0); damage never reaches the Destined One's HP"
+  },
+  "camera": {
+   "armLength": 9.5,
+   "boomZ": 2.2,
+   "wukongArmLength": 4.7,
+   "source": "Unit_player_psd_long / Unit_Player_Wukong CameraBoom1"
+  },
+  "energyEffects": {
+   "1901102": 0.8,
+   "1901202": 0.8,
+   "1901302": 0.8,
+   "1901402": 0.8,
+   "1901502": 1.61,
+   "1902002": 1.61,
+   "1902102": 1.61,
+   "1903102": 8.6,
+   "1904102": 8.6,
+   "1903602": 8.6,
+   "1903202": 8.6,
+   "1904202": 25.81,
+   "1903702": 17.21,
+   "1903302": 8.6,
+   "1904302": 43.02,
+   "1903802": 17.21,
+   "1903902": 1.61
+  },
+  "peEffects": {
+   "1903000": -100,
+   "1904000": -300,
+   "1903500": -200,
+   "1903103": 100,
+   "1904103": 300,
+   "1903603": 200
+  },
+  "buffEffects": {
+   "1901500": 22100
+  },
+  "healEffects": {
+   "2200000": {
+    "attr": 151,
+    "ratio": true,
+    "value": 10000
+   }
+  },
+  "buffs": {
+   "107": {
+    "tip": "主角翻滚、受击无敌Buff & 切换翻滚时Collision配置（关闭物理子弹的碰撞）",
+    "duration": null,
+    "simpleStates": [
+     "CommonDamageImmue",
+     "ImmueStiff",
+     "ImmueImmobilizing",
+     "ImmueAnimationSyncing",
+     "ImmueAttackPerformEffect",
+     "ImmueBeAttackedPerformEffect",
+     "ImmuneNegative"
+    ],
+    "effects": [
+     {
+      "trigger": "Generation",
+      "type": "SwitchCollisionProfile",
+      "params": [
+       2
+      ],
+      "floats": [],
+      "strings": [
+       "Dodge_ChrMesh"
+      ]
+     }
+    ]
+   },
+   "311": {
+    "tip": "免疫抓投Buff",
+    "duration": null,
+    "simpleStates": [
+     "ImmueAnimationSyncing"
+    ],
+    "effects": null
+   },
+   "10419": {
+    "tip": "主角变身BUFF-龙 | 10221",
+    "duration": null,
+    "simpleStates": [
+     "ImmueDamage",
+     "ImmueStiff",
+     "ImmueImmobilizing"
+    ],
+    "effects": [
+     {
+      "trigger": "Remove",
+      "type": "PlayerTrans",
+      "params": [
+       19,
+       0
+      ],
+      "floats": [],
+      "strings": []
+     }
+    ]
+   },
+   "19001": {
+    "tip": "【龙】变身-基础BUFF（属性免疫配置在Unit中） | 0.【变身音乐】",
+    "duration": null,
+    "simpleStates": null,
+    "effects": [
+     {
+      "trigger": "Generation",
+      "type": "SwitchTransMusic",
+      "params": [],
+      "floats": [],
+      "strings": [
+       "AkAudioEvent'/Game/00Main/Audio/Music/MSC_bianshen_714/EVT_music_bianshen_shenlong/EVT_music_bianshen_shenlong_play.EVT_music_bianshen_shenlong_play'",
+       "AkAudioEvent'/Game/00Main/Audio/Music/MSC_bianshen_714/EVT_music_bianshen_shenlong/EVT_music_bianshen_shenlong_stop.EVT_music_bianshen_shenlong_stop'"
+      ]
+     },
+     {
+      "trigger": "Generation",
+      "type": "AddAttr",
+      "params": [
+       119,
+       -1556,
+       0
+      ],
+      "floats": [],
+      "strings": []
+     }
+    ]
+   },
+   "19009": {
+    "tip": "【龙】变身-还原BUFF",
+    "duration": null,
+    "simpleStates": [
+     "ImmueDamage",
+     "ImmueStiff",
+     "ImmueImmobilizing"
+    ],
+    "effects": [
+     {
+      "trigger": "Remove",
+      "type": "PlayerTrans",
+      "params": [
+       10,
+       0
+      ],
+      "floats": [],
+      "strings": []
+     }
+    ]
+   },
+   "19020": {
+    "tip": "【龙】变身-GP表现检测Buff | 22210+19020=19021",
+    "duration": null,
+    "simpleStates": null,
+    "effects": null
+   },
+   "19021": {
+    "tip": "【龙】变身-GP表现Buff | 19021=22210+19020 | 22211+19021=19022",
+    "duration": 1.0,
+    "simpleStates": null,
+    "effects": [
+     {
+      "trigger": "Generation",
+      "type": "IncreasePevalue",
+      "params": [
+       0
+      ],
+      "floats": [
+       100
+      ],
+      "strings": []
+     },
+     {
+      "trigger": "Generation",
+      "type": "AddBuff",
+      "params": [
+       19023
+      ],
+      "floats": [
+       0
+      ],
+      "strings": []
+     }
+    ]
+   },
+   "19022": {
+    "tip": "【龙】变身-GP霸体Buff | 19022=22211+19021 | 0.【简单状态】受击时-添加【17】免疫硬直【57】【59】免疫命中/受击表现【99】免疫消极效果/Buff【116】免疫普通伤害",
+    "duration": 0.5,
+    "simpleStates": [
+     "ImmueStiff",
+     "ImmueAttackPerformEffect",
+     "ImmueBeAttackedPerformEffect",
+     "ImmuneNegative",
+     "CommonDamageImmue"
+    ],
+    "effects": null
+   },
+   "19023": {
+    "tip": "【龙】变身-GP慢放",
+    "duration": 1.0,
+    "simpleStates": null,
+    "effects": [
+     {
+      "trigger": "Generation",
+      "type": "TimeScale",
+      "params": [],
+      "floats": [],
+      "strings": [
+       "BGWDataAsset_ScaleTimeSetting'/Game/00MainHZ/Characters/Transform/Player_psd_long/STS_player_psd_long_GP.STS_player_psd_long_GP'"
+      ]
+     }
+    ]
+   },
+   "19029": {
+    "tip": "【龙】变身-重击变招伤害判定结束前-弹刀 | 0.【状态】添加时-添加【45】弹刀",
+    "duration": null,
+    "simpleStates": [
+     "BounceAttack"
+    ],
+    "effects": null
+   },
+   "20000": {
+    "tip": "变身通用-不退出变身Buff",
+    "duration": null,
+    "simpleStates": [
+     136
+    ],
+    "effects": null
+   },
+   "20999": {
+    "tip": "变身通用变回（强制变回） | ※对大圣不生效",
+    "duration": 2.0,
+    "simpleStates": [
+     141
+    ],
+    "effects": null
+   },
+   "22001": {
+    "tip": "※※※※变身通用※※※※ | 【滑沙退出】",
+    "duration": null,
+    "simpleStates": null,
+    "effects": [
+     {
+      "trigger": "Time",
+      "type": "AddBuff",
+      "params": [
+       20999
+      ],
+      "floats": [
+       0
+      ],
+      "strings": []
+     }
+    ]
+   },
+   "22100": {
+    "tip": "※※※※变身通用※※※※ | 【轻击】轻攻击命中标记Buff",
+    "duration": 2.0,
+    "simpleStates": null,
+    "effects": null
+   },
+   "22200": {
+    "tip": "※※※※变身通用※※※※ | 【GP】GP检测 | 0.【简单状态】受击时-添加【17】免疫硬直【57】【59】免疫命中/受击表现【99】免疫消极效果/Buff【116】免疫普通伤害 | 1.【Buff】受击时-添加GP成功标记Buff【22210】",
+    "duration": 1.0,
+    "simpleStates": [
+     "ImmueStiff",
+     "ImmueAttackPerformEffect",
+     "ImmueBeAttackedPerformEffect",
+     "ImmuneNegative",
+     "CommonDamageImmue"
+    ],
+    "effects": [
+     {
+      "trigger": "BeAttacked",
+      "type": "AddBuff",
+      "params": [
+       22210
+      ],
+      "floats": [
+       0
+      ],
+      "strings": []
+     }
+    ]
+   },
+   "22210": {
+    "tip": "※※※※变身通用※※※※ | 【GP】GP成功标记Buff | 0.【TimeScale】",
+    "duration": 2.5,
+    "simpleStates": null,
+    "effects": [
+     {
+      "trigger": "Generation",
+      "type": "TimeScale",
+      "params": [],
+      "floats": [],
+      "strings": [
+       "/Game/00Main/Design/Blueprints/BP_Wukong_TTTB_TimeScaleSetting.BGWDataAsset_ScaleTimeSetting'/Game/00Main/Design/Blueprints/DA_Wukong_CounterTimeScaleSetting.DA_Wukong_CounterTimeScaleSetting'",
+       "BGWDataAsset_ScaleTimeSetting'/Game/00Main/Design/Blueprints/DA_Wukong_CounterTimeScaleSetting.DA_Wukong_CounterTimeScaleSetting'"
+      ]
+     }
+    ]
+   },
+   "22211": {
+    "tip": "※※※※变身通用※※※※ | 【GP】GP成功检测",
+    "duration": null,
+    "simpleStates": [
+     "ImmueStiff",
+     "ImmueAttackPerformEffect",
+     "ImmueBeAttackedPerformEffect",
+     "ImmuneNegative",
+     "CommonDamageImmue"
+    ],
+    "effects": null
+   },
+   "22400": {
+    "tip": "※※※※变身通用※※※※ | 【隐身并隐藏特效】-主角退场",
+    "duration": 0.4,
+    "simpleStates": null,
+    "effects": null
+   }
+  },
+  "buffRules": [
+   {
+    "id": 169,
+    "buff": 22211,
+    "needs": [
+     19021
+    ],
+    "compose": [
+     19022
+    ],
+    "keepOld": true
+   },
+   {
+    "id": 168,
+    "buff": 22210,
+    "needs": [
+     19020
+    ],
+    "compose": [
+     19021,
+     22210
+    ],
+    "keepOld": false
+   }
+  ],
+  "timeScales": {
+   "BGWDataAsset_ScaleTimeSetting'/Game/00MainHZ/Characters/Transform/Player_psd_long/STS_player_psd_long_GP.STS_player_psd_long_GP'": {
+    "scale": 0.366667,
+    "total": 0.1,
+    "blendIn": 0.1,
+    "blendOut": 0.3,
+    "source": "00MainHZ/Characters/Transform/Player_psd_long/STS_player_psd_long_GP"
+   },
+   "/Game/00Main/Design/Blueprints/BP_Wukong_TTTB_TimeScaleSetting.BGWDataAsset_ScaleTimeSetting'/Game/00Main/Design/Blueprints/DA_Wukong_CounterTimeScaleSetting.DA_Wukong_CounterTimeScaleSetting'": {
+    "scale": 0.5,
+    "total": 0.2,
+    "blendIn": 0,
+    "blendOut": 0,
+    "source": "00Main/Design/Blueprints/DA_Wukong_CounterTimeScaleSetting"
+   },
+   "BGWDataAsset_ScaleTimeSetting'/Game/00Main/Design/Blueprints/DA_Wukong_CounterTimeScaleSetting.DA_Wukong_CounterTimeScaleSetting'": {
+    "scale": 0.5,
+    "total": 0.2,
+    "blendIn": 0,
+    "blendOut": 0,
+    "source": "00Main/Design/Blueprints/DA_Wukong_CounterTimeScaleSetting"
+   }
+  },
+  "birthBuffs": [
+   311,
+   19001,
+   22001
+  ],
+  "hud": {
+   "bar": "BI_TransCS: HpBar = form HP, EnergyBar = CurEnergy (attr 188)",
+   "tips": [
+    {
+     "title": "<IA>LightAttack</>轻击“浮光”",
+     "desc": null
+    },
+    {
+     "title": "<IA>HeavyAttack</>重击“掠影”",
+     "desc": null
+    },
+    {
+     "title": "<IA>LightAttack</>轻击后接续<IA>HeavyAttack</>重击",
+     "desc": null
+    },
+    {
+     "title": "<IA>HeavyAttack</>重击“三千阳春”",
+     "desc": null
+    }
+   ]
+  }
+ },
+ "form": {
+  "resId": 19,
+  "name": "小黄龙",
+  "statsFromDestinedOne": {
+   "formula": "X_form = X_wukong * XMul/10000 + XBase (PlayerTransAttrDataInit.ReClcPlayerBaseAttrList); HP starts full",
+   "hpMul": 1.2,
+   "hpBase": 0,
+   "atkMul": 1.0,
+   "atkBase": 0,
+   "defMul": 1.0,
+   "defBase": 0,
+   "critRateMul": 1.0,
+   "critRateBase": 0,
+   "critMultiplierMul": 1.0,
+   "critMultiplierBase": 0,
+   "dmgAdditionMul": 1.0,
+   "dmgAdditionBase": 0,
+   "dmgDefMul": 1.0,
+   "dmgDefBase": 2000,
+   "tenacityMul": 1.0,
+   "tenacityBase": 0,
+   "trueDamageRatio": 0,
+   "inheritCurHp": "No",
+   "peInherit": "None",
+   "source": "FUStPlayerTransAttrDesc 19 (ActorTag ), FUStUnitBattleInfoExtendDesc 1901"
+  },
+  "movement": {
+   "walk": 1.0,
+   "run": 7.4053,
+   "sprint": 10.6412,
+   "backwardRate": 0.8,
+   "turnSpeed": 270,
+   "bigTurnSpeed": 540,
+   "source": "FUStUnitCommDesc 19, FUStPlayerCommDesc 19"
+  },
+  "stamina": {
+   "max": 200,
+   "regenPerSec": 0,
+   "regenBlockedDuringCostWindows": false,
+   "sprintPerSec": 0,
+   "depletion": {
+    "noRegenSec": 0,
+    "staminaDepletedStateSec": 0
+   },
+   "note": "no psd_long skill has a stamina cost (MinAttrCost* empty); actions spend 变身能量 instead"
+  },
+  "dodge": {
+   "chain": [
+    {
+     "skill": 19060,
+     "clips": {
+      "F": "AM_player_psd_long_Dodge_F",
+      "B": "AM_player_psd_long_Dodge_B",
+      "L": "AM_player_psd_long_Dodge_L",
+      "R": "AM_player_psd_long_Dodge_R"
+     },
+     "staminaCost": 0,
+     "energyCost": 0,
+     "iframe": {
+      "start": 0.0001,
+      "end": 0.5,
+      "buff": 107
+     }
+    }
+   ],
+   "chainNote": "FUStRollSkillDesc 19060 NextRollSkillID 19060 (UseMultiRoll Yes); FUStSkillSMappingDesc 19060 SkillDirection montages",
+   "perfect": null,
+   "perfectNote": "no precise dodge: no FUStRollSkillDesc precise-dodge row, no Collision_PreciseDodge / Awards on Unit_player_psd_long",
+   "source": "FUStSkillSDesc 19060; 15 events in AM_player_psd_long_Dodge_F"
+  },
+  "skills": {
+   "19010": {
+    "skill": 19010,
+    "clip": "AM_player_psd_long_R1_01_from_R2_to_R1",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1901101": {
+      "type": "damage",
+      "damageMult": 0.75,
+      "flatDamage": 0,
+      "hitWeight": 1,
+      "armorBreak": 0.1,
+      "armorBreakLevel": "【主角】轻棍连招/0段蓄力",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 50,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1901101: Float[2]/10000 x Atk, Int[1]=21 -> AttackStiff HitWeight 1, Str[0]='【主角】轻棍连招/0段蓄力'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [
+     1901102
+    ],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19010; AM_player_psd_long_R1_01_from_R2_to_R1 hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   "19011": {
+    "skill": 19011,
+    "clip": "AM_player_psd_long_R1_01",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1901101": {
+      "type": "damage",
+      "damageMult": 0.75,
+      "flatDamage": 0,
+      "hitWeight": 1,
+      "armorBreak": 0.1,
+      "armorBreakLevel": "【主角】轻棍连招/0段蓄力",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 50,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1901101: Float[2]/10000 x Atk, Int[1]=21 -> AttackStiff HitWeight 1, Str[0]='【主角】轻棍连招/0段蓄力'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [
+     1901102
+    ],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19011; AM_player_psd_long_R1_01 hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   "19012": {
+    "skill": 19012,
+    "clip": "AM_player_psd_long_R1_02",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1901201": {
+      "type": "damage",
+      "damageMult": 0.75,
+      "flatDamage": 0,
+      "hitWeight": 1,
+      "armorBreak": 0.1,
+      "armorBreakLevel": "【主角】轻棍连招/0段蓄力",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 50,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1901201: Float[2]/10000 x Atk, Int[1]=21 -> AttackStiff HitWeight 1, Str[0]='【主角】轻棍连招/0段蓄力'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [
+     1901202
+    ],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19012; AM_player_psd_long_R1_02 hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   "19013": {
+    "skill": 19013,
+    "clip": "AM_player_psd_long_R1_03",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1901301": {
+      "type": "damage",
+      "damageMult": 0.75,
+      "flatDamage": 0,
+      "hitWeight": 1,
+      "armorBreak": 0.1,
+      "armorBreakLevel": "【主角】轻棍连招/0段蓄力",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 50,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1901301: Float[2]/10000 x Atk, Int[1]=21 -> AttackStiff HitWeight 1, Str[0]='【主角】轻棍连招/0段蓄力'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [
+     1901302
+    ],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19013; AM_player_psd_long_R1_03 hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   "19014": {
+    "skill": 19014,
+    "clip": "AM_player_psd_long_R1_04",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1901401": {
+      "type": "damage",
+      "damageMult": 0.75,
+      "flatDamage": 0,
+      "hitWeight": 1,
+      "armorBreak": 0.1,
+      "armorBreakLevel": "【主角】轻棍连招/0段蓄力",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 50,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1901401: Float[2]/10000 x Atk, Int[1]=21 -> AttackStiff HitWeight 1, Str[0]='【主角】轻棍连招/0段蓄力'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [
+     1901402
+    ],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19014; AM_player_psd_long_R1_04 hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   "19015": {
+    "skill": 19015,
+    "clip": "AM_player_psd_long_R1_to_R2_01",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1901501": {
+      "type": "damage",
+      "damageMult": 0.5,
+      "flatDamage": 0,
+      "hitWeight": 1,
+      "armorBreak": 0.1,
+      "armorBreakLevel": "【主角】轻棍连招/0段蓄力",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 30,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1901501: Float[2]/10000 x Atk, Int[1]=21 -> AttackStiff HitWeight 1, Str[0]='【主角】轻棍连招/0段蓄力'"
+     },
+     "1901504": {
+      "type": "damage",
+      "damageMult": 1.0,
+      "flatDamage": 0,
+      "hitWeight": 2,
+      "armorBreak": 0.1,
+      "armorBreakLevel": "【主角】轻棍连招/0段蓄力",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 60,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1901504: Float[2]/10000 x Atk, Int[1]=22 -> AttackStiff HitWeight 2, Str[0]='【主角】轻棍连招/0段蓄力'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [
+     1901500
+    ],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19015; AM_player_psd_long_R1_to_R2_01 hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   "19016": {
+    "skill": 19016,
+    "clip": "AM_player_psd_long_R1_to_R2_02",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1901501": {
+      "type": "damage",
+      "damageMult": 0.5,
+      "flatDamage": 0,
+      "hitWeight": 1,
+      "armorBreak": 0.1,
+      "armorBreakLevel": "【主角】轻棍连招/0段蓄力",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 30,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1901501: Float[2]/10000 x Atk, Int[1]=21 -> AttackStiff HitWeight 1, Str[0]='【主角】轻棍连招/0段蓄力'"
+     },
+     "1901504": {
+      "type": "damage",
+      "damageMult": 1.0,
+      "flatDamage": 0,
+      "hitWeight": 2,
+      "armorBreak": 0.1,
+      "armorBreakLevel": "【主角】轻棍连招/0段蓄力",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 60,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1901504: Float[2]/10000 x Atk, Int[1]=22 -> AttackStiff HitWeight 2, Str[0]='【主角】轻棍连招/0段蓄力'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [
+     1901500
+    ],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19016; AM_player_psd_long_R1_to_R2_02 hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   "19017": {
+    "skill": 19017,
+    "clip": "AM_player_psd_long_R1_to_R2_03",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1901501": {
+      "type": "damage",
+      "damageMult": 0.5,
+      "flatDamage": 0,
+      "hitWeight": 1,
+      "armorBreak": 0.1,
+      "armorBreakLevel": "【主角】轻棍连招/0段蓄力",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 30,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1901501: Float[2]/10000 x Atk, Int[1]=21 -> AttackStiff HitWeight 1, Str[0]='【主角】轻棍连招/0段蓄力'"
+     },
+     "1901504": {
+      "type": "damage",
+      "damageMult": 1.0,
+      "flatDamage": 0,
+      "hitWeight": 2,
+      "armorBreak": 0.1,
+      "armorBreakLevel": "【主角】轻棍连招/0段蓄力",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 60,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1901504: Float[2]/10000 x Atk, Int[1]=22 -> AttackStiff HitWeight 2, Str[0]='【主角】轻棍连招/0段蓄力'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [
+     1901500
+    ],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19017; AM_player_psd_long_R1_to_R2_03 hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   "19018": {
+    "skill": 19018,
+    "clip": "AM_player_psd_long_R1_to_R2_04",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1901501": {
+      "type": "damage",
+      "damageMult": 0.5,
+      "flatDamage": 0,
+      "hitWeight": 1,
+      "armorBreak": 0.1,
+      "armorBreakLevel": "【主角】轻棍连招/0段蓄力",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 30,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1901501: Float[2]/10000 x Atk, Int[1]=21 -> AttackStiff HitWeight 1, Str[0]='【主角】轻棍连招/0段蓄力'"
+     },
+     "1901504": {
+      "type": "damage",
+      "damageMult": 1.0,
+      "flatDamage": 0,
+      "hitWeight": 2,
+      "armorBreak": 0.1,
+      "armorBreakLevel": "【主角】轻棍连招/0段蓄力",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 60,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1901504: Float[2]/10000 x Atk, Int[1]=22 -> AttackStiff HitWeight 2, Str[0]='【主角】轻棍连招/0段蓄力'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [
+     1901500
+    ],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19018; AM_player_psd_long_R1_to_R2_04 hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   "19020": {
+    "skill": 19020,
+    "clip": "AM_player_psd_long_R1_to_R2_End",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1902001": {
+      "type": "damage",
+      "damageMult": 1.5,
+      "flatDamage": 0,
+      "hitWeight": 2,
+      "armorBreak": 50,
+      "armorBreakLevel": "【主角】轻棍终结",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 90,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1902001: Float[2]/10000 x Atk, Int[1]=22 -> AttackStiff HitWeight 2, Str[0]='【主角】轻棍终结'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19020; AM_player_psd_long_R1_to_R2_End hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   "19021": {
+    "skill": 19021,
+    "clip": "AM_player_psd_long_R1_to_R2_End_Max",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1902101": {
+      "type": "damage",
+      "damageMult": 1.85,
+      "flatDamage": 0,
+      "hitWeight": 5,
+      "armorBreak": 500,
+      "armorBreakLevel": "【主角】蓄力3",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 110,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1902101: Float[2]/10000 x Atk, Int[1]=25 -> AttackStiff HitWeight 5, Str[0]='【主角】蓄力3'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19021; AM_player_psd_long_R1_to_R2_End_Max hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   "19029": {
+    "skill": 19029,
+    "clip": "AM_player_psd_long_R2_to_R1",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1901101": {
+      "type": "damage",
+      "damageMult": 0.75,
+      "flatDamage": 0,
+      "hitWeight": 1,
+      "armorBreak": 0.1,
+      "armorBreakLevel": "【主角】轻棍连招/0段蓄力",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 50,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1901101: Float[2]/10000 x Atk, Int[1]=21 -> AttackStiff HitWeight 1, Str[0]='【主角】轻棍连招/0段蓄力'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [
+     1901102
+    ],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19029; AM_player_psd_long_R2_to_R1 hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   "19031": {
+    "skill": 19031,
+    "clip": "AM_player_psd_long_R2_01",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1903101": {
+      "type": "damage",
+      "damageMult": 6.0,
+      "flatDamage": 0,
+      "hitWeight": 2,
+      "armorBreak": 10,
+      "armorBreakLevel": "【主角】蓄力1",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 360,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1903101: Float[2]/10000 x Atk, Int[1]=22 -> AttackStiff HitWeight 2, Str[0]='【主角】蓄力1'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19031; AM_player_psd_long_R2_01 hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   "19032": {
+    "skill": 19032,
+    "clip": "AM_player_psd_long_R2_02",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1903201": {
+      "type": "damage",
+      "damageMult": 6.0,
+      "flatDamage": 0,
+      "hitWeight": 2,
+      "armorBreak": 100,
+      "armorBreakLevel": "【主角】蓄力2",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 360,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1903201: Float[2]/10000 x Atk, Int[1]=22 -> AttackStiff HitWeight 2, Str[0]='【主角】蓄力2'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19032; AM_player_psd_long_R2_02 hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   "19033": {
+    "skill": 19033,
+    "clip": "AM_player_psd_long_R2_03",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1903301": {
+      "type": "damage",
+      "damageMult": 6.0,
+      "flatDamage": 0,
+      "hitWeight": 5,
+      "armorBreak": 500,
+      "armorBreakLevel": "【主角】蓄力3",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 360,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1903301: Float[2]/10000 x Atk, Int[1]=25 -> AttackStiff HitWeight 5, Str[0]='【主角】蓄力3'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19033; AM_player_psd_long_R2_03 hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   "19036": {
+    "skill": 19036,
+    "clip": "AM_player_psd_long_R2_01_Mid",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1903601": {
+      "type": "damage",
+      "damageMult": 6.0,
+      "flatDamage": 0,
+      "hitWeight": 2,
+      "armorBreak": 10,
+      "armorBreakLevel": "【主角】蓄力1",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 360,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1903601: Float[2]/10000 x Atk, Int[1]=22 -> AttackStiff HitWeight 2, Str[0]='【主角】蓄力1'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19036; AM_player_psd_long_R2_01_Mid hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   "19037": {
+    "skill": 19037,
+    "clip": "AM_player_psd_long_R2_02_Mid",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1903701": {
+      "type": "damage",
+      "damageMult": 12.0,
+      "flatDamage": 0,
+      "hitWeight": 2,
+      "armorBreak": 100,
+      "armorBreakLevel": "【主角】蓄力2",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 1200,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1903701: Float[2]/10000 x Atk, Int[1]=22 -> AttackStiff HitWeight 2, Str[0]='【主角】蓄力2'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19037; AM_player_psd_long_R2_02_Mid hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   "19038": {
+    "skill": 19038,
+    "clip": "AM_player_psd_long_R2_03_Mid",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1903801": {
+      "type": "damage",
+      "damageMult": 12.0,
+      "flatDamage": 0,
+      "hitWeight": 5,
+      "armorBreak": 500,
+      "armorBreakLevel": "【主角】蓄力3",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 1200,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1903801: Float[2]/10000 x Atk, Int[1]=25 -> AttackStiff HitWeight 5, Str[0]='【主角】蓄力3'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19038; AM_player_psd_long_R2_03_Mid hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   "19039": {
+    "skill": 19039,
+    "clip": "AM_player_psd_long_R2_start_NoPE",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1903901": {
+      "type": "damage",
+      "damageMult": 1.5,
+      "flatDamage": 0,
+      "hitWeight": 2,
+      "armorBreak": 50,
+      "armorBreakLevel": "【主角】轻棍终结",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 90,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1903901: Float[2]/10000 x Atk, Int[1]=22 -> AttackStiff HitWeight 2, Str[0]='【主角】轻棍终结'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19039; AM_player_psd_long_R2_start_NoPE hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   "19041": {
+    "skill": 19041,
+    "clip": "AM_player_psd_long_R2_01_Max",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1904101": {
+      "type": "damage",
+      "damageMult": 6.0,
+      "flatDamage": 0,
+      "hitWeight": 2,
+      "armorBreak": 100,
+      "armorBreakLevel": "【主角】蓄力2",
+      "damageType": 6,
+      "elementLevel": 4,
+      "element": 4,
+      "blockArmorHit": 360,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1904101: Float[2]/10000 x Atk, Int[1]=22 -> AttackStiff HitWeight 2, Str[0]='【主角】蓄力2'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19041; AM_player_psd_long_R2_01_Max hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   "19042": {
+    "skill": 19042,
+    "clip": "AM_player_psd_long_R2_02_Max",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1904201": {
+      "type": "damage",
+      "damageMult": 18.0,
+      "flatDamage": 0,
+      "hitWeight": 2,
+      "armorBreak": 500,
+      "armorBreakLevel": "【主角】蓄力3",
+      "damageType": 6,
+      "elementLevel": 4,
+      "element": 4,
+      "blockArmorHit": 1800,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1904201: Float[2]/10000 x Atk, Int[1]=22 -> AttackStiff HitWeight 2, Str[0]='【主角】蓄力3'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19042; AM_player_psd_long_R2_02_Max hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   "19043": {
+    "skill": 19043,
+    "clip": "AM_player_psd_long_R2_03_Max",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1904301": {
+      "type": "damage",
+      "damageMult": 30.0,
+      "flatDamage": 0,
+      "hitWeight": 5,
+      "armorBreak": 1000,
+      "armorBreakLevel": "【主角】蓄力4",
+      "damageType": 6,
+      "elementLevel": 4,
+      "element": 4,
+      "blockArmorHit": 3000,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1904301: Float[2]/10000 x Atk, Int[1]=25 -> AttackStiff HitWeight 5, Str[0]='【主角】蓄力4'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19043; AM_player_psd_long_R2_03_Max hit/trigger notifies; FUStSkillEffectDesc rows"
+   }
+  },
+  "combo": {
+   "19011": {
+    "light": [
+     {
+      "when": [],
+      "skill": 19012
+     }
+    ],
+    "heavy": [
+     {
+      "when": [],
+      "skill": 19015
+     }
+    ]
+   },
+   "19013": {
+    "light": [
+     {
+      "when": [],
+      "skill": 19014
+     }
+    ],
+    "heavy": [
+     {
+      "when": [],
+      "skill": 19017
+     }
+    ]
+   },
+   "19012": {
+    "light": [
+     {
+      "when": [],
+      "skill": 19013
+     }
+    ],
+    "heavy": [
+     {
+      "when": [],
+      "skill": 19016
+     }
+    ]
+   },
+   "19015": {
+    "heavy": [
+     {
+      "when": [
+       {
+        "buff": 22100
+       },
+       {
+        "buff": 22210
+       }
+      ],
+      "skill": 19021
+     },
+     {
+      "when": [
+       {
+        "buff": 22100
+       }
+      ],
+      "skill": 19020
+     }
+    ]
+   },
+   "19021": {
+    "light": [
+     {
+      "when": [],
+      "skill": 19011
+     }
+    ],
+    "heavy": [
+     {
+      "when": [
+       {
+        "pe": [
+         ">=",
+         3
+        ]
+       }
+      ],
+      "skill": 19041
+     },
+     {
+      "when": [
+       {
+        "pe": [
+         "==",
+         2
+        ]
+       }
+      ],
+      "skill": 19036
+     },
+     {
+      "when": [
+       {
+        "pe": [
+         "==",
+         1
+        ]
+       }
+      ],
+      "skill": 19031
+     },
+     {
+      "when": [],
+      "skill": 19039
+     }
+    ]
+   },
+   "19033": {
+    "light": [
+     {
+      "when": [],
+      "skill": 19011
+     }
+    ]
+   },
+   "19032": {
+    "light": [
+     {
+      "when": [],
+      "skill": 19011
+     }
+    ],
+    "heavy": [
+     {
+      "when": [],
+      "skill": 19033
+     }
+    ]
+   },
+   "19031": {
+    "light": [
+     {
+      "when": [],
+      "skill": 19011
+     }
+    ],
+    "heavy": [
+     {
+      "when": [],
+      "skill": 19032
+     }
+    ]
+   },
+   "19014": {
+    "light": [
+     {
+      "when": [],
+      "skill": 19011
+     }
+    ],
+    "heavy": [
+     {
+      "when": [],
+      "skill": 19018
+     }
+    ]
+   },
+   "19020": {
+    "light": [
+     {
+      "when": [],
+      "skill": 19011
+     }
+    ],
+    "heavy": [
+     {
+      "when": [
+       {
+        "pe": [
+         ">=",
+         3
+        ]
+       }
+      ],
+      "skill": 19041
+     },
+     {
+      "when": [
+       {
+        "pe": [
+         "==",
+         2
+        ]
+       }
+      ],
+      "skill": 19036
+     },
+     {
+      "when": [
+       {
+        "pe": [
+         "==",
+         1
+        ]
+       }
+      ],
+      "skill": 19031
+     },
+     {
+      "when": [],
+      "skill": 19039
+     }
+    ]
+   },
+   "19016": {
+    "heavy": [
+     {
+      "when": [
+       {
+        "buff": 22100
+       },
+       {
+        "buff": 22210
+       }
+      ],
+      "skill": 19021
+     },
+     {
+      "when": [
+       {
+        "buff": 22100
+       }
+      ],
+      "skill": 19020
+     }
+    ]
+   },
+   "19017": {
+    "heavy": [
+     {
+      "when": [
+       {
+        "buff": 22100
+       },
+       {
+        "buff": 22210
+       }
+      ],
+      "skill": 19021
+     },
+     {
+      "when": [
+       {
+        "buff": 22100
+       }
+      ],
+      "skill": 19020
+     }
+    ]
+   },
+   "19018": {
+    "heavy": [
+     {
+      "when": [
+       {
+        "buff": 22100
+       },
+       {
+        "buff": 22210
+       }
+      ],
+      "skill": 19021
+     },
+     {
+      "when": [
+       {
+        "buff": 22100
+       }
+      ],
+      "skill": 19020
+     }
+    ]
+   },
+   "19010": {
+    "light": [
+     {
+      "when": [],
+      "skill": 19012
+     }
+    ],
+    "heavy": [
+     {
+      "when": [],
+      "skill": 19015
+     }
+    ]
+   },
+   "19041": {
+    "light": [
+     {
+      "when": [],
+      "skill": 19011
+     }
+    ],
+    "heavy": [
+     {
+      "when": [],
+      "skill": 19042
+     }
+    ]
+   },
+   "19042": {
+    "light": [
+     {
+      "when": [],
+      "skill": 19011
+     }
+    ],
+    "heavy": [
+     {
+      "when": [],
+      "skill": 19043
+     }
+    ]
+   },
+   "19043": {
+    "light": [
+     {
+      "when": [],
+      "skill": 19011
+     }
+    ]
+   },
+   "19039": {
+    "light": [
+     {
+      "when": [],
+      "skill": 19029
+     }
+    ]
+   },
+   "19029": {
+    "light": [
+     {
+      "when": [],
+      "skill": 19010
+     }
+    ]
+   },
+   "19036": {
+    "light": [
+     {
+      "when": [],
+      "skill": 19011
+     }
+    ],
+    "heavy": [
+     {
+      "when": [],
+      "skill": 19037
+     }
+    ]
+   },
+   "idle": {
+    "light": [
+     {
+      "when": [],
+      "skill": 19011
+     }
+    ],
+    "heavy": [
+     {
+      "when": [
+       {
+        "pe": [
+         ">=",
+         3
+        ]
+       }
+      ],
+      "skill": 19041
+     },
+     {
+      "when": [
+       {
+        "pe": [
+         "==",
+         2
+        ]
+       }
+      ],
+      "skill": 19036
+     },
+     {
+      "when": [
+       {
+        "pe": [
+         "==",
+         1
+        ]
+       }
+      ],
+      "skill": 19031
+     },
+     {
+      "when": [],
+      "skill": 19039
+     }
+    ]
+   },
+   "19037": {
+    "light": [
+     {
+      "when": [],
+      "skill": 19011
+     }
+    ],
+    "heavy": [
+     {
+      "when": [],
+      "skill": 19038
+     }
+    ]
+   },
+   "19038": {
+    "light": [
+     {
+      "when": [],
+      "skill": 19011
+     }
+    ]
+   }
+  },
+  "lightCombo": [
+   {
+    "skill": 19011,
+    "clip": "AM_player_psd_long_R1_01",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1901101": {
+      "type": "damage",
+      "damageMult": 0.75,
+      "flatDamage": 0,
+      "hitWeight": 1,
+      "armorBreak": 0.1,
+      "armorBreakLevel": "【主角】轻棍连招/0段蓄力",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 50,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1901101: Float[2]/10000 x Atk, Int[1]=21 -> AttackStiff HitWeight 1, Str[0]='【主角】轻棍连招/0段蓄力'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [
+     1901102
+    ],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19011; AM_player_psd_long_R1_01 hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   {
+    "skill": 19012,
+    "clip": "AM_player_psd_long_R1_02",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1901201": {
+      "type": "damage",
+      "damageMult": 0.75,
+      "flatDamage": 0,
+      "hitWeight": 1,
+      "armorBreak": 0.1,
+      "armorBreakLevel": "【主角】轻棍连招/0段蓄力",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 50,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1901201: Float[2]/10000 x Atk, Int[1]=21 -> AttackStiff HitWeight 1, Str[0]='【主角】轻棍连招/0段蓄力'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [
+     1901202
+    ],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19012; AM_player_psd_long_R1_02 hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   {
+    "skill": 19013,
+    "clip": "AM_player_psd_long_R1_03",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1901301": {
+      "type": "damage",
+      "damageMult": 0.75,
+      "flatDamage": 0,
+      "hitWeight": 1,
+      "armorBreak": 0.1,
+      "armorBreakLevel": "【主角】轻棍连招/0段蓄力",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 50,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1901301: Float[2]/10000 x Atk, Int[1]=21 -> AttackStiff HitWeight 1, Str[0]='【主角】轻棍连招/0段蓄力'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [
+     1901302
+    ],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19013; AM_player_psd_long_R1_03 hit/trigger notifies; FUStSkillEffectDesc rows"
+   },
+   {
+    "skill": 19014,
+    "clip": "AM_player_psd_long_R1_04",
+    "staminaCost": 0,
+    "minStaminaToStart": 0,
+    "damage": {
+     "1901401": {
+      "type": "damage",
+      "damageMult": 0.75,
+      "flatDamage": 0,
+      "hitWeight": 1,
+      "armorBreak": 0.1,
+      "armorBreakLevel": "【主角】轻棍连招/0段蓄力",
+      "damageType": 6,
+      "elementLevel": 2,
+      "element": 4,
+      "blockArmorHit": 50,
+      "damageImmuneLevel": 0,
+      "hitStop": {
+       "freeze": 0,
+       "slow": 0.15,
+       "slowRate": 0.1
+      },
+      "source": "FUStSkillEffectDesc 1901401: Float[2]/10000 x Atk, Int[1]=21 -> AttackStiff HitWeight 1, Str[0]='【主角】轻棍连招/0段蓄力'"
+     }
+    },
+    "focusGain": [],
+    "hitEffects": [
+     1901402
+    ],
+    "moveScaleClamp": {
+     "min": 0.1,
+     "max": 10
+    },
+    "source": "FUStSkillSDesc 19014; AM_player_psd_long_R1_04 hit/trigger notifies; FUStSkillEffectDesc rows"
+   }
+  ],
+  "heavy": {
+   "levels": [],
+   "charge": {
+    "damageReductionWhileCharging": 0
+   },
+   "note": "no charge stage: every heavy is a fixed montage picked by the combo graph"
+  },
+  "focus": {
+   "activeConfig": 0,
+   "configs": {
+    "0": [
+     {
+      "level": 0,
+      "threshold": 0,
+      "decayPerSec": 0,
+      "protectTime": -1,
+      "normalMax": true
+     },
+     {
+      "level": 1,
+      "threshold": 100,
+      "decayPerSec": 0,
+      "protectTime": -1,
+      "normalMax": false
+     },
+     {
+      "level": 2,
+      "threshold": 200,
+      "decayPerSec": 0,
+      "protectTime": -1,
+      "normalMax": false
+     },
+     {
+      "level": 3,
+      "threshold": 300,
+      "decayPerSec": 0,
+      "protectTime": -1,
+      "normalMax": false
+     }
+    ]
+   },
+   "source": "FUStPotentialEnergyConfigDesc ResID 19 (气势 levels: GP success adds IncreasePevalue 100; 三千阳春 slams spend their level)"
+  },
+  "gourd": {
+   "charges": 0,
+   "note": "FUStPlayerTransUnitConfDesc 1900 DrinkSkillId 0: no gourd while transformed"
+  },
+  "hitReactions": {
+   "stiffLevel": "effect.hitWeight - form tenacity",
+   "clips": "psd_long.anims.json extra.actions.hitByStiffLevel",
+   "source": "UBAC_player_psd_long_dep01"
+  },
+  "reboundClips": {
+   "19010": "AM_player_psd_long_tandao",
+   "19011": "AM_player_psd_long_tandao",
+   "19012": "AM_player_psd_long_tandao",
+   "19013": "AM_player_psd_long_tandao",
+   "19014": "AM_player_psd_long_tandao",
+   "19015": "AM_player_psd_long_tandao",
+   "19016": "AM_player_psd_long_tandao",
+   "19017": "AM_player_psd_long_tandao",
+   "19018": "AM_player_psd_long_tandao",
+   "19020": "AM_player_psd_long_tandao",
+   "19021": "AM_player_psd_long_tandao",
+   "19029": "AM_player_psd_long_tandao",
+   "19031": "AM_player_psd_long_tandao",
+   "19032": "AM_player_psd_long_tandao",
+   "19033": "AM_player_psd_long_tandao",
+   "19036": "AM_player_psd_long_tandao",
+   "19037": "AM_player_psd_long_tandao",
+   "19038": "AM_player_psd_long_tandao",
+   "19039": "AM_player_psd_long_tandao",
+   "19041": "AM_player_psd_long_tandao",
+   "19042": "AM_player_psd_long_tandao",
+   "19043": "AM_player_psd_long_tandao"
+  }
+ },
+ "spirit": {
+  "soulSkill": {
+   "id": 8011,
+   "name": "广谋",
+   "internalName": "袖蛇",
+   "type": "MagicallyChange",
+   "castEnergy": 211.83595,
+   "skillId": 10111,
+   "enterSkill": 10100,
+   "leaveSkill": 10199,
+   "reEnterWaitTime": 1.6,
+   "desc": "化身广谋，唤出毒蛇，向对手喷吐毒液，造成毒伤。待毒液喷尽，众蛇自行退走",
+   "source": "SoulSkillDesc 8011 + ItemDesc 8011"
+  },
+  "energy": {
+   "max": 211.83595,
+   "castNeedsFull": true,
+   "spendAll": true,
+   "rules": [
+    "VigorEnergyMax = SoulSkillDesc.CastEnergy (BUS_MagicallyChangeComp.InitWearSoulSkill)",
+    "a successful cast spends all VigorEnergy and sets CantGainVigorEnergy until the skill ends",
+    "gain: hit effect lists carry CostAttr type 9 (VigorEnergy) rows with negative values -> gainByEffect",
+    "resting refills it (BUS_PlayerRestComp) -> the fight starts full"
+   ],
+   "gainByEffect": {
+    "1009692": 3,
+    "1021092": 2,
+    "1021192": 4,
+    "1021292": 6,
+    "1021392": 8,
+    "1021492": 10,
+    "1050293": 2.5,
+    "1060193": 1,
+    "1061092": 2,
+    "1061192": 4,
+    "1061292": 6,
+    "1061392": 8,
+    "1061492": 10,
+    "1070193": 1.5,
+    "1070293": 1.5,
+    "1070393": 1,
+    "1070493": 4,
+    "1070592": 1.5,
+    "1070692": 1,
+    "1070792": 4,
+    "1070892": 3,
+    "1071192": 1,
+    "1071492": 4,
+    "1071592": 3,
+    "1072192": 1,
+    "1072492": 1,
+    "1072494": 3,
+    "1080093": 2,
+    "1080193": 1.5,
+    "1080293": 1,
+    "1080393": 1,
+    "1080494": 1,
+    "1080496": 1,
+    "1080593": 4,
+    "1081794": 1,
+    "1082394": 1,
+    "1085293": 1.5,
+    "1086092": 2,
+    "1086192": 4,
+    "1086292": 6,
+    "1086392": 8,
+    "1086492": 10,
+    "1088092": 2,
+    "1088192": 4,
+    "1088292": 6,
+    "1088392": 8,
+    "1088492": 10
+   }
+  },
+  "enter": {
+   "skill": 10100,
+   "clip": "AM_wukong_trans_to_Vigor",
+   "changeAt": 0.5,
+   "note": "BAN_GSMagicallyChange: the Destined One's mesh becomes the spirit's (same actor, HP/attrs unchanged)"
+  },
+  "form": {
+   "clip": "AM_10_gycy_she_01_atk_07",
+   "skill": 10111,
+   "capsule": {
+    "radius": 0.7000000000000001,
+    "halfHeight": 1.69
+   },
+   "destroyOldAt": 0.1,
+   "summonAt": 1,
+   "fadeOutAt": 1.4667,
+   "recoverAt": 1.8667,
+   "source": "MC_10_gycy_she_01 (BGWDataAsset_MagicallyChangeConfig)"
+  },
+  "leave": {
+   "skill": 10199,
+   "clip": "AM_wukong_trans_from_Vigor"
+  },
+  "summon": {
+   "id": 1011101,
+   "count": 2,
+   "aliveTime": 10,
+   "bornDelay": 0.4,
+   "bornClip": "AM_GYCY_SheBang_Enter_01",
+   "dieClip": "AM_GYCY_SheBang_die_dep01_sl1_df_hf_nor",
+   "idleClip": "AS_GYCY_SheBang_Bstd_01_Anim",
+   "rotation": "FacingCurTarget",
+   "mesh": {
+    "scale": 10.0,
+    "offsetY": -0.8,
+    "source": "UNIT_vigorskill_gycy_shebang CollisionCylinder (r4 hh12, RelativeScale3D 10) + CharacterMesh0 Z -20"
+   },
+   "eqs": {
+    "circleRadius": 8.0,
+    "points": 9,
+    "score": "dot (facing the target)",
+    "source": "EQ_SummonVigorskill_huolingsha: EQG_simpleteleport_circle 800 cm, 9 points, EnvQueryTest_Dot"
+   },
+   "attack": {
+    "skill": 103801,
+    "clip": "AM_GYCY_SheBang_Atk_Fast_01",
+    "rotateSpeed": 200,
+    "gap": [
+     0.5,
+     1.5
+    ],
+    "gapNote": "[INFERENCE] BT_vigorskill_10_gycy_shebang loops BTT_UseZatoichiComboSkill (skill 103801, combo 1) with a 1 +- 0.5 s watch-time service"
+   },
+   "atkRatio": 0.2,
+   "attrCopy": 103809,
+   "source": "FUStSummonCommDesc 1011101, FUStAttrCopyConfigDesc 103809, UNIT_vigorskill_gycy_shebang (ResID 1038)"
+  },
+  "bullet": {
+   "id": 10380101,
+   "at": 0.729,
+   "socket": "FX_PenDu",
+   "target": "pelvis",
+   "speed": [
+    40.0,
+    50.0
+   ],
+   "accelTime": 0.2,
+   "radius": 0.24,
+   "life": 20,
+   "move": "StraightMode",
+   "damage": {
+    "type": "damage",
+    "damageMult": 1.5,
+    "flatDamage": 0,
+    "hitWeight": 0,
+    "armorBreak": 1,
+    "armorBreakLevel": "【怪物】打断轻棍连招/0段蓄力",
+    "damageType": 7,
+    "elementLevel": 4,
+    "element": 3,
+    "blockArmorHit": 0,
+    "damageImmuneLevel": 0,
+    "hitStop": {
+     "freeze": 0,
+     "slow": 0.15,
+     "slowRate": 0.1
+    },
+    "source": "FUStSkillEffectDesc 10380101: Float[2]/10000 x Atk, Int[1]=20 -> AttackStiff HitWeight 0, Str[0]='【怪物】打断轻棍连招/0段蓄力'"
+   },
+   "abnormal": {
+    "effect": 921310,
+    "type": "AccumulateAbnormalValue",
+    "int": [
+     3,
+     1,
+     1,
+     2000,
+     0,
+     0
+    ],
+    "float": [],
+    "note": "AccumulateAbnormalValue poison build-up (the tiger has no poison state here)"
+   },
+   "source": "FUStProjectileCommDesc/MoveDesc/BulletExpandDesc 10380101, BP_GYCY_SheBang_Bullet_01, BANS_GSSpawnBullets"
+  }
+ }
+}

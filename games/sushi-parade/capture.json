@@ -1,0 +1,18 @@
+{
+  "url": "https://iantutunaru.itch.io/sushi-parade",
+  "final_url": "https://iantutunaru.itch.io/sushi-parade",
+  "slug": "sushi-parade",
+  "title": "Sushi Parade",
+  "captured_at": "2026-12-13T14:18:43.807065+00:00",
+  "assets": {
+    "https://iantutunaru.itch.io/sushi-parade": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 334,
+      "status": 200
+    }
+  },
+  "entry": "index.html",
+  "source_repo": "iantutunaru/Project-Sushi-Belt",
+  "source_method": "repo-fallback"
+}

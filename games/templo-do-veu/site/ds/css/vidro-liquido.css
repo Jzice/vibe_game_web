@@ -1,0 +1,89 @@
+/* Vidro Líquido (WebGL2) · Sistema de Design ViktorKav.
+   Baseado verbatim nas regras de host, swap e acessibilidade de bilalgursen/liquid-glass (MIT).
+   Quando o WebGL2 desenha o primeiro quadro (`data-glass-ready`), o fallback CSS sai de cena;
+   sem WebGL2 ou sem JS, o fallback óptico CSS da casa permanece íntegro sem piscar. */
+
+@layer components {
+  :where([data-glass-host]) {
+    position: relative;
+    isolation: isolate;
+  }
+}
+
+[data-glass-host],
+[data-glass-anchor] {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Quando o motor WebGL2 assumiu o host, evita duplo fundo/borda/blur */
+[data-glass-host][data-glass-ready] {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+/* Lente viajante em controles segmentados (Travel / GlassLens) */
+[data-vidro-lente] {
+  position: relative;
+  isolation: isolate;
+}
+
+[data-vidro-lente] > button,
+[data-vidro-lente] > [role="radio"],
+[data-vidro-lente] > [role="tab"] {
+  position: relative;
+  z-index: 2;
+}
+
+[data-vidro-lente][data-glass-moving] > [aria-pressed="true"],
+[data-vidro-lente][data-glass-moving] > [aria-checked="true"],
+[data-vidro-lente][data-glass-moving] > [aria-selected="true"] {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Revelação e troca de rótulo saindo de um micro-blur (GlassSwap / GlassIn) */
+@keyframes vk-glass-in {
+  from {
+    opacity: 0;
+    filter: blur(3px);
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+  }
+}
+
+@keyframes vk-glass-letter {
+  from {
+    opacity: 0;
+    filter: blur(8px) brightness(0.45);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0) brightness(1);
+  }
+}
+
+.vk-glass-in {
+  animation: vk-glass-in 360ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.vk-glass-letter {
+  display: inline-block;
+  white-space: pre;
+  animation: vk-glass-letter 360ms ease-out both;
+  animation-delay: calc(var(--glass-c, 0) * 11ms);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vk-glass-in,
+  .vk-glass-letter {
+    animation: none !important;
+    filter: none !important;
+  }
+}

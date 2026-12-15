@@ -1,0 +1,257 @@
+{
+  "url": "https://aiarcade.games/play/reel-delve",
+  "final_url": "https://aiarcade.games/play/reel-delve",
+  "slug": "reel-delve",
+  "title": "REEL DELVE ― まわる迷宮と三人の旅 Game – Play Online Free, Guide & Prompt",
+  "description": "A dungeon made of five stone reels: stop them on the right symbols and the three rows become the paths of your swordsman, thief and mage. Reach floor 12.",
+  "captured_at": "2026-12-10T04:59:20.551238+00:00",
+  "assets": {
+    "https://aiarcade.games/_next/static/chunks/webpack-b8e1e74fcc0052ca.js": {
+      "path": "site/_next/static/chunks/webpack-b8e1e74fcc0052ca.js",
+      "content_type": "text/javascript",
+      "size": 3409,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/css/65c1e3535c707a09.css": {
+      "path": "site/_next/static/css/65c1e3535c707a09.css",
+      "content_type": "text/css",
+      "size": 55487,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/app/layout-bf2711b1ddab8f7f.js": {
+      "path": "site/_next/static/chunks/app/layout-bf2711b1ddab8f7f.js",
+      "content_type": "text/javascript",
+      "size": 13656,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/4bd1b696-f785427dddbba9fb.js": {
+      "path": "site/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "content_type": "text/javascript",
+      "size": 173020,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/main-app-9b9797db8d5ecc90.js": {
+      "path": "site/_next/static/chunks/main-app-9b9797db8d5ecc90.js",
+      "content_type": "text/javascript",
+      "size": 560,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/1255-b84741b894bb9354.js": {
+      "path": "site/_next/static/chunks/1255-b84741b894bb9354.js",
+      "content_type": "text/javascript",
+      "size": 174134,
+      "status": 200
+    },
+    "https://analytics.privakit.ai/js/pa-53gta_hVParBmgSIWYu5K.js": {
+      "path": "_remote/analytics.privakit.ai/js/pa-53gta_hVParBmgSIWYu5K.js",
+      "content_type": "application/javascript",
+      "size": 6200,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/2619-3c9e02e22d10480a.js": {
+      "path": "site/_next/static/chunks/2619-3c9e02e22d10480a.js",
+      "content_type": "text/javascript",
+      "size": 8538,
+      "status": 200
+    },
+    "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2193909574232300": {
+      "path": "_remote/pagead2.googlesyndication.com/pagead/js/adsbygoogle.js__q_client_ca-pub-2193909574232300",
+      "content_type": "text/javascript; charset=UTF-8",
+      "size": 169096,
+      "status": 200
+    },
+    "https://www.googletagmanager.com/gtm.js?id=GTM-THK9CVJC": {
+      "path": "_remote/www.googletagmanager.com/gtm.js__q_id_GTM-THK9CVJC",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 557543,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/8889-1095d28bd9ed6690.js": {
+      "path": "site/_next/static/chunks/8889-1095d28bd9ed6690.js",
+      "content_type": "text/javascript",
+      "size": 6502,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/app/play/%5Bslug%5D/page-038c43f495330339.js": {
+      "path": "site/_next/static/chunks/app/play/[slug]/page-038c43f495330339.js",
+      "content_type": "text/javascript",
+      "size": 139,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/9344-9b894580c7d480f1.js": {
+      "path": "site/_next/static/chunks/9344-9b894580c7d480f1.js",
+      "content_type": "text/javascript",
+      "size": 44814,
+      "status": 200
+    },
+    "https://aiarcade.games/?_rsc=wcRLzNRwPLVJZ-iJ": {
+      "path": "site/__q__rsc_wcRLzNRwPLVJZ-iJ",
+      "content_type": "text/x-component",
+      "size": 6875,
+      "status": 200
+    },
+    "https://aiarcade.games/make?_rsc=wcRLzNRwPLVJZ-iJ": {
+      "path": "site/make__q__rsc_wcRLzNRwPLVJZ-iJ",
+      "content_type": "text/x-component",
+      "size": 5745,
+      "status": 200
+    },
+    "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612070101/show_ads_impl_fy2021.js?bust=122882426": {
+      "path": "_remote/pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612070101/show_ads_impl_fy2021.js__q_bust_122882426",
+      "content_type": "text/javascript; charset=UTF-8",
+      "size": 541055,
+      "status": 200
+    },
+    "https://googleads.g.doubleclick.net/pagead/html/r20261209/r20190131/zrt_lookup_fy2021.html": {
+      "path": "_remote/googleads.g.doubleclick.net/pagead/html/r20261209/r20190131/zrt_lookup_fy2021.html",
+      "content_type": "text/html; charset=UTF-8",
+      "size": 9395,
+      "status": 200
+    },
+    "https://aiarcade.games/submit?_rsc=wcRLzNRwPLVJZ-iJ": {
+      "path": "site/submit__q__rsc_wcRLzNRwPLVJZ-iJ",
+      "content_type": "text/x-component",
+      "size": 132,
+      "status": 200
+    },
+    "https://aiarcade.games/play/reel-delve": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 152280,
+      "status": 200
+    },
+    "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-2193909574232300&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1796878751&plat=3%3A16%2C4%3A16%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Faiarcade.games%2Fplay%2Freel-delve&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTAuMCIsIng4NiIsIiIsIjE1MS4wLjc5MjIuMzQiLG51bGwsMCxudWxsLCI2NCIsW1siTm90PUE_QnJhbmQiLCI5OS4wLjAuMCJdLFsiSGVhZGxlc3NDaHJvbWUiLCIxNTEuMC43OTIyLjM0Il0sWyJDaHJvbWl1bSIsIjE1MS4wLjc5MjIuMzQiXV0sMF0.&dt=1796878751438&bpp=2&bdt=738&idt=477&shv=r20261209&mjsv=m202612070101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=2103743444081&frm=20&pv=2&u_tz=480&u_his=2&u_h=720&u_w=1280&u_ah=720&u_aw=1280&u_cd=24&u_sd=1&dmc=32&adx=-12245933&ady=-12245933&biw=1280&bih=720&scr_x=0&scr_y=0&eid=95411883%2C95412250%2C95390277%2C122881368%2C122882426&oid=2&pvsid=4426857954987469&tmod=1241740376&uas=0&nvt=1&fsapi=1&fc=1920&brdim=0%2C0%2C0%2C0%2C1280%2C0%2C1280%2C720%2C1280%2C720&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&pgls=CAk.&ifi=1&uci=a!1&fsb=1&dtd=496": {
+      "path": "_remote/googleads.g.doubleclick.net/pagead/ads__q_client_ca-pub-2193909574232300_output_html_adk_1812271804_adf_3025194257_abgtt_6_lmt_1796878751_plat_3_3A16_2C4_3A16_2C9_3A32_2C16_3A8388608_2C17_3A32_2C24_3A32",
+      "content_type": "text/html; charset=UTF-8",
+      "size": 603,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/pocket-soccer-3d.jpg": {
+      "path": "site/thumbs/pocket-soccer-3d.jpg",
+      "content_type": "image/jpeg",
+      "size": 54452,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/mothlight.jpg": {
+      "path": "site/thumbs/mothlight.jpg",
+      "content_type": "image/jpeg",
+      "size": 71565,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/wukong-tiger-vanguard.jpg": {
+      "path": "site/thumbs/wukong-tiger-vanguard.jpg",
+      "content_type": "image/jpeg",
+      "size": 13999,
+      "status": 200
+    },
+    "https://aiarcade.games/play/reel-delve/stats?_rsc=wcRLzNRwPLVJZ-iJ": {
+      "path": "stats__q__rsc_wcRLzNRwPLVJZ-iJ",
+      "content_type": "text/x-component",
+      "size": 3828,
+      "status": 200
+    },
+    "https://aiarcade.games/api/like/reel-delve": {
+      "path": "site/api/like/reel-delve",
+      "content_type": "application/json",
+      "size": 25,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/cogspire.jpg": {
+      "path": "site/thumbs/cogspire.jpg",
+      "content_type": "image/jpeg",
+      "size": 131820,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/hitotsubu-teien.jpg": {
+      "path": "site/thumbs/hitotsubu-teien.jpg",
+      "content_type": "image/jpeg",
+      "size": 97955,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/kirimodoshi.jpg": {
+      "path": "site/thumbs/kirimodoshi.jpg",
+      "content_type": "image/jpeg",
+      "size": 115143,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/lumen-reel.jpg": {
+      "path": "site/thumbs/lumen-reel.jpg",
+      "content_type": "image/jpeg",
+      "size": 125915,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/ushiro-no-haniwa.jpg": {
+      "path": "site/thumbs/ushiro-no-haniwa.jpg",
+      "content_type": "image/jpeg",
+      "size": 266414,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/saltline-fable-5-2-fps.jpg": {
+      "path": "site/thumbs/saltline-fable-5-2-fps.jpg",
+      "content_type": "image/jpeg",
+      "size": 234202,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/chongqing.jpg": {
+      "path": "site/thumbs/chongqing.jpg",
+      "content_type": "image/jpeg",
+      "size": 355633,
+      "status": 200
+    },
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092": {
+      "path": "_remote/static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "content_type": "text/javascript;charset=UTF-8",
+      "size": 31853,
+      "status": 200
+    },
+    "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261209&st=env&sjk=4426857954987469": {
+      "path": "_remote/ep1.adtrafficquality.google/getconfig/sodar__q_sv_200_tid_gda_tv_r20261209_st_env_sjk_4426857954987469",
+      "content_type": "application/json; charset=UTF-8",
+      "size": 18786,
+      "status": 200
+    },
+    "https://aiarcade.games/cdn-cgi/rum?": {
+      "path": "site/cdn-cgi/rum",
+      "content_type": "text/plain",
+      "size": 0,
+      "status": 204
+    },
+    "https://ep2.adtrafficquality.google/sodar/sodar2.js": {
+      "path": "_remote/ep2.adtrafficquality.google/sodar/sodar2.js",
+      "content_type": "text/javascript",
+      "size": 22418,
+      "status": 200
+    },
+    "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html": {
+      "path": "_remote/ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+      "content_type": "text/html",
+      "size": 15280,
+      "status": 200
+    },
+    "https://pagead2.googlesyndication.com/bg/sN_1sgh4cM0AeAIPmX4hm9W2Az5UXR-OelvmUNfaKwE.js": {
+      "path": "_remote/pagead2.googlesyndication.com/bg/sN_1sgh4cM0AeAIPmX4hm9W2Az5UXR-OelvmUNfaKwE.js",
+      "content_type": "text/javascript",
+      "size": 65259,
+      "status": 200
+    },
+    "https://ep2.adtrafficquality.google/generate_204?ZUXlUg": {
+      "path": "_remote/ep2.adtrafficquality.google/generate_204__q_ZUXlUg",
+      "content_type": "",
+      "size": 0,
+      "status": 204
+    },
+    "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261209&jk=4426857954987469&bg=!bW6lbgzNAAakQ1O-hEM7AEcBdsCQk83vB3xc5-4FsDTSCCfniQtVjcLKsWtdtZvOHvv3kAx71JQsoR6bxwySX82rg4N79n649YF6kdjxs-RNGA0achVMyAIAAABoUgAAAARoAQd-ADeSJCKXfMxL9HggFTAa7ATQLWVO54RDQZ7wWw7NiK8cyQSXVGuzG2q0wroLl2ATJgTy-O1Xq9N3mQKTkaoXNTDbI57BIZAisD8zXAoRrReXHSSThbyjaL0-S9HGXIRI4FE6sA70FW0c8jggdwVf_q-Irnb7BRoo22CTzb9-dBzA3MLxIB9E-2F_MZjJ9SnDPKnu-MGA5afED4a-7zE7AoBlUmunl5jDYPr_ccFjzV1N5DNcMHMPRp6VuxZVkfsMKmxClRWwDx4P1EC5xICMXlSChIDNQu-8Ik5I89zVoUwG-f6wp-u_K3swxjogICLk-mA5B_kr1giGiKbxEvIM6ABC8zCYZDhkB6YKXocJmiwa9LbzoAmUPV5iU6Oc_ffbj6qo0Gpq9TZ7_nFdgZGcLfZohrEjh7RMbquggCpx9wKgrs7hqc55lvyNBiQj5ukNLXe6GrO1G6Pa5NPi-xQslCDYy_67RaEP4wCn-BvXobA7Zwcl9u44Nxaz_3tiaYzy77PK9Mkyaz43Js1i_3CQIe10TCg5IW2zdtY4HEMQ9ns93h-wQkglIY5A9ctONM85sD9Ww9Tvm5tn31U_5fUSpkrC541xFJPI-S6KcKnf4bQDJ28rP-yXTdDHztkMnZqzrq1WCoxnnMtmYc85O3rBuxGQZtwRt6wHS0GYjoaFfFChB1fJdTzJe_DX4S89Efesqoap9erQV1f7Fr3YXBh5FLtPZFF0_huSze3i68xZmorivUiNdLqMKEWC0a5KkboNDVVoFstziyZczZpoJlCkDi8yzLV9nBvEYJfZ0DQ7Yn4yHHJqQrxaUjPTI6LYnapojd2HbG0vyPULFtTdYKvWBTbF7wmyozhK-BnL6bTjXRWRABFPSWvA_tlQopG0Ysq3q0_x-RNus17GpoR2_sNlHqIlAEooK_Hl4gjUzw7nE69r5qVxHEK4Gn3aHtRQBro": {
+      "path": "_remote/ep1.adtrafficquality.google/pagead/sodar__q_id_sodar2_v_257_t_2_li_gda_r20261209_jk_4426857954987469_bg_bW6lbgzNAAakQ1O-hEM7AEcBdsCQk83vB3xc5-4FsDTSCCfniQtVjcLKsWtdtZvOHvv3kAx71JQsoR6bxwySX82rg4N79n649YF6",
+      "content_type": "image/",
+      "size": 0,
+      "status": 204
+    }
+  },
+  "failures": [
+    {
+      "url": "https://www.google.com/recaptcha/api2/aframe",
+      "error": "net::ERR_CONNECTION_RESET"
+    }
+  ],
+  "attempt": 1
+}

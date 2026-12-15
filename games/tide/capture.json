@@ -1,0 +1,474 @@
+{
+  "url": "https://zhgarylu.github.io/everyday-game/tide/",
+  "final_url": "https://zhgarylu.github.io/everyday-game/tide/",
+  "slug": "tide",
+  "title": "回声 · 清潮",
+  "description": "",
+  "captured_at": "2026-12-10T05:12:47.754958+00:00",
+  "assets": {
+    "https://zhgarylu.github.io/everyday-game/tide/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 5074,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/game.js?t=1796879530431": {
+      "path": "game.js__q_t_1796879530431",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 62382,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/RenderPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/RenderPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1941,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/EffectComposer.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/EffectComposer.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4651,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/OutputPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/OutputPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2524,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/UnrealBloomPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/UnrealBloomPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 12410,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/utils/BufferGeometryUtils.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/utils/BufferGeometryUtils.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 31768,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/ShaderPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/ShaderPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1576,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/shaders/CopyShader.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/shaders/CopyShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 571,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/Pass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/Pass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1706,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/MaskPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/MaskPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2231,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/build/three.module.js": {
+      "path": "site/everyday-game/vendor/three/build/three.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 691648,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/shaders/OutputShader.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/shaders/OutputShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1490,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/shaders/LuminosityHighPassShader.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/shaders/LuminosityHighPassShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1147,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/user_monster.png": {
+      "path": "assets/user_monster.png",
+      "content_type": "image/png",
+      "size": 75021,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/soldier.png": {
+      "path": "assets/soldier.png",
+      "content_type": "image/png",
+      "size": 38266,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/bomber.png": {
+      "path": "assets/bomber.png",
+      "content_type": "image/png",
+      "size": 81649,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/runner.png": {
+      "path": "assets/runner.png",
+      "content_type": "image/png",
+      "size": 39492,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/index.json": {
+      "path": "voice/index.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 2175,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/small.png": {
+      "path": "assets/small.png",
+      "content_type": "image/png",
+      "size": 66161,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/brute.png": {
+      "path": "assets/brute.png",
+      "content_type": "image/png",
+      "size": 259956,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/ally_sentinel.png": {
+      "path": "assets/ally_sentinel.png",
+      "content_type": "image/png",
+      "size": 240594,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/boss.png": {
+      "path": "assets/boss.png",
+      "content_type": "image/png",
+      "size": 227662,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/weapon_chain.png": {
+      "path": "assets/weapon_chain.png",
+      "content_type": "image/png",
+      "size": 17372,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/reward_nova.png": {
+      "path": "assets/reward_nova.png",
+      "content_type": "image/png",
+      "size": 99699,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/weapon_flame.png": {
+      "path": "assets/weapon_flame.png",
+      "content_type": "image/png",
+      "size": 28423,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/weapon_crossbow.png": {
+      "path": "assets/weapon_crossbow.png",
+      "content_type": "image/png",
+      "size": 29386,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/reward_power.png": {
+      "path": "assets/reward_power.png",
+      "content_type": "image/png",
+      "size": 82674,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/golem.png": {
+      "path": "assets/golem.png",
+      "content_type": "image/png",
+      "size": 209908,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/ally_drake.png": {
+      "path": "assets/ally_drake.png",
+      "content_type": "image/png",
+      "size": 122123,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v12.mp3": {
+      "path": "voice/v12.mp3",
+      "content_type": "audio/mp3",
+      "size": 7436,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v04.mp3": {
+      "path": "voice/v04.mp3",
+      "content_type": "audio/mp3",
+      "size": 8300,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v01.mp3": {
+      "path": "voice/v01.mp3",
+      "content_type": "audio/mp3",
+      "size": 5420,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v05.mp3": {
+      "path": "voice/v05.mp3",
+      "content_type": "audio/mp3",
+      "size": 8876,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v06.mp3": {
+      "path": "voice/v06.mp3",
+      "content_type": "audio/mp3",
+      "size": 6140,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v07.mp3": {
+      "path": "voice/v07.mp3",
+      "content_type": "audio/mp3",
+      "size": 5420,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v08.mp3": {
+      "path": "voice/v08.mp3",
+      "content_type": "audio/mp3",
+      "size": 7868,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v09.mp3": {
+      "path": "voice/v09.mp3",
+      "content_type": "audio/mp3",
+      "size": 4412,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v10.mp3": {
+      "path": "voice/v10.mp3",
+      "content_type": "audio/mp3",
+      "size": 7148,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v13.mp3": {
+      "path": "voice/v13.mp3",
+      "content_type": "audio/mp3",
+      "size": 7292,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v17.mp3": {
+      "path": "voice/v17.mp3",
+      "content_type": "audio/mp3",
+      "size": 5852,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v18.mp3": {
+      "path": "voice/v18.mp3",
+      "content_type": "audio/mp3",
+      "size": 7004,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v19.mp3": {
+      "path": "voice/v19.mp3",
+      "content_type": "audio/mp3",
+      "size": 6284,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v20.mp3": {
+      "path": "voice/v20.mp3",
+      "content_type": "audio/mp3",
+      "size": 7436,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v21.mp3": {
+      "path": "voice/v21.mp3",
+      "content_type": "audio/mp3",
+      "size": 10028,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v24.mp3": {
+      "path": "voice/v24.mp3",
+      "content_type": "audio/mp3",
+      "size": 11036,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v26.mp3": {
+      "path": "voice/v26.mp3",
+      "content_type": "audio/mp3",
+      "size": 12620,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v30.mp3": {
+      "path": "voice/v30.mp3",
+      "content_type": "audio/mp3",
+      "size": 11324,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v00.mp3": {
+      "path": "voice/v00.mp3",
+      "content_type": "audio/mp3",
+      "size": 9020,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v02.mp3": {
+      "path": "voice/v02.mp3",
+      "content_type": "audio/mp3",
+      "size": 5996,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v22.mp3": {
+      "path": "voice/v22.mp3",
+      "content_type": "audio/mp3",
+      "size": 11900,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v25.mp3": {
+      "path": "voice/v25.mp3",
+      "content_type": "audio/mp3",
+      "size": 14492,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v27.mp3": {
+      "path": "voice/v27.mp3",
+      "content_type": "audio/mp3",
+      "size": 11756,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v28.mp3": {
+      "path": "voice/v28.mp3",
+      "content_type": "audio/mp3",
+      "size": 14492,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v31.mp3": {
+      "path": "voice/v31.mp3",
+      "content_type": "audio/mp3",
+      "size": 9884,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v32.mp3": {
+      "path": "voice/v32.mp3",
+      "content_type": "audio/mp3",
+      "size": 12044,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v33.mp3": {
+      "path": "voice/v33.mp3",
+      "content_type": "audio/mp3",
+      "size": 13628,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v34.mp3": {
+      "path": "voice/v34.mp3",
+      "content_type": "audio/mp3",
+      "size": 10748,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/ally_whale.png": {
+      "path": "assets/ally_whale.png",
+      "content_type": "image/png",
+      "size": 190685,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/weapon_repeater.png": {
+      "path": "assets/weapon_repeater.png",
+      "content_type": "image/png",
+      "size": 53936,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/weapon_scatter.png": {
+      "path": "assets/weapon_scatter.png",
+      "content_type": "image/png",
+      "size": 36264,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v29.mp3": {
+      "path": "voice/v29.mp3",
+      "content_type": "audio/mp3",
+      "size": 13628,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v03.mp3": {
+      "path": "voice/v03.mp3",
+      "content_type": "audio/mp3",
+      "size": 6140,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v11.mp3": {
+      "path": "voice/v11.mp3",
+      "content_type": "audio/mp3",
+      "size": 7724,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v14.mp3": {
+      "path": "voice/v14.mp3",
+      "content_type": "audio/mp3",
+      "size": 6860,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v15.mp3": {
+      "path": "voice/v15.mp3",
+      "content_type": "audio/mp3",
+      "size": 6284,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v16.mp3": {
+      "path": "voice/v16.mp3",
+      "content_type": "audio/mp3",
+      "size": 7868,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v23.mp3": {
+      "path": "voice/v23.mp3",
+      "content_type": "audio/mp3",
+      "size": 13052,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/voice/v35.mp3": {
+      "path": "voice/v35.mp3",
+      "content_type": "audio/mp3",
+      "size": 12764,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/ally_turtle.png": {
+      "path": "assets/ally_turtle.png",
+      "content_type": "image/png",
+      "size": 305698,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/ally_archer.png": {
+      "path": "assets/ally_archer.png",
+      "content_type": "image/png",
+      "size": 138139,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/weapon_blade.png": {
+      "path": "assets/weapon_blade.png",
+      "content_type": "image/png",
+      "size": 68599,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/weapon_lance.png": {
+      "path": "assets/weapon_lance.png",
+      "content_type": "image/png",
+      "size": 11152,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/weapon_cannon.png": {
+      "path": "assets/weapon_cannon.png",
+      "content_type": "image/png",
+      "size": 72868,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/weapon_missile.png": {
+      "path": "assets/weapon_missile.png",
+      "content_type": "image/png",
+      "size": 78495,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/weapon_prism.png": {
+      "path": "assets/weapon_prism.png",
+      "content_type": "image/png",
+      "size": 39515,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/tide/assets/reward_rate.png": {
+      "path": "assets/reward_rate.png",
+      "content_type": "image/png",
+      "size": 64958,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

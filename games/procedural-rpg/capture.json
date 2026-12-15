@@ -1,0 +1,60 @@
+{
+  "url": "https://kevintngo.github.io/procedural-rpg/",
+  "final_url": "https://kevintngo.github.io/procedural-rpg/",
+  "slug": "procedural-rpg",
+  "title": "Brushwild",
+  "description": "An open-world action RPG drawn in pen and coloured pencil, entirely by shaders. Three classes, skill trees, loot, towns and dungeons, in your browser on a desktop or a phone.",
+  "captured_at": "2026-12-10T05:46:16.541282+00:00",
+  "assets": {
+    "https://kevintngo.github.io/procedural-rpg/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 2994,
+      "status": 200
+    },
+    "https://kevintngo.github.io/procedural-rpg/assets/index-BZNskCQq.css": {
+      "path": "assets/index-BZNskCQq.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 48272,
+      "status": 200
+    },
+    "https://kevintngo.github.io/procedural-rpg/assets/index-CIpl0XNi.js": {
+      "path": "assets/index-CIpl0XNi.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 557717,
+      "status": 200
+    },
+    "https://kevintngo.github.io/procedural-rpg/static/cyborg-head.jpg": {
+      "path": "static/cyborg-head.jpg",
+      "content_type": "image/jpeg",
+      "size": 61739,
+      "status": 200
+    },
+    "https://kevintngo.github.io/procedural-rpg/assets/audio-C38nEeI6.js": {
+      "path": "assets/audio-C38nEeI6.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 23391,
+      "status": 200
+    },
+    "https://kevintngo.github.io/procedural-rpg/assets/alegreya-latin-700-normal-DFzgwtIk.woff2": {
+      "path": "assets/alegreya-latin-700-normal-DFzgwtIk.woff2",
+      "content_type": "font/woff2",
+      "size": 24328,
+      "status": 200
+    },
+    "https://kevintngo.github.io/procedural-rpg/assets/patrick-hand-latin-400-normal-B7HHA2Vw.woff2": {
+      "path": "assets/patrick-hand-latin-400-normal-B7HHA2Vw.woff2",
+      "content_type": "font/woff2",
+      "size": 23944,
+      "status": 200
+    },
+    "https://kevintngo.github.io/procedural-rpg/static/cyborg-head.bin": {
+      "path": "static/cyborg-head.bin",
+      "content_type": "application/octet-stream",
+      "size": 794430,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

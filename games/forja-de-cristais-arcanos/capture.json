@@ -1,0 +1,156 @@
+{
+  "url": "https://klvnblst.github.io/forja-de-cristais-arcanos/",
+  "final_url": "https://klvnblst.github.io/forja-de-cristais-arcanos/",
+  "slug": "forja-de-cristais-arcanos",
+  "title": "Arcane Crystal Forge",
+  "description": "Arcane Crystal Forge — 2.5D Arkanoid built with Three.js, selective HDR bloom, dynamic PointLight orbs, 3D shattered crystal physics, and procedural Web Audio API sound.",
+  "captured_at": "2026-12-10T06:17:23.553090+00:00",
+  "assets": {
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 1452,
+      "status": 200
+    },
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/assets/index-BzQeUCqc.css": {
+      "path": "assets/index-BzQeUCqc.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 7337,
+      "status": 200
+    },
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/assets/index-CUzFZdYc.js": {
+      "path": "assets/index-CUzFZdYc.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 713915,
+      "status": 200
+    },
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/assets/textures/obsidian_floor_rough.jpg": {
+      "path": "assets/textures/obsidian_floor_rough.jpg",
+      "content_type": "image/jpeg",
+      "size": 88155,
+      "status": 200
+    },
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/assets/textures/obsidian_floor_bump.jpg": {
+      "path": "assets/textures/obsidian_floor_bump.jpg",
+      "content_type": "image/jpeg",
+      "size": 165216,
+      "status": 200
+    },
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/assets/textures/obsidian_floor.jpg": {
+      "path": "assets/textures/obsidian_floor.jpg",
+      "content_type": "image/jpeg",
+      "size": 133634,
+      "status": 200
+    },
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/assets/sky/forge_sky.jpg": {
+      "path": "assets/sky/forge_sky.jpg",
+      "content_type": "image/jpeg",
+      "size": 139567,
+      "status": 200
+    },
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/assets/textures/magma_orb.jpg": {
+      "path": "assets/textures/magma_orb.jpg",
+      "content_type": "image/jpeg",
+      "size": 191476,
+      "status": 200
+    },
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/assets/textures/forge_wall_bump.jpg": {
+      "path": "assets/textures/forge_wall_bump.jpg",
+      "content_type": "image/jpeg",
+      "size": 357708,
+      "status": 200
+    },
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/assets/textures/forge_wall_metal.jpg": {
+      "path": "assets/textures/forge_wall_metal.jpg",
+      "content_type": "image/jpeg",
+      "size": 427802,
+      "status": 200
+    },
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/assets/textures/arena_medallion.png": {
+      "path": "assets/textures/arena_medallion.png",
+      "content_type": "image/png",
+      "size": 1773828,
+      "status": 200
+    },
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/assets/ui/icon_life.png": {
+      "path": "assets/ui/icon_life.png",
+      "content_type": "image/png",
+      "size": 48911,
+      "status": 200
+    },
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/assets/ui/icon_armored.png": {
+      "path": "assets/ui/icon_armored.png",
+      "content_type": "image/png",
+      "size": 34059,
+      "status": 200
+    },
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/assets/ui/icon_prism.png": {
+      "path": "assets/ui/icon_prism.png",
+      "content_type": "image/png",
+      "size": 61098,
+      "status": 200
+    },
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/assets/ui/icon_explosive.png": {
+      "path": "assets/ui/icon_explosive.png",
+      "content_type": "image/png",
+      "size": 56645,
+      "status": 200
+    },
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/assets/ui/crest_forge.png": {
+      "path": "assets/ui/crest_forge.png",
+      "content_type": "image/png",
+      "size": 156798,
+      "status": 200
+    },
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/assets/models/crystal_amethyst.glb": {
+      "path": "assets/models/crystal_amethyst.glb",
+      "content_type": "model/gltf-binary",
+      "size": 410676,
+      "status": 200
+    },
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/assets/models/crystal_ruby.glb": {
+      "path": "assets/models/crystal_ruby.glb",
+      "content_type": "model/gltf-binary",
+      "size": 369752,
+      "status": 200
+    },
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/assets/models/crystal_armored.glb": {
+      "path": "assets/models/crystal_armored.glb",
+      "content_type": "model/gltf-binary",
+      "size": 322848,
+      "status": 200
+    },
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/assets/models/paddle.glb": {
+      "path": "assets/models/paddle.glb",
+      "content_type": "model/gltf-binary",
+      "size": 1128788,
+      "status": 200
+    },
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/assets/models/crystal_prism.glb": {
+      "path": "assets/models/crystal_prism.glb",
+      "content_type": "model/gltf-binary",
+      "size": 359004,
+      "status": 200
+    },
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/assets/models/crystal_explosive.glb": {
+      "path": "assets/models/crystal_explosive.glb",
+      "content_type": "model/gltf-binary",
+      "size": 469548,
+      "status": 200
+    },
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/assets/models/pylon.glb": {
+      "path": "assets/models/pylon.glb",
+      "content_type": "model/gltf-binary",
+      "size": 1102852,
+      "status": 200
+    },
+    "https://klvnblst.github.io/forja-de-cristais-arcanos/assets/models/crystal_emerald.glb": {
+      "path": "assets/models/crystal_emerald.glb",
+      "content_type": "model/gltf-binary",
+      "size": 388108,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

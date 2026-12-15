@@ -1,0 +1,270 @@
+{
+  "url": "https://tetriss22.github.io/dead-summer/",
+  "final_url": "https://tetriss22.github.io/dead-summer/",
+  "slug": "dead-summer",
+  "title": "DEAD SUMMER",
+  "description": "",
+  "captured_at": "2026-12-10T06:14:39.457563+00:00",
+  "assets": {
+    "https://tetriss22.github.io/dead-summer/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 17726,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/vendor/fonts/bebas-neue-latin-400-normal.woff2": {
+      "path": "vendor/fonts/bebas-neue-latin-400-normal.woff2",
+      "content_type": "font/woff2",
+      "size": 13768,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/js/main.js": {
+      "path": "js/main.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 62653,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/vendor/fonts/oswald-latin-500-normal.woff2": {
+      "path": "vendor/fonts/oswald-latin-500-normal.woff2",
+      "content_type": "font/woff2",
+      "size": 12704,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/js/batch.js": {
+      "path": "js/batch.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7624,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/vendor/three/examples/jsm/postprocessing/OutputPass.js": {
+      "path": "vendor/three/examples/jsm/postprocessing/OutputPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4184,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/js/weapons.js": {
+      "path": "js/weapons.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5955,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/vendor/three/examples/jsm/postprocessing/RenderPass.js": {
+      "path": "vendor/three/examples/jsm/postprocessing/RenderPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4280,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/js/props.js": {
+      "path": "js/props.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 23325,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/js/fx.js": {
+      "path": "js/fx.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9235,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/js/lightpool.js": {
+      "path": "js/lightpool.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1790,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/js/hud.js": {
+      "path": "js/hud.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 20044,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/js/tex.js": {
+      "path": "js/tex.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 27792,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/js/subway.js": {
+      "path": "js/subway.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 12177,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/vendor/three/examples/jsm/postprocessing/ShaderPass.js": {
+      "path": "vendor/three/examples/jsm/postprocessing/ShaderPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3228,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/vendor/three/examples/jsm/postprocessing/EffectComposer.js": {
+      "path": "vendor/three/examples/jsm/postprocessing/EffectComposer.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8501,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/js/gear.js": {
+      "path": "js/gear.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7970,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/js/entities.js": {
+      "path": "js/entities.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 30122,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/js/world.js": {
+      "path": "js/world.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 59085,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/vendor/three/examples/jsm/postprocessing/UnrealBloomPass.js": {
+      "path": "vendor/three/examples/jsm/postprocessing/UnrealBloomPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 15397,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/js/audio.js": {
+      "path": "js/audio.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 48986,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/js/env.js": {
+      "path": "js/env.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11622,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/js/logo.js": {
+      "path": "js/logo.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3532,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/vendor/three/build/three.module.js": {
+      "path": "vendor/three/build/three.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 658900,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/vendor/three/examples/jsm/postprocessing/Pass.js": {
+      "path": "vendor/three/examples/jsm/postprocessing/Pass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4218,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/vendor/three/examples/jsm/shaders/OutputShader.js": {
+      "path": "vendor/three/examples/jsm/shaders/OutputShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1876,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/vendor/three/examples/jsm/utils/BufferGeometryUtils.js": {
+      "path": "vendor/three/examples/jsm/utils/BufferGeometryUtils.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 39153,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/vendor/three/examples/jsm/postprocessing/MaskPass.js": {
+      "path": "vendor/three/examples/jsm/postprocessing/MaskPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4694,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/vendor/three/examples/jsm/shaders/CopyShader.js": {
+      "path": "vendor/three/examples/jsm/shaders/CopyShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 729,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/vendor/three/examples/jsm/libs/meshopt_decoder.module.js": {
+      "path": "vendor/three/examples/jsm/libs/meshopt_decoder.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 29256,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/js/ragdoll.js": {
+      "path": "js/ragdoll.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5128,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/vendor/three/examples/jsm/loaders/GLTFLoader.js": {
+      "path": "vendor/three/examples/jsm/loaders/GLTFLoader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 119861,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/vendor/three/examples/jsm/utils/SkeletonUtils.js": {
+      "path": "vendor/three/examples/jsm/utils/SkeletonUtils.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11535,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/vendor/three/examples/jsm/geometries/RoundedBoxGeometry.js": {
+      "path": "vendor/three/examples/jsm/geometries/RoundedBoxGeometry.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6470,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/vendor/three/examples/jsm/shaders/LuminosityHighPassShader.js": {
+      "path": "vendor/three/examples/jsm/shaders/LuminosityHighPassShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1291,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/vendor/three/build/three.core.js": {
+      "path": "vendor/three/build/three.core.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1474799,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/assets/models/z2.glb": {
+      "path": "assets/models/z2.glb",
+      "content_type": "model/gltf-binary",
+      "size": 668700,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/assets/models/z3.glb": {
+      "path": "assets/models/z3.glb",
+      "content_type": "model/gltf-binary",
+      "size": 516588,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/assets/models/z1.glb": {
+      "path": "assets/models/z1.glb",
+      "content_type": "model/gltf-binary",
+      "size": 233744,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/assets/chars/Casual2_Male.gltf": {
+      "path": "assets/chars/Casual2_Male.gltf",
+      "content_type": "model/gltf+json",
+      "size": 1822291,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/assets/models/hero.glb": {
+      "path": "assets/models/hero.glb",
+      "content_type": "model/gltf-binary",
+      "size": 1101088,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/assets/models/z6.glb": {
+      "path": "assets/models/z6.glb",
+      "content_type": "model/gltf-binary",
+      "size": 1975376,
+      "status": 200
+    },
+    "https://tetriss22.github.io/dead-summer/assets/models/z8.glb": {
+      "path": "assets/models/z8.glb",
+      "content_type": "model/gltf-binary",
+      "size": 382820,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

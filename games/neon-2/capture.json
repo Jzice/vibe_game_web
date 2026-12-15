@@ -1,0 +1,624 @@
+{
+  "url": "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/",
+  "final_url": "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/",
+  "slug": "neon-2",
+  "title": "Solmara: Sun & Sirens — Open-World Riviera Crime Action",
+  "description": "",
+  "captured_at": "2026-12-10T06:12:59.217490+00:00",
+  "assets": {
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 54677,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/main.js": {
+      "path": "src/main.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 21831,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/city/landmarks.js": {
+      "path": "src/city/landmarks.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 40291,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/city/architecture.js": {
+      "path": "src/city/architecture.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 27930,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/city/cityData.js": {
+      "path": "src/city/cityData.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 20618,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/assets/assetLoader.js": {
+      "path": "src/assets/assetLoader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 14764,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/city/environment.js": {
+      "path": "src/city/environment.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 21682,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/city/waterAndTerrain.js": {
+      "path": "src/city/waterAndTerrain.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 13687,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/UnrealBloomPass.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/UnrealBloomPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 12410,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/city/props.js": {
+      "path": "src/city/props.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 41966,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/textures/proceduralTextures.js": {
+      "path": "src/textures/proceduralTextures.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 33026,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/city/roadBuilder.js": {
+      "path": "src/city/roadBuilder.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 23377,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/camera/cameraController.js": {
+      "path": "src/camera/cameraController.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 14770,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/ui/hud.js": {
+      "path": "src/ui/hud.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3549,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/audio/ambientAudio.js": {
+      "path": "src/audio/ambientAudio.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4025,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/shaders/LuminosityHighPassShader.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/shaders/LuminosityHighPassShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1147,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/RenderPass.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/RenderPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1941,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/Pass.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/Pass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1706,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/shaders/CopyShader.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/shaders/CopyShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 571,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/ShaderPass.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/ShaderPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1576,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/EffectComposer.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/EffectComposer.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4651,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/life/dayNightCycle.js": {
+      "path": "src/life/dayNightCycle.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 20863,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/life/trafficSignals.js": {
+      "path": "src/life/trafficSignals.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 14197,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/utils/SkeletonUtils.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/utils/SkeletonUtils.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8802,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/life/vehicleSystem.js": {
+      "path": "src/life/vehicleSystem.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 64062,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1314681,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/GLTFLoader.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/GLTFLoader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 110273,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/MaskPass.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/MaskPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2231,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/life/pedestrianSystem.js": {
+      "path": "src/life/pedestrianSystem.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 46878,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/life/livingWorld.js": {
+      "path": "src/life/livingWorld.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 33322,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/game/gameManager.js": {
+      "path": "src/game/gameManager.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 34258,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/i18n/i18n.js": {
+      "path": "src/i18n/i18n.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 62676,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/city/roadGraph.js": {
+      "path": "src/city/roadGraph.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 22809,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/city/config.js": {
+      "path": "src/city/config.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5335,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/utils/BufferGeometryUtils.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/utils/BufferGeometryUtils.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 31768,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/city/terrain.js": {
+      "path": "src/city/terrain.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8011,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/game/gameUI.js": {
+      "path": "src/game/gameUI.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 48032,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/game/vfxSystem.js": {
+      "path": "src/game/vfxSystem.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 28596,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/game/worldMap.js": {
+      "path": "src/game/worldMap.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 31363,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/game/missionSystem.js": {
+      "path": "src/game/missionSystem.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 42302,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/game/worldPhysics.js": {
+      "path": "src/game/worldPhysics.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 14783,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/game/gameAudio.js": {
+      "path": "src/game/gameAudio.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 16501,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/game/policeSystem.js": {
+      "path": "src/game/policeSystem.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 37185,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/game/characterRig.js": {
+      "path": "src/game/characterRig.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11961,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/game/playerSystem.js": {
+      "path": "src/game/playerSystem.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 62487,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/trailer/trailerDirector.js": {
+      "path": "src/trailer/trailerDirector.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 69214,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/game/minimap.js": {
+      "path": "src/game/minimap.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 12544,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/game/mapRenderer.js": {
+      "path": "src/game/mapRenderer.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8509,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/src/trailer/trailerAudio.js": {
+      "path": "src/trailer/trailerAudio.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 37201,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/vehicles/taxi.glb": {
+      "path": "assets/models/vehicles/taxi.glb",
+      "content_type": "model/gltf-binary",
+      "size": 181084,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/vehicles/sports-car.glb": {
+      "path": "assets/models/vehicles/sports-car.glb",
+      "content_type": "model/gltf-binary",
+      "size": 175100,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/vehicles/police-car.glb": {
+      "path": "assets/models/vehicles/police-car.glb",
+      "content_type": "model/gltf-binary",
+      "size": 180512,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/vehicles/bus.glb": {
+      "path": "assets/models/vehicles/bus.glb",
+      "content_type": "model/gltf-binary",
+      "size": 46072,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/vehicles/car.glb": {
+      "path": "assets/models/vehicles/car.glb",
+      "content_type": "model/gltf-binary",
+      "size": 164752,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/vehicles/suv.glb": {
+      "path": "assets/models/vehicles/suv.glb",
+      "content_type": "model/gltf-binary",
+      "size": 181608,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/vehicles/dump-truck.glb": {
+      "path": "assets/models/vehicles/dump-truck.glb",
+      "content_type": "model/gltf-binary",
+      "size": 128580,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/vehicles/ambulance.glb": {
+      "path": "assets/models/vehicles/ambulance.glb",
+      "content_type": "model/gltf-binary",
+      "size": 57268,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/characters/hero_suit.glb": {
+      "path": "assets/models/characters/hero_suit.glb",
+      "content_type": "model/gltf-binary",
+      "size": 857732,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/vehicles/fire-truck.glb": {
+      "path": "assets/models/vehicles/fire-truck.glb",
+      "content_type": "model/gltf-binary",
+      "size": 255676,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/characters/enemy_punk.glb": {
+      "path": "assets/models/characters/enemy_punk.glb",
+      "content_type": "model/gltf-binary",
+      "size": 702512,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/characters/police_swat.glb": {
+      "path": "assets/models/characters/police_swat.glb",
+      "content_type": "model/gltf-binary",
+      "size": 889396,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/characters/man_casual.glb": {
+      "path": "assets/models/characters/man_casual.glb",
+      "content_type": "model/gltf-binary",
+      "size": 785308,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/characters/man_beach.glb": {
+      "path": "assets/models/characters/man_beach.glb",
+      "content_type": "model/gltf-binary",
+      "size": 833592,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/characters/man_worker.glb": {
+      "path": "assets/models/characters/man_worker.glb",
+      "content_type": "model/gltf-binary",
+      "size": 673480,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/characters/man_casual2.glb": {
+      "path": "assets/models/characters/man_casual2.glb",
+      "content_type": "model/gltf-binary",
+      "size": 759456,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/characters/woman_casual.glb": {
+      "path": "assets/models/characters/woman_casual.glb",
+      "content_type": "model/gltf-binary",
+      "size": 804896,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/characters/woman_suit.glb": {
+      "path": "assets/models/characters/woman_suit.glb",
+      "content_type": "model/gltf-binary",
+      "size": 815424,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/props/streetlight_single.glb": {
+      "path": "assets/models/props/streetlight_single.glb",
+      "content_type": "model/gltf-binary",
+      "size": 58844,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/props/street_light_modern.glb": {
+      "path": "assets/models/props/street_light_modern.glb",
+      "content_type": "model/gltf-binary",
+      "size": 19332,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/characters/woman_formal.glb": {
+      "path": "assets/models/characters/woman_formal.glb",
+      "content_type": "model/gltf-binary",
+      "size": 772040,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/props/streetlight_double.glb": {
+      "path": "assets/models/props/streetlight_double.glb",
+      "content_type": "model/gltf-binary",
+      "size": 135776,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/props/traffic_light.glb": {
+      "path": "assets/models/props/traffic_light.glb",
+      "content_type": "model/gltf-binary",
+      "size": 27560,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/props/traffic_light_2.glb": {
+      "path": "assets/models/props/traffic_light_2.glb",
+      "content_type": "model/gltf-binary",
+      "size": 30056,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/props/sign_stop.glb": {
+      "path": "assets/models/props/sign_stop.glb",
+      "content_type": "model/gltf-binary",
+      "size": 21668,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/props/sign_noparking.glb": {
+      "path": "assets/models/props/sign_noparking.glb",
+      "content_type": "model/gltf-binary",
+      "size": 17892,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/props/palm_1.glb": {
+      "path": "assets/models/props/palm_1.glb",
+      "content_type": "model/gltf-binary",
+      "size": 100824,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/props/palm_2.glb": {
+      "path": "assets/models/props/palm_2.glb",
+      "content_type": "model/gltf-binary",
+      "size": 71184,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/props/tree_common_1.glb": {
+      "path": "assets/models/props/tree_common_1.glb",
+      "content_type": "model/gltf-binary",
+      "size": 158708,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/props/tree_pine_1.glb": {
+      "path": "assets/models/props/tree_pine_1.glb",
+      "content_type": "model/gltf-binary",
+      "size": 106060,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/props/bush_1.glb": {
+      "path": "assets/models/props/bush_1.glb",
+      "content_type": "model/gltf-binary",
+      "size": 21348,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/props/bench_1.glb": {
+      "path": "assets/models/props/bench_1.glb",
+      "content_type": "model/gltf-binary",
+      "size": 21952,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/props/boat.glb": {
+      "path": "assets/models/props/boat.glb",
+      "content_type": "model/gltf-binary",
+      "size": 11828,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/props/boat_sail.glb": {
+      "path": "assets/models/props/boat_sail.glb",
+      "content_type": "model/gltf-binary",
+      "size": 58132,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/props/rooftop_antenna.glb": {
+      "path": "assets/models/props/rooftop_antenna.glb",
+      "content_type": "model/gltf-binary",
+      "size": 6452,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/props/rooftop_ac.glb": {
+      "path": "assets/models/props/rooftop_ac.glb",
+      "content_type": "model/gltf-binary",
+      "size": 38900,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/props/crate.glb": {
+      "path": "assets/models/props/crate.glb",
+      "content_type": "model/gltf-binary",
+      "size": 41260,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/props/barrel.glb": {
+      "path": "assets/models/props/barrel.glb",
+      "content_type": "model/gltf-binary",
+      "size": 52384,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/props/barrier.glb": {
+      "path": "assets/models/props/barrier.glb",
+      "content_type": "model/gltf-binary",
+      "size": 13248,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/weapons/pistol.glb": {
+      "path": "assets/models/weapons/pistol.glb",
+      "content_type": "model/gltf-binary",
+      "size": 71524,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/models/weapons/smg.glb": {
+      "path": "assets/models/weapons/smg.glb",
+      "content_type": "model/gltf-binary",
+      "size": 83956,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/textures/asphalt_02_diff.jpg": {
+      "path": "assets/textures/asphalt_02_diff.jpg",
+      "content_type": "image/jpeg",
+      "size": 731707,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/textures/asphalt_02_nor.jpg": {
+      "path": "assets/textures/asphalt_02_nor.jpg",
+      "content_type": "image/jpeg",
+      "size": 1240122,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/textures/cobblestone_02_diff.jpg": {
+      "path": "assets/textures/cobblestone_02_diff.jpg",
+      "content_type": "image/jpeg",
+      "size": 816855,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/textures/asphalt_02_rough.jpg": {
+      "path": "assets/textures/asphalt_02_rough.jpg",
+      "content_type": "image/jpeg",
+      "size": 544032,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/textures/cobblestone_02_nor.jpg": {
+      "path": "assets/textures/cobblestone_02_nor.jpg",
+      "content_type": "image/jpeg",
+      "size": 1091575,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/textures/cobblestone_02_rough.jpg": {
+      "path": "assets/textures/cobblestone_02_rough.jpg",
+      "content_type": "image/jpeg",
+      "size": 622007,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/textures/brushed_concrete_diff.jpg": {
+      "path": "assets/textures/brushed_concrete_diff.jpg",
+      "content_type": "image/jpeg",
+      "size": 847278,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/textures/brushed_concrete_nor.jpg": {
+      "path": "assets/textures/brushed_concrete_nor.jpg",
+      "content_type": "image/jpeg",
+      "size": 849228,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/textures/brushed_concrete_rough.jpg": {
+      "path": "assets/textures/brushed_concrete_rough.jpg",
+      "content_type": "image/jpeg",
+      "size": 701983,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/textures/clay_roof_tiles_02_diff.jpg": {
+      "path": "assets/textures/clay_roof_tiles_02_diff.jpg",
+      "content_type": "image/jpeg",
+      "size": 903929,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/textures/clay_roof_tiles_02_nor.jpg": {
+      "path": "assets/textures/clay_roof_tiles_02_nor.jpg",
+      "content_type": "image/jpeg",
+      "size": 990101,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/assets/textures/clay_roof_tiles_02_rough.jpg": {
+      "path": "assets/textures/clay_roof_tiles_02_rough.jpg",
+      "content_type": "image/jpeg",
+      "size": 341520,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

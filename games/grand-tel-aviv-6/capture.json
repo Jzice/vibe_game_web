@@ -1,0 +1,54 @@
+{
+  "url": "https://grand-tel-aviv-6.web.app",
+  "final_url": "https://grand-tel-aviv-6.web.app/",
+  "slug": "grand-tel-aviv-6",
+  "title": "Grand Tel Aviv 6",
+  "description": "אין לך קונסולה? אין בעיה. Grand Tel Aviv מביא מרדפים בסגנון GTA ישר לדפדפן שלך. בלי הורדות ובלי הרשמה – רק אתה, רכב ובורקס אחד לוהט.",
+  "captured_at": "2026-12-10T05:46:28.746444+00:00",
+  "assets": {
+    "https://grand-tel-aviv-6.web.app/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 2052,
+      "status": 200
+    },
+    "https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&family=Rubik:wght@500;700;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap": {
+      "path": "_remote/fonts.googleapis.com/css2__q_family_Heebo_wght_400_500_700_800_family_Rubik_wght_500_700_900_family_Inter_wght_400_500_600_700_family_JetBrains_Mono_wght_400_700_display_swap",
+      "content_type": "text/css; charset=utf-8",
+      "size": 38424,
+      "status": 200
+    },
+    "https://grand-tel-aviv-6.web.app/app.css": {
+      "path": "app.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 112115,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/heebo/v28/NGS6v5_NC0k9P9H2TbE.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/heebo/v28/NGS6v5_NC0k9P9H2TbE.woff2",
+      "content_type": "font/woff2",
+      "size": 30116,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/heebo/v28/NGS6v5_NC0k9P9H0TbFzsQ.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/heebo/v28/NGS6v5_NC0k9P9H0TbFzsQ.woff2",
+      "content_type": "font/woff2",
+      "size": 12036,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/rubik/v31/iJWKBXyIfDnIV7nBrXw.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/rubik/v31/iJWKBXyIfDnIV7nBrXw.woff2",
+      "content_type": "font/woff2",
+      "size": 35348,
+      "status": 200
+    },
+    "https://grand-tel-aviv-6.web.app/app.js": {
+      "path": "app.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 1526562,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

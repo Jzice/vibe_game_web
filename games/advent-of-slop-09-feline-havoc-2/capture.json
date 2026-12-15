@@ -1,0 +1,30 @@
+{
+  "url": "https://p.migdal.pl/advent-of-slop-09-feline-havoc/",
+  "final_url": "https://p.migdal.pl/advent-of-slop-09-feline-havoc/",
+  "slug": "advent-of-slop-09-feline-havoc-2",
+  "title": "Feline havoc | Advent of AI Slop",
+  "description": "You’re the cat. Knock as many ornaments off the tree as you can before the humans come home.",
+  "captured_at": "2026-12-13T14:08:05.700965+00:00",
+  "assets": {
+    "https://p.migdal.pl/advent-of-slop-09-feline-havoc/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 1710,
+      "status": 200
+    },
+    "https://p.migdal.pl/advent-of-slop-09-feline-havoc/assets/index-CPmqeYlV.css": {
+      "path": "assets/index-CPmqeYlV.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 4444,
+      "status": 200
+    },
+    "https://p.migdal.pl/advent-of-slop-09-feline-havoc/assets/index-CxqhfJzm.js": {
+      "path": "assets/index-CxqhfJzm.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 16754,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

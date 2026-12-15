@@ -1,0 +1,24 @@
+{
+  "url": "https://modelbehavioryt.github.io/claude-ai-kart-racer/10-minutes/",
+  "final_url": "https://modelbehavioryt.github.io/claude-ai-kart-racer/10-minutes/",
+  "slug": "10-minutes",
+  "title": "Zoomie Dash Grand Prix",
+  "description": "",
+  "captured_at": "2026-12-10T05:49:22.071548+00:00",
+  "assets": {
+    "https://modelbehavioryt.github.io/claude-ai-kart-racer/10-minutes/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 40086,
+      "status": 200
+    },
+    "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js": {
+      "path": "_remote/cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 603445,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

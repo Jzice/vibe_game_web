@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23131924'/%3E%3Cpath d='M6 22L16 8l10 14H6z' fill='%23e83b1e'/%3E%3C/svg%3E"
+    />
+    <title>Solaris Circuit — Vespera GT-7</title>
+    <script type="module" crossorigin src="./assets/index-D_UBwyGO.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-XHRZAwsr.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game-canvas"></canvas>
+      <div id="hud" aria-live="polite"></div>
+    </div>
+  </body>
+</html>

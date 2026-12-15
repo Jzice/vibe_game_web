@@ -1,0 +1,2065 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATELIER 15 // MODERNIST SLIDING MOSAIC</title>
+  <style>
+    :root {
+      --bg-wall: #F5EFE4;
+      --bg-wall-deep: #EBE2D2;
+      --oak-tray: #D8CEBE;
+      --oak-tray-deep: #C5B8A5;
+      --oak-frame-outer: #B8A58B;
+      --oak-frame-mid: #C9B89E;
+      --oak-frame-edge: #9A866B;
+      --terracotta: #C85A32;
+      --terracotta-dark: #A94722;
+      --ochre: #E3A83B;
+      --teal: #1E4D5C;
+      --charcoal: #22201E;
+      --charcoal-muted: #5A554E;
+      --charcoal-subtle: #857E74;
+      --sage: #5C7A58;
+      --paper-cream: #F9F5ED;
+
+      --font-display: 'Futura', 'Avenir Next', 'Century Gothic', 'Gill Sans', 'Helvetica Neue', system-ui, -apple-system, sans-serif;
+      --font-mono: 'Menlo', 'Consolas', 'Liberation Mono', 'Courier New', monospace;
+
+      --spring-slide: 220ms cubic-bezier(0.22, 1, 0.36, 1);
+      --spring-solve: 680ms cubic-bezier(0.22, 1, 0.36, 1);
+
+      --tile-inset: 3.5px;
+      --tile-radius: 5px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      min-height: 100%;
+      background-color: var(--bg-wall);
+      color: var(--charcoal);
+      font-family: var(--font-display);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 100vh;
+      min-height: 100dvh;
+      padding: clamp(12px, 2.2vh, 24px) clamp(14px, 3vw, 36px);
+      position: relative;
+      background-image:
+        radial-gradient(circle at 50% 28%, rgba(255, 252, 245, 0.85) 0%, rgba(245, 239, 228, 0.3) 52%, rgba(226, 216, 200, 0.5) 100%),
+        linear-gradient(165deg, rgba(255, 255, 255, 0.4) 0%, rgba(216, 206, 190, 0.22) 100%);
+    }
+
+    /* Subtle museum wall paper grain overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.32;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.14'/%3E%3C/svg%3E");
+    }
+
+    /* Sunlit architectural window shadow cast */
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        linear-gradient(125deg, rgba(255, 251, 242, 0.5) 0%, transparent 45%, rgba(190, 176, 155, 0.16) 100%);
+    }
+
+    .exhibition-shell {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 960px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: clamp(10px, 1.8vh, 20px);
+      flex: 1;
+    }
+
+    /* ================= HEADER GALLERY RAIL ================= */
+    .gallery-header {
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 20px;
+      padding-bottom: clamp(8px, 1.4vh, 14px);
+      border-bottom: 1.5px solid rgba(34, 32, 30, 0.14);
+    }
+
+    .brand-block {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .brand-overline {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--charcoal-muted);
+    }
+
+    .brand-pip {
+      width: 7px;
+      height: 7px;
+      background: var(--terracotta);
+      display: inline-block;
+      border-radius: 1px;
+    }
+
+    .brand-title {
+      font-size: clamp(1.05rem, 2vw, 1.38rem);
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--charcoal);
+      line-height: 1.1;
+    }
+
+    .brand-title span {
+      font-weight: 400;
+      color: var(--charcoal-muted);
+    }
+
+    .telemetry-rail {
+      display: flex;
+      align-items: center;
+      gap: clamp(8px, 1.5vw, 16px);
+      flex-wrap: wrap;
+    }
+
+    .stat-pill {
+      display: flex;
+      align-items: baseline;
+      gap: 7px;
+      background: rgba(216, 206, 190, 0.45);
+      border: 1px solid rgba(34, 32, 30, 0.14);
+      padding: 6px 11px;
+      border-radius: 4px;
+    }
+
+    .stat-label {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--charcoal-muted);
+    }
+
+    .stat-value {
+      font-family: var(--font-mono);
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--charcoal);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .status-badge {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      padding: 6px 11px;
+      border-radius: 4px;
+      background: rgba(30, 77, 92, 0.1);
+      color: var(--teal);
+      border: 1px solid rgba(30, 77, 92, 0.25);
+      transition: all 350ms ease;
+    }
+
+    .status-badge.is-complete {
+      background: var(--terracotta);
+      color: var(--paper-cream);
+      border-color: var(--terracotta-dark);
+      box-shadow: 0 2px 10px rgba(200, 90, 50, 0.28);
+    }
+
+    .audio-btn {
+      appearance: none;
+      background: transparent;
+      border: 1px solid rgba(34, 32, 30, 0.22);
+      color: var(--charcoal);
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 6px 11px;
+      border-radius: 4px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 180ms ease, border-color 180ms ease, transform 120ms ease;
+    }
+
+    .audio-btn:hover {
+      background: rgba(34, 32, 30, 0.06);
+      border-color: var(--charcoal);
+    }
+
+    .audio-btn:focus-visible {
+      outline: 2px solid var(--terracotta);
+      outline-offset: 2px;
+    }
+
+    .audio-btn[aria-pressed="true"] {
+      background: var(--charcoal);
+      color: var(--bg-wall);
+      border-color: var(--charcoal);
+    }
+
+    .audio-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--charcoal-subtle);
+      transition: background 180ms ease;
+    }
+
+    .audio-btn[aria-pressed="true"] .audio-dot {
+      background: var(--ochre);
+      box-shadow: 0 0 6px var(--ochre);
+    }
+
+    /* ================= CENTER STAGE: OAK GALLERY TRAY ================= */
+    .stage-center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      flex: 1;
+      padding: 4px 0;
+    }
+
+    .tray-pedestal {
+      position: relative;
+      width: clamp(296px, min(78vw, 57vh), 516px);
+      aspect-ratio: 1 / 1;
+      padding: clamp(14px, 2.5vw, 22px);
+      border-radius: 12px;
+      /* Oiled-oak gallery frame with subtle grain & miter lighting */
+      background:
+        linear-gradient(135deg, #D5C4AC 0%, #C2AE92 48%, #B29C7E 100%);
+      box-shadow:
+        0 26px 55px -14px rgba(34, 32, 30, 0.28),
+        0 10px 22px -6px rgba(34, 32, 30, 0.18),
+        0 1px 0 0 rgba(255, 255, 255, 0.65) inset,
+        0 -2px 0 0 rgba(110, 92, 68, 0.45) inset,
+        0 0 0 1px rgba(130, 110, 84, 0.55);
+      transition: padding var(--spring-solve), background var(--spring-solve), box-shadow var(--spring-solve);
+    }
+
+    /* Mitered oak corner spline accents */
+    .tray-pedestal::before {
+      content: "";
+      position: absolute;
+      inset: 5px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 248, 236, 0.35);
+      pointer-events: none;
+    }
+
+    .tray-pedestal.is-solved {
+      background:
+        linear-gradient(135deg, #2D2A27 0%, #22201E 60%, #181614 100%);
+      box-shadow:
+        0 32px 68px -12px rgba(34, 32, 30, 0.42),
+        0 14px 28px -6px rgba(34, 32, 30, 0.25),
+        0 1px 0 0 rgba(255, 255, 255, 0.18) inset,
+        0 0 0 2px #B5935B;
+    }
+
+    .tray-pedestal.is-solved::before {
+      border-color: rgba(227, 168, 59, 0.35);
+    }
+
+    /* Recessed inner cavity */
+    .recessed-cavity {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      background-color: var(--oak-tray);
+      background-image:
+        radial-gradient(circle at 50% 50%, rgba(226, 217, 203, 0.6) 0%, rgba(196, 183, 164, 0.7) 100%),
+        repeating-linear-gradient(90deg, rgba(160, 142, 118, 0.05) 0px, rgba(160, 142, 118, 0.05) 2px, transparent 2px, transparent 9px);
+      border-radius: 7px;
+      box-shadow:
+        inset 0 5px 12px rgba(64, 52, 38, 0.35),
+        inset 0 1px 3px rgba(45, 36, 25, 0.42),
+        0 1px 0 rgba(255, 250, 242, 0.65);
+      overflow: hidden;
+      transition: border-radius var(--spring-solve), box-shadow var(--spring-solve), background-color var(--spring-solve);
+    }
+
+    .tray-pedestal.is-solved .recessed-cavity {
+      border-radius: 2px;
+      background-color: var(--paper-cream);
+      box-shadow:
+        0 0 0 1px rgba(227, 168, 59, 0.45);
+    }
+
+    /* 4x4 Engraved Recessed Base Slots (visible in the empty cavity space) */
+    .cavity-floor-grid {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-template-rows: repeat(4, 1fr);
+      pointer-events: none;
+      z-index: 1;
+      transition: opacity 400ms ease;
+    }
+
+    .tray-pedestal.is-solved .cavity-floor-grid {
+      opacity: 0;
+    }
+
+    .cavity-slot {
+      position: relative;
+      border: 0.5px dashed rgba(90, 76, 58, 0.16);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+    }
+
+    .cavity-slot-num {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      color: rgba(88, 74, 56, 0.42);
+      font-weight: 600;
+    }
+
+    .cavity-slot-cross {
+      width: 10px;
+      height: 10px;
+      position: relative;
+      opacity: 0.28;
+    }
+
+    .cavity-slot-cross::before,
+    .cavity-slot-cross::after {
+      content: "";
+      position: absolute;
+      background: #5A4B38;
+    }
+
+    .cavity-slot-cross::before {
+      top: 4.5px;
+      left: 0;
+      right: 0;
+      height: 1px;
+    }
+
+    .cavity-slot-cross::after {
+      left: 4.5px;
+      top: 0;
+      bottom: 0;
+      width: 1px;
+    }
+
+    /* ================= TILES STAGE ================= */
+    .tiles-stage {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      touch-action: none;
+    }
+
+    .mosaic-tile {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 25%;
+      height: 25%;
+      appearance: none;
+      background: transparent;
+      border: none;
+      padding: 0;
+      margin: 0;
+      cursor: default;
+      transform: translate3d(calc(var(--col, 0) * 100%), calc(var(--row, 0) * 100%), 0);
+      transition: transform var(--spring-slide), opacity 420ms ease;
+      will-change: transform;
+      outline: none;
+    }
+
+    .mosaic-tile.is-movable {
+      cursor: pointer;
+    }
+
+    .mosaic-tile:focus-visible .tile-surface {
+      box-shadow:
+        0 0 0 2.5px var(--terracotta),
+        0 6px 14px rgba(34, 32, 30, 0.25);
+    }
+
+    /* The 16th corner tile that sleeps beneath the tray during active play */
+    .mosaic-tile.is-corner-16 {
+      z-index: 1;
+      pointer-events: none;
+      opacity: 0;
+      transform: translate3d(300%, 300%, 0) scale(0.84);
+      transition:
+        transform 520ms cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 420ms ease;
+    }
+
+    .tray-pedestal.is-rising-16 .mosaic-tile.is-corner-16,
+    .tray-pedestal.is-solved .mosaic-tile.is-corner-16 {
+      opacity: 1;
+      transform: translate3d(300%, 300%, 0) scale(1);
+    }
+
+    /* Tactile beveled ceramic/wood tile body */
+    .tile-surface {
+      position: absolute;
+      inset: var(--tile-inset);
+      border-radius: var(--tile-radius);
+      background: var(--paper-cream);
+      overflow: hidden;
+      box-shadow:
+        0 4px 8px -1px rgba(42, 34, 24, 0.32),
+        0 2px 3px rgba(42, 34, 24, 0.22),
+        inset 0 1.5px 0 rgba(255, 255, 255, 0.72),
+        inset 1.5px 0 0 rgba(255, 255, 255, 0.45),
+        inset 0 -2px 0 rgba(34, 32, 30, 0.18),
+        inset -1.5px 0 0 rgba(34, 32, 30, 0.12);
+      transition:
+        inset var(--spring-solve),
+        border-radius var(--spring-solve),
+        box-shadow var(--spring-solve),
+        transform 150ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Hover tactile micro-nudge toward the empty slot */
+    .mosaic-tile.is-hovered-line .tile-surface {
+      transform: translate3d(var(--nudge-x, 0px), var(--nudge-y, 0px), 0);
+      box-shadow:
+        0 6px 13px -1px rgba(42, 34, 24, 0.38),
+        0 2px 4px rgba(42, 34, 24, 0.24),
+        inset 0 1.5px 0 rgba(255, 255, 255, 0.88),
+        inset 0 -2px 0 rgba(34, 32, 30, 0.22);
+    }
+
+    /* Hint pulse highlight */
+    .mosaic-tile.is-hinted .tile-surface {
+      box-shadow:
+        0 0 0 2.5px var(--terracotta),
+        0 8px 18px rgba(200, 90, 50, 0.42);
+    }
+
+    /* Seamless fusion when solved */
+    .tray-pedestal.is-solved .tile-surface {
+      inset: -0.35px;
+      border-radius: 0px;
+      box-shadow: none;
+      transform: none !important;
+    }
+
+    .tile-art-svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      pointer-events: none;
+    }
+
+    /* Subtle Bevel Lighting Sheen on each tile */
+    .tile-bevel-sheen {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      border-radius: inherit;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.18) 0%, transparent 45%, rgba(34, 32, 30, 0.08) 100%);
+      border: 1px solid rgba(34, 32, 30, 0.12);
+      transition: opacity var(--spring-solve);
+    }
+
+    .tray-pedestal.is-solved .tile-bevel-sheen {
+      opacity: 0;
+    }
+
+    /* Subtle Corner Tile Number (1-15) */
+    .tile-number-badge {
+      position: absolute;
+      top: 6px;
+      left: 6px;
+      font-family: var(--font-mono);
+      font-size: clamp(0.62rem, 1.3vw, 0.74rem);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      line-height: 1;
+      padding: 3px 5px;
+      border-radius: 3px;
+      background: rgba(245, 239, 228, 0.88);
+      color: var(--charcoal);
+      border: 1px solid rgba(34, 32, 30, 0.16);
+      box-shadow: 0 1px 2px rgba(34, 32, 30, 0.12);
+      pointer-events: none;
+      transition: opacity 280ms ease, transform 280ms ease;
+    }
+
+    .tiles-stage.hide-numbers .tile-number-badge,
+    .tray-pedestal.is-solved .tile-number-badge,
+    .mosaic-tile.is-corner-16 .tile-number-badge {
+      opacity: 0;
+      transform: scale(0.88);
+    }
+
+    /* Home-position indicator dot on tile number when tile is in its correct slot */
+    .mosaic-tile.is-home .tile-number-badge::after {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--sage);
+      margin-left: 3px;
+      vertical-align: middle;
+    }
+
+    /* ================= PEEK COMPLETED PRINT OVERLAY ================= */
+    .peek-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 6;
+      background: var(--paper-cream);
+      opacity: 0;
+      pointer-events: none;
+      transform: scale(0.985);
+      transition: opacity 240ms ease, transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .peek-overlay.is-active {
+      opacity: 0.96;
+      transform: scale(1);
+    }
+
+    .peek-overlay svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .peek-grid-guide {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(34, 32, 30, 0.16) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(34, 32, 30, 0.16) 1px, transparent 1px);
+      background-size: 25% 25%;
+      pointer-events: none;
+    }
+
+    .peek-tag {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      background: var(--charcoal);
+      color: var(--bg-wall);
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 5px 10px;
+      border-radius: 3px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    }
+
+    /* ================= SOLVED MUSEUM PRINT SHEEN & EXHIBITION PLAQUE ================= */
+    .museum-print-sheen {
+      position: absolute;
+      inset: 0;
+      z-index: 5;
+      pointer-events: none;
+      opacity: 0;
+      background:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.22) 0%, transparent 40%, rgba(245, 239, 228, 0.08) 100%);
+      box-shadow: inset 0 0 0 10px var(--paper-cream), inset 0 0 0 11.5px rgba(34, 32, 30, 0.22);
+      transition: opacity 700ms ease 180ms;
+    }
+
+    .tray-pedestal.is-solved .museum-print-sheen {
+      opacity: 1;
+    }
+
+    .exhibition-plaque {
+      position: absolute;
+      left: 50%;
+      bottom: clamp(12px, 2.5%, 20px);
+      transform: translate3d(-50%, 24px, 0);
+      z-index: 8;
+      width: calc(100% - 36px);
+      max-width: 410px;
+      background: rgba(34, 32, 30, 0.95);
+      color: var(--bg-wall);
+      border: 1px solid #C8A464;
+      border-radius: 5px;
+      padding: 12px 16px;
+      box-shadow:
+        0 18px 36px rgba(15, 14, 12, 0.45),
+        inset 0 1px 0 rgba(255, 240, 210, 0.22);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      opacity: 0;
+      pointer-events: none;
+      transition:
+        opacity 480ms cubic-bezier(0.22, 1, 0.36, 1) 360ms,
+        transform 480ms cubic-bezier(0.22, 1, 0.36, 1) 360ms;
+    }
+
+    .tray-pedestal.is-solved .exhibition-plaque {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translate3d(-50%, 0, 0);
+    }
+
+    .plaque-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      min-width: 0;
+    }
+
+    .plaque-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ochre);
+    }
+
+    .plaque-title {
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--paper-cream);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .plaque-stats {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      letter-spacing: 0.08em;
+      color: #C7BEB0;
+    }
+
+    .plaque-action {
+      appearance: none;
+      background: var(--terracotta);
+      color: var(--paper-cream);
+      border: none;
+      border-radius: 3px;
+      padding: 8px 12px;
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 160ms ease, transform 120ms ease;
+    }
+
+    .plaque-action:hover {
+      background: var(--terracotta-dark);
+    }
+
+    .plaque-action:focus-visible {
+      outline: 2px solid var(--ochre);
+      outline-offset: 2px;
+    }
+
+    /* ================= BOTTOM GALLERY CONTROL RAIL ================= */
+    .gallery-footer {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-top: clamp(8px, 1.4vh, 14px);
+      border-top: 1.5px solid rgba(34, 32, 30, 0.14);
+    }
+
+    /* Row 1: 3 Switchable Artwork Selectors */
+    .artwork-selector-rail {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: clamp(6px, 1.2vw, 12px);
+      width: 100%;
+    }
+
+    .art-tab {
+      appearance: none;
+      background: rgba(216, 206, 190, 0.38);
+      border: 1.5px solid rgba(34, 32, 30, 0.16);
+      border-radius: 5px;
+      padding: clamp(7px, 1.2vh, 11px) clamp(8px, 1.4vw, 14px);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      text-align: left;
+      color: var(--charcoal);
+      transition:
+        background 180ms ease,
+        border-color 180ms ease,
+        transform 120ms ease,
+        box-shadow 180ms ease;
+    }
+
+    .art-tab:hover {
+      background: rgba(216, 206, 190, 0.72);
+      border-color: rgba(34, 32, 30, 0.38);
+    }
+
+    .art-tab:focus-visible {
+      outline: 2px solid var(--terracotta);
+      outline-offset: 2px;
+    }
+
+    .art-tab[aria-selected="true"] {
+      background: var(--charcoal);
+      color: var(--bg-wall);
+      border-color: var(--charcoal);
+      box-shadow: 0 4px 12px rgba(34, 32, 30, 0.18);
+    }
+
+    .art-tab-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .art-tab-title {
+      font-family: var(--font-display);
+      font-size: clamp(0.68rem, 1.25vw, 0.82rem);
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .art-tab-sub {
+      font-family: var(--font-mono);
+      font-size: 0.6rem;
+      letter-spacing: 0.08em;
+      color: var(--charcoal-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .art-tab[aria-selected="true"] .art-tab-sub {
+      color: #C7BEB0;
+    }
+
+    .art-swatches {
+      display: flex;
+      align-items: center;
+      gap: 3px;
+      flex-shrink: 0;
+    }
+
+    .swatch-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      border: 1px solid rgba(34, 32, 30, 0.25);
+    }
+
+    .art-tab[aria-selected="true"] .swatch-dot {
+      border-color: rgba(245, 239, 228, 0.45);
+    }
+
+    /* Row 2: Action Controls & Toggles */
+    .action-controls-rail {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 12px;
+    }
+
+    .control-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .ctrl-btn {
+      appearance: none;
+      background: var(--paper-cream);
+      color: var(--charcoal);
+      border: 1.5px solid rgba(34, 32, 30, 0.24);
+      border-radius: 4px;
+      padding: 8px 13px;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      box-shadow: 0 2px 4px rgba(34, 32, 30, 0.06);
+      transition:
+        background 160ms ease,
+        border-color 160ms ease,
+        transform 100ms ease,
+        box-shadow 160ms ease;
+    }
+
+    .ctrl-btn:hover {
+      background: #EFE7D8;
+      border-color: var(--charcoal);
+    }
+
+    .ctrl-btn:active {
+      transform: translateY(1px);
+    }
+
+    .ctrl-btn:focus-visible {
+      outline: 2px solid var(--terracotta);
+      outline-offset: 2px;
+    }
+
+    .ctrl-btn-primary {
+      background: var(--terracotta);
+      color: var(--paper-cream);
+      border-color: var(--terracotta-dark);
+    }
+
+    .ctrl-btn-primary:hover {
+      background: var(--terracotta-dark);
+      border-color: var(--charcoal);
+    }
+
+    .ctrl-btn[aria-pressed="true"],
+    .ctrl-btn.is-peeking {
+      background: var(--teal);
+      color: var(--paper-cream);
+      border-color: var(--teal);
+    }
+
+    .toggle-pill {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: rgba(34, 32, 30, 0.28);
+      transition: background 160ms ease;
+    }
+
+    .ctrl-btn[aria-pressed="true"] .toggle-pill,
+    .ctrl-btn.is-peeking .toggle-pill {
+      background: var(--ochre);
+      box-shadow: 0 0 5px var(--ochre);
+    }
+
+    .keyboard-legend {
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      letter-spacing: 0.08em;
+      color: var(--charcoal-muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .kbd-key {
+      display: inline-block;
+      padding: 2px 5px;
+      border-radius: 3px;
+      background: rgba(216, 206, 190, 0.55);
+      border: 1px solid rgba(34, 32, 30, 0.2);
+      color: var(--charcoal);
+      font-weight: 700;
+      font-size: 0.6rem;
+    }
+
+    /* Responsive adjustments for compact mobile screens */
+    @media (max-width: 680px) {
+      .artwork-selector-rail {
+        grid-template-columns: 1fr;
+      }
+      .art-tab-sub {
+        display: none;
+      }
+      .keyboard-legend {
+        display: none;
+      }
+      .action-controls-rail {
+        justify-content: center;
+      }
+      .control-group {
+        width: 100%;
+        justify-content: center;
+      }
+      .ctrl-btn {
+        flex: 1 1 auto;
+        justify-content: center;
+        padding: 8px 10px;
+        font-size: 0.67rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      :root {
+        --spring-slide: 0ms linear;
+        --spring-solve: 120ms ease;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Master Unified 800x800 Vector Artworks (Sliced seamlessly across the 16 tiles via SVG viewBox) -->
+  <svg width="0" height="0" style="position:absolute; width:0; height:0; overflow:hidden;" aria-hidden="true">
+    <defs>
+      <!-- =========================================================================
+           ARTWORK I: I. BAUHAUS ARCH ("Dessau Architectural Study No. IV, 1927")
+           ========================================================================= -->
+      <g id="art-0">
+        <!-- Archival Cotton Ground -->
+        <rect x="0" y="0" width="800" height="800" fill="#F5EFE4"/>
+
+        <!-- Upper-Left Sunlit Ochre Field & Concentric Quarter-Arcs centered at (400,400) -->
+        <rect x="0" y="0" width="400" height="400" fill="#EAE0CE"/>
+        <path d="M 400 400 L 40 400 A 360 360 0 0 1 400 40 Z" fill="#1E4D5C"/>
+        <path d="M 400 400 L 110 400 A 290 290 0 0 1 400 110 Z" fill="#E3A83B"/>
+        <path d="M 400 400 L 180 400 A 220 220 0 0 1 400 180 Z" fill="#C85A32"/>
+        <path d="M 400 400 L 250 400 A 150 150 0 0 1 400 250 Z" fill="#F5EFE4"/>
+
+        <!-- Top-Left Geometric Corner Bauhaus Rule Bars -->
+        <rect x="28" y="28" width="120" height="22" fill="#C85A32"/>
+        <rect x="28" y="60" width="76" height="14" fill="#22201E"/>
+        <circle cx="96" cy="144" r="34" fill="#E3A83B" stroke="#22201E" stroke-width="5"/>
+
+        <!-- Upper-Right Constructive Ziggurat & Solar Orb (400..800, 0..400) -->
+        <rect x="400" y="0" width="400" height="400" fill="#F2E9D8"/>
+        <polygon points="400,0 800,0 800,400" fill="#D8CEBE"/>
+        <!-- Stepped Sage & Teal Bauhaus Staircase -->
+        <rect x="440" y="260" width="320" height="140" fill="#5C7A58"/>
+        <rect x="510" y="190" width="250" height="70" fill="#1E4D5C"/>
+        <rect x="580" y="120" width="180" height="70" fill="#22201E"/>
+        <!-- Suspended Solar Disc & Ring crossing tile (0,2), (0,3), (1,2), (1,3) -->
+        <circle cx="590" cy="210" r="145" fill="none" stroke="#C85A32" stroke-width="22"/>
+        <circle cx="590" cy="210" r="95" fill="#E3A83B"/>
+        <path d="M 590 115 A 95 95 0 0 1 685 210 L 590 210 Z" fill="#C85A32"/>
+        <circle cx="590" cy="210" r="38" fill="#22201E"/>
+
+        <!-- Lower-Left Architectural Colonnade Plinth (0..400, 400..800) -->
+        <rect x="0" y="400" width="400" height="400" fill="#E5DAC6"/>
+        <rect x="28" y="435" width="210" height="36" fill="#1E4D5C"/>
+        <rect x="28" y="485" width="170" height="24" fill="#C85A32"/>
+        <rect x="28" y="523" width="140" height="16" fill="#22201E"/>
+        <!-- Inverted Semi-Circular Basin spanning tiles (2,0)-(3,0) -->
+        <path d="M 28 575 L 228 575 A 100 100 0 0 1 28 575 Z" fill="#E3A83B"/>
+        <path d="M 40 575 A 85 85 0 0 0 210 575 Z" fill="#5C7A58"/>
+        <circle cx="125" cy="695" r="46" fill="#22201E"/>
+        <circle cx="125" cy="695" r="20" fill="#F5EFE4"/>
+
+        <!-- Lower-Right Geometric Balance Plinth (400..800, 400..800) -->
+        <rect x="400" y="400" width="400" height="400" fill="#EDE3D2"/>
+        <polygon points="560,400 772,400 772,772" fill="#E3A83B"/>
+        <polygon points="620,510 772,510 772,772 620,772" fill="#1E4D5C"/>
+        <circle cx="675" cy="645" r="70" fill="#C85A32"/>
+        <circle cx="675" cy="645" r="32" fill="#F5EFE4"/>
+
+        <!-- MONUMENTAL CENTER BAUHAUS ARCH (Spans x=130..670, y=220..776) -->
+        <!-- Outer Terracotta Arch Portal -->
+        <path d="M 150 772 L 150 490 A 250 250 0 0 1 650 490 L 650 772 L 575 772 L 575 490 A 175 175 0 0 0 225 490 L 225 772 Z" fill="#C85A32"/>
+        <!-- Middle Charcoal Structural Arch Ring -->
+        <path d="M 225 772 L 225 490 A 175 175 0 0 1 575 490 L 575 772 L 515 772 L 515 490 A 115 115 0 0 0 285 490 L 285 772 Z" fill="#22201E"/>
+        <!-- Inner Sage & Ochre Vault -->
+        <path d="M 285 772 L 285 490 A 115 115 0 0 1 515 490 L 515 772 Z" fill="#5C7A58"/>
+        <path d="M 330 772 L 330 490 A 70 70 0 0 1 470 490 L 470 772 Z" fill="#E3A83B"/>
+        <!-- Fluted Bauhaus Colonnade Pillars inside Vault -->
+        <g fill="#22201E">
+          <rect x="352" y="485" width="12" height="287"/>
+          <rect x="378" y="468" width="12" height="304"/>
+          <rect x="410" y="468" width="12" height="304"/>
+          <rect x="436" y="485" width="12" height="287"/>
+        </g>
+        <!-- Keystone Disc at (400, 310) -->
+        <circle cx="400" cy="310" r="46" fill="#F5EFE4" stroke="#22201E" stroke-width="10"/>
+        <circle cx="400" cy="310" r="18" fill="#C85A32"/>
+
+        <!-- Diagonal Bauhaus Drafting Axis & Precision Ticks across whole canvas -->
+        <line x1="28" y1="772" x2="772" y2="28" stroke="#22201E" stroke-width="4" stroke-dasharray="14 8"/>
+        <line x1="28" y1="400" x2="772" y2="400" stroke="#22201E" stroke-width="3"/>
+        <line x1="400" y1="28" x2="400" y2="772" stroke="#22201E" stroke-width="3"/>
+
+        <!-- Architectural Scale Marks along central axes -->
+        <g stroke="#22201E" stroke-width="2.5">
+          <line x1="100" y1="390" x2="100" y2="410"/><line x1="200" y1="386" x2="200" y2="414"/>
+          <line x1="300" y1="390" x2="300" y2="410"/><line x1="500" y1="390" x2="500" y2="410"/>
+          <line x1="600" y1="386" x2="600" y2="414"/><line x1="700" y1="390" x2="700" y2="410"/>
+          <line x1="390" y1="100" x2="410" y2="100"/><line x1="386" y1="200" x2="414" y2="200"/>
+          <line x1="390" y1="300" x2="410" y2="300"/><line x1="390" y1="500" x2="410" y2="500"/>
+          <line x1="386" y1="600" x2="414" y2="600"/><line x1="390" y1="700" x2="410" y2="700"/>
+        </g>
+
+        <!-- Outer Museum Print Framing Border & Corner Colophon (Tile 16) -->
+        <rect x="24" y="24" width="752" height="752" fill="none" stroke="#22201E" stroke-width="7"/>
+        <rect x="635" y="726" width="125" height="32" fill="#22201E"/>
+        <text x="697" y="747" fill="#F5EFE4" font-family="monospace" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="2">DESSAU.27</text>
+      </g>
+
+      <!-- =========================================================================
+           ARTWORK II: II. TERRACOTTA WAVE ("Aegean Solstice & Horizon, 1931")
+           ========================================================================= -->
+      <g id="art-1">
+        <!-- Sunlit Mediterranean Parchment Sky -->
+        <rect x="0" y="0" width="800" height="800" fill="#F5EFE4"/>
+
+        <!-- Radial Geometric Solstice Rays emanating from (350, 330) -->
+        <g opacity="0.92">
+          <polygon points="350,330 0,0 130,0" fill="#EAE0CE"/>
+          <polygon points="350,330 240,0 380,0" fill="#E3A83B" opacity="0.35"/>
+          <polygon points="350,330 490,0 650,0" fill="#EAE0CE"/>
+          <polygon points="350,330 760,0 800,0 800,140" fill="#C85A32" opacity="0.25"/>
+          <polygon points="350,330 800,220 800,360" fill="#E3A83B" opacity="0.32"/>
+          <polygon points="350,330 0,180 0,320" fill="#C85A32" opacity="0.22"/>
+        </g>
+
+        <!-- Great Concentric Solstice Sun at (350, 330) -->
+        <circle cx="350" cy="330" r="310" fill="none" stroke="#E3A83B" stroke-width="26"/>
+        <circle cx="350" cy="330" r="255" fill="#C85A32"/>
+        <circle cx="350" cy="330" r="200" fill="#E3A83B"/>
+        <circle cx="350" cy="330" r="148" fill="#F5EFE4"/>
+        <circle cx="350" cy="330" r="102" fill="#C85A32"/>
+        <circle cx="350" cy="330" r="54" fill="#22201E"/>
+        <circle cx="350" cy="330" r="20" fill="#E3A83B"/>
+
+        <!-- Left Coastal Monolith & Arched Observatory (Spans tiles 0, 4, 8) -->
+        <rect x="28" y="80" width="136" height="420" fill="#22201E"/>
+        <rect x="44" y="100" width="104" height="80" fill="#1E4D5C"/>
+        <path d="M 56 290 L 56 225 A 40 40 0 0 1 136 225 L 136 290 Z" fill="#E3A83B"/>
+        <path d="M 56 410 L 56 345 A 40 40 0 0 1 136 345 L 136 410 Z" fill="#C85A32"/>
+        <rect x="44" y="432" width="104" height="18" fill="#5C7A58"/>
+
+        <!-- Right Lunar / Solar Phase Sequence Column (Spans tiles 3, 7, 11) -->
+        <rect x="644" y="54" width="116" height="440" fill="#1E4D5C"/>
+        <circle cx="702" cy="125" r="38" fill="#F5EFE4"/>
+        <path d="M 702 87 A 38 38 0 0 1 702 163 Z" fill="#E3A83B"/>
+        <circle cx="702" cy="245" r="38" fill="#C85A32"/>
+        <circle cx="702" cy="245" r="16" fill="#F5EFE4"/>
+        <circle cx="702" cy="365" r="38" fill="#E3A83B"/>
+        <path d="M 664 365 A 38 38 0 0 1 740 365 Z" fill="#22201E"/>
+
+        <!-- Horizon Band at y=430..480 -->
+        <rect x="24" y="445" width="752" height="22" fill="#22201E"/>
+        <rect x="24" y="467" width="752" height="18" fill="#E3A83B"/>
+
+        <!-- LOWER AEGEAN GEOMETRIC WAVE RHYTHM (y=470..776) -->
+        <rect x="24" y="485" width="752" height="291" fill="#1E4D5C"/>
+
+        <!-- Intersecting Concentric Wave Crests (Left x=150, Center x=430, Right x=690) -->
+        <!-- Wave Crest 1 (Bottom-Left) -->
+        <circle cx="150" cy="650" r="220" fill="#5C7A58"/>
+        <circle cx="150" cy="650" r="178" fill="#1E4D5C"/>
+        <circle cx="150" cy="650" r="136" fill="#E3A83B"/>
+        <circle cx="150" cy="650" r="94" fill="#C85A32"/>
+        <circle cx="150" cy="650" r="52" fill="#F5EFE4"/>
+
+        <!-- Wave Crest 2 (Bottom-Center) -->
+        <circle cx="445" cy="700" r="250" fill="#22201E"/>
+        <circle cx="445" cy="700" r="208" fill="#1E4D5C"/>
+        <circle cx="445" cy="700" r="166" fill="#C85A32"/>
+        <circle cx="445" cy="700" r="124" fill="#E3A83B"/>
+        <circle cx="445" cy="700" r="82" fill="#5C7A58"/>
+        <circle cx="445" cy="700" r="42" fill="#F5EFE4"/>
+
+        <!-- Wave Crest 3 (Bottom-Right, Tile 11, 12, 15, 16) -->
+        <circle cx="715" cy="635" r="195" fill="#E3A83B"/>
+        <circle cx="715" cy="635" r="154" fill="#5C7A58"/>
+        <circle cx="715" cy="635" r="114" fill="#1E4D5C"/>
+        <circle cx="715" cy="635" r="74" fill="#C85A32"/>
+        <circle cx="715" cy="635" r="36" fill="#22201E"/>
+
+        <!-- Geometric Horizon Sail Triangles piercing the Horizon Line -->
+        <polygon points="220,540 310,330 370,540" fill="#F5EFE4" stroke="#22201E" stroke-width="6"/>
+        <polygon points="310,330 370,540 310,540" fill="#C85A32"/>
+        <polygon points="495,525 565,360 618,525" fill="#E3A83B" stroke="#22201E" stroke-width="6"/>
+
+        <!-- Outer Frame & Colophon Stamp -->
+        <rect x="24" y="24" width="752" height="752" fill="none" stroke="#22201E" stroke-width="7"/>
+        <rect x="635" y="726" width="125" height="32" fill="#22201E"/>
+        <text x="697" y="747" fill="#F5EFE4" font-family="monospace" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="2">AEGEAN.31</text>
+      </g>
+
+      <!-- =========================================================================
+           ARTWORK III: III. CONSTRUCTIVIST ("Suprematist Axiom VII, 1924")
+           ========================================================================= -->
+      <g id="art-2">
+        <!-- Archival Constructivist Ground with Diagonal Sand Division -->
+        <rect x="0" y="0" width="800" height="800" fill="#F5EFE4"/>
+        <polygon points="0,0 800,0 0,800" fill="#EAE0CE"/>
+
+        <!-- Constructivist Orthogonal Structural Blocks (Top-Right & Bottom-Left) -->
+        <!-- Top-Right Teal & Sage Sector -->
+        <rect x="450" y="48" width="290" height="230" fill="#1E4D5C"/>
+        <rect x="520" y="110" width="240" height="220" fill="#5C7A58"/>
+        <polygon points="450,48 740,48 595,240" fill="#E3A83B"/>
+        <circle cx="645" cy="185" r="56" fill="#C85A32" stroke="#22201E" stroke-width="6"/>
+
+        <!-- Bottom-Left Constructive Grid & Target (x=48..370, y=430..752) -->
+        <rect x="48" y="450" width="280" height="290" fill="#5C7A58"/>
+        <rect x="84" y="486" width="208" height="218" fill="#E3A83B"/>
+        <!-- Target centered at (200, 600) crossing tiles 9, 10, 13, 14 -->
+        <circle cx="200" cy="600" r="115" fill="#22201E"/>
+        <circle cx="200" cy="600" r="80" fill="#F5EFE4"/>
+        <circle cx="200" cy="600" r="46" fill="#C85A32"/>
+        <line x1="65" y1="600" x2="335" y2="600" stroke="#22201E" stroke-width="6"/>
+        <line x1="200" y1="465" x2="200" y2="735" stroke="#22201E" stroke-width="6"/>
+
+        <!-- Top-Left Suprematist Bars & Cross (Tiles 1, 2, 5, 6) -->
+        <rect x="64" y="64" width="230" height="44" fill="#22201E"/>
+        <rect x="118" y="44" width="44" height="230" fill="#C85A32"/>
+        <circle cx="240" cy="195" r="68" fill="#1E4D5C"/>
+        <rect x="52" y="265" width="185" height="26" fill="#E3A83B" stroke="#22201E" stroke-width="4"/>
+
+        <!-- Master Constructivist Compass Ring centered at (415, 390) -->
+        <circle cx="415" cy="390" r="285" fill="none" stroke="#22201E" stroke-width="34"/>
+        <circle cx="415" cy="390" r="285" fill="none" stroke="#E3A83B" stroke-width="14" stroke-dasharray="12 18"/>
+        <circle cx="415" cy="390" r="215" fill="none" stroke="#1E4D5C" stroke-width="20"/>
+
+        <!-- Primary Dynamic Diagonal Girder 1 (Bottom-Left to Top-Right) -->
+        <polygon points="90,776 155,776 685,24 620,24" fill="#22201E"/>
+        <polygon points="155,776 185,776 715,24 685,24" fill="#E3A83B"/>
+
+        <!-- Primary Dynamic Diagonal Girder 2 (Top-Left to Bottom-Right) -->
+        <polygon points="24,115 24,185 776,655 776,585" fill="#C85A32"/>
+        <polygon points="24,185 24,210 776,680 776,655" fill="#F5EFE4"/>
+
+        <!-- Central Suprematist Pivot Hub at (400, 400) -->
+        <circle cx="400" cy="400" r="105" fill="#F5EFE4" stroke="#22201E" stroke-width="12"/>
+        <polygon points="325,445 400,295 475,445" fill="#C85A32"/>
+        <circle cx="400" cy="405" r="28" fill="#22201E"/>
+
+        <!-- Bottom-Right Kinetic Rhythm Bars & Wedge (Tiles 11, 12, 15, 16) -->
+        <g fill="#1E4D5C">
+          <rect x="470" y="530" width="260" height="20"/>
+          <rect x="470" y="566" width="220" height="20"/>
+          <rect x="470" y="602" width="180" height="20"/>
+        </g>
+        <polygon points="560,745 745,470 745,745" fill="#E3A83B" stroke="#22201E" stroke-width="6"/>
+        <circle cx="678" cy="662" r="42" fill="#C85A32"/>
+
+        <!-- Outer Frame & Colophon Stamp -->
+        <rect x="24" y="24" width="752" height="752" fill="none" stroke="#22201E" stroke-width="7"/>
+        <rect x="635" y="726" width="125" height="32" fill="#22201E"/>
+        <text x="697" y="747" fill="#F5EFE4" font-family="monospace" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="2">AXIOM.24</text>
+      </g>
+    </defs>
+  </svg>
+
+  <main class="exhibition-shell">
+    <!-- ================= TOP GALLERY HEADER ================= -->
+    <header class="gallery-header">
+      <div class="brand-block">
+        <div class="brand-overline">
+          <span class="brand-pip" aria-hidden="true"></span>
+          <span>GEOMETRIC ART EDITION // 4×4 RECESSED OAK TRAY</span>
+        </div>
+        <h1 class="brand-title">ATELIER 15 <span>// SLIDING MOSAIC</span></h1>
+      </div>
+
+      <div class="telemetry-rail" role="region" aria-label="Puzzle Telemetry">
+        <div class="stat-pill">
+          <span class="stat-label">MOVES</span>
+          <span class="stat-value" id="moveCounter">000</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-label">TIME</span>
+          <span class="stat-value" id="timeCounter">00:00</span>
+        </div>
+        <div class="status-badge" id="statusBadge" aria-live="polite">IN PROGRESS</div>
+        <button type="button" class="audio-btn" id="audioToggleBtn" aria-pressed="false" title="Toggle tactile wooden tile acoustics">
+          <span class="audio-dot" aria-hidden="true"></span>
+          <span id="audioBtnText">SOUND OFF</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ================= CENTER STAGE: RECESSED OAK TRAY ================= -->
+    <section class="stage-center" aria-label="Sliding Tile Mosaic Board">
+      <div class="tray-pedestal" id="trayPedestal">
+        <div class="recessed-cavity">
+          <!-- Engraved 1-16 Base Slots on the Recessed Oiled-Oak Cavity Floor -->
+          <div class="cavity-floor-grid" id="cavityFloorGrid" aria-hidden="true"></div>
+
+          <!-- 15 Active Sliding Tiles + 16th Ascending Corner Tile -->
+          <div class="tiles-stage" id="tilesStage" role="grid" aria-label="4 by 4 sliding art mosaic"></div>
+
+          <!-- Hold-to-Preview Completed Print Overlay -->
+          <div class="peek-overlay" id="peekOverlay" aria-hidden="true">
+            <svg viewBox="0 0 800 800" preserveAspectRatio="xMidYMid slice">
+              <use id="peekArtUse" href="#art-0"></use>
+            </svg>
+            <div class="peek-grid-guide"></div>
+            <div class="peek-tag">COMPLETED EDITION PREVIEW</div>
+          </div>
+
+          <!-- Museum Passepartout Sheen when Solved -->
+          <div class="museum-print-sheen" aria-hidden="true"></div>
+
+          <!-- Exhibition Plaque (Revealed on Edition Complete) -->
+          <aside class="exhibition-plaque" id="exhibitionPlaque" aria-live="polite">
+            <div class="plaque-meta">
+              <span class="plaque-kicker">EDITION COMPLETE // ARCHIVAL PRINT LOCKED</span>
+              <strong class="plaque-title" id="plaqueArtTitle">I. BAUHAUS ARCH — DESSAU STUDY NO. IV</strong>
+              <span class="plaque-stats" id="plaqueStats">SOLVED IN 024 MOVES • 00:38</span>
+            </div>
+            <button type="button" class="plaque-action" id="plaqueNextBtn">SHUFFLE AGAIN</button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BOTTOM GALLERY CONTROL RAIL ================= -->
+    <footer class="gallery-footer">
+      <!-- 3 Switchable Artwork Selectors -->
+      <div class="artwork-selector-rail" role="tablist" aria-label="Select Geometric Modernist Artwork">
+        <button type="button" class="art-tab" role="tab" aria-selected="true" data-art-index="0" id="artTab0">
+          <div class="art-tab-info">
+            <span class="art-tab-title">I. BAUHAUS ARCH</span>
+            <span class="art-tab-sub">DESSAU STUDY IV • 1927</span>
+          </div>
+          <div class="art-swatches" aria-hidden="true">
+            <span class="swatch-dot" style="background:#C85A32"></span>
+            <span class="swatch-dot" style="background:#E3A83B"></span>
+            <span class="swatch-dot" style="background:#1E4D5C"></span>
+          </div>
+        </button>
+
+        <button type="button" class="art-tab" role="tab" aria-selected="false" data-art-index="1" id="artTab1">
+          <div class="art-tab-info">
+            <span class="art-tab-title">II. TERRACOTTA WAVE</span>
+            <span class="art-tab-sub">AEGEAN SOLSTICE • 1931</span>
+          </div>
+          <div class="art-swatches" aria-hidden="true">
+            <span class="swatch-dot" style="background:#1E4D5C"></span>
+            <span class="swatch-dot" style="background:#C85A32"></span>
+            <span class="swatch-dot" style="background:#5C7A58"></span>
+          </div>
+        </button>
+
+        <button type="button" class="art-tab" role="tab" aria-selected="false" data-art-index="2" id="artTab2">
+          <div class="art-tab-info">
+            <span class="art-tab-title">III. CONSTRUCTIVIST</span>
+            <span class="art-tab-sub">SUPREMATIST AXIOM VII • 1924</span>
+          </div>
+          <div class="art-swatches" aria-hidden="true">
+            <span class="swatch-dot" style="background:#22201E"></span>
+            <span class="swatch-dot" style="background:#C85A32"></span>
+            <span class="swatch-dot" style="background:#E3A83B"></span>
+          </div>
+        </button>
+      </div>
+
+      <!-- Tactile Controls Rail -->
+      <div class="action-controls-rail">
+        <div class="control-group">
+          <button type="button" class="ctrl-btn ctrl-btn-primary" id="shuffleBtn" title="Generate a 100% mathematically solvable permutation via legal random walk">
+            <span>SHUFFLE</span>
+          </button>
+
+          <button type="button" class="ctrl-btn" id="toggleNumbersBtn" aria-pressed="true" title="Show or hide corner tile numbers (1–15)">
+            <span class="toggle-pill" aria-hidden="true"></span>
+            <span>TILE NUMBERS (1–15)</span>
+          </button>
+
+          <button type="button" class="ctrl-btn" id="peekPrintBtn" title="Hold (or press Space) to preview completed museum print">
+            <span class="toggle-pill" aria-hidden="true"></span>
+            <span>PEEK PRINT</span>
+          </button>
+
+          <button type="button" class="ctrl-btn" id="hintStepBtn" title="Slide the next optimal tile along the guaranteed solution path">
+            <span>STEP HINT</span>
+          </button>
+        </div>
+
+        <div class="keyboard-legend" aria-hidden="true">
+          <span>SLIDE:</span>
+          <span class="kbd-key">CLICK ROW/COL</span>
+          <span class="kbd-key">← ↑ → ↓</span>
+          <span class="kbd-key">WASD</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    (() => {
+      'use strict';
+
+      /* ================= ARTWORK CATALOG METADATA ================= */
+      const ARTWORKS = [
+        {
+          id: 'art-0',
+          title: 'I. BAUHAUS ARCH',
+          fullPlaque: 'I. BAUHAUS ARCH — DESSAU STUDY NO. IV (1927)'
+        },
+        {
+          id: 'art-1',
+          title: 'II. TERRACOTTA WAVE',
+          fullPlaque: 'II. TERRACOTTA WAVE — AEGEAN SOLSTICE (1931)'
+        },
+        {
+          id: 'art-2',
+          title: 'III. CONSTRUCTIVIST',
+          fullPlaque: 'III. CONSTRUCTIVIST — SUPREMATIST AXIOM VII (1924)'
+        }
+      ];
+
+      /* ================= PUZZLE STATE ================= */
+      const GRID_SIZE = 4;
+      const TOTAL_CELLS = 16;
+      const EMPTY_ID = 15; // 0..14 are tiles 1..15; 15 is the empty slot / 16th corner tile
+
+      let currentArtIndex = 0;
+      // board[pos] = tileId (0..15), where pos = row * 4 + col
+      let board = Array.from({ length: TOTAL_CELLS }, (_, i) => i);
+      let emptyPos = 15;
+
+      // Exact solution breadcrumb stack of emptyPos coordinates to guarantee instant step-hints
+      let solutionPath = [];
+      let boardHistoryMap = new Map();
+
+      let moveCount = 0;
+      let elapsedSeconds = 0;
+      let timerInterval = null;
+      let timerRunning = false;
+      let isSolved = false;
+      let showNumbers = true;
+      let soundEnabled = false;
+      let isPeeking = false;
+
+      /* ================= DOM REFERENCES ================= */
+      const trayPedestal = document.getElementById('trayPedestal');
+      const cavityFloorGrid = document.getElementById('cavityFloorGrid');
+      const tilesStage = document.getElementById('tilesStage');
+      const peekOverlay = document.getElementById('peekOverlay');
+      const peekArtUse = document.getElementById('peekArtUse');
+      const moveCounterEl = document.getElementById('moveCounter');
+      const timeCounterEl = document.getElementById('timeCounter');
+      const statusBadgeEl = document.getElementById('statusBadge');
+      const plaqueArtTitleEl = document.getElementById('plaqueArtTitle');
+      const plaqueStatsEl = document.getElementById('plaqueStats');
+      const plaqueNextBtn = document.getElementById('plaqueNextBtn');
+
+      const shuffleBtn = document.getElementById('shuffleBtn');
+      const toggleNumbersBtn = document.getElementById('toggleNumbersBtn');
+      const peekPrintBtn = document.getElementById('peekPrintBtn');
+      const hintStepBtn = document.getElementById('hintStepBtn');
+      const audioToggleBtn = document.getElementById('audioToggleBtn');
+      const audioBtnText = document.getElementById('audioBtnText');
+      const artTabs = Array.from(document.querySelectorAll('.art-tab'));
+
+      const tileElements = new Array(TOTAL_CELLS);
+      const tileUseElements = new Array(TOTAL_CELLS);
+
+      /* ================= TACTILE WEB AUDIO SYNTHESIZER (OFF UNTIL TOGGLED) ================= */
+      let audioCtx = null;
+
+      function ensureAudioCtx() {
+        if (!soundEnabled) return null;
+        if (!audioCtx) {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          if (AudioContextClass) {
+            audioCtx = new AudioContextClass();
+          }
+        }
+        if (audioCtx && audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+        return audioCtx;
+      }
+
+      function playTileClack(tilesMovedCount = 1, pitchOffset = 0) {
+        const ctx = ensureAudioCtx();
+        if (!ctx) return;
+
+        const now = ctx.currentTime;
+
+        // 1. Dry oiled-oak sliding friction burst
+        const bufferSize = Math.floor(ctx.sampleRate * 0.045);
+        const noiseBuffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+        const output = noiseBuffer.getChannelData(0);
+        for (let i = 0; i < bufferSize; i++) {
+          output[i] = (Math.random() * 2 - 1) * Math.exp(-i / (bufferSize * 0.35));
+        }
+        const whiteNoise = ctx.createBufferSource();
+        whiteNoise.buffer = noiseBuffer;
+
+        const bandpass = ctx.createBiquadFilter();
+        bandpass.type = 'bandpass';
+        bandpass.frequency.setValueAtTime(920 + pitchOffset * 18, now);
+        bandpass.Q.setValueAtTime(2.4, now);
+
+        const noiseGain = ctx.createGain();
+        noiseGain.gain.setValueAtTime(0.08 * Math.min(tilesMovedCount, 2), now);
+        noiseGain.gain.exponentialRampToValueAtTime(0.001, now + 0.044);
+
+        whiteNoise.connect(bandpass);
+        bandpass.connect(noiseGain);
+        noiseGain.connect(ctx.destination);
+        whiteNoise.start(now);
+
+        // 2. Warm resonant hardwood clack impact
+        const osc = ctx.createOscillator();
+        const impactGain = ctx.createGain();
+        const baseFreq = 195 + (pitchOffset % 7) * 12 - (tilesMovedCount - 1) * 16;
+
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(baseFreq * 1.45, now + 0.015);
+        osc.frequency.exponentialRampToValueAtTime(baseFreq * 0.65, now + 0.075);
+
+        impactGain.gain.setValueAtTime(0.001, now);
+        impactGain.gain.linearRampToValueAtTime(0.18, now + 0.018);
+        impactGain.gain.exponentialRampToValueAtTime(0.001, now + 0.082);
+
+        osc.connect(impactGain);
+        impactGain.connect(ctx.destination);
+        osc.start(now + 0.012);
+        osc.stop(now + 0.085);
+      }
+
+      function playEditionSolvedChord() {
+        const ctx = ensureAudioCtx();
+        if (!ctx) return;
+
+        const now = ctx.currentTime;
+        // Warm gallery harmonium / vibraphone major-9th chord (F4, A4, C5, E5, G5)
+        const freqs = [349.23, 440.0, 523.25, 659.25, 783.99];
+        freqs.forEach((freq, idx) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, now + idx * 0.055);
+
+          gain.gain.setValueAtTime(0.0001, now + idx * 0.055);
+          gain.gain.linearRampToValueAtTime(0.065, now + idx * 0.055 + 0.08);
+          gain.gain.exponentialRampToValueAtTime(0.0008, now + idx * 0.055 + 1.45);
+
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(now + idx * 0.055);
+          osc.stop(now + idx * 0.055 + 1.5);
+        });
+      }
+
+      /* ================= INITIALIZE BOARD DOM ================= */
+      function buildBoardDOM() {
+        // 1. Engraved cavity floor slots (01 - 16)
+        cavityFloorGrid.innerHTML = '';
+        for (let i = 0; i < TOTAL_CELLS; i++) {
+          const slot = document.createElement('div');
+          slot.className = 'cavity-slot';
+          const numStr = String(i + 1).padStart(2, '0');
+          slot.innerHTML = `
+            <span class="cavity-slot-cross"></span>
+            <span class="cavity-slot-num">${numStr}</span>
+          `;
+          cavityFloorGrid.appendChild(slot);
+        }
+
+        // 2. Build 15 sliding tiles (id 0..14) + 16th corner tile (id 15)
+        tilesStage.innerHTML = '';
+        const ns = 'http://www.w3.org/2000/svg';
+
+        for (let tileId = 0; tileId < TOTAL_CELLS; tileId++) {
+          const origRow = Math.floor(tileId / GRID_SIZE);
+          const origCol = tileId % GRID_SIZE;
+          const isCorner16 = tileId === EMPTY_ID;
+
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'mosaic-tile' + (isCorner16 ? ' is-corner-16' : '');
+          btn.dataset.tileId = String(tileId);
+          if (isCorner16) {
+            btn.tabIndex = -1;
+            btn.setAttribute('aria-hidden', 'true');
+          } else {
+            btn.setAttribute('aria-label', `Tile ${tileId + 1}`);
+          }
+
+          const surface = document.createElement('div');
+          surface.className = 'tile-surface';
+
+          // Crisp inline SVG slice referencing the unified 800x800 artwork
+          const svg = document.createElementNS(ns, 'svg');
+          svg.setAttribute('class', 'tile-art-svg');
+          svg.setAttribute('viewBox', `${origCol * 200} ${origRow * 200} 200 200`);
+          svg.setAttribute('preserveAspectRatio', 'xMidYMid slice');
+
+          const useEl = document.createElementNS(ns, 'use');
+          useEl.setAttribute('href', `#${ARTWORKS[currentArtIndex].id}`);
+          svg.appendChild(useEl);
+
+          const sheen = document.createElement('div');
+          sheen.className = 'tile-bevel-sheen';
+
+          const badge = document.createElement('span');
+          badge.className = 'tile-number-badge';
+          badge.textContent = String(tileId + 1);
+
+          surface.appendChild(svg);
+          surface.appendChild(sheen);
+          surface.appendChild(badge);
+          btn.appendChild(surface);
+
+          if (!isCorner16) {
+            attachTileInteractions(btn, tileId);
+          }
+
+          tilesStage.appendChild(btn);
+          tileElements[tileId] = btn;
+          tileUseElements[tileId] = useEl;
+        }
+      }
+
+      /* ================= POINTER, HOVER & CLICK INTERACTIONS ================= */
+      function attachTileInteractions(btn, tileId) {
+        let pointerStart = null;
+        let draggedAlready = false;
+
+        btn.addEventListener('pointerenter', () => {
+          if (isSolved) return;
+          highlightInlineChain(tileId, true);
+        });
+
+        btn.addEventListener('pointerleave', () => {
+          clearInlineChainHighlight();
+        });
+
+        btn.addEventListener('pointerdown', (e) => {
+          if (isSolved || e.button > 0) return;
+          const pos = board.indexOf(tileId);
+          if (!isMovablePos(pos)) return;
+          pointerStart = { x: e.clientX, y: e.clientY };
+          draggedAlready = false;
+        });
+
+        btn.addEventListener('pointermove', (e) => {
+          if (!pointerStart || draggedAlready || isSolved) return;
+          const dx = e.clientX - pointerStart.x;
+          const dy = e.clientY - pointerStart.y;
+          if (Math.hypot(dx, dy) < 14) return;
+
+          const pos = board.indexOf(tileId);
+          if (!isMovablePos(pos)) return;
+
+          const row = Math.floor(pos / GRID_SIZE);
+          const col = pos % GRID_SIZE;
+          const emptyRow = Math.floor(emptyPos / GRID_SIZE);
+          const emptyCol = emptyPos % GRID_SIZE;
+
+          const dirX = Math.sign(emptyCol - col);
+          const dirY = Math.sign(emptyRow - row);
+
+          if ((dirX !== 0 && Math.sign(dx) === dirX && Math.abs(dx) > Math.abs(dy)) ||
+              (dirY !== 0 && Math.sign(dy) === dirY && Math.abs(dy) > Math.abs(dx))) {
+            draggedAlready = true;
+            pointerStart = null;
+            slideFromPosition(pos);
+          }
+        });
+
+        btn.addEventListener('pointerup', () => {
+          pointerStart = null;
+        });
+
+        btn.addEventListener('click', () => {
+          if (isSolved) return;
+          if (draggedAlready) {
+            draggedAlready = false;
+            return;
+          }
+          const pos = board.indexOf(tileId);
+          if (isMovablePos(pos)) {
+            slideFromPosition(pos);
+          }
+        });
+      }
+
+      function isMovablePos(pos) {
+        if (pos === emptyPos) return false;
+        const r1 = Math.floor(pos / GRID_SIZE);
+        const c1 = pos % GRID_SIZE;
+        const r2 = Math.floor(emptyPos / GRID_SIZE);
+        const c2 = emptyPos % GRID_SIZE;
+        return r1 === r2 || c1 === c2;
+      }
+
+      function getInlineChainPositions(pos) {
+        if (!isMovablePos(pos)) return [];
+        const r1 = Math.floor(pos / GRID_SIZE);
+        const c1 = pos % GRID_SIZE;
+        const r2 = Math.floor(emptyPos / GRID_SIZE);
+        const c2 = emptyPos % GRID_SIZE;
+
+        const stepRow = Math.sign(r1 - r2);
+        const stepCol = Math.sign(c1 - c2);
+
+        const chain = [];
+        let currR = r2 + stepRow;
+        let currC = c2 + stepCol;
+
+        while (true) {
+          const currPos = currR * GRID_SIZE + currC;
+          chain.push(currPos);
+          if (currPos === pos) break;
+          currR += stepRow;
+          currC += stepCol;
+        }
+        return chain; // Ordered from tile closest to emptyPos out to clicked pos
+      }
+
+      function highlightInlineChain(tileId, active) {
+        clearInlineChainHighlight();
+        if (!active || isSolved) return;
+        const pos = board.indexOf(tileId);
+        const chain = getInlineChainPositions(pos);
+        if (!chain.length) return;
+
+        const r1 = Math.floor(pos / GRID_SIZE);
+        const c1 = pos % GRID_SIZE;
+        const r2 = Math.floor(emptyPos / GRID_SIZE);
+        const c2 = emptyPos % GRID_SIZE;
+        const nudgeX = Math.sign(c2 - c1) * 2.5;
+        const nudgeY = Math.sign(r2 - r1) * 2.5;
+
+        chain.forEach((p) => {
+          const id = board[p];
+          const el = tileElements[id];
+          if (el) {
+            el.style.setProperty('--nudge-x', `${nudgeX}px`);
+            el.style.setProperty('--nudge-y', `${nudgeY}px`);
+            el.classList.add('is-hovered-line');
+          }
+        });
+      }
+
+      function clearInlineChainHighlight() {
+        for (let i = 0; i < EMPTY_ID; i++) {
+          tileElements[i].classList.remove('is-hovered-line', 'is-hinted');
+        }
+      }
+
+      /* ================= SLIDING MECHANICS & SOLUTION PATH TRACKING ================= */
+      function recordSingleStepOnSolutionPath(newEmptyPos, prevEmptyPos) {
+        // Check if this step matches the top of solutionPath
+        if (solutionPath.length > 0 && solutionPath[solutionPath.length - 1] === newEmptyPos) {
+          solutionPath.pop();
+        } else {
+          solutionPath.push(prevEmptyPos);
+        }
+
+        // Loop pruning: if we have visited this exact board state before, truncate cycle
+        const key = board.join(',');
+        if (boardHistoryMap.has(key)) {
+          const prevLen = boardHistoryMap.get(key);
+          if (prevLen < solutionPath.length) {
+            solutionPath.length = prevLen;
+          }
+        } else {
+          boardHistoryMap.set(key, solutionPath.length);
+        }
+      }
+
+      function slideFromPosition(pos, isUserMove = true) {
+        if (isSolved) return false;
+        const chain = getInlineChainPositions(pos);
+        if (!chain.length) return false;
+
+        clearInlineChainHighlight();
+
+        // Execute each single slide in the shove chain sequentially from emptyPos outward
+        chain.forEach((targetPos) => {
+          const prevEmpty = emptyPos;
+          const movingTileId = board[targetPos];
+          board[prevEmpty] = movingTileId;
+          board[targetPos] = EMPTY_ID;
+          emptyPos = targetPos;
+
+          if (isUserMove) {
+            recordSingleStepOnSolutionPath(targetPos, prevEmpty);
+          }
+        });
+
+        if (isUserMove) {
+          moveCount += 1;
+          if (!timerRunning) {
+            startTimer();
+          }
+          playTileClack(chain.length, board[chain[0]]);
+        }
+
+        renderBoardState();
+
+        if (isUserMove && checkIsSolved()) {
+          triggerEditionComplete();
+        }
+        return true;
+      }
+
+      function checkIsSolved() {
+        for (let i = 0; i < TOTAL_CELLS; i++) {
+          if (board[i] !== i) return false;
+        }
+        return true;
+      }
+
+      /* ================= RENDER & TELEMETRY ================= */
+      function renderBoardState() {
+        const emptyRow = Math.floor(emptyPos / GRID_SIZE);
+        const emptyCol = emptyPos % GRID_SIZE;
+
+        for (let pos = 0; pos < TOTAL_CELLS; pos++) {
+          const tileId = board[pos];
+          if (tileId === EMPTY_ID) continue;
+
+          const row = Math.floor(pos / GRID_SIZE);
+          const col = pos % GRID_SIZE;
+          const el = tileElements[tileId];
+
+          el.style.setProperty('--row', String(row));
+          el.style.setProperty('--col', String(col));
+
+          const movable = !isSolved && (row === emptyRow || col === emptyCol);
+          el.classList.toggle('is-movable', movable);
+          el.classList.toggle('is-home', pos === tileId);
+        }
+
+        moveCounterEl.textContent = String(moveCount).padStart(3, '0');
+      }
+
+      function formatTime(sec) {
+        const m = Math.floor(sec / 60);
+        const s = sec % 60;
+        return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+      }
+
+      function startTimer() {
+        if (timerRunning) return;
+        timerRunning = true;
+        clearInterval(timerInterval);
+        timerInterval = setInterval(() => {
+          elapsedSeconds += 1;
+          timeCounterEl.textContent = formatTime(elapsedSeconds);
+        }, 1000);
+      }
+
+      function stopTimer() {
+        timerRunning = false;
+        clearInterval(timerInterval);
+      }
+
+      function resetTelemetry() {
+        stopTimer();
+        moveCount = 0;
+        elapsedSeconds = 0;
+        moveCounterEl.textContent = '000';
+        timeCounterEl.textContent = '00:00';
+      }
+
+      /* ================= GUARANTEED-SOLVABLE SHUFFLE (LEGAL WALK) ================= */
+      function shuffleGuaranteedSolvable(walkSteps = 26) {
+        // Reset solved state classes
+        isSolved = false;
+        trayPedestal.classList.remove('is-solved', 'is-rising-16');
+        statusBadgeEl.textContent = 'IN PROGRESS';
+        statusBadgeEl.classList.remove('is-complete');
+        clearInlineChainHighlight();
+        resetTelemetry();
+
+        // Start from canonical solved state
+        board = Array.from({ length: TOTAL_CELLS }, (_, i) => i);
+        emptyPos = 15;
+        solutionPath = [];
+        boardHistoryMap.clear();
+        boardHistoryMap.set(board.join(','), 0);
+
+        let lastEmptyPos = -1;
+
+        for (let step = 0; step < walkSteps; step++) {
+          const r = Math.floor(emptyPos / GRID_SIZE);
+          const c = emptyPos % GRID_SIZE;
+          const neighbors = [];
+
+          if (r > 0) neighbors.push((r - 1) * GRID_SIZE + c);
+          if (r < GRID_SIZE - 1) neighbors.push((r + 1) * GRID_SIZE + c);
+          if (c > 0) neighbors.push(r * GRID_SIZE + (c - 1));
+          if (c < GRID_SIZE - 1) neighbors.push(r * GRID_SIZE + (c + 1));
+
+          // Filter out immediate backtrack AND states already visited so every step makes genuine progress
+          let candidates = neighbors.filter((n) => n !== lastEmptyPos);
+          const unvisitedCandidates = candidates.filter((n) => {
+            const testBoard = board.slice();
+            testBoard[emptyPos] = testBoard[n];
+            testBoard[n] = EMPTY_ID;
+            return !boardHistoryMap.has(testBoard.join(','));
+          });
+
+          if (unvisitedCandidates.length > 0) {
+            candidates = unvisitedCandidates;
+          }
+
+          const chosenPos = candidates[Math.floor(Math.random() * candidates.length)];
+          const prevEmpty = emptyPos;
+
+          board[prevEmpty] = board[chosenPos];
+          board[chosenPos] = EMPTY_ID;
+          emptyPos = chosenPos;
+          lastEmptyPos = prevEmpty;
+
+          recordSingleStepOnSolutionPath(chosenPos, prevEmpty);
+        }
+
+        // Safety check: ensure board is never accidentally already solved
+        if (checkIsSolved()) {
+          return shuffleGuaranteedSolvable(walkSteps);
+        }
+
+        playTileClack(2, 3);
+        renderBoardState();
+      }
+
+      /* ================= SIGNATURE MOMENT: EDITION COMPLETE ================= */
+      function triggerEditionComplete() {
+        isSolved = true;
+        stopTimer();
+        clearInlineChainHighlight();
+        setPeekMode(false);
+
+        statusBadgeEl.textContent = 'EDITION COMPLETE';
+        statusBadgeEl.classList.add('is-complete');
+
+        const artMeta = ARTWORKS[currentArtIndex];
+        plaqueArtTitleEl.textContent = artMeta.fullPlaque;
+        plaqueStatsEl.textContent = `SOLVED IN ${String(moveCount).padStart(3, '0')} MOVES • ${formatTime(elapsedSeconds)}`;
+
+        // Stage 1 (150ms): 16th corner tile gently rises from beneath to fill the void
+        setTimeout(() => {
+          if (!isSolved) return;
+          trayPedestal.classList.add('is-rising-16');
+          playEditionSolvedChord();
+        }, 150);
+
+        // Stage 2 (440ms): All inter-tile bevel gaps and shadows dissolve flat into a framed museum print
+        setTimeout(() => {
+          if (!isSolved) return;
+          trayPedestal.classList.add('is-solved');
+        }, 440);
+      }
+
+      /* ================= STEP HINT (ALONG GUARANTEED SOLUTION PATH) ================= */
+      function stepHintMove() {
+        if (isSolved) return;
+        if (solutionPath.length > 0) {
+          const nextPos = solutionPath[solutionPath.length - 1];
+          const tileId = board[nextPos];
+          const el = tileElements[tileId];
+          if (el) {
+            el.classList.add('is-hinted');
+          }
+          slideFromPosition(nextPos, true);
+        }
+      }
+
+      /* ================= ARTWORK SWITCHER ================= */
+      function selectArtwork(index) {
+        if (index < 0 || index >= ARTWORKS.length) return;
+        currentArtIndex = index;
+        const artId = ARTWORKS[index].id;
+
+        artTabs.forEach((tab, idx) => {
+          tab.setAttribute('aria-selected', idx === index ? 'true' : 'false');
+        });
+
+        for (let i = 0; i < TOTAL_CELLS; i++) {
+          if (tileUseElements[i]) {
+            tileUseElements[i].setAttribute('href', `#${artId}`);
+          }
+        }
+        peekArtUse.setAttribute('href', `#${artId}`);
+        plaqueArtTitleEl.textContent = ARTWORKS[index].fullPlaque;
+        playTileClack(1, index * 2);
+      }
+
+      /* ================= PEEK PRINT HOLD / TOGGLE ================= */
+      function setPeekMode(active) {
+        if (isSolved && active) return;
+        isPeeking = active;
+        peekOverlay.classList.toggle('is-active', active);
+        peekPrintBtn.classList.toggle('is-peeking', active);
+      }
+
+      /* ================= EVENT LISTENERS ================= */
+      shuffleBtn.addEventListener('click', () => {
+        shuffleGuaranteedSolvable(26);
+      });
+
+      plaqueNextBtn.addEventListener('click', () => {
+        shuffleGuaranteedSolvable(28);
+      });
+
+      toggleNumbersBtn.addEventListener('click', () => {
+        showNumbers = !showNumbers;
+        toggleNumbersBtn.setAttribute('aria-pressed', showNumbers ? 'true' : 'false');
+        tilesStage.classList.toggle('hide-numbers', !showNumbers);
+        playTileClack(1, 5);
+      });
+
+      hintStepBtn.addEventListener('click', () => {
+        stepHintMove();
+      });
+
+      // Hold-to-Preview Completed Print (supports hold AND quick tap toggle)
+      let peekHoldTimestamp = 0;
+      let peekLatched = false;
+
+      peekPrintBtn.addEventListener('pointerdown', (e) => {
+        if (e.button > 0 || isSolved) return;
+        peekHoldTimestamp = performance.now();
+        setPeekMode(true);
+      });
+
+      window.addEventListener('pointerup', () => {
+        if (!isPeeking) return;
+        const heldDuration = performance.now() - peekHoldTimestamp;
+        if (heldDuration < 220 && !peekLatched) {
+          // Quick tap latches preview until tapped again
+          peekLatched = true;
+        } else {
+          peekLatched = false;
+          setPeekMode(false);
+        }
+      });
+
+      peekPrintBtn.addEventListener('blur', () => {
+        peekLatched = false;
+        setPeekMode(false);
+      });
+
+      // Audio Toggle (Starts strictly OFF)
+      audioToggleBtn.addEventListener('click', () => {
+        soundEnabled = !soundEnabled;
+        audioToggleBtn.setAttribute('aria-pressed', soundEnabled ? 'true' : 'false');
+        audioBtnText.textContent = soundEnabled ? 'SOUND ON' : 'SOUND OFF';
+        if (soundEnabled) {
+          playTileClack(1, 4);
+        }
+      });
+
+      // Artwork Tabs
+      artTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const idx = Number(tab.dataset.artIndex);
+          selectArtwork(idx);
+        });
+      });
+
+      // Keyboard Controls (Arrow Keys, WASD, H for Hint, Space for Peek)
+      window.addEventListener('keydown', (e) => {
+        if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
+
+        const key = e.key;
+        const emptyRow = Math.floor(emptyPos / GRID_SIZE);
+        const emptyCol = emptyPos % GRID_SIZE;
+
+        let targetRow = -1;
+        let targetCol = -1;
+
+        if (key === 'ArrowUp' || key === 'w' || key === 'W') {
+          // Slide tile below the empty slot UP into the empty space
+          targetRow = e.shiftKey ? GRID_SIZE - 1 : emptyRow + 1;
+          targetCol = emptyCol;
+        } else if (key === 'ArrowDown' || key === 's' || key === 'S') {
+          // Slide tile above the empty slot DOWN into the empty space
+          targetRow = e.shiftKey ? 0 : emptyRow - 1;
+          targetCol = emptyCol;
+        } else if (key === 'ArrowLeft' || key === 'a' || key === 'A') {
+          // Slide tile to the right of the empty slot LEFT into the empty space
+          targetRow = emptyRow;
+          targetCol = e.shiftKey ? GRID_SIZE - 1 : emptyCol + 1;
+        } else if (key === 'ArrowRight' || key === 'd' || key === 'D') {
+          // Slide tile to the left of the empty slot RIGHT into the empty space
+          targetRow = emptyRow;
+          targetCol = e.shiftKey ? 0 : emptyCol - 1;
+        } else if (key === 'h' || key === 'H') {
+          e.preventDefault();
+          stepHintMove();
+          return;
+        } else if (key === 'r' || key === 'R') {
+          e.preventDefault();
+          shuffleGuaranteedSolvable(26);
+          return;
+        }
+
+        if (targetRow >= 0 && targetRow < GRID_SIZE && targetCol >= 0 && targetCol < GRID_SIZE) {
+          e.preventDefault();
+          const targetPos = targetRow * GRID_SIZE + targetCol;
+          if (targetPos !== emptyPos) {
+            slideFromPosition(targetPos, true);
+          }
+        }
+      });
+
+      /* ================= BOOTSTRAP ================= */
+      buildBoardDOM();
+      shuffleGuaranteedSolvable(24);
+    })();
+  </script>
+</body>
+</html>

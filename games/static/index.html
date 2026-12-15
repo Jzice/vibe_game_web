@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Static: a crime caper on Brine Key where the city talks back." />
+    <title>Static</title>
+  </head>
+  <body>
+    <main>
+      <canvas id="game" aria-label="Static game view"></canvas>
+      <section id="hud" aria-live="off" aria-label="Night status">
+        <span data-hud="night"></span>
+        <span data-hud="clock"></span>
+        <span data-hud="money"></span>
+        <span data-hud="debt"></span>
+        <span data-hud="speed"></span>
+        <span data-hud="seen" role="status" hidden>
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z" fill="none" stroke="currentColor" stroke-width="2" />
+            <circle cx="12" cy="12" r="3.5" fill="currentColor" />
+          </svg>
+          Seen
+        </span>
+      </section>
+      <section id="heat" aria-label="Heat" data-tone="cold">
+        <div class="chevrons" aria-hidden="true">
+          <svg viewBox="0 0 20 16"><path d="M2 14 L10 3 L18 14 Z" /></svg>
+          <svg viewBox="0 0 20 16"><path d="M2 14 L10 3 L18 14 Z" /></svg>
+          <svg viewBox="0 0 20 16"><path d="M2 14 L10 3 L18 14 Z" /></svg>
+          <svg viewBox="0 0 20 16"><path d="M2 14 L10 3 L18 14 Z" /></svg>
+          <svg viewBox="0 0 20 16"><path d="M2 14 L10 3 L18 14 Z" /></svg>
+        </div>
+        <span data-hud="heat-label" aria-live="polite"></span>
+        <div class="boxed" data-hud="boxed" hidden><span>Boxed in</span><i></i></div>
+      </section>
+      <section id="location" aria-label="Location">
+        <canvas id="minimap" width="200" height="200" aria-label="Minimap"></canvas>
+        <span data-hud="district" aria-live="polite"></span>
+        <span class="hint">M · map</span>
+      </section>
+      <section id="job" aria-label="Job" hidden>
+        <span data-hud="job-title"></span>
+        <span data-hud="job-objective" aria-live="polite"></span>
+        <i data-hud="job-progress" hidden></i>
+      </section>
+      <p id="job-result" data-hud="job-result" role="status" hidden></p>
+      <p id="prompt" data-hud="prompt" aria-live="polite" hidden></p>
+      <aside id="undertow" aria-label="The Undertow" hidden>
+        <p class="station">The Undertow · KBRN 66.6 <span class="badge" data-undertow="live"></span></p>
+        <p class="line" data-undertow="line" hidden><b data-undertow="speaker">Dex Marlow</b> <span data-undertow="text"></span></p>
+        <p class="playing" data-undertow="playing" hidden></p>
+      </aside>
+      <!-- Always in the page, so screen readers announce each line as it is written. -->
+      <p class="sr-only" data-undertow="announce" aria-live="polite"></p>
+      <canvas id="full-map" aria-label="Map of Brine Key" hidden></canvas>
+      <section id="title" class="screen" role="dialog" aria-modal="true" aria-labelledby="title-heading" hidden>
+        <div class="card">
+          <p class="kicker">Brine Key · KBRN 66.6</p>
+          <h1 id="title-heading">Static</h1>
+          <p class="lede">Five Nights to pay off The Debt. The city is listening.</p>
+          <p class="save-line" data-title="save"></p>
+          <div class="actions">
+            <button type="button" data-title="continue">Continue</button>
+            <button type="button" data-title="new">New game</button>
+            <button type="button" class="quiet" data-title="reset">Reset save</button>
+            <button type="button" class="quiet" data-title="settings">Settings</button>
+          </div>
+          <div class="toggles" role="group" aria-label="The Undertow">
+            <button type="button" class="toggle" data-title="broadcasts" aria-pressed="true">Broadcasts</button>
+            <button type="button" class="toggle" data-title="music" aria-pressed="true">Music</button>
+          </div>
+        </div>
+      </section>
+      <section id="pause" class="screen" role="dialog" aria-modal="true" aria-labelledby="pause-heading" aria-describedby="pause-reason" hidden>
+        <div class="card">
+          <p class="kicker">KBRN 66.6 · standing by</p>
+          <h2 id="pause-heading">Paused</h2>
+          <p class="lede" id="pause-reason" data-pause="reason"></p>
+          <div class="actions">
+            <button type="button" data-pause="resume">Resume</button>
+            <button type="button" class="quiet" data-pause="settings">Settings</button>
+            <button type="button" class="quiet" data-pause="quit">Quit to title</button>
+          </div>
+        </div>
+      </section>
+      <section id="settings" class="screen" role="dialog" aria-modal="true" aria-labelledby="settings-heading" hidden>
+        <div class="card settings">
+          <p class="kicker">Static</p>
+          <h2 id="settings-heading">Settings</h2>
+          <fieldset data-settings="sound"><legend>Sound</legend></fieldset>
+          <fieldset data-settings="graphics"><legend>Graphics</legend></fieldset>
+          <section class="controls" aria-labelledby="controls-heading">
+            <h3 id="controls-heading">Controls</h3>
+            <div class="table-wrap">
+              <table data-settings="controls">
+                <thead><tr><th scope="col">Action</th><th scope="col" colspan="2">Keyboard</th><th scope="col">Gamepad</th></tr></thead>
+                <tbody></tbody>
+              </table>
+            </div>
+            <p class="hint" data-settings="capture" aria-live="assertive"></p>
+          </section>
+          <div class="actions">
+            <button type="button" data-settings="done">Done</button>
+            <button type="button" class="quiet" data-settings="reset">Reset controls</button>
+          </div>
+        </div>
+      </section>
+      <section id="intro" class="screen" role="dialog" aria-modal="true" aria-labelledby="intro-heading" aria-describedby="intro-lines" hidden>
+        <div class="card news">
+          <p class="kicker">Brine Key · KBRN 66.6</p>
+          <h2 id="intro-heading">Five Nights</h2>
+          <ol id="intro-lines" class="lines" data-intro="lines" aria-live="polite"></ol>
+          <div class="actions">
+            <button type="button" data-intro="next">Next</button>
+            <button type="button" class="quiet" data-intro="skip">Skip</button>
+          </div>
+        </div>
+      </section>
+      <section id="news" class="screen" role="dialog" aria-modal="true" aria-labelledby="news-heading" aria-describedby="news-lines" hidden>
+        <div class="card news">
+          <p class="kicker"><span data-news="kicker"></span> <span class="badge" data-news="badge"></span></p>
+          <h2 id="news-heading">Dawn News</h2>
+          <ol id="news-lines" class="lines" data-news="lines" aria-live="polite"></ol>
+          <div class="actions"><button type="button" data-news="next">Next</button></div>
+        </div>
+      </section>
+      <section id="summary" class="screen" role="dialog" aria-modal="true" aria-labelledby="summary-heading" hidden>
+        <div class="card">
+          <p class="kicker" data-summary="kicker"></p>
+          <h2 id="summary-heading">Dawn on Brine Key</h2>
+          <dl data-summary="rows"></dl>
+          <p class="save-line" data-summary="debt"></p>
+          <div class="actions">
+            <button type="button" data-summary="repay">Repay</button>
+            <button type="button" class="quiet" data-summary="engine">Tuned engine</button>
+            <button type="button" class="quiet" data-summary="armour">Reinforced frame</button>
+            <button type="button" data-summary="next">Next Night</button>
+          </div>
+        </div>
+      </section>
+      <section id="ending" class="screen" role="dialog" aria-modal="true" aria-labelledby="ending-heading" hidden>
+        <div class="card">
+          <p class="kicker" data-ending="kicker"></p>
+          <h2 id="ending-heading" data-ending="heading"></h2>
+          <p class="lede" data-ending="text"></p>
+          <ol class="lines" data-ending="bulletin" aria-live="polite"></ol>
+          <div class="actions"><button type="button" data-ending="go"></button></div>
+        </div>
+      </section>
+      <p id="fatal" role="alert" hidden></p>
+    </main>
+    <script type="module" src="./_offline-stub.js"></script>
+  </body>
+</html>

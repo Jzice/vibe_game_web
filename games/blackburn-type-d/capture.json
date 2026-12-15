@@ -1,0 +1,18 @@
+{
+  "url": "https://blackburn-flight.pages.dev/",
+  "final_url": "https://blackburn-flight.pages.dev/",
+  "slug": "blackburn-type-d",
+  "title": "Blackburn Type D",
+  "captured_at": "2026-12-13T14:17:54.180686+00:00",
+  "assets": {
+    "https://blackburn-flight.pages.dev/": {
+      "path": "outputs/Blackburn-Flight.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 6080375,
+      "status": 200
+    }
+  },
+  "entry": "outputs/Blackburn-Flight.html",
+  "source_repo": "Dun4ev/blackburn-flight",
+  "source_method": "repo-fallback"
+}

@@ -1,0 +1,66 @@
+{
+  "url": "https://fanhhh1103.github.io/star-cat-skatepark/",
+  "final_url": "https://fanhhh1103.github.io/star-cat-skatepark/",
+  "slug": "star-cat-skatepark",
+  "title": "STAR-CAT SKATEPARK · 星猫云端滑板乐园",
+  "description": "",
+  "captured_at": "2026-12-10T06:18:07.214996+00:00",
+  "assets": {
+    "https://fanhhh1103.github.io/star-cat-skatepark/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 5872,
+      "status": 200
+    },
+    "https://fanhhh1103.github.io/star-cat-skatepark/assets/index-FTJzEt5X.css": {
+      "path": "assets/index-FTJzEt5X.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 8174,
+      "status": 200
+    },
+    "https://fanhhh1103.github.io/star-cat-skatepark/assets/index-BO_88Kae.js": {
+      "path": "assets/index-BO_88Kae.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 760885,
+      "status": 200
+    },
+    "https://fanhhh1103.github.io/star-cat-skatepark/assets/posters/grok.jpg": {
+      "path": "assets/posters/grok.jpg",
+      "content_type": "image/jpeg",
+      "size": 515274,
+      "status": 200
+    },
+    "https://fanhhh1103.github.io/star-cat-skatepark/assets/posters/claude.jpg": {
+      "path": "assets/posters/claude.jpg",
+      "content_type": "image/jpeg",
+      "size": 507534,
+      "status": 200
+    },
+    "https://fanhhh1103.github.io/star-cat-skatepark/assets/posters/gemini.jpg": {
+      "path": "assets/posters/gemini.jpg",
+      "content_type": "image/jpeg",
+      "size": 484877,
+      "status": 200
+    },
+    "https://fanhhh1103.github.io/star-cat-skatepark/assets/posters/deepseek.jpg": {
+      "path": "assets/posters/deepseek.jpg",
+      "content_type": "image/jpeg",
+      "size": 457254,
+      "status": 200
+    },
+    "https://fanhhh1103.github.io/star-cat-skatepark/assets/posters/chatgpt.jpg": {
+      "path": "assets/posters/chatgpt.jpg",
+      "content_type": "image/jpeg",
+      "size": 484921,
+      "status": 200
+    },
+    "https://fanhhh1103.github.io/star-cat-skatepark/assets/hakimi.glb": {
+      "path": "assets/hakimi.glb",
+      "content_type": "model/gltf-binary",
+      "size": 1946568,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

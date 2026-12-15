@@ -1,0 +1,1990 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HEX // Piet Hein — John Nash, 1942</title>
+<style>
+  :root {
+    --linen: #F4EFE6;
+    --linen-deep: #EAE2D3;
+    --limestone: #E0D8C8;
+    --bevel: #C5BAA6;
+    --bevel-dark: #A99D87;
+    --crimson: #C93B2B;
+    --crimson-deep: #8F2418;
+    --crimson-soft: rgba(201, 59, 43, 0.14);
+    --indigo: #264D8A;
+    --indigo-deep: #17325C;
+    --indigo-soft: rgba(38, 77, 138, 0.14);
+    --gold: #E8B838;
+    --gold-bright: #FFE285;
+    --walnut: #5A5348;
+    --walnut-dark: #3B352D;
+    --walnut-light: #766D5F;
+    --ink: #2C2721;
+    --ink-muted: #6C6356;
+    --serif: Georgia, Palatino, "Palatino Linotype", "Book Antiqua", "Times New Roman", serif;
+    --mono: Menlo, Consolas, "SFMono-Regular", "Courier New", monospace;
+    --ease-spring: cubic-bezier(0.22, 1.28, 0.36, 1);
+    --ease-smooth: cubic-bezier(0.25, 0.9, 0.3, 1);
+  }
+
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    background-color: var(--linen);
+    color: var(--ink);
+    font-family: var(--serif);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: clamp(14px, 2.5vw, 28px) clamp(10px, 2.2vw, 24px);
+    background-image:
+      radial-gradient(ellipse 90% 75% at 50% 38%, rgba(255, 253, 248, 0.72) 0%, rgba(244, 239, 230, 0) 64%),
+      radial-gradient(ellipse 110% 95% at 50% 50%, rgba(90, 83, 72, 0) 58%, rgba(90, 83, 72, 0.12) 100%),
+      repeating-linear-gradient(0deg, rgba(90, 83, 72, 0.018) 0px, rgba(90, 83, 72, 0.018) 1px, transparent 1px, transparent 4px),
+      repeating-linear-gradient(90deg, rgba(90, 83, 72, 0.016) 0px, rgba(90, 83, 72, 0.016) 1px, transparent 1px, transparent 4px);
+  }
+
+  .parlor-shell {
+    width: 100%;
+    max-width: 1080px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(10px, 1.6vw, 18px);
+  }
+
+  /* Header & Editorial Masthead */
+  .masthead {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+  }
+
+  .title-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+  }
+
+  .brand-title {
+    margin: 0;
+    font-size: clamp(1.15rem, 2.3vw, 1.65rem);
+    font-weight: 400;
+    letter-spacing: 0.18em;
+    color: var(--walnut-dark);
+    text-transform: uppercase;
+  }
+
+  .brand-divider {
+    color: var(--bevel-dark);
+    font-family: var(--mono);
+    font-size: 0.9em;
+    user-select: none;
+  }
+
+  .brand-subtitle {
+    font-size: clamp(0.76rem, 1.3vw, 0.92rem);
+    letter-spacing: 0.16em;
+    color: var(--ink-muted);
+    text-transform: uppercase;
+  }
+
+  /* Status Plaque */
+  .status-strip {
+    width: 100%;
+    max-width: 860px;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 10px 14px;
+    padding: 9px 16px;
+    background: linear-gradient(180deg, rgba(255, 252, 246, 0.84) 0%, rgba(235, 227, 213, 0.72) 100%);
+    border: 1px solid var(--bevel);
+    border-radius: 4px;
+    box-shadow:
+      0 1px 0 rgba(255, 255, 255, 0.8) inset,
+      0 4px 14px rgba(59, 53, 45, 0.06);
+  }
+
+  .faction-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--mono);
+    font-size: clamp(0.66rem, 1.05vw, 0.76rem);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    transition: color 0.25s ease, opacity 0.25s ease;
+  }
+
+  .faction-pill.right {
+    justify-content: flex-end;
+    text-align: right;
+  }
+
+  .faction-pill.active {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .stone-pip {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.28), inset 1.5px 1.5px 2px rgba(255, 255, 255, 0.45);
+  }
+
+  .stone-pip.crimson {
+    background: radial-gradient(circle at 35% 32%, #E55C4C 0%, var(--crimson) 55%, var(--crimson-deep) 100%);
+  }
+
+  .stone-pip.indigo {
+    background: radial-gradient(circle at 35% 32%, #4A7AC2 0%, var(--indigo) 55%, var(--indigo-deep) 100%);
+  }
+
+  .status-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    text-align: center;
+  }
+
+  .status-banner {
+    font-family: var(--serif);
+    font-size: clamp(0.78rem, 1.3vw, 0.96rem);
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+    color: var(--walnut-dark);
+    transition: color 0.3s ease;
+  }
+
+  .status-banner.crimson-turn {
+    color: var(--crimson-deep);
+  }
+
+  .status-banner.indigo-turn {
+    color: var(--indigo-deep);
+  }
+
+  .status-banner.victory {
+    color: #8A6412;
+    font-weight: 600;
+  }
+
+  .status-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: var(--mono);
+    font-size: 0.69rem;
+    letter-spacing: 0.08em;
+    color: var(--ink-muted);
+    text-transform: uppercase;
+  }
+
+  /* Board Stage */
+  .board-frame {
+    position: relative;
+    width: 100%;
+    max-width: 960px;
+    padding: clamp(8px, 1.4vw, 16px);
+    background: linear-gradient(155deg, #686054 0%, var(--walnut) 42%, #474138 100%);
+    border-radius: 10px;
+    box-shadow:
+      0 18px 40px rgba(45, 39, 32, 0.22),
+      0 4px 10px rgba(45, 39, 32, 0.14),
+      inset 0 1px 0 rgba(255, 248, 236, 0.24),
+      inset 0 -2px 4px rgba(24, 20, 16, 0.42);
+  }
+
+  .board-inlay {
+    position: relative;
+    width: 100%;
+    background: linear-gradient(165deg, #ECE4D6 0%, #DFD6C5 52%, #D4C9B5 100%);
+    border-radius: 5px;
+    border: 1px solid rgba(255, 248, 235, 0.38);
+    box-shadow:
+      inset 0 2px 8px rgba(59, 53, 45, 0.22),
+      inset 0 -1px 2px rgba(255, 255, 255, 0.45);
+    overflow: hidden;
+  }
+
+  #hex-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+
+  /* SVG Interactive Hexes & Stones */
+  .hex-cell {
+    cursor: pointer;
+    outline: none;
+  }
+
+  .hex-cell.occupied,
+  .board-locked .hex-cell {
+    cursor: default;
+  }
+
+  .hex-cell .hex-face {
+    transition: fill 0.18s ease, filter 0.18s ease;
+  }
+
+  .hex-cell:not(.occupied):hover .hex-face,
+  .hex-cell:not(.occupied):focus-visible .hex-face {
+    fill: url(#limestoneHover);
+  }
+
+  .hex-cell:focus-visible .hex-focus-ring {
+    opacity: 1;
+  }
+
+  .hex-focus-ring {
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.16s ease;
+  }
+
+  .stone-preview {
+    opacity: 0;
+    transform-box: fill-box;
+    transform-origin: center;
+    transform: translateY(-2.5px) scale(0.92);
+    transition: opacity 0.18s ease, transform 0.22s var(--ease-smooth);
+    pointer-events: none;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .hex-cell:not(.occupied):hover .stone-preview,
+    .hex-cell:not(.occupied):focus-visible .stone-preview {
+      opacity: 0.44;
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  .board-locked .hex-cell .stone-preview {
+    opacity: 0 !important;
+  }
+
+  .stone-group {
+    pointer-events: none;
+    transform-box: fill-box;
+    transform-origin: center;
+    transition: opacity 0.55s ease, filter 0.55s ease;
+  }
+
+  .stone-group.dropping {
+    animation: stoneDrop 320ms var(--ease-spring) forwards;
+  }
+
+  .stone-group.dimmed {
+    opacity: 0.32;
+    filter: saturate(0.45);
+  }
+
+  .stone-group.winning {
+    opacity: 1;
+  }
+
+  @keyframes stoneDrop {
+    0% {
+      opacity: 0;
+      transform: translateY(-7px) scale(0.76);
+    }
+    65% {
+      opacity: 1;
+      transform: translateY(0.8px) scale(1.045);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  .last-move-ring {
+    pointer-events: none;
+    transition: opacity 0.35s ease;
+  }
+
+  .coord-label {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    fill: var(--walnut-dark);
+    pointer-events: none;
+    text-anchor: middle;
+    dominant-baseline: central;
+    opacity: 0.85;
+  }
+
+  /* Control Bar */
+  .control-bar {
+    width: 100%;
+    max-width: 860px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px 10px;
+    padding: 10px 12px;
+    background: linear-gradient(180deg, rgba(255, 252, 246, 0.82) 0%, rgba(235, 227, 213, 0.72) 100%);
+    border: 1px solid var(--bevel);
+    border-radius: 4px;
+    box-shadow:
+      0 1px 0 rgba(255, 255, 255, 0.78) inset,
+      0 4px 14px rgba(59, 53, 45, 0.06);
+  }
+
+  .segmented {
+    display: inline-flex;
+    background: rgba(197, 186, 166, 0.35);
+    border: 1px solid var(--bevel);
+    border-radius: 3px;
+    padding: 2px;
+    gap: 2px;
+  }
+
+  .btn {
+    appearance: none;
+    border: 1px solid var(--bevel);
+    background: linear-gradient(180deg, #FBF8F2 0%, #EDE5D7 100%);
+    color: var(--walnut-dark);
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    padding: 7px 12px;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.12s ease, box-shadow 0.16s ease;
+    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.75) inset, 0 1px 2px rgba(59, 53, 45, 0.07);
+    white-space: nowrap;
+  }
+
+  .btn:hover:not(:disabled) {
+    background: linear-gradient(180deg, #FFFFFF 0%, #F2EBDF 100%);
+    border-color: var(--walnut-light);
+    color: var(--ink);
+  }
+
+  .btn:active:not(:disabled) {
+    transform: translateY(1px);
+  }
+
+  .btn:focus-visible {
+    outline: 2px solid var(--walnut-dark);
+    outline-offset: 2px;
+  }
+
+  .btn:disabled {
+    opacity: 0.44;
+    cursor: not-allowed;
+    box-shadow: none;
+  }
+
+  .segmented .btn {
+    border-color: transparent;
+    background: transparent;
+    box-shadow: none;
+    padding: 5px 10px;
+    color: var(--ink-muted);
+  }
+
+  .segmented .btn:hover:not(:disabled) {
+    color: var(--ink);
+    background: rgba(255, 255, 255, 0.45);
+  }
+
+  .segmented .btn.active {
+    background: var(--walnut);
+    color: #FBF8F2;
+    box-shadow: 0 1px 3px rgba(45, 39, 32, 0.22);
+  }
+
+  .btn-swap-highlight {
+    border-color: var(--gold);
+    background: linear-gradient(180deg, #FFF7DF 0%, #F2DFA7 100%);
+    color: #6B4D0B;
+    font-weight: 600;
+  }
+
+  .btn-swap-highlight:hover:not(:disabled) {
+    background: linear-gradient(180deg, #FFFBF0 0%, #F6E6B8 100%);
+    border-color: #C79A22;
+    color: #533B06;
+  }
+
+  .btn-toggle-on {
+    border-color: var(--walnut);
+    background: var(--walnut);
+    color: #FBF8F2;
+  }
+
+  .btn-toggle-on:hover:not(:disabled) {
+    background: var(--walnut-dark);
+    color: #FFFFFF;
+    border-color: var(--walnut-dark);
+  }
+
+  .control-sep {
+    width: 1px;
+    height: 20px;
+    background: var(--bevel);
+    margin: 0 2px;
+  }
+
+  /* Rule Brief Drawer */
+  .rule-brief {
+    width: 100%;
+    max-width: 860px;
+    overflow: hidden;
+    max-height: 0;
+    opacity: 0;
+    transition: max-height 0.35s var(--ease-smooth), opacity 0.28s ease;
+  }
+
+  .rule-brief.open {
+    max-height: 420px;
+    opacity: 1;
+  }
+
+  .rule-brief-inner {
+    margin-top: 2px;
+    padding: 16px 20px;
+    background: linear-gradient(180deg, rgba(252, 249, 242, 0.94) 0%, rgba(240, 233, 221, 0.9) 100%);
+    border: 1px solid var(--bevel);
+    border-radius: 4px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    color: var(--ink);
+    font-size: 0.85rem;
+    line-height: 1.52;
+  }
+
+  .rule-col h3 {
+    margin: 0 0 6px 0;
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--walnut);
+    border-bottom: 1px solid var(--bevel);
+    padding-bottom: 4px;
+  }
+
+  .rule-col p {
+    margin: 0;
+    color: #463F36;
+  }
+
+  .rule-col strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  /* Responsive Refinements */
+  @media (max-width: 720px) {
+    .status-strip {
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: auto auto;
+      padding: 8px 12px;
+      gap: 6px 8px;
+    }
+
+    .status-center {
+      grid-column: 1 / -1;
+      grid-row: 1;
+      padding-bottom: 4px;
+      border-bottom: 1px solid rgba(197, 186, 166, 0.55);
+    }
+
+    .faction-pill {
+      grid-row: 2;
+      font-size: 0.64rem;
+    }
+
+    .control-sep {
+      display: none;
+    }
+
+    .rule-brief-inner {
+      grid-template-columns: 1fr;
+      gap: 12px;
+      padding: 14px 16px;
+    }
+
+    .rule-brief.open {
+      max-height: 620px;
+    }
+  }
+
+  @media (max-width: 440px) {
+    .btn {
+      padding: 6px 9px;
+      font-size: 0.66rem;
+    }
+    .segmented .btn {
+      padding: 5px 8px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .stone-group.dropping {
+      animation: none;
+    }
+    .stone-preview,
+    .stone-group,
+    .rule-brief,
+    .btn {
+      transition: none !important;
+    }
+  }
+</style>
+</head>
+<body>
+<main class="parlor-shell" aria-label="Hex 9x9 Connection Strategy Game">
+  <header class="masthead">
+    <div class="title-row">
+      <h1 class="brand-title">HEX <span class="brand-divider">//</span> PIET HEIN — JOHN NASH, 1942</h1>
+      <span class="brand-subtitle">9&times;9 Connection Game</span>
+    </div>
+
+    <section class="status-strip" aria-live="polite">
+      <div id="pill-crimson" class="faction-pill active">
+        <span class="stone-pip crimson" aria-hidden="true"></span>
+        <span>Crimson: West &harr; East</span>
+      </div>
+
+      <div class="status-center">
+        <div id="status-banner" class="status-banner crimson-turn">Crimson to Move — Connect Left to Right</div>
+        <div class="status-meta">
+          <span id="move-counter">Move 0</span>
+          <span aria-hidden="true">&middot;</span>
+          <span id="last-coord">Opening</span>
+        </div>
+      </div>
+
+      <div id="pill-indigo" class="faction-pill right">
+        <span>Indigo: North &harr; South</span>
+        <span class="stone-pip indigo" aria-hidden="true"></span>
+      </div>
+    </section>
+  </header>
+
+  <section class="board-frame" aria-label="9 by 9 Carved Limestone Hex Board">
+    <div class="board-inlay">
+      <svg id="hex-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 540" role="img" aria-label="9 by 9 Hex board">
+        <defs>
+          <!-- Limestone & Carved Bevel Gradients -->
+          <linearGradient id="limestoneFace" x1="15%" y1="10%" x2="85%" y2="90%">
+            <stop offset="0%" stop-color="#EAE3D5"/>
+            <stop offset="52%" stop-color="#E0D8C8"/>
+            <stop offset="100%" stop-color="#D4CAB7"/>
+          </linearGradient>
+          <linearGradient id="limestoneHover" x1="15%" y1="10%" x2="85%" y2="90%">
+            <stop offset="0%" stop-color="#F2ECE0"/>
+            <stop offset="55%" stop-color="#E7DFCF"/>
+            <stop offset="100%" stop-color="#DBD1BE"/>
+          </linearGradient>
+          <linearGradient id="limestoneWin" x1="10%" y1="10%" x2="90%" y2="90%">
+            <stop offset="0%" stop-color="#F8ECC4"/>
+            <stop offset="55%" stop-color="#EAD28B"/>
+            <stop offset="100%" stop-color="#D9B65B"/>
+          </linearGradient>
+          <linearGradient id="hexRecess" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#AFA38D"/>
+            <stop offset="50%" stop-color="#C5BAA6"/>
+            <stop offset="100%" stop-color="#EFE8DB"/>
+          </linearGradient>
+
+          <!-- Perimeter Rail Gradients -->
+          <linearGradient id="railCrimson" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#DC5040"/>
+            <stop offset="50%" stop-color="#C93B2B"/>
+            <stop offset="100%" stop-color="#9A261A"/>
+          </linearGradient>
+          <linearGradient id="railIndigo" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#3A66AB"/>
+            <stop offset="50%" stop-color="#264D8A"/>
+            <stop offset="100%" stop-color="#1A3664"/>
+          </linearGradient>
+          <linearGradient id="brassPin" x1="20%" y1="15%" x2="85%" y2="85%">
+            <stop offset="0%" stop-color="#F4DC96"/>
+            <stop offset="50%" stop-color="#C9A246"/>
+            <stop offset="100%" stop-color="#7B5E1E"/>
+          </linearGradient>
+
+          <!-- Lacquered Stone Gradients -->
+          <radialGradient id="stoneCrimson" cx="34%" cy="30%" r="68%" fx="30%" fy="26%">
+            <stop offset="0%" stop-color="#F06B5A"/>
+            <stop offset="28%" stop-color="#D54434"/>
+            <stop offset="68%" stop-color="#B52E20"/>
+            <stop offset="100%" stop-color="#7A1B11"/>
+          </radialGradient>
+          <radialGradient id="stoneIndigo" cx="34%" cy="30%" r="68%" fx="30%" fy="26%">
+            <stop offset="0%" stop-color="#5B8AD1"/>
+            <stop offset="28%" stop-color="#2F5B9E"/>
+            <stop offset="68%" stop-color="#1E4178"/>
+            <stop offset="100%" stop-color="#10254A"/>
+          </radialGradient>
+          <radialGradient id="stoneSheen" cx="32%" cy="24%" r="44%">
+            <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.58"/>
+            <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+            <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="goldWaveGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#FFF2B8" stop-opacity="0.95"/>
+            <stop offset="52%" stop-color="#E8B838" stop-opacity="0.65"/>
+            <stop offset="100%" stop-color="#E8B838" stop-opacity="0"/>
+          </radialGradient>
+
+          <!-- Subtle Soft Shadows -->
+          <filter id="stoneShadow" x="-30%" y="-30%" width="160%" height="165%">
+            <feDropShadow dx="1.2" dy="2.6" stdDeviation="2.1" flood-color="#2B231B" flood-opacity="0.38"/>
+          </filter>
+          <filter id="railShadow" x="-10%" y="-10%" width="120%" height="125%">
+            <feDropShadow dx="0" dy="2" stdDeviation="2.4" flood-color="#3B352D" flood-opacity="0.22"/>
+          </filter>
+          <filter id="goldBloom" x="-45%" y="-45%" width="190%" height="190%">
+            <feGaussianBlur stdDeviation="4.5" result="blur"/>
+            <feMerge>
+              <feMergeNode in="blur"/>
+              <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+          </filter>
+        </defs>
+
+        <!-- Layers populated cleanly by script -->
+        <g id="layer-backdrop"></g>
+        <g id="layer-rails" filter="url(#railShadow)"></g>
+        <g id="layer-hexes"></g>
+        <g id="layer-bridge"></g>
+        <g id="layer-stones"></g>
+        <g id="layer-wave"></g>
+        <g id="layer-coords"></g>
+      </svg>
+    </div>
+  </section>
+
+  <nav class="control-bar" aria-label="Game Controls">
+    <div class="segmented" role="group" aria-label="AI Difficulty">
+      <button type="button" id="btn-diff-casual" class="btn" aria-pressed="false">Casual</button>
+      <button type="button" id="btn-diff-tactical" class="btn active" aria-pressed="true">Tactical AI</button>
+    </div>
+
+    <span class="control-sep" aria-hidden="true"></span>
+
+    <button type="button" id="btn-swap" class="btn">Swap Rule / Play as Indigo</button>
+    <button type="button" id="btn-undo" class="btn" disabled>Undo Move</button>
+    <button type="button" id="btn-new" class="btn">New Match</button>
+
+    <span class="control-sep" aria-hidden="true"></span>
+
+    <button type="button" id="btn-rules" class="btn" aria-expanded="false" aria-controls="rule-brief">Rule Brief</button>
+    <button type="button" id="btn-sound" class="btn" aria-pressed="false">Sound: Off</button>
+  </nav>
+
+  <section id="rule-brief" class="rule-brief" aria-hidden="true">
+    <div class="rule-brief-inner">
+      <div class="rule-col">
+        <h3>Objective &amp; No Draws</h3>
+        <p><strong>Crimson</strong> connects the West &amp; East rails; <strong>Indigo</strong> connects the North &amp; South rails. By the Hex Theorem (Nash, 1947), a filled board always yields exactly one unbroken bridge — ties are mathematically impossible.</p>
+      </div>
+      <div class="rule-col">
+        <h3>The Swap (Pie) Rule</h3>
+        <p>Because the first stone confers a proven advantage, the second player may invoke the <strong>Swap Rule</strong> immediately after Move 1 to claim Crimson&rsquo;s opening side. Before Move 1, toggle sides to play as Indigo.</p>
+      </div>
+      <div class="rule-col">
+        <h3>Two-Bridge Tactics</h3>
+        <p>Two friendly stones spaced a hex-jump apart share two empty <em>carrier</em> tiles. If your opponent intrudes on one carrier, reply on the other to seal an unbreakable virtual bridge. The Tactical AI evaluates these bridge paths.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+(() => {
+  'use strict';
+
+  const SIZE = 9;
+  const EMPTY = 0;
+  const CRIMSON = 1; // West (c=0) <-> East (c=8)
+  const INDIGO = 2;  // North (r=0) <-> South (r=8)
+  const COLS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I'];
+  const SVG_NS = 'http://www.w3.org/2000/svg';
+
+  const DIRS = [
+    [0, -1], [0, 1],
+    [-1, 0], [-1, 1],
+    [1, -1], [1, 0]
+  ];
+
+  // Virtual two-bridge offsets: [dr, dc, c1dr, c1dc, c2dr, c2dc]
+  const BRIDGES = [
+    [-1,  2, -1,  1,  0,  1],
+    [ 1,  1,  0,  1,  1,  0],
+    [ 2, -1,  1,  0,  1, -1],
+    [ 1, -2,  1, -1,  0, -1],
+    [-1, -1,  0, -1, -1,  0],
+    [-2,  1, -1,  0, -1,  1]
+  ];
+
+  const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let prefersReducedMotion = reducedMotionQuery.matches;
+  if (reducedMotionQuery.addEventListener) {
+    reducedMotionQuery.addEventListener('change', (e) => { prefersReducedMotion = e.matches; });
+  }
+
+  // Geometry constants for 9x9 pointy-top hex rhombus inside 880x540 viewBox
+  const R = 28.5;
+  const DX = Math.sqrt(3) * R;
+  const DY = 1.5 * R;
+  // Center board cleanly: x spans 0..12*DX, y spans 0..8*DY
+  const ORIGIN_X = (880 - 12 * DX) / 2;
+  const ORIGIN_Y = (540 - 8 * DY) / 2;
+
+  function hexCenter(r, c) {
+    return {
+      x: ORIGIN_X + (c + r * 0.5) * DX,
+      y: ORIGIN_Y + r * DY
+    };
+  }
+
+  function hexPoints(cx, cy, radius) {
+    const pts = [];
+    for (let i = 0; i < 6; i++) {
+      const angle = (Math.PI / 180) * (60 * i - 30);
+      pts.push(`${(cx + radius * Math.cos(angle)).toFixed(2)},${(cy + radius * Math.sin(angle)).toFixed(2)}`);
+    }
+    return pts.join(' ');
+  }
+
+  function el(tag, attrs = {}) {
+    const node = document.createElementNS(SVG_NS, tag);
+    for (const [k, v] of Object.entries(attrs)) {
+      node.setAttribute(k, v);
+    }
+    return node;
+  }
+
+  // DOM References
+  const svgEl = document.getElementById('hex-svg');
+  const layerBackdrop = document.getElementById('layer-backdrop');
+  const layerRails = document.getElementById('layer-rails');
+  const layerHexes = document.getElementById('layer-hexes');
+  const layerBridge = document.getElementById('layer-bridge');
+  const layerStones = document.getElementById('layer-stones');
+  const layerWave = document.getElementById('layer-wave');
+  const layerCoords = document.getElementById('layer-coords');
+
+  const statusBanner = document.getElementById('status-banner');
+  const moveCounterEl = document.getElementById('move-counter');
+  const lastCoordEl = document.getElementById('last-coord');
+  const pillCrimson = document.getElementById('pill-crimson');
+  const pillIndigo = document.getElementById('pill-indigo');
+
+  const btnDiffCasual = document.getElementById('btn-diff-casual');
+  const btnDiffTactical = document.getElementById('btn-diff-tactical');
+  const btnSwap = document.getElementById('btn-swap');
+  const btnUndo = document.getElementById('btn-undo');
+  const btnNew = document.getElementById('btn-new');
+  const btnRules = document.getElementById('btn-rules');
+  const btnSound = document.getElementById('btn-sound');
+  const ruleBrief = document.getElementById('rule-brief');
+
+  // Game State
+  let board = createEmptyBoard();
+  let history = []; // { r, c, player, swapped }
+  let currentPlayer = CRIMSON;
+  let humanPlayer = CRIMSON;
+  let aiPlayer = INDIGO;
+  let difficulty = 'tactical'; // 'casual' | 'tactical'
+  let aiThinking = false;
+  let aiTimer = null;
+  let winner = EMPTY;
+  let winningPath = []; // array of {r, c}
+  let waveAnimId = null;
+  let swapUsed = false;
+
+  // Optional Subtle Web Audio (OFF by default)
+  let soundEnabled = false;
+  let audioCtx = null;
+
+  function initAudio() {
+    if (!audioCtx) {
+      const AudioContextCtor = window.AudioContext || window.webkitAudioContext;
+      if (AudioContextCtor) audioCtx = new AudioContextCtor();
+    }
+    if (audioCtx && audioCtx.state === 'suspended') {
+      audioCtx.resume();
+    }
+  }
+
+  function playStoneSound(isCrimson) {
+    if (!soundEnabled) return;
+    initAudio();
+    if (!audioCtx) return;
+
+    const now = audioCtx.currentTime;
+    // Crisp stone-on-limestone tap: short filtered click + warm wooden body
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.type = 'triangle';
+    const baseFreq = isCrimson ? 340 : 285;
+    osc.frequency.setValueAtTime(baseFreq * 1.45, now);
+    osc.frequency.exponentialRampToValueAtTime(baseFreq * 0.55, now + 0.055);
+
+    gain.gain.setValueAtTime(0.001, now);
+    gain.gain.linearRampToValueAtTime(0.11, now + 0.004);
+    gain.gain.exponentialRampToValueAtTime(0.0008, now + 0.075);
+
+    osc.connect(gain);
+    gain.connect(audioCtx.destination);
+    osc.start(now);
+    osc.stop(now + 0.08);
+  }
+
+  function playWinChime() {
+    if (!soundEnabled) return;
+    initAudio();
+    if (!audioCtx) return;
+    const notes = [392.0, 493.88, 587.33, 783.99];
+    notes.forEach((freq, idx) => {
+      const t = audioCtx.currentTime + idx * 0.085;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(freq, t);
+      gain.gain.setValueAtTime(0.001, t);
+      gain.gain.linearRampToValueAtTime(0.065, t + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.0006, t + 0.62);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start(t);
+      osc.stop(t + 0.65);
+    });
+  }
+
+  function createEmptyBoard() {
+    return Array.from({ length: SIZE }, () => new Uint8Array(SIZE));
+  }
+
+  function inBounds(r, c) {
+    return r >= 0 && r < SIZE && c >= 0 && c < SIZE;
+  }
+
+  function coordName(r, c) {
+    return `${COLS[c]}${r + 1}`;
+  }
+
+  // Cell element cache
+  const hexGroups = Array.from({ length: SIZE }, () => new Array(SIZE));
+  const previewGroups = Array.from({ length: SIZE }, () => new Array(SIZE));
+  const stoneNodes = Array.from({ length: SIZE }, () => new Array(SIZE));
+
+  // Build Static Board Geometry (Rails, Carved Hexes, Coordinates)
+  function buildBoardSVG() {
+    layerBackdrop.innerHTML = '';
+    layerRails.innerHTML = '';
+    layerHexes.innerHTML = '';
+    layerCoords.innerHTML = '';
+
+    // Rhombus outer rail vertices computed around the 4 corner hex centers
+    const cNW = hexCenter(0, 0);
+    const cNE = hexCenter(0, SIZE - 1);
+    const cSW = hexCenter(SIZE - 1, 0);
+    const cSE = hexCenter(SIZE - 1, SIZE - 1);
+
+    // Vectors along North/South (horizontal) and West/East (60 deg down-right)
+    // Outward normals for each of the 4 rhombus sides:
+    // North: (0, -1), South: (0, +1)
+    // West (from NW to SW is (0.5, sqrt(3)/2)): outward normal is (-sqrt(3)/2, +0.5)
+    // East: outward normal is (+sqrt(3)/2, -0.5)
+    const padInner = R * 0.96;
+    const padOuter = R * 1.62;
+
+    function rhombusCorners(pad) {
+      // Intersection of offset lines:
+      // Top line: y = cNW.y - pad
+      // Bottom line: y = cSW.y + pad
+      // Left line: passes through cNW + pad*(-sqrt3/2, 0.5) with dir (0.5, sqrt3/2)
+      // Right line: passes through cNE + pad*(sqrt3/2, -0.5) with dir (0.5, sqrt3/2)
+      const s3 = Math.sqrt(3);
+      const yTop = cNW.y - pad;
+      const yBot = cSW.y + pad;
+
+      // Left line: x - y / s3 = constL
+      const lx0 = cNW.x - pad * (s3 / 2);
+      const ly0 = cNW.y + pad * 0.5;
+      const constL = lx0 - ly0 / s3;
+
+      // Right line: x - y / s3 = constR
+      const rx0 = cNE.x + pad * (s3 / 2);
+      const ry0 = cNE.y - pad * 0.5;
+      const constR = rx0 - ry0 / s3;
+
+      return {
+        nw: { x: constL + yTop / s3, y: yTop },
+        ne: { x: constR + yTop / s3, y: yTop },
+        se: { x: constR + yBot / s3, y: yBot },
+        sw: { x: constL + yBot / s3, y: yBot }
+      };
+    }
+
+    const inner = rhombusCorners(padInner);
+    const outer = rhombusCorners(padOuter);
+
+    // Subtle recessed walnut bed beneath hexes
+    const bedPts = `${outer.nw.x},${outer.nw.y} ${outer.ne.x},${outer.ne.y} ${outer.se.x},${outer.se.y} ${outer.sw.x},${outer.sw.y}`;
+    layerBackdrop.appendChild(el('polygon', {
+      points: bedPts,
+      fill: '#C9BFA9',
+      stroke: '#8D8270',
+      'stroke-width': '1.2'
+    }));
+
+    // 4 Mitered Beveled Perimeter Rails
+    // North Rail (Indigo)
+    layerRails.appendChild(el('polygon', {
+      points: `${outer.nw.x},${outer.nw.y} ${outer.ne.x},${outer.ne.y} ${inner.ne.x},${inner.ne.y} ${inner.nw.x},${inner.nw.y}`,
+      fill: 'url(#railIndigo)',
+      stroke: '#152C54',
+      'stroke-width': '1'
+    }));
+    // South Rail (Indigo)
+    layerRails.appendChild(el('polygon', {
+      points: `${inner.sw.x},${inner.sw.y} ${inner.se.x},${inner.se.y} ${outer.se.x},${outer.se.y} ${outer.sw.x},${outer.sw.y}`,
+      fill: 'url(#railIndigo)',
+      stroke: '#152C54',
+      'stroke-width': '1'
+    }));
+    // West Rail (Crimson)
+    layerRails.appendChild(el('polygon', {
+      points: `${outer.nw.x},${outer.nw.y} ${inner.nw.x},${inner.nw.y} ${inner.sw.x},${inner.sw.y} ${outer.sw.x},${outer.sw.y}`,
+      fill: 'url(#railCrimson)',
+      stroke: '#7A1C12',
+      'stroke-width': '1'
+    }));
+    // East Rail (Crimson)
+    layerRails.appendChild(el('polygon', {
+      points: `${inner.ne.x},${inner.ne.y} ${outer.ne.x},${outer.ne.y} ${outer.se.x},${outer.se.y} ${inner.se.x},${inner.se.y}`,
+      fill: 'url(#railCrimson)',
+      stroke: '#7A1C12',
+      'stroke-width': '1'
+    }));
+
+    // Fine ivory/gold bevel highlights along the miter seams & outer edge
+    const highlightLines = [
+      [outer.nw, outer.ne],
+      [outer.nw, outer.sw],
+      [inner.nw, outer.nw],
+      [inner.ne, outer.ne],
+      [inner.sw, outer.sw],
+      [inner.se, outer.se]
+    ];
+    highlightLines.forEach(([p1, p2], i) => {
+      layerRails.appendChild(el('line', {
+        x1: p1.x.toFixed(2),
+        y1: p1.y.toFixed(2),
+        x2: p2.x.toFixed(2),
+        y2: p2.y.toFixed(2),
+        stroke: i < 2 ? 'rgba(255,250,240,0.34)' : 'rgba(244,220,150,0.55)',
+        'stroke-width': i < 2 ? '1.1' : '1.3'
+      }));
+    });
+
+    // Brass corner pins at the 4 miter joints
+    [
+      { x: (inner.nw.x + outer.nw.x) / 2, y: (inner.nw.y + outer.nw.y) / 2 },
+      { x: (inner.ne.x + outer.ne.x) / 2, y: (inner.ne.y + outer.ne.y) / 2 },
+      { x: (inner.sw.x + outer.sw.x) / 2, y: (inner.sw.y + outer.sw.y) / 2 },
+      { x: (inner.se.x + outer.se.x) / 2, y: (inner.se.y + outer.se.y) / 2 }
+    ].forEach((pt) => {
+      layerRails.appendChild(el('circle', {
+        cx: pt.x.toFixed(2),
+        cy: pt.y.toFixed(2),
+        r: '3.6',
+        fill: 'url(#brassPin)',
+        stroke: '#523E14',
+        'stroke-width': '0.8'
+      }));
+    });
+
+    // Build 9x9 Carved Limestone Hex Tiles
+    for (let r = 0; r < SIZE; r++) {
+      for (let c = 0; c < SIZE; c++) {
+        const { x, y } = hexCenter(r, c);
+        const g = el('g', {
+          class: 'hex-cell',
+          'data-r': r,
+          'data-c': c,
+          tabindex: '0',
+          role: 'button',
+          'aria-label': `Hex ${coordName(r, c)}, empty`
+        });
+
+        // Outer recessed bevel socket
+        g.appendChild(el('polygon', {
+          points: hexPoints(x, y, R * 0.99),
+          fill: 'url(#hexRecess)',
+          stroke: '#9B8F7A',
+          'stroke-width': '0.8'
+        }));
+
+        // Inner carved limestone face
+        g.appendChild(el('polygon', {
+          class: 'hex-face',
+          points: hexPoints(x, y, R * 0.87),
+          fill: 'url(#limestoneFace)',
+          stroke: 'rgba(255, 252, 244, 0.58)',
+          'stroke-width': '0.85'
+        }));
+
+        // Keyboard focus ring
+        g.appendChild(el('polygon', {
+          class: 'hex-focus-ring',
+          points: hexPoints(x, y, R * 0.82),
+          fill: 'none',
+          stroke: '#5A5348',
+          'stroke-width': '1.8',
+          'stroke-dasharray': '4 3'
+        }));
+
+        // Translucent hover stone preview
+        const preview = el('g', { class: 'stone-preview' });
+        preview.appendChild(el('circle', {
+          cx: x.toFixed(2),
+          cy: y.toFixed(2),
+          r: (R * 0.65).toFixed(2),
+          fill: 'url(#stoneCrimson)',
+          class: 'preview-body'
+        }));
+        preview.appendChild(el('circle', {
+          cx: x.toFixed(2),
+          cy: y.toFixed(2),
+          r: (R * 0.65).toFixed(2),
+          fill: 'url(#stoneSheen)'
+        }));
+        g.appendChild(preview);
+
+        g.addEventListener('click', () => handleCellClick(r, c));
+        g.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            handleCellClick(r, c);
+          }
+        });
+
+        hexGroups[r][c] = g;
+        previewGroups[r][c] = preview;
+        layerHexes.appendChild(g);
+      }
+    }
+
+    // Crisp Menlo Coordinates along all 4 outer edges
+    for (let c = 0; c < SIZE; c++) {
+      const top = hexCenter(0, c);
+      const bot = hexCenter(SIZE - 1, c);
+
+      const tTop = el('text', {
+        class: 'coord-label',
+        x: top.x.toFixed(2),
+        y: (top.y - R * 1.98).toFixed(2)
+      });
+      tTop.textContent = COLS[c];
+      layerCoords.appendChild(tTop);
+
+      const tBot = el('text', {
+        class: 'coord-label',
+        x: bot.x.toFixed(2),
+        y: (bot.y + R * 2.02).toFixed(2)
+      });
+      tBot.textContent = COLS[c];
+      layerCoords.appendChild(tBot);
+    }
+
+    for (let r = 0; r < SIZE; r++) {
+      const left = hexCenter(r, 0);
+      const right = hexCenter(r, SIZE - 1);
+
+      const tLeft = el('text', {
+        class: 'coord-label',
+        x: (left.x - R * 1.88).toFixed(2),
+        y: (left.y + R * 0.42).toFixed(2)
+      });
+      tLeft.textContent = String(r + 1);
+      layerCoords.appendChild(tLeft);
+
+      const tRight = el('text', {
+        class: 'coord-label',
+        x: (right.x + R * 1.88).toFixed(2),
+        y: (right.y - R * 0.42).toFixed(2)
+      });
+      tRight.textContent = String(r + 1);
+      layerCoords.appendChild(tRight);
+    }
+  }
+
+  function createStoneNode(r, c, player, animate) {
+    const { x, y } = hexCenter(r, c);
+    const stoneR = R * 0.67;
+    const g = el('g', {
+      class: animate ? 'stone-group dropping' : 'stone-group',
+      'data-r': r,
+      'data-c': c
+    });
+
+    // Main lacquered stone body with grounded shadow
+    g.appendChild(el('circle', {
+      cx: x.toFixed(2),
+      cy: y.toFixed(2),
+      r: stoneR.toFixed(2),
+      fill: player === CRIMSON ? 'url(#stoneCrimson)' : 'url(#stoneIndigo)',
+      filter: 'url(#stoneShadow)'
+    }));
+
+    // Subtle lacquer rim
+    g.appendChild(el('circle', {
+      cx: x.toFixed(2),
+      cy: y.toFixed(2),
+      r: (stoneR - 0.6).toFixed(2),
+      fill: 'none',
+      stroke: player === CRIMSON ? 'rgba(255, 195, 185, 0.34)' : 'rgba(180, 212, 255, 0.34)',
+      'stroke-width': '1'
+    }));
+
+    // Specular Go-stone crescent sheen
+    g.appendChild(el('circle', {
+      cx: x.toFixed(2),
+      cy: y.toFixed(2),
+      r: stoneR.toFixed(2),
+      fill: 'url(#stoneSheen)'
+    }));
+
+    // Last-move delicate inlaid ring (toggled via visibility)
+    g.appendChild(el('circle', {
+      class: 'last-move-ring',
+      cx: x.toFixed(2),
+      cy: y.toFixed(2),
+      r: (stoneR * 0.34).toFixed(2),
+      fill: 'none',
+      stroke: 'rgba(250, 242, 224, 0.85)',
+      'stroke-width': '1.6',
+      opacity: '0'
+    }));
+
+    return g;
+  }
+
+  function updatePreviewColors() {
+    const fillUrl = currentPlayer === CRIMSON ? 'url(#stoneCrimson)' : 'url(#stoneIndigo)';
+    for (let r = 0; r < SIZE; r++) {
+      for (let c = 0; c < SIZE; c++) {
+        const body = previewGroups[r][c].querySelector('.preview-body');
+        if (body) body.setAttribute('fill', fillUrl);
+      }
+    }
+  }
+
+  function updateLastMoveMarker() {
+    const last = history.length > 0 ? history[history.length - 1] : null;
+    for (let r = 0; r < SIZE; r++) {
+      for (let c = 0; c < SIZE; c++) {
+        const node = stoneNodes[r][c];
+        if (!node) continue;
+        const ring = node.querySelector('.last-move-ring');
+        if (ring) {
+          const isLast = last && last.r === r && last.c === c && winner === EMPTY;
+          ring.setAttribute('opacity', isLast ? '1' : '0');
+        }
+      }
+    }
+  }
+
+  // BFS Shortest Winning Topological Bridge Extraction
+  function findWinningPath(brd, player) {
+    const visited = Array.from({ length: SIZE }, () => new Uint8Array(SIZE));
+    const parent = Array.from({ length: SIZE }, () => new Array(SIZE).fill(null));
+    const queue = [];
+    let head = 0;
+
+    if (player === CRIMSON) {
+      for (let r = 0; r < SIZE; r++) {
+        if (brd[r][0] === CRIMSON) {
+          visited[r][0] = 1;
+          queue.push({ r, c: 0 });
+        }
+      }
+    } else {
+      for (let c = 0; c < SIZE; c++) {
+        if (brd[0][c] === INDIGO) {
+          visited[0][c] = 1;
+          queue.push({ r: 0, c });
+        }
+      }
+    }
+
+    while (head < queue.length) {
+      const cur = queue[head++];
+      const reachedGoal = (player === CRIMSON && cur.c === SIZE - 1) ||
+                          (player === INDIGO && cur.r === SIZE - 1);
+      if (reachedGoal) {
+        const path = [];
+        let node = cur;
+        while (node) {
+          path.push(node);
+          node = parent[node.r][node.c];
+        }
+        path.reverse();
+        return path;
+      }
+
+      for (let i = 0; i < DIRS.length; i++) {
+        const nr = cur.r + DIRS[i][0];
+        const nc = cur.c + DIRS[i][1];
+        if (inBounds(nr, nc) && !visited[nr][nc] && brd[nr][nc] === player) {
+          visited[nr][nc] = 1;
+          parent[nr][nc] = cur;
+          queue.push({ r: nr, c: nc });
+        }
+      }
+    }
+    return null;
+  }
+
+  // =========================================================================
+  // TACTICAL AI: Weighted Dijkstra Bridge-Path Evaluator (with Virtual Two-Bridges)
+  // =========================================================================
+  const NODES = SIZE * SIZE;
+  const SRC_NODE = NODES;
+  const DST_NODE = NODES + 1;
+  const TOTAL_NODES = NODES + 2;
+
+  function computeBridgeDistance(brd, player) {
+    // Dijkstra from Source Edge to Target Edge over 81 hexes + 2 virtual edge nodes
+    // Friendly cell entry cost = 0, Empty cell entry cost = 1.0, Opponent = impassable
+    // Virtual two-bridge across 2 empty carriers adds a small transition cost (0.18)
+    const dist = new Float64Array(TOTAL_NODES);
+    const done = new Uint8Array(TOTAL_NODES);
+    dist.fill(1e9);
+    dist[SRC_NODE] = 0;
+
+    // Simple O(V^2) Dijkstra is super fast for V = 83 (~0.03ms in JS)
+    for (let iter = 0; iter < TOTAL_NODES; iter++) {
+      let u = -1;
+      let best = 1e9;
+      for (let i = 0; i < TOTAL_NODES; i++) {
+        if (!done[i] && dist[i] < best) {
+          best = dist[i];
+          u = i;
+        }
+      }
+      if (u === -1 || u === DST_NODE) break;
+      done[u] = 1;
+
+      if (u === SRC_NODE) {
+        if (player === CRIMSON) {
+          // Direct West edge (c=0)
+          for (let r = 0; r < SIZE; r++) {
+            const vState = brd[r][0];
+            if (vState === INDIGO) continue;
+            const cost = vState === CRIMSON ? 0 : 1.0;
+            const idx = r * SIZE;
+            if (cost < dist[idx]) dist[idx] = cost;
+          }
+          // Edge two-bridge to c=1 via empty (r,0) & (r+1,0)
+          for (let r = 0; r < SIZE - 1; r++) {
+            if (brd[r][0] === EMPTY && brd[r + 1][0] === EMPTY && brd[r][1] !== INDIGO) {
+              const cost = (brd[r][1] === CRIMSON ? 0 : 1.0) + 0.22;
+              const idx = r * SIZE + 1;
+              if (cost < dist[idx]) dist[idx] = cost;
+            }
+          }
+        } else {
+          // Direct North edge (r=0)
+          for (let c = 0; c < SIZE; c++) {
+            const vState = brd[0][c];
+            if (vState === CRIMSON) continue;
+            const cost = vState === INDIGO ? 0 : 1.0;
+            if (cost < dist[c]) dist[c] = cost;
+          }
+          // Edge two-bridge to r=1 via empty (0,c) & (0,c+1)
+          for (let c = 0; c < SIZE - 1; c++) {
+            if (brd[0][c] === EMPTY && brd[0][c + 1] === EMPTY && brd[1][c] !== CRIMSON) {
+              const cost = (brd[1][c] === INDIGO ? 0 : 1.0) + 0.22;
+              const idx = SIZE + c;
+              if (cost < dist[idx]) dist[idx] = cost;
+            }
+          }
+        }
+        continue;
+      }
+
+      const r = (u / SIZE) | 0;
+      const c = u % SIZE;
+      const opp = player === CRIMSON ? INDIGO : CRIMSON;
+
+      // Check direct connection to Target Edge
+      if ((player === CRIMSON && c === SIZE - 1) || (player === INDIGO && r === SIZE - 1)) {
+        if (best < dist[DST_NODE]) dist[DST_NODE] = best;
+      }
+
+      // Check edge two-bridge to Target Edge
+      if (player === CRIMSON && c === SIZE - 2 && r > 0) {
+        if (brd[r][SIZE - 1] === EMPTY && brd[r - 1][SIZE - 1] === EMPTY) {
+          const nd = best + 0.22;
+          if (nd < dist[DST_NODE]) dist[DST_NODE] = nd;
+        }
+      } else if (player === INDIGO && r === SIZE - 2 && c > 0) {
+        if (brd[SIZE - 1][c] === EMPTY && brd[SIZE - 1][c - 1] === EMPTY) {
+          const nd = best + 0.22;
+          if (nd < dist[DST_NODE]) dist[DST_NODE] = nd;
+        }
+      }
+
+      // 6 direct hex neighbors
+      for (let i = 0; i < 6; i++) {
+        const nr = r + DIRS[i][0];
+        const nc = c + DIRS[i][1];
+        if (!inBounds(nr, nc)) continue;
+        const st = brd[nr][nc];
+        if (st === opp) continue;
+        const idx = nr * SIZE + nc;
+        if (done[idx]) continue;
+        const nd = best + (st === player ? 0 : 1.0);
+        if (nd < dist[idx]) dist[idx] = nd;
+      }
+
+      // 6 virtual two-bridge jumps (when both shared carriers are empty)
+      for (let i = 0; i < 6; i++) {
+        const b = BRIDGES[i];
+        const nr = r + b[0];
+        const nc = c + b[1];
+        if (!inBounds(nr, nc)) continue;
+        const st = brd[nr][nc];
+        if (st === opp) continue;
+        const c1r = r + b[2], c1c = c + b[3];
+        const c2r = r + b[4], c2c = c + b[5];
+        if (brd[c1r][c1c] === EMPTY && brd[c2r][c2c] === EMPTY) {
+          const idx = nr * SIZE + nc;
+          if (done[idx]) continue;
+          // Virtual bridge transition: nearly free between friendly stones, strong for planning
+          const stepCost = (st === player ? 0.16 : 1.16);
+          const nd = best + stepCost;
+          if (nd < dist[idx]) dist[idx] = nd;
+        }
+      }
+    }
+
+    return dist[DST_NODE];
+  }
+
+  function findThreatenedBridgeCarrier(brd, aiP, humanP, lastMove) {
+    // If human just played into one carrier of an AI two-bridge, immediately save the other carrier!
+    if (!lastMove) return null;
+    const lr = lastMove.r;
+    const lc = lastMove.c;
+
+    // Check internal two-bridges
+    for (let r = 0; r < SIZE; r++) {
+      for (let c = 0; c < SIZE; c++) {
+        if (brd[r][c] !== aiP) continue;
+        for (let i = 0; i < 6; i++) {
+          const b = BRIDGES[i];
+          const nr = r + b[0], nc = c + b[1];
+          if (!inBounds(nr, nc) || brd[nr][nc] !== aiP) continue;
+          const c1r = r + b[2], c1c = c + b[3];
+          const c2r = r + b[4], c2c = c + b[5];
+          if (c1r === lr && c1c === lc && brd[c2r][c2c] === EMPTY) {
+            return { r: c2r, c: c2c };
+          }
+          if (c2r === lr && c2c === lc && brd[c1r][c1c] === EMPTY) {
+            return { r: c1r, c: c1c };
+          }
+        }
+      }
+    }
+
+    // Check edge two-bridges
+    if (aiP === INDIGO) {
+      if (lr === 0) {
+        if (lc > 0 && brd[1][lc - 1] === INDIGO && brd[0][lc - 1] === EMPTY) return { r: 0, c: lc - 1 };
+        if (lc < SIZE - 1 && brd[1][lc] === INDIGO && brd[0][lc + 1] === EMPTY) return { r: 0, c: lc + 1 };
+      }
+      if (lr === SIZE - 1) {
+        if (lc < SIZE - 1 && brd[SIZE - 2][lc + 1] === INDIGO && brd[SIZE - 1][lc + 1] === EMPTY) return { r: SIZE - 1, c: lc + 1 };
+        if (lc > 0 && brd[SIZE - 2][lc] === INDIGO && brd[SIZE - 1][lc - 1] === EMPTY) return { r: SIZE - 1, c: lc - 1 };
+      }
+    } else {
+      if (lc === 0) {
+        if (lr > 0 && brd[lr - 1][1] === CRIMSON && brd[lr - 1][0] === EMPTY) return { r: lr - 1, c: 0 };
+        if (lr < SIZE - 1 && brd[lr][1] === CRIMSON && brd[lr + 1][0] === EMPTY) return { r: lr + 1, c: 0 };
+      }
+      if (lc === SIZE - 1) {
+        if (lr < SIZE - 1 && brd[lr + 1][SIZE - 2] === CRIMSON && brd[lr + 1][SIZE - 1] === EMPTY) return { r: lr + 1, c: SIZE - 1 };
+        if (lr > 0 && brd[lr][SIZE - 2] === CRIMSON && brd[lr - 1][SIZE - 1] === EMPTY) return { r: lr - 1, c: SIZE - 1 };
+      }
+    }
+
+    return null;
+  }
+
+  function chooseAIMove() {
+    const emptyCells = [];
+    for (let r = 0; r < SIZE; r++) {
+      for (let c = 0; c < SIZE; c++) {
+        if (board[r][c] === EMPTY) emptyCells.push({ r, c });
+      }
+    }
+    if (emptyCells.length === 0) return null;
+
+    // Opening book: strong balanced opening near center (respecting Pie Rule fairness)
+    if (history.length === 0) {
+      const openings = difficulty === 'tactical'
+        ? [{ r: 2, c: 5 }, { r: 6, c: 3 }, { r: 3, c: 5 }, { r: 5, c: 3 }, { r: 4, c: 4 }]
+        : [{ r: 4, c: 4 }, { r: 3, c: 4 }, { r: 5, c: 4 }, { r: 4, c: 3 }];
+      return openings[Math.floor(Math.random() * openings.length)];
+    }
+
+    // 1. Immediate winning move
+    for (const cell of emptyCells) {
+      board[cell.r][cell.c] = aiPlayer;
+      const win = findWinningPath(board, aiPlayer);
+      board[cell.r][cell.c] = EMPTY;
+      if (win) return cell;
+    }
+
+    // 2. Immediate must-block move
+    for (const cell of emptyCells) {
+      board[cell.r][cell.c] = humanPlayer;
+      const win = findWinningPath(board, humanPlayer);
+      board[cell.r][cell.c] = EMPTY;
+      if (win) return cell;
+    }
+
+    // 3. Tactical bridge carrier rescue (when human intrudes on AI's two-bridge)
+    const lastMove = history[history.length - 1];
+    const rescue = difficulty === 'tactical'
+      ? findThreatenedBridgeCarrier(board, aiPlayer, humanPlayer, lastMove)
+      : null;
+
+    // 4. Full Dijkstra bridge-path evaluation across all empty cells
+    const baseAI = computeBridgeDistance(board, aiPlayer);
+    const baseHuman = computeBridgeDistance(board, humanPlayer);
+    const scored = [];
+
+    for (const cell of emptyCells) {
+      const { r, c } = cell;
+      board[r][c] = aiPlayer;
+      const aiDist = computeBridgeDistance(board, aiPlayer);
+      const huDist = computeBridgeDistance(board, humanPlayer);
+      board[r][c] = EMPTY;
+
+      const aiGain = baseAI - aiDist;
+      const huBlock = huDist - baseHuman;
+
+      // Centrality & strategic flow bias
+      const distCenter = Math.abs(r - 4) + Math.abs(c - 4);
+      const centerBonus = (8 - distCenter) * 0.032;
+
+      // Slight bonus for forming new virtual two-bridges with existing AI stones
+      let bridgeSynergy = 0;
+      for (let i = 0; i < 6; i++) {
+        const b = BRIDGES[i];
+        const nr = r + b[0], nc = c + b[1];
+        if (inBounds(nr, nc) && board[nr][nc] === aiPlayer) {
+          const c1r = r + b[2], c1c = c + b[3];
+          const c2r = r + b[4], c2c = c + b[5];
+          if (board[c1r][c1c] === EMPTY && board[c2r][c2c] === EMPTY) {
+            bridgeSynergy += 0.14;
+          }
+        }
+      }
+
+      // Bonus if this cell is the exact rescue carrier
+      const rescueBonus = (rescue && rescue.r === r && rescue.c === c) ? 1.85 : 0;
+
+      // Weighted score: slightly prioritize blocking when human is close to bridging
+      const blockWeight = baseHuman <= 2.5 ? 1.28 : 1.05;
+      const score = (aiGain * 1.15) + (huBlock * blockWeight) + bridgeSynergy + centerBonus + rescueBonus;
+
+      scored.push({ r, c, score });
+    }
+
+    scored.sort((a, b) => b.score - a.score);
+
+    if (difficulty === 'casual') {
+      // Pick smoothly among the top 4 plausible moves for an approachable parlor game
+      const poolSize = Math.min(4, scored.length);
+      const idx = Math.floor(Math.pow(Math.random(), 1.45) * poolSize);
+      return { r: scored[idx].r, c: scored[idx].c };
+    }
+
+    // Tactical AI: select best move (with tiny tie-breaking among virtually equal top moves)
+    const topScore = scored[0].score;
+    const nearBest = scored.filter((s) => topScore - s.score < 0.045);
+    const chosen = nearBest[Math.floor(Math.random() * nearBest.length)];
+    return { r: chosen.r, c: chosen.c };
+  }
+
+  // =========================================================================
+  // SIGNATURE MOMENT: Shimmering Golden Topological Bridge Wave
+  // =========================================================================
+  function clearVictoryVisuals() {
+    if (waveAnimId) {
+      cancelAnimationFrame(waveAnimId);
+      waveAnimId = null;
+    }
+    layerBridge.innerHTML = '';
+    layerWave.innerHTML = '';
+
+    for (let r = 0; r < SIZE; r++) {
+      for (let c = 0; c < SIZE; c++) {
+        const face = hexGroups[r][c].querySelector('.hex-face');
+        if (face) face.setAttribute('fill', 'url(#limestoneFace)');
+        const node = stoneNodes[r][c];
+        if (node) {
+          node.classList.remove('dimmed', 'winning');
+        }
+      }
+    }
+  }
+
+  function triggerVictoryBridge(winPlayer, path) {
+    clearVictoryVisuals();
+
+    const winSet = new Set(path.map((p) => `${p.r},${p.c}`));
+
+    // Softly dim all non-bridge stones and warm-gild winning hex tiles
+    for (let r = 0; r < SIZE; r++) {
+      for (let c = 0; c < SIZE; c++) {
+        const key = `${r},${c}`;
+        const node = stoneNodes[r][c];
+        if (winSet.has(key)) {
+          const face = hexGroups[r][c].querySelector('.hex-face');
+          if (face) face.setAttribute('fill', 'url(#limestoneWin)');
+          if (node) node.classList.add('winning');
+        } else if (node) {
+          node.classList.add('dimmed');
+        }
+      }
+    }
+
+    // Build continuous golden polyline from source rail -> every winning stone -> target rail
+    const pts = [];
+    const first = hexCenter(path[0].r, path[0].c);
+    const last = hexCenter(path[path.length - 1].r, path[path.length - 1].c);
+
+    if (winPlayer === CRIMSON) {
+      pts.push({ x: first.x - R * 1.18, y: first.y + R * 0.25 });
+    } else {
+      pts.push({ x: first.x, y: first.y - R * 1.2 });
+    }
+    path.forEach((p) => pts.push(hexCenter(p.r, p.c)));
+    if (winPlayer === CRIMSON) {
+      pts.push({ x: last.x + R * 1.18, y: last.y - R * 0.25 });
+    } else {
+      pts.push({ x: last.x, y: last.y + R * 1.2 });
+    }
+
+    const dStr = pts.map((p, i) => `${i === 0 ? 'M' : 'L'} ${p.x.toFixed(2)} ${p.y.toFixed(2)}`).join(' ');
+
+    // Soft golden under-glow bridge path
+    layerBridge.appendChild(el('path', {
+      d: dStr,
+      fill: 'none',
+      stroke: '#E8B838',
+      'stroke-width': '11',
+      'stroke-linecap': 'round',
+      'stroke-linejoin': 'round',
+      opacity: '0.45',
+      filter: 'url(#goldBloom)'
+    }));
+
+    // Crisp golden core thread
+    const coreThread = el('path', {
+      d: dStr,
+      fill: 'none',
+      stroke: '#FFE48E',
+      'stroke-width': '3.5',
+      'stroke-linecap': 'round',
+      'stroke-linejoin': 'round',
+      opacity: '0.92'
+    });
+    layerBridge.appendChild(coreThread);
+
+    // Per-stone golden halos & shimmer highlights in layerWave
+    const halos = [];
+    const rings = [];
+    path.forEach((p) => {
+      const { x, y } = hexCenter(p.r, p.c);
+      const halo = el('circle', {
+        cx: x.toFixed(2),
+        cy: y.toFixed(2),
+        r: (R * 0.92).toFixed(2),
+        fill: 'url(#goldWaveGlow)',
+        opacity: prefersReducedMotion ? '0.68' : '0.2'
+      });
+      const ring = el('circle', {
+        cx: x.toFixed(2),
+        cy: y.toFixed(2),
+        r: (R * 0.72).toFixed(2),
+        fill: 'none',
+        stroke: '#FFE285',
+        'stroke-width': '2.4',
+        opacity: prefersReducedMotion ? '0.9' : '0.45'
+      });
+      layerWave.appendChild(halo);
+      layerWave.appendChild(ring);
+      halos.push(halo);
+      rings.push(ring);
+    });
+
+    if (prefersReducedMotion) return;
+
+    // Continuous rippling golden light wave racing from one border rail to the other
+    const pathLen = coreThread.getTotalLength();
+    const runner = el('path', {
+      d: dStr,
+      fill: 'none',
+      stroke: '#FFF6D1',
+      'stroke-width': '5.5',
+      'stroke-linecap': 'round',
+      'stroke-linejoin': 'round',
+      'stroke-dasharray': `${Math.max(58, pathLen * 0.22).toFixed(1)} ${(pathLen * 1.4).toFixed(1)}`,
+      filter: 'url(#goldBloom)',
+      opacity: '0.95'
+    });
+    layerWave.appendChild(runner);
+
+    const startTime = performance.now();
+    const count = path.length;
+
+    function animateWave(now) {
+      const elapsed = (now - startTime) / 1000;
+      const cycle = 2.05; // seconds per full rail-to-rail sweep
+      const phase = (elapsed % cycle) / cycle;
+
+      // Move runner dash from source rail to target rail
+      const offset = pathLen * (0.28 - phase * 1.45);
+      runner.setAttribute('stroke-dashoffset', offset.toFixed(2));
+
+      // Ripple golden glow across each stone in sequence
+      const waveHead = phase * (count + 3) - 1.5;
+      for (let i = 0; i < count; i++) {
+        const dist = Math.abs(i - waveHead);
+        const pulse = Math.exp(-(dist * dist) / 2.2);
+        const haloOpacity = 0.22 + pulse * 0.76;
+        const haloRadius = R * (0.86 + pulse * 0.24);
+        const ringWidth = 2.0 + pulse * 2.1;
+        const ringOpacity = 0.42 + pulse * 0.58;
+
+        halos[i].setAttribute('opacity', haloOpacity.toFixed(3));
+        halos[i].setAttribute('r', haloRadius.toFixed(2));
+        rings[i].setAttribute('stroke-width', ringWidth.toFixed(2));
+        rings[i].setAttribute('opacity', ringOpacity.toFixed(3));
+      }
+
+      waveAnimId = requestAnimationFrame(animateWave);
+    }
+
+    waveAnimId = requestAnimationFrame(animateWave);
+  }
+
+  // =========================================================================
+  // GAME FLOW & INTERACTION
+  // =========================================================================
+  function placeStone(r, c, player, animate = true) {
+    board[r][c] = player;
+    history.push({ r, c, player, swapped: false });
+
+    const stone = createStoneNode(r, c, player, animate);
+    stoneNodes[r][c] = stone;
+    layerStones.appendChild(stone);
+
+    const cell = hexGroups[r][c];
+    cell.classList.add('occupied');
+    cell.setAttribute('aria-label', `Hex ${coordName(r, c)}, ${player === CRIMSON ? 'Crimson' : 'Indigo'} stone`);
+
+    playStoneSound(player === CRIMSON);
+
+    const path = findWinningPath(board, player);
+    if (path) {
+      winner = player;
+      winningPath = path;
+      updateLastMoveMarker();
+      triggerVictoryBridge(player, path);
+      playWinChime();
+      updateUI();
+      return true;
+    }
+
+    currentPlayer = player === CRIMSON ? INDIGO : CRIMSON;
+    updateLastMoveMarker();
+    updatePreviewColors();
+    updateUI();
+    return false;
+  }
+
+  function handleCellClick(r, c) {
+    if (winner !== EMPTY || aiThinking) return;
+    if (currentPlayer !== humanPlayer) return;
+    if (board[r][c] !== EMPTY) return;
+
+    const ended = placeStone(r, c, humanPlayer, true);
+    if (!ended) {
+      scheduleAIMove();
+    }
+  }
+
+  function scheduleAIMove() {
+    if (winner !== EMPTY || currentPlayer !== aiPlayer) return;
+    aiThinking = true;
+    updateUI();
+
+    clearTimeout(aiTimer);
+    aiTimer = setTimeout(() => {
+      aiThinking = false;
+      if (winner !== EMPTY || currentPlayer !== aiPlayer) {
+        updateUI();
+        return;
+      }
+      const move = chooseAIMove();
+      if (move) {
+        placeStone(move.r, move.c, aiPlayer, true);
+      }
+    }, 320);
+  }
+
+  function handleSwapOrSideToggle() {
+    clearTimeout(aiTimer);
+    aiThinking = false;
+
+    // Authentic Pie Rule: right after Crimson's first move (move count === 1)
+    if (history.length === 1 && !swapUsed && winner === EMPTY) {
+      swapUsed = true;
+      // Swap roles between Human and AI: whoever is second claims Crimson's opening stone!
+      const prevHuman = humanPlayer;
+      humanPlayer = aiPlayer;
+      aiPlayer = prevHuman;
+      history[0].swapped = true;
+
+      updateUI('Pie Rule Invoked — Sides Swapped');
+
+      // Now it is Indigo's turn; if AI is now Indigo, AI responds after 320ms
+      if (currentPlayer === aiPlayer) {
+        scheduleAIMove();
+      }
+      return;
+    }
+
+    // Otherwise, switch human side and start a fresh match
+    humanPlayer = humanPlayer === CRIMSON ? INDIGO : CRIMSON;
+    aiPlayer = humanPlayer === CRIMSON ? INDIGO : CRIMSON;
+    resetMatch();
+  }
+
+  function handleUndo() {
+    if (history.length === 0) return;
+    clearTimeout(aiTimer);
+    aiThinking = false;
+
+    clearVictoryVisuals();
+    winner = EMPTY;
+    winningPath = [];
+
+    // Pop moves until it is back to the human's turn (or board is empty)
+    let pops = 0;
+    while (history.length > 0) {
+      const last = history.pop();
+      if (last.swapped) {
+        const prevHuman = humanPlayer;
+        humanPlayer = aiPlayer;
+        aiPlayer = prevHuman;
+        swapUsed = false;
+      }
+      board[last.r][last.c] = EMPTY;
+      const node = stoneNodes[last.r][last.c];
+      if (node && node.parentNode) node.parentNode.removeChild(node);
+      stoneNodes[last.r][last.c] = null;
+
+      const cell = hexGroups[last.r][last.c];
+      cell.classList.remove('occupied');
+      cell.setAttribute('aria-label', `Hex ${coordName(last.r, last.c)}, empty`);
+
+      currentPlayer = last.player;
+      pops++;
+
+      if (currentPlayer === humanPlayer) break;
+      if (pops >= 2 && history.length === 0) break;
+    }
+
+    updateLastMoveMarker();
+    updatePreviewColors();
+    updateUI();
+
+    // If human plays Indigo and we undid all the way to move 0, let AI open again
+    if (history.length === 0 && currentPlayer === aiPlayer) {
+      scheduleAIMove();
+    }
+  }
+
+  function resetMatch() {
+    clearTimeout(aiTimer);
+    aiThinking = false;
+    clearVictoryVisuals();
+
+    board = createEmptyBoard();
+    history = [];
+    currentPlayer = CRIMSON;
+    winner = EMPTY;
+    winningPath = [];
+    swapUsed = false;
+    layerStones.innerHTML = '';
+
+    for (let r = 0; r < SIZE; r++) {
+      for (let c = 0; c < SIZE; c++) {
+        stoneNodes[r][c] = null;
+        const cell = hexGroups[r][c];
+        cell.classList.remove('occupied');
+        cell.setAttribute('aria-label', `Hex ${coordName(r, c)}, empty`);
+      }
+    }
+
+    updatePreviewColors();
+    updateUI();
+
+    if (currentPlayer === aiPlayer) {
+      scheduleAIMove();
+    }
+  }
+
+  function updateUI(customAnnouncement = null) {
+    const moveCount = history.length;
+    moveCounterEl.textContent = `Move ${moveCount}`;
+
+    if (moveCount === 0) {
+      lastCoordEl.textContent = 'Opening';
+    } else {
+      const last = history[moveCount - 1];
+      const who = last.player === CRIMSON ? 'Crimson' : 'Indigo';
+      lastCoordEl.textContent = `${who} ${coordName(last.r, last.c)}`;
+    }
+
+    // Lock hover preview when game ended or AI is thinking
+    const locked = winner !== EMPTY || aiThinking || currentPlayer !== humanPlayer;
+    svgEl.classList.toggle('board-locked', locked);
+
+    // Active faction pills
+    pillCrimson.classList.toggle('active', winner === CRIMSON || (winner === EMPTY && currentPlayer === CRIMSON));
+    pillIndigo.classList.toggle('active', winner === INDIGO || (winner === EMPTY && currentPlayer === INDIGO));
+
+    // Status Banner
+    statusBanner.classList.remove('crimson-turn', 'indigo-turn', 'victory');
+    if (winner !== EMPTY) {
+      statusBanner.classList.add('victory');
+      const winName = winner === CRIMSON ? 'Crimson' : 'Indigo';
+      const dir = winner === CRIMSON ? 'West ↔ East' : 'North ↔ South';
+      statusBanner.textContent = `Topological Bridge Complete — ${winName} Connects ${dir} (${winningPath.length} Stones)`;
+    } else if (customAnnouncement) {
+      statusBanner.classList.add(currentPlayer === CRIMSON ? 'crimson-turn' : 'indigo-turn');
+      statusBanner.textContent = customAnnouncement;
+    } else if (aiThinking) {
+      const aiName = aiPlayer === CRIMSON ? 'Crimson' : 'Indigo';
+      statusBanner.classList.add(aiPlayer === CRIMSON ? 'crimson-turn' : 'indigo-turn');
+      statusBanner.textContent = `${aiName} AI Evaluating Bridge Paths…`;
+    } else if (currentPlayer === CRIMSON) {
+      statusBanner.classList.add('crimson-turn');
+      statusBanner.textContent = 'Crimson to Move — Connect Left to Right';
+    } else {
+      statusBanner.classList.add('indigo-turn');
+      statusBanner.textContent = 'Indigo to Move — Connect Top to Bottom';
+    }
+
+    // Swap Rule / Side button context
+    btnSwap.classList.remove('btn-swap-highlight');
+    if (history.length === 1 && !swapUsed && winner === EMPTY && currentPlayer === humanPlayer) {
+      btnSwap.textContent = 'Invoke Swap Rule (Take Crimson)';
+      btnSwap.classList.add('btn-swap-highlight');
+    } else if (humanPlayer === CRIMSON) {
+      btnSwap.textContent = 'Swap Rule / Play as Indigo';
+    } else {
+      btnSwap.textContent = 'Swap Rule / Play as Crimson';
+    }
+
+    // Undo availability
+    btnUndo.disabled = history.length === 0 || (history.length === 1 && humanPlayer === INDIGO && aiThinking);
+  }
+
+  // Control Event Listeners
+  btnDiffCasual.addEventListener('click', () => {
+    difficulty = 'casual';
+    btnDiffCasual.classList.add('active');
+    btnDiffCasual.setAttribute('aria-pressed', 'true');
+    btnDiffTactical.classList.remove('active');
+    btnDiffTactical.setAttribute('aria-pressed', 'false');
+  });
+
+  btnDiffTactical.addEventListener('click', () => {
+    difficulty = 'tactical';
+    btnDiffTactical.classList.add('active');
+    btnDiffTactical.setAttribute('aria-pressed', 'true');
+    btnDiffCasual.classList.remove('active');
+    btnDiffCasual.setAttribute('aria-pressed', 'false');
+  });
+
+  btnSwap.addEventListener('click', handleSwapOrSideToggle);
+  btnUndo.addEventListener('click', handleUndo);
+  btnNew.addEventListener('click', resetMatch);
+
+  btnRules.addEventListener('click', () => {
+    const isOpen = ruleBrief.classList.toggle('open');
+    ruleBrief.setAttribute('aria-hidden', String(!isOpen));
+    btnRules.setAttribute('aria-expanded', String(isOpen));
+    btnRules.classList.toggle('btn-toggle-on', isOpen);
+  });
+
+  btnSound.addEventListener('click', () => {
+    soundEnabled = !soundEnabled;
+    if (soundEnabled) initAudio();
+    btnSound.textContent = soundEnabled ? 'Sound: On' : 'Sound: Off';
+    btnSound.setAttribute('aria-pressed', String(soundEnabled));
+    btnSound.classList.toggle('btn-toggle-on', soundEnabled);
+  });
+
+  // Initialize Parlor Board
+  buildBoardSVG();
+  updatePreviewColors();
+  updateUI();
+})();
+</script>
+</body>
+</html>

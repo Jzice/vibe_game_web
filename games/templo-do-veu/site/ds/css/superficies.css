@@ -1,0 +1,121 @@
+/* Superfícies, elevação, energia 85/15 e vidro óptico · Sistema de Design ViktorKav.
+   Regras:
+   - 85% estrutura limpa (obsidiana ou branco puro) + 15% energia do estúdio.
+   - Vidro óptico (.vidro) SOMENTE em controles, navegação e overlays sobre câmera/vídeo.
+   - Proibido vidro sobre vidro (.vidro .vidro cancela backdrop-filter). */
+
+/* Terreno de página com aura sutil de estúdio (ciano à esquerda, âmbar à direita) */
+.terreno {
+  background:
+    radial-gradient(ellipse 68% 32% at 14% 0%, rgba(56, 225, 255, 0.085), transparent 68%),
+    radial-gradient(ellipse 58% 28% at 88% 100%, rgba(255, 159, 46, 0.075), transparent 70%),
+    var(--fundo);
+}
+
+[data-modo="claro"] .terreno {
+  background:
+    radial-gradient(ellipse 68% 30% at 14% 0%, rgba(0, 174, 239, 0.075), transparent 68%),
+    radial-gradient(ellipse 58% 26% at 88% 100%, rgba(255, 159, 46, 0.065), transparent 70%),
+    var(--fundo);
+}
+
+/* Grade arquitetônica atmosférica opcional */
+.grade-arquitetonica {
+  background-image:
+    linear-gradient(var(--grade) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grade) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* Micro-grain anti-banding (útil sobre gradientes grandes e vídeo 4:2:0) */
+.com-grain {
+  position: relative;
+}
+.com-grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  opacity: 0.028;
+  background-image: url("../assets/grain.svg");
+  background-size: 160px 160px;
+}
+
+/* Superfície principal (conteúdo — NUNCA recebe vidro/blur) */
+.superficie {
+  background: var(--superficie);
+  border-radius: var(--raio-superficie);
+  box-shadow: inset 0 1px 0 var(--zenital), 0 0 0 1px var(--traco), var(--sombra-superficie);
+}
+
+/* Superfície ativa / destaque com fio zenital ciano (assinatura R2) */
+.superficie--ativa {
+  background: var(--superficie);
+  border-radius: var(--raio-superficie);
+  box-shadow: inset 0 1px 0 var(--zenital-ativo), 0 0 0 1px var(--traco-forte), var(--sombra-superficie);
+}
+
+/* Bloco interno / cartão de leitura */
+.bloco {
+  background: var(--superficie-alta);
+  border-radius: var(--raio-bloco);
+  box-shadow: inset 0 1px 0 var(--zenital), 0 0 0 1px var(--traco);
+}
+
+/* Poço / terreno rebaixado (onde gráficos, terminais ou mídia pousam) */
+.poco {
+  background: var(--rebaixo);
+  border-radius: var(--raio-bloco);
+  box-shadow: inset 0 0 0 1px var(--traco);
+}
+
+/* Vidro óptico — exclusivo para barra de navegação, controles flutuantes e overlays sobre câmera */
+.vidro {
+  background: var(--vidro);
+  border-radius: var(--raio-bloco);
+  backdrop-filter: blur(var(--blur-vidro)) saturate(145%);
+  -webkit-backdrop-filter: blur(var(--blur-vidro)) saturate(145%);
+  box-shadow:
+    inset 0 1px 0 var(--zenital-ativo),
+    0 0 0 1px var(--vidro-borda),
+    var(--sombra-vidro);
+}
+
+/* Guardrail Liquid Glass: impede vidro-sobre-vidro acidental */
+.vidro .vidro {
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  background: color-mix(in srgb, var(--superficie-alta) 88%, transparent);
+  box-shadow: inset 0 1px 0 var(--zenital), 0 0 0 1px var(--traco);
+}
+
+/* Modulação por estado de energia (repouso / escuta / processando / assentado) */
+[data-energia="repouso"] .aura-energia {
+  opacity: 0.24;
+  filter: saturate(0.6);
+}
+[data-energia="escuta"] .aura-energia {
+  opacity: 0.68;
+}
+[data-energia="processando"] .aura-energia,
+[data-energia="ativa"] .aura-energia {
+  opacity: 1;
+}
+[data-energia="assentado"] .aura-energia {
+  opacity: 0.36;
+}
+
+/* Container central */
+.miolo {
+  width: 100%;
+  max-width: var(--largura-maxima);
+  margin-inline: auto;
+  padding-inline: var(--vao-respiro);
+}
+
+@media (max-width: 640px) {
+  .miolo {
+    padding-inline: var(--vao-medio);
+  }
+}

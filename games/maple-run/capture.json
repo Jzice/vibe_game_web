@@ -1,0 +1,18 @@
+{
+  "url": "https://maple-run-fable.vercel.app",
+  "final_url": "https://maple-run-fable.vercel.app",
+  "slug": "maple-run",
+  "title": "MAPLE RUN",
+  "captured_at": "2026-12-13T14:15:38.108466+00:00",
+  "assets": {
+    "https://maple-run-fable.vercel.app": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 2871,
+      "status": 200
+    }
+  },
+  "entry": "index.html",
+  "source_repo": "nanha0130/maple-run-fable",
+  "source_method": "repo-fallback"
+}

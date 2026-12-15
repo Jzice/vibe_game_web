@@ -1,0 +1,18 @@
+{
+  "url": "https://unlinearity.github.io/pelican-bike-3d/",
+  "final_url": "https://unlinearity.github.io/pelican-bike-3d/#toon",
+  "slug": "pelican-bike-3d",
+  "title": "Pelican on a Bicycle",
+  "description": "",
+  "captured_at": "2026-12-10T06:06:20.723304+00:00",
+  "assets": {
+    "https://unlinearity.github.io/pelican-bike-3d/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 709579,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

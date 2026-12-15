@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Reverse Polish Notation · learn | Word magnets</title>
+    <meta name="description" content="Arrange word magnets, solve arithmetic puzzles, and draw shapes with Reverse Polish Notation." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Reverse Polish Notation · learn | Word magnets" />
+    <meta property="og:description" content="Arrange word magnets, solve arithmetic puzzles, and draw shapes with Reverse Polish Notation." />
+    <meta property="og:url" content="./index.html" />
+    <meta property="og:image" content="./index.htmlpreview.png?rpn" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Fridge magnets spell “an apple ate Alex”. A fanged apple bites Alex’s sweater. The caption reads “Reverse Polish Notation” with “learn” underneath." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="./assets/index-Bbrgznzk.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Co1mz1_Q.css">
+  </head>
+  <body>
+    <!-- day: the day of December this was made for, 1 to 24. name: the title of that day. -->
+    <advent-badge day="8" name="Learning languages"></advent-badge>
+    <main id="magnets" class="interlude">
+      <div class="fridge">
+        <div class="worktop">
+          <header class="title-sticker">
+            <label class="stage-picker">
+              <span class="stage-number" aria-hidden="true">#1</span>
+              <select aria-label="Jump to stage" title="Jump to stage"></select>
+            </label>
+            <h1 tabindex="-1">Can we find a better word order?</h1>
+          </header>
+          <button type="button" class="reset" disabled>Put the words back</button>
+          <div class="row placed" aria-label="Sentence"></div>
+          <span class="rejection-mark" aria-hidden="true" hidden>×</span>
+          <p class="comment" aria-live="polite"></p>
+          <div class="row loose" aria-label="Loose pieces"></div>
+          <div class="story-board" hidden></div>
+          <div class="notes">
+            <div class="checklist-note">
+              <ul class="checklist" aria-label="Sentence discoveries"></ul>
+              <ul class="checklist sentence-goals" aria-label="Sentence goals"></ul>
+              <section class="finish" hidden>
+                <p><span class="changing">math</span> is not weird :)</p>
+                <button type="button" class="restart">Play again</button>
+              </section>
+            </div>
+            <div class="scene">
+              <canvas class="actor" role="img"></canvas>
+              <div class="gallery" role="group" aria-label="Your drawings" hidden></div>
+              <div class="stack" aria-live="polite" hidden></div>
+            </div>
+          </div>
+          <button type="button" class="previous" hidden>Back</button>
+          <button type="button" class="advance">Next</button>
+        </div>
+      </div>
+    </main>
+    <template id="card-opening">
+      <figure class="paper opening-paper">
+        <canvas class="opening-art" role="img" aria-label="Alex and an apple"></canvas>
+        <figcaption>Reverse Polish Notation<br><i>learn</i></figcaption>
+      </figure>
+    </template>
+    <template id="card-languages">
+      <article class="paper language-paper">
+        <h2>German</h2>
+        <p lang="de">… weil Alex einen Apfel <strong>isst</strong>.</p>
+        <p class="translation">… because Alex <strong>eats</strong> an apple.</p>
+      </article>
+      <article class="paper language-paper">
+        <h2>Japanese</h2>
+        <p lang="ja">アレックスはりんごを<strong>食べる</strong>。</p>
+        <p class="translation">Alex <strong>eats</strong> an apple.</p>
+      </article>
+      <canvas class="backstage" role="img" aria-label="A verb waits in the wings."></canvas>
+    </template>
+    <template id="card-notation">
+      <article class="paper">
+        <h2 class="display-line">Reverse Polish Notation</h2>
+        <p>Let’s put the numbers on the stack first, then choose an operation. It takes the last two numbers off the stack and puts the result back.</p>
+      </article>
+    </template>
+    <template id="card-beyond-numbers">
+      <article class="paper">
+        <p>Give an operator two numbers and it can add them. What could it do with a color and a shape?</p>
+      </article>
+    </template>
+    <template id="card-postscript">
+      <article class="paper print-paper">
+        <p>PostScript tells a printer what to put on a page.</p>
+        <figure><code>12 8 36 20 rectstroke</code><span class="print-outline" role="img" aria-label="Outlined rectangle"></span></figure>
+        <figure><code>12 8 36 20 rectfill</code><span class="print-block" role="img" aria-label="Filled rectangle"></span></figure>
+        <figure><code>30 18 12 0 360 arc fill</code><span class="print-disc" role="img" aria-label="Filled circle"></span></figure>
+      </article>
+    </template>
+  </body>
+</html>

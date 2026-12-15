@@ -1,0 +1,30 @@
+{
+  "url": "https://viktorkav.com.br/apoio/uno-com-escada/fable/",
+  "final_url": "https://viktorkav.com.br/apoio/uno-com-escada/fable/",
+  "slug": "fable",
+  "title": "Uno com escada — circuito",
+  "description": "",
+  "captured_at": "2026-12-10T05:15:46.704087+00:00",
+  "assets": {
+    "https://viktorkav.com.br/apoio/uno-com-escada/fable/": {
+      "path": "index.html",
+      "content_type": "text/html",
+      "size": 617915,
+      "status": 200
+    },
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092": {
+      "path": "_remote/static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "content_type": "text/javascript;charset=UTF-8",
+      "size": 31853,
+      "status": 200
+    },
+    "https://viktorkav.com.br/cdn-cgi/rum?": {
+      "path": "site/cdn-cgi/rum",
+      "content_type": "text/plain",
+      "size": 0,
+      "status": 204
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

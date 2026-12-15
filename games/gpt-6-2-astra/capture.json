@@ -1,0 +1,18 @@
+{
+  "url": "https://jonclegg.github.io/pacman-bakeoff/entries/gpt-6.2-astra.html",
+  "final_url": "https://jonclegg.github.io/pacman-bakeoff/entries/gpt-6.2-astra.html",
+  "slug": "gpt-6-2-astra",
+  "title": "Pac-Man · Bitcade",
+  "description": "",
+  "captured_at": "2026-12-10T05:26:02.939280+00:00",
+  "assets": {
+    "https://jonclegg.github.io/pacman-bakeoff/entries/gpt-6.2-astra.html": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 44880,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

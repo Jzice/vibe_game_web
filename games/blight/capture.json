@@ -1,0 +1,30 @@
+{
+  "url": "https://xikhar.github.io/blight/",
+  "final_url": "https://xikhar.github.io/blight/",
+  "slug": "blight",
+  "title": "BLIGHT",
+  "description": "",
+  "captured_at": "2026-12-13T14:07:14.924242+00:00",
+  "assets": {
+    "https://xikhar.github.io/blight/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 3395,
+      "status": 200
+    },
+    "https://xikhar.github.io/blight/assets/index-BzbwCJqH.js": {
+      "path": "assets/index-BzbwCJqH.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1869717,
+      "status": 200
+    },
+    "https://xikhar.github.io/blight/opt/manifest.json": {
+      "path": "opt/manifest.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 27213,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

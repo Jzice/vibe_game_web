@@ -1,0 +1,18 @@
+{
+  "url": "https://static-brine-key.vercel.app/",
+  "final_url": "https://static-brine-key.vercel.app/",
+  "slug": "static",
+  "title": "Static",
+  "captured_at": "2026-12-13T14:19:06.877416+00:00",
+  "assets": {
+    "https://static-brine-key.vercel.app/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 8377,
+      "status": 200
+    }
+  },
+  "entry": "index.html",
+  "source_repo": "SebAustin/static-brine-key",
+  "source_method": "repo-fallback"
+}

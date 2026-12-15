@@ -1,0 +1,18 @@
+{
+  "url": "https://last-light-arcade.2020124002.workers.dev/jet-arm/",
+  "final_url": "https://last-light-arcade.2020124002.workers.dev/jet-arm/",
+  "slug": "jet-arm",
+  "title": "Jet Arm",
+  "captured_at": "2026-12-13T14:18:01.218375+00:00",
+  "assets": {
+    "https://last-light-arcade.2020124002.workers.dev/jet-arm/": {
+      "path": "jet-arm/index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 99419,
+      "status": 200
+    }
+  },
+  "entry": "jet-arm/index.html",
+  "source_repo": "LeeHongji/last-light-arcade",
+  "source_method": "repo-fallback"
+}

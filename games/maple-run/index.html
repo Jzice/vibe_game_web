@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Maple Run</title>
+<meta name="description" content="An endless runner down a country railway in peak maple season. Upload one photo and become the runner.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Maple Run">
+<meta property="og:description" content="An endless runner in peak maple season. Upload one photo and become the runner.">
+<meta property="og:url" content="./index.html/">
+<meta property="og:image" content="./index.html/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Maple Run">
+<meta name="twitter:description" content="An endless runner in peak maple season. Upload one photo and become the runner.">
+<meta name="twitter:image" content="./index.html/og.jpg">
+<meta name="theme-color" content="#1a0f0a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23d6402a'/%3E%3Ctext x='50' y='72' font-size='62' text-anchor='middle'%3E%F0%9F%8D%81%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="./_offline-stub.js">
+<link rel="preconnect" href="./_offline-stub.js" crossorigin>
+<link href="./_offline-stub.js" rel="stylesheet">
+<link rel="stylesheet" href="./_offline-stub.css">
+<!-- Start the downloads the title screen waits for right away, in parallel with the script -->
+<script>(() => { const hero = localStorage.getItem('maple.hero'), ids = ['conductor', ...(hero === 'mine' ? [] : [['wukong', 'muse'].includes(hero) ? hero : 'beat'])];
+  for (const u of ['models/train.glb', 'motions/standing_idle.glb', 'motions/running.glb', 'motions/gen_sprint_1.glb', ...ids.map((i) => `characters/${i}.vsplat`)]) {
+    const l = document.createElement('link'); l.rel = 'preload'; l.as = 'fetch'; l.crossOrigin = 'anonymous'; l.href = './' + u; document.head.appendChild(l); } })();</script>
+<!-- Vercel Web Analytics: cookieless page-view counts, only on the hosted site -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script>if (location.hostname.endsWith('.vercel.app')) { const s = document.createElement('script'); s.defer = true; s.src = './_offline-stub.js'; document.head.appendChild(s); }</script>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="ui"></div>
+<script type="module" src="./_offline-stub.js"></script>
+</body>
+</html>

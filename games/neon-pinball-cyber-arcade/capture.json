@@ -1,0 +1,18 @@
+{
+  "url": "https://neon-pinball-263.netlify.app/",
+  "final_url": "https://neon-pinball-263.netlify.app/",
+  "slug": "neon-pinball-cyber-arcade",
+  "title": "NEON PINBALL",
+  "description": "",
+  "captured_at": "2026-12-10T06:05:39.516230+00:00",
+  "assets": {
+    "https://neon-pinball-263.netlify.app/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=UTF-8",
+      "size": 58825,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Last Light Arcade · three pixel-art toys</title>
+<meta name="description" content="Three pixel-art flying and racing toys that run in your browser: Jet Arm, Knee Down and Dusk Rotor. No install, no sign-up.">
+<meta name="theme-color" content="#17132b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Crect width='8' height='8' fill='%2317132b'/%3E%3Crect x='2' y='1' width='4' height='1' fill='%23ffc983'/%3E%3Crect x='1' y='2' width='6' height='3' fill='%23fff1d6'/%3E%3Crect x='0' y='5' width='8' height='1' fill='%23e8483a'/%3E%3Crect x='1' y='6' width='2' height='1' fill='%23ffc983'/%3E%3Crect x='5' y='6' width='2' height='1' fill='%23ffc983'/%3E%3C/svg%3E">
+<link rel="preconnect" href="./_offline-stub.js">
+<link rel="preconnect" href="./_offline-stub.js" crossorigin>
+<link href="./_offline-stub.js" rel="stylesheet">
+<style>
+:root{
+  --ink:#17132b; --card:#232044; --card2:#2d2955; --violet:#6b4a8a;
+  --cream:#fff1d6; --gold:#ffc983; --peach:#f5a98a; --red:#e8483a; --mute:#a99cc4;
+  --px:"Press Start 2P",ui-monospace,monospace;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --step:4px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--ink);color:var(--cream)}
+body{font:14px/1.6 var(--mono);min-height:100vh;-webkit-font-smoothing:antialiased}
+#sky{position:fixed;inset:0;width:100%;height:100%;image-rendering:pixelated;z-index:0;display:block}
+.wrap{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:0 24px}
+
+/* header over the sky */
+header{min-height:58vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:72px 0 40px}
+.kicker{font:500 11px/1 var(--mono);letter-spacing:.32em;text-transform:uppercase;color:var(--gold);background:rgba(23,19,43,.78);padding:8px 10px 8px 14px;margin-bottom:24px}
+h1{font:400 clamp(26px,5.6vw,60px)/1.25 var(--px);color:var(--cream);letter-spacing:.04em;
+   text-shadow:4px 4px 0 var(--ink),0 4px 0 var(--ink),4px 0 0 var(--ink)}
+h1 span{color:var(--gold)}
+.lead{margin-top:28px;font:500 14px/1.7 var(--mono);color:var(--cream);background:rgba(23,19,43,.78);padding:10px 16px;max-width:36em}
+
+/* stepped pixel frame */
+.px{--c:8px;--s:var(--step);
+  clip-path:polygon(0 var(--c),var(--s) var(--c),var(--s) var(--s),var(--c) var(--s),var(--c) 0,calc(100% - var(--c)) 0,calc(100% - var(--c)) var(--s),calc(100% - var(--s)) var(--s),calc(100% - var(--s)) var(--c),100% var(--c),100% calc(100% - var(--c)),calc(100% - var(--s)) calc(100% - var(--c)),calc(100% - var(--s)) calc(100% - var(--s)),calc(100% - var(--c)) calc(100% - var(--s)),calc(100% - var(--c)) 100%,var(--c) 100%,var(--c) calc(100% - var(--s)),var(--s) calc(100% - var(--s)),var(--s) calc(100% - var(--c)),0 calc(100% - var(--c)))}
+
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;padding-bottom:40px}
+#courses main{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.game{display:block;color:inherit;text-decoration:none;filter:drop-shadow(6px 6px 0 rgba(23,19,43,.7));transition:transform .12s steps(2),filter .12s steps(2)}
+.game:hover,.game:focus-visible{transform:translateY(-6px);filter:drop-shadow(6px 12px 0 rgba(23,19,43,.7))}
+.game:focus{outline:none}
+.frame{background:var(--cream);padding:4px}
+.game:hover .frame,.game:focus-visible .frame{background:var(--gold)}
+.inner{background:var(--card);display:flex;flex-direction:column;height:100%}
+.shot{position:relative;aspect-ratio:1280/600;overflow:hidden;background:var(--card2);border-bottom:4px solid var(--ink)}
+.shot img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s steps(3)}
+.game:hover .shot img{transform:scale(1.04)}
+.num{position:absolute;left:10px;top:10px;font:10px/1 var(--px);background:var(--ink);color:var(--gold);padding:6px 7px 5px}
+.body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.where{font:500 10.5px/1.4 var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+h2{font:400 19px/1.3 var(--px);margin:10px 0 4px;letter-spacing:.03em}
+.tag{font:500 10.5px/1.4 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.desc{margin:14px 0 16px;color:var(--cream);opacity:.92}
+.keys{list-style:none;display:flex;flex-wrap:wrap;gap:6px 12px;font-size:11.5px;color:var(--mute);margin-bottom:20px}
+.keys b{font-weight:700;color:var(--gold);letter-spacing:.06em}
+.play{margin-top:auto;align-self:flex-start;--c:6px;--s:3px;background:var(--red);color:var(--cream);font:400 12px/1 var(--px);padding:13px 18px 12px 16px;display:inline-flex;align-items:center;gap:12px}
+.play i{width:0;height:0;border-left:9px solid currentColor;border-top:6px solid transparent;border-bottom:6px solid transparent}
+.game:hover .play,.game:focus-visible .play{background:var(--gold);color:var(--ink)}
+
+footer{margin:16px auto 48px;padding:18px 20px;max-width:760px;text-align:center;color:var(--mute);font-size:12px;line-height:1.9;background:rgba(23,19,43,.85)}
+footer .notes{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 22px;letter-spacing:.14em;text-transform:uppercase;font-size:10.5px;color:var(--cream);opacity:.8;margin-bottom:14px}
+footer .links{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 22px;margin-top:10px;letter-spacing:.12em;text-transform:uppercase;font-size:10.5px}
+footer .links a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(255,201,131,.4)}
+footer .links a:hover,footer .links a:focus-visible{color:var(--cream);border-color:var(--cream);outline:none}
+footer .notes span::before{content:"";display:inline-block;width:6px;height:6px;background:var(--gold);margin-right:9px;vertical-align:1px}
+
+/* screens: home and the Knee Down course list, switched by the address (#knee-down) */
+#courses{display:none}
+body.courses #home{display:none}
+body.courses #courses{display:block}
+.crumb{position:relative;padding-top:22px}
+.back{display:inline-flex;align-items:center;gap:10px;--c:6px;--s:3px;background:var(--ink);color:var(--cream);text-decoration:none;font:400 10px/1 var(--px);padding:11px 14px 10px 12px}
+.back i{width:0;height:0;border-right:7px solid var(--gold);border-top:5px solid transparent;border-bottom:5px solid transparent}
+.back:hover,.back:focus-visible{background:var(--gold);color:var(--ink);outline:none}
+.back:hover i,.back:focus-visible i{border-right-color:var(--ink)}
+header.sub{min-height:0;padding:34px 0 44px}
+header.sub h1{font-size:clamp(22px,4.4vw,46px)}
+header.sub h1:focus{outline:none}
+.fmt{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+.fmt span{font:500 10px/1 var(--mono);letter-spacing:.16em;color:var(--ink);background:var(--gold);padding:5px 7px 4px}
+.fmt span+span{background:rgba(255,241,214,.14);color:var(--cream)}
+.best{font:500 11px/1.4 var(--mono);letter-spacing:.16em;color:var(--mute);margin:-4px 0 18px}
+.best b{color:var(--cream);font-weight:700;letter-spacing:.08em}
+.badge{position:absolute;right:10px;top:10px;font:10px/1 var(--px);background:var(--gold);color:var(--ink);padding:6px 7px 5px;display:none}
+.game.last .badge{display:block}
+
+@media (max-width:960px){main,#courses main{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){
+  main,#courses main{grid-template-columns:1fr;gap:24px}
+  header{min-height:46vh;padding:56px 0 28px}
+  .wrap{padding:0 16px}
+  .kicker{font-size:10px;letter-spacing:.14em;padding:8px 10px}
+}
+@media (prefers-reduced-motion:reduce){.game,.shot img{transition:none}}
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="wrap">
+  <div id="home" class="screen">
+  <header>
+    <p class="kicker">Four pixel-art games · Play in your browser</p>
+    <h1>LAST LIGHT<br><span>ARCADE</span></h1>
+    <p class="lead">Fly, race, hover and hunt through four pixel-art worlds. No install, no sign-up: pick one and press play.</p>
+  </header>
+
+  <main>
+    <a class="game" href="jet-arm/index.html">
+      <div class="frame px"><div class="inner px">
+        <div class="shot"><img src="img/jet-arm.png" alt="A grey fighter jet flying low over violet cloud-shadowed hills toward a large setting sun" width="1280" height="600"><span class="num">01</span></div>
+        <div class="body">
+          <p class="where">Lake country · Last light</p>
+          <h2>JET ARM</h2>
+          <p class="tag">A pixel-art flying toy</p>
+          <p class="desc">Take a fighter jet low over lakes, forests and peaks as the sun goes down.</p>
+          <ul class="keys"><li><b>MOUSE</b> steer</li><li><b>CLICK</b> roll</li><li><b>HOLD</b> afterburner</li><li><b>F</b> missile</li><li><b>SPACE</b> view</li></ul>
+          <span class="play px"><i></i>PLAY</span>
+        </div>
+      </div></div>
+    </a>
+
+    <a class="game" href="#knee-down">
+      <div class="frame px"><div class="inner px">
+        <div class="shot"><img src="img/kd-coast.png" alt="A pack of motorcycle racers heading into a low sun on a coast road" width="1280" height="600"><span class="num">02</span></div>
+        <div class="body">
+          <p class="where">Three courses · Three kinds of race</p>
+          <h2>KNEE DOWN</h2>
+          <p class="tag">A pixel-art road race</p>
+          <p class="desc">A time trial on the island, a pack race on the coast, a solo speed run in the desert.</p>
+          <ul class="keys"><li><b>MOUSE</b> lean</li><li><b>HOLD</b> throttle</li><li><b>S</b> brake</li><li><b>SPACE</b> view</li></ul>
+          <span class="play px"><i></i>CHOOSE COURSE</span>
+        </div>
+      </div></div>
+    </a>
+
+    <a class="game" href="dusk-rotor/index.html">
+      <div class="frame px"><div class="inner px">
+        <div class="shot"><img src="img/dusk-rotor.png" alt="A gunship helicopter hovering over a harbour city of lit office blocks and towers at dusk" width="1280" height="600"><span class="num">03</span></div>
+        <div class="body">
+          <p class="where">Harbour city · Last light</p>
+          <h2>DUSK ROTOR</h2>
+          <p class="tag">A pixel-art gunship toy</p>
+          <p class="desc">Weave a gunship between the towers of a harbour city as the windows light up.</p>
+          <ul class="keys"><li><b>MOUSE</b> steer</li><li><b>CENTRE</b> hover</li><li><b>CLICK</b> roll</li><li><b>F</b> rocket</li><li><b>SPACE</b> view</li></ul>
+          <span class="play px"><i></i>PLAY</span>
+        </div>
+      </div></div>
+    </a>
+
+    <a class="game" href="dusk-depths/index.html">
+      <div class="frame px"><div class="inner px">
+        <div class="shot"><img src="img/dusk-depths.png" alt="An aircraft carrier and its helicopter under a low pink sun on a violet sea" width="1280" height="600"><span class="num">04</span></div>
+        <div class="body">
+          <p class="where">Open ocean · Last light</p>
+          <h2>DUSK DEPTHS</h2>
+          <p class="tag">A pixel-art submarine hunt</p>
+          <p class="desc">Slip under the thermal layer, stalk a zig-zagging carrier group and line up the shot before the escorts find you.</p>
+          <ul class="keys"><li><b>W/S</b> engine</li><li><b>A/D</b> helm</li><li><b>Q/E</b> depth</li><li><b>TAB</b> lock</li><li><b>F</b> fire</li><li><b>SPACE</b> view</li></ul>
+          <span class="play px"><i></i>PLAY</span>
+        </div>
+      </div></div>
+    </a>
+  </main>
+  </div>
+
+  <div id="courses" class="screen" aria-labelledby="cT">
+    <nav class="crumb"><a class="back px" href="#"><i></i>ALL GAMES</a></nav>
+    <header class="sub">
+      <p class="kicker">Knee Down · A pixel-art road race</p>
+      <h1 id="cT" tabindex="-1">CHOOSE A<br><span>COURSE</span></h1>
+      <p class="lead">Three courses, three kinds of race. Your best lap on each one is kept in this browser.</p>
+    </header>
+    <main>
+      <a class="game" href="knee-down/index.html?course=mountain" data-course="mountain">
+        <div class="frame px"><div class="inner px">
+          <div class="shot"><img src="img/kd-mountain.png" alt="A rider leaning into a bend between white village houses, green hills behind" width="1280" height="600" loading="lazy"><span class="num">01</span><span class="badge">LAST RIDDEN</span></div>
+          <div class="body">
+            <p class="where">Isle of Man · Evening, early June</p>
+            <h2>MOUNTAIN COURSE</h2>
+            <p class="fmt"><span>TIME TRIAL</span><span>2 LAPS</span><span>12 RIDERS</span></p>
+            <p class="desc">Riders leave the line ten seconds apart. Two laps of the island road, through the villages and up into the hills, against the clock.</p>
+            <p class="best">BEST LAP <b>-:--.-</b></p>
+            <span class="play px"><i></i>RIDE</span>
+          </div>
+        </div></div>
+      </a>
+      <a class="game" href="knee-down/index.html?course=coast" data-course="coast">
+        <div class="frame px"><div class="inner px">
+          <div class="shot"><img src="img/kd-coast.png" alt="A pack of motorcycle racers heading into a low sun on a coast road" width="1280" height="600" loading="lazy"><span class="num">02</span><span class="badge">LAST RIDDEN</span></div>
+          <div class="body">
+            <p class="where">The coast road · First light after rain</p>
+            <h2>COAST PASS</h2>
+            <p class="fmt"><span>RACE</span><span>3 LAPS</span><span>8 RIDERS</span></p>
+            <p class="desc">Five red lights, then a massed start on a wet road by the sea. Three laps wheel to wheel with seven rivals.</p>
+            <p class="best">BEST LAP <b>-:--.-</b></p>
+            <span class="play px"><i></i>RIDE</span>
+          </div>
+        </div></div>
+      </a>
+      <a class="game" href="knee-down/index.html?course=mesa" data-course="mesa">
+        <div class="frame px"><div class="inner px">
+          <div class="shot"><img src="img/kd-mesa.png" alt="A lone rider on a straight desert road under a blue sky, red mesas and a dust devil ahead" width="1280" height="600" loading="lazy"><span class="num">03</span><span class="badge">LAST RIDDEN</span></div>
+          <div class="body">
+            <p class="where">Canyon country · High noon</p>
+            <h2>RED MESA</h2>
+            <p class="fmt"><span>SPEED RUN</span><span>3 LAPS</span><span>YOU + GHOST</span></p>
+            <p class="desc">An empty desert road and its speed traps. Chase a ghost rider; set a best lap and the ghost rides it next time.</p>
+            <p class="best">BEST LAP <b>-:--.-</b></p>
+            <span class="play px"><i></i>RIDE</span>
+          </div>
+        </div></div>
+      </a>
+    </main>
+  </div>
+
+  <footer>
+    <p class="notes"><span>Best with a mouse</span><span>Esc pauses any game</span><span>Touch controls on phones</span><span>Sound is off until you turn it on</span></p>
+    <p>Every world, vehicle and gauge in the games is drawn by code in the browser: no image files, no game engine.</p>
+    <p class="links"><a href="media/trailer.mp4">Watch the trailer</a><a href="./_offline-stub.js">Source &amp; prompts on GitHub</a><span>Free · MIT licence</span></p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  // Screens: "#knee-down" shows the course list, anything else the home grid. Esc on the course list goes home.
+  var TITLE=document.title;
+  function ls(k,d){try{var v=localStorage.getItem('kneedown.'+k);return v==null?d:JSON.parse(v);}catch(e){return d;}}
+  function fmtT(t){if(!(t>0))return '-:--.-';var m=Math.floor(t/60),s=t-m*60;return m+':'+(s<10?'0':'')+s.toFixed(1);}
+  function fillCourses(){
+    var last=ls('theme',null);
+    [].forEach.call(document.querySelectorAll('#courses .game'),function(a){
+      var id=a.getAttribute('data-course');
+      a.classList.toggle('last',id===last);
+      a.querySelector('.best b').textContent=fmtT(ls('best.'+id,0));
+    });
+  }
+  function show(){
+    var c=location.hash==='#knee-down';
+    document.body.classList.toggle('courses',c);
+    document.title=c?'Knee Down · choose a course · Last Light Arcade':TITLE;
+    if(c){fillCourses();}
+    window.scrollTo(0,0);
+    if(c)document.getElementById('cT').focus({preventScroll:true});
+  }
+  addEventListener('hashchange',show);
+  addEventListener('pageshow',function(e){if(e.persisted)show();});   // coming back from a game: fresh best laps
+  addEventListener('keydown',function(e){if(e.key==='Escape'&&document.body.classList.contains('courses'))location.hash='';});
+  show();
+})();
+(function(){
+  // Dithered pixel sunset behind the page, drawn at low resolution and scaled up.
+  var cv=document.getElementById('sky'),ctx=cv.getContext('2d');
+  var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var B=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5].map(function(v){return (v+.5)/16;});
+  function hex(h){return [parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)];}
+  var SKY=['#2e2556','#4b3672','#7a4c8c','#b2628f','#e27f86','#f6a882','#ffc983','#ffe3b0'].map(hex);
+  var SEA=['#4b3a72','#352c5f','#262049','#17132b'].map(hex);
+  var C_SUN=hex('#fff1d6'),C_HALO=hex('#ffd9a0'),C_LIT=hex('#f8b893'),C_MID=hex('#c5768f'),C_DK=hex('#6e4d86');
+  var C_HILL=hex('#5a3f78'),C_HILL2=hex('#3f2e62'),C_GLINT=hex('#ffc983');
+  function h2(x,y){var n=Math.imul(x|0,374761393)+Math.imul(y|0,668265263)|0;n=Math.imul(n^(n>>>13),1274126177);return ((n^(n>>>16))>>>0)/4294967296;}
+  function vn(x,y){var xi=Math.floor(x),yi=Math.floor(y),fx=x-xi,fy=y-yi;fx=fx*fx*(3-2*fx);fy=fy*fy*(3-2*fy);
+    var a=h2(xi,yi),b=h2(xi+1,yi),c=h2(xi,yi+1),d=h2(xi+1,yi+1);return a+(b-a)*fx+(c-a)*fy+(a-b-c+d)*fx*fy;}
+  function fbm(x,y){return vn(x,y)*.55+vn(x*2.1,y*2.1)*.3+vn(x*4.3,y*4.3)*.15;}
+  var W=0,H=0,img=null,ridge1=[],ridge2=[];
+  function size(){
+    var vw=innerWidth||document.documentElement.clientWidth||1280,vh=innerHeight||document.documentElement.clientHeight||800;
+    H=Math.max(150,Math.min(220,Math.round(vh/4)));
+    W=Math.max(1,Math.ceil(H*vw/vh));
+    cv.width=W;cv.height=H;img=ctx.createImageData(W,H);
+    for(var x=0;x<W;x++){ridge1[x]=vn(x*.035,3.1)*9+vn(x*.11,7.7)*3;ridge2[x]=vn(x*.05+40,1.3)*6+vn(x*.17,5.2)*2;}
+  }
+  function draw(t){
+    var d=img.data,hy=Math.round(H*.6),sx=W*.5,sy=hy-H*.1,r=H*.075,drift=t*.004;
+    for(var y=0;y<H;y++){
+      for(var x=0;x<W;x++){
+        var b=B[(x&3)+((y&3)<<2)],c,i=(y*W+x)*4;
+        if(y<hy){
+          var v=(y/hy)*(SKY.length-1),k=Math.floor(v);c=(v-k>b)?SKY[Math.min(k+1,SKY.length-1)]:SKY[k];
+          var dx=x-sx,dy=(y-sy)*1.05,ds=Math.sqrt(dx*dx+dy*dy);
+          if(ds<r)c=C_SUN;else if(ds<r*2.4&&1-(ds-r)/(r*1.4)>b)c=C_HALO;
+          // cloud streaks: stretched noise, lit from below by the low sun
+          var band=y/hy;
+          if(band>.08&&band<.72){
+            var cx=x*.018+drift,cy=y*.11,n=fbm(cx,cy)-(Math.abs(band-.38)*.9);
+            if(n>.42+(b-.5)*.08){
+              var lit=fbm(cx,cy+.33)-(Math.abs((y+3)/hy-.38)*.9)<n-.015;
+              c=lit?(band>.45?C_LIT:C_MID):C_DK;
+            }
+          }
+          var g2=hy-4-ridge2[x],g1=hy-2-ridge1[x]*.6;
+          if(y>g1)c=C_HILL2;else if(y>g2)c=(b>.35)?C_HILL:SKY[SKY.length-2];
+        }else{
+          var w=(y-hy)/(H-hy),v2=w*(SEA.length-1)*1.4,k2=Math.min(Math.floor(v2),SEA.length-1);
+          c=(v2-k2>b)?SEA[Math.min(k2+1,SEA.length-1)]:SEA[k2];
+          var spread=r*(1.2+w*3.5);
+          if(w<.5&&Math.abs(x-sx)<spread&&b>w*1.6&&h2(x>>1,(y+Math.floor(t*.004))*7)>.82+Math.abs(x-sx)/spread*.17)c=C_GLINT;
+        }
+        d[i]=c[0];d[i+1]=c[1];d[i+2]=c[2];d[i+3]=255;
+      }
+    }
+    ctx.putImageData(img,0,0);
+  }
+  var last=-1e9;
+  function loop(t){if(t-last>120){last=t;draw(t);}requestAnimationFrame(loop);}
+  addEventListener('resize',function(){size();draw(performance.now());});
+  size();
+  if(still)draw(0);else requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>

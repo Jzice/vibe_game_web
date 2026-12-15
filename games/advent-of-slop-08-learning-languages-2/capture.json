@@ -1,0 +1,30 @@
+{
+  "url": "https://ogrodmichal.github.io/advent-of-slop-08-learning-languages/",
+  "final_url": "https://ogrodmichal.github.io/advent-of-slop-08-learning-languages/",
+  "slug": "advent-of-slop-08-learning-languages-2",
+  "title": "Guess the Meme: anime Japanese",
+  "description": "Learn Japanese from the anime lines that became memes: guess what each one means or which anime it came from, in kana and romaji.",
+  "captured_at": "2026-12-13T14:02:55.183688+00:00",
+  "assets": {
+    "https://ogrodmichal.github.io/advent-of-slop-08-learning-languages/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 1348,
+      "status": 200
+    },
+    "https://ogrodmichal.github.io/advent-of-slop-08-learning-languages/assets/index-CJOwg7ih.js": {
+      "path": "assets/index-CJOwg7ih.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 21718,
+      "status": 200
+    },
+    "https://ogrodmichal.github.io/advent-of-slop-08-learning-languages/assets/index-DBpaAyTg.css": {
+      "path": "assets/index-DBpaAyTg.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 5375,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

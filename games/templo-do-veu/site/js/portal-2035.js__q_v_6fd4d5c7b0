@@ -1,0 +1,259 @@
+/**
+ * portal-2035.js — Runtime compartilhado do Sistema de Design ViktorKav 2035 no portal.
+ * - Alternador unificado `.segmentado` Escuro | Claro (persiste em localStorage, aceita ?modo=).
+ * - Menu compacto mobile `[data-menu-toggle]` / `[data-menu-painel]`.
+ * - Cabeçalho transparente sobre herói `[data-cabecalho]` que ganha cromo ao rolar.
+ * - Inicialização progressiva da escultura oficial (`escultura.js`) e Vidro Líquido WebGL2 (`vidro-liquido/index.js`).
+ */
+
+const CHAVE_MODO = 'vk-modo';
+
+function aplicarModo(modo, persistir = true) {
+  const normalizado = modo === 'claro' ? 'claro' : 'escuro';
+  const raiz = document.documentElement;
+  raiz.setAttribute('data-modo', normalizado);
+  if (document.body && document.body.hasAttribute('data-modo')) {
+    document.body.setAttribute('data-modo', normalizado);
+  }
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) {
+    meta.setAttribute('content', normalizado === 'claro' ? '#f7f9fc' : '#0a0d13');
+  }
+  document.querySelectorAll('[data-acao-modo]').forEach((btn) => {
+    btn.setAttribute('aria-pressed', String(btn.getAttribute('data-acao-modo') === normalizado));
+  });
+  if (persistir) {
+    try {
+      localStorage.setItem(CHAVE_MODO, normalizado);
+    } catch (_) {}
+  }
+}
+
+function iniciarModo() {
+  const params = new URLSearchParams(window.location.search);
+  const urlModo = params.get('modo');
+  let salvo = null;
+  try {
+    salvo = localStorage.getItem(CHAVE_MODO);
+  } catch (_) {}
+  const atual =
+    urlModo === 'claro' || urlModo === 'escuro'
+      ? urlModo
+      : salvo === 'claro' || salvo === 'escuro'
+        ? salvo
+        : document.documentElement.getAttribute('data-modo') || 'escuro';
+
+  aplicarModo(atual, false);
+
+  document.querySelectorAll('[data-acao-modo]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      aplicarModo(btn.getAttribute('data-acao-modo') || 'escuro', true);
+    });
+  });
+}
+
+function iniciarMenuCompacto() {
+  const toggle = document.querySelector('[data-menu-toggle]');
+  const painel = document.querySelector('[data-menu-painel]');
+  if (!toggle || !painel) return;
+
+  const definirEstado = (aberto) => {
+    toggle.setAttribute('aria-expanded', String(aberto));
+    toggle.setAttribute('aria-label', aberto ? 'Fechar menu de navegação' : 'Abrir menu de navegação');
+    painel.classList.toggle('is-open', aberto);
+  };
+
+  toggle.addEventListener('click', () => {
+    const aberto = toggle.getAttribute('aria-expanded') === 'true';
+    definirEstado(!aberto);
+  });
+
+  painel.addEventListener('click', (e) => {
+    if (e.target.closest('a')) {
+      definirEstado(false);
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+      definirEstado(false);
+      toggle.focus();
+    }
+  });
+}
+
+function iniciarCabecalhoRolagem() {
+  const cab = document.querySelector('[data-cabecalho]');
+  if (!cab) return;
+  const atualizar = () => {
+    cab.setAttribute('data-rolado', window.scrollY > 24 ? 'sim' : 'nao');
+  };
+  atualizar();
+  window.addEventListener('scroll', atualizar, { passive: true });
+}
+
+async function iniciarEfeitosVisuais() {
+  const temEscultura = document.querySelector('[data-escultura]');
+  const temVidro = document.querySelector('[data-vidro-lente], [data-vidro-botao], [data-vidro-cartao]');
+
+  if (temEscultura) {
+    try {
+      const mod = await import('/ds/assets/escultura.js');
+      if (typeof mod.iniciarEsculturas === 'function') {
+        mod.iniciarEsculturas(document);
+      }
+    } catch (_) {
+      // Degrada silenciosamente para o SVG de repouso (horizonte-repouso-*.svg)
+    }
+  }
+
+  if (temVidro) {
+    try {
+      const mod = await import('/ds/assets/vidro-liquido/index.js');
+      if (typeof mod.iniciarVidroLiquido === 'function') {
+        mod.iniciarVidroLiquido(document);
+      }
+    } catch (_) {
+      // Degrada silenciosamente para o CSS óptico .vidro / .segmentado
+    }
+  }
+}
+
+function iniciarDigitacaoHeroi() {
+  const reduzido = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduzido) return;
+
+  const manchetes = document.querySelectorAll('h1:has(.cursor-prismatico)');
+  manchetes.forEach((h1) => {
+    if (h1.dataset.digitacaoIniciada === 'sim') return;
+    const cursor = h1.querySelector('.cursor-prismatico');
+    if (!cursor) return;
+
+    // Coleta o texto puro antes do cursor
+    const nosTexto = [];
+    for (const no of Array.from(h1.childNodes)) {
+      if (no === cursor) break;
+      if (no.nodeType === Node.TEXT_NODE) nosTexto.push(no);
+    }
+    const textoCompleto = nosTexto.map((n) => n.textContent || '').join('').trim();
+    if (!textoCompleto) return;
+
+    h1.dataset.digitacaoIniciada = 'sim';
+    h1.setAttribute('aria-label', textoCompleto);
+
+    // Reserva a altura natural para evitar qualquer salto de layout (CLS = 0)
+    const alturaOriginal = h1.getBoundingClientRect().height;
+    if (alturaOriginal > 0) {
+      h1.style.minHeight = `${Math.ceil(alturaOriginal)}px`;
+    }
+
+    nosTexto.forEach((n) => n.remove());
+    const alvo = document.createElement('span');
+    alvo.className = 'vk-digitado';
+    alvo.setAttribute('aria-hidden', 'true');
+    h1.insertBefore(alvo, cursor);
+    h1.classList.add('vk-digitando');
+
+    let idx = 0;
+    const passo = () => {
+      idx += 1;
+      alvo.textContent = textoCompleto.slice(0, idx);
+      if (idx < textoCompleto.length) {
+        const ch = textoCompleto[idx - 1];
+        const pausa = ch === ' ' ? 46 : /[.,:;!?]/.test(ch) ? 110 : 30;
+        window.setTimeout(passo, pausa);
+      } else {
+        h1.classList.remove('vk-digitando');
+        h1.style.minHeight = '';
+      }
+    };
+
+    window.setTimeout(passo, 140);
+  });
+}
+
+function iniciarScrollReveal() {
+  const reduzido = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduzido || !('IntersectionObserver' in window)) return;
+
+  const seletoresGrupos = [
+    '.fichas',
+    '.canal__trilho',
+    '.setup__trilho',
+    '.extra-grade',
+    '.kit-cifras',
+    '.kit-marcas__grade',
+    '.kit-videos__grade',
+    '.kit-formatos__grade',
+    '.kit-fecho__grade',
+    '.kit-ia__cifras',
+    '.guias-grade',
+    '.apoio-grade',
+    '.apoio-videos__grade',
+    '.tools-grid',
+  ];
+
+  const candidatos = new Set();
+
+  // Blocos de seção abaixo da dobra
+  document.querySelectorAll(
+    'main > section:not(.heroi):not(.kit-heroi):not(.hub-heroi):not(.apoio-heroi-hub):not(.secao-busca):not(.tools-heroi):not(.legal-heroi), ' +
+    '.kit-painel, .ranking, .arena, .apoio-complementos, .apoio-videos'
+  ).forEach((el) => candidatos.add(el));
+
+  // Itens de grade com escalonamento (stagger) e micro-escala M3 Expressive
+  seletoresGrupos.forEach((sel) => {
+    document.querySelectorAll(sel).forEach((grupo) => {
+      Array.from(grupo.children).forEach((filho, i) => {
+        if (filho instanceof HTMLElement) {
+          filho.style.setProperty('--revelar-atraso', `${Math.min(i, 7) * 48}ms`);
+          filho.setAttribute('data-revelar-escala', 'sim');
+          candidatos.add(filho);
+        }
+      });
+    });
+  });
+
+  const limiarDobra = window.innerHeight * 0.94;
+  const observar = [];
+
+  candidatos.forEach((el) => {
+    const r = el.getBoundingClientRect();
+    // Só esconde o que começa realmente abaixo da primeira dobra
+    if (r.top > limiarDobra && r.height > 0) {
+      el.setAttribute('data-revelar', 'aguardando');
+      observar.push(el);
+    }
+  });
+
+  if (!observar.length) return;
+
+  const io = new IntersectionObserver(
+    (entradas) => {
+      entradas.forEach((ent) => {
+        if (ent.isIntersecting || ent.boundingClientRect.top < window.innerHeight) {
+          ent.target.setAttribute('data-revelar', 'visivel');
+          io.unobserve(ent.target);
+        }
+      });
+    },
+    { threshold: 0.05, rootMargin: '0px 0px -3% 0px' }
+  );
+
+  observar.forEach((el) => io.observe(el));
+}
+
+function boot() {
+  iniciarModo();
+  iniciarMenuCompacto();
+  iniciarCabecalhoRolagem();
+  iniciarDigitacaoHeroi();
+  iniciarScrollReveal();
+  iniciarEfeitosVisuais();
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', boot, { once: true });
+} else {
+  boot();
+}

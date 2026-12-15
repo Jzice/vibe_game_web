@@ -1,0 +1,18 @@
+{
+  "url": "https://chojondocho.github.io/single-html-game-bench/codex-gpt-6-2-astra-max.html",
+  "final_url": "https://chojondocho.github.io/single-html-game-bench/codex-gpt-6-2-astra-max.html",
+  "slug": "codex-gpt-6-2-astra-max",
+  "title": "Saltwake — The Drowned Abbey",
+  "description": "Saltwake, a self-contained first-person maritime horror roguelike. Descend a drowned abbey and answer the bell.",
+  "captured_at": "2026-12-10T05:23:02.514253+00:00",
+  "assets": {
+    "https://chojondocho.github.io/single-html-game-bench/codex-gpt-6-2-astra-max.html": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 2355603,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

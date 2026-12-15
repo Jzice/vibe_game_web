@@ -1,0 +1,228 @@
+{
+  "url": "https://drew879.github.io/raptor-race-fable/",
+  "final_url": "https://drew879.github.io/raptor-race-fable/",
+  "slug": "raptor-race-fable",
+  "title": "Raptor Race",
+  "description": "",
+  "captured_at": "2026-12-10T05:15:00.617394+00:00",
+  "assets": {
+    "https://drew879.github.io/raptor-race-fable/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 1109,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/assets/index-awfO8naW.css": {
+      "path": "assets/index-awfO8naW.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 24292,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/assets/index-DrUW3Mim.js": {
+      "path": "assets/index-DrUW3Mim.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 813262,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/version.json?t=1796879663349": {
+      "path": "version.json__q_t_1796879663349",
+      "content_type": "application/json; charset=utf-8",
+      "size": 14,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/assets/flora_small-BbtShXPT.glb": {
+      "path": "assets/flora_small-BbtShXPT.glb",
+      "content_type": "model/gltf-binary",
+      "size": 556680,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/assets/animals-4QEy-1VX.glb": {
+      "path": "assets/animals-4QEy-1VX.glb",
+      "content_type": "model/gltf-binary",
+      "size": 216020,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/art/find-baby-bird.webp": {
+      "path": "art/find-baby-bird.webp",
+      "content_type": "image/webp",
+      "size": 79258,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/assets/props-sWxRxwLM.glb": {
+      "path": "assets/props-sWxRxwLM.glb",
+      "content_type": "model/gltf-binary",
+      "size": 465472,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/assets/caudipteryx-CPV9n8m5.glb": {
+      "path": "assets/caudipteryx-CPV9n8m5.glb",
+      "content_type": "model/gltf-binary",
+      "size": 1641328,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/assets/flora_trees-CclK7B5C.glb": {
+      "path": "assets/flora_trees-CclK7B5C.glb",
+      "content_type": "model/gltf-binary",
+      "size": 3049632,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/art/home-title.webp": {
+      "path": "art/home-title.webp",
+      "content_type": "image/webp",
+      "size": 202502,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/art/home-background.webp": {
+      "path": "art/home-background.webp",
+      "content_type": "image/webp",
+      "size": 194804,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/art/results-log.webp": {
+      "path": "art/results-log.webp",
+      "content_type": "image/webp",
+      "size": 25020,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/art/results-next-gobi.webp": {
+      "path": "art/results-next-gobi.webp",
+      "content_type": "image/webp",
+      "size": 82156,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/art/find-feathered-tail.webp": {
+      "path": "art/find-feathered-tail.webp",
+      "content_type": "image/webp",
+      "size": 76380,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/art/journal-jehol-thumb.webp": {
+      "path": "art/journal-jehol-thumb.webp",
+      "content_type": "image/webp",
+      "size": 59006,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/art/journal-jehol-page.webp": {
+      "path": "art/journal-jehol-page.webp",
+      "content_type": "image/webp",
+      "size": 263484,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/art/results-amber.webp": {
+      "path": "art/results-amber.webp",
+      "content_type": "image/webp",
+      "size": 14250,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/art/results-page.webp": {
+      "path": "art/results-page.webp",
+      "content_type": "image/webp",
+      "size": 113380,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/art/results-chick.webp": {
+      "path": "art/results-chick.webp",
+      "content_type": "image/webp",
+      "size": 58334,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/art/find-spider-web.webp": {
+      "path": "art/find-spider-web.webp",
+      "content_type": "image/webp",
+      "size": 62580,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/music/chase/high.m4a": {
+      "path": "music/chase/high.m4a",
+      "content_type": "audio/mp4",
+      "size": 279004,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/music/chase/landing.m4a": {
+      "path": "music/chase/landing.m4a",
+      "content_type": "audio/mp4",
+      "size": 104794,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/music/chase/cello.m4a": {
+      "path": "music/chase/cello.m4a",
+      "content_type": "audio/mp4",
+      "size": 275376,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/music/chase/kick.m4a": {
+      "path": "music/chase/kick.m4a",
+      "content_type": "audio/mp4",
+      "size": 155295,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/music/chase/octave.m4a": {
+      "path": "music/chase/octave.m4a",
+      "content_type": "audio/mp4",
+      "size": 276464,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/music/chase/snare.m4a": {
+      "path": "music/chase/snare.m4a",
+      "content_type": "audio/mp4",
+      "size": 154608,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/music/chase/build.m4a": {
+      "path": "music/chase/build.m4a",
+      "content_type": "audio/mp4",
+      "size": 133148,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/music/chase/layers.json": {
+      "path": "music/chase/layers.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 46,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/music/chase/base.m4a": {
+      "path": "music/chase/base.m4a",
+      "content_type": "audio/mp4",
+      "size": 280545,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/music/chase/push.m4a": {
+      "path": "music/chase/push.m4a",
+      "content_type": "audio/mp4",
+      "size": 154397,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/music/chase/busy.m4a": {
+      "path": "music/chase/busy.m4a",
+      "content_type": "audio/mp4",
+      "size": 154992,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/music/chase/hats.m4a": {
+      "path": "music/chase/hats.m4a",
+      "content_type": "audio/mp4",
+      "size": 154791,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/music/chase/tune.m4a": {
+      "path": "music/chase/tune.m4a",
+      "content_type": "audio/mp4",
+      "size": 277014,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/assets/bebas-neue-latin-400-normal-9mHNbWWO.woff2": {
+      "path": "assets/bebas-neue-latin-400-normal-9mHNbWWO.woff2",
+      "content_type": "font/woff2",
+      "size": 13768,
+      "status": 200
+    },
+    "https://drew879.github.io/raptor-race-fable/assets/chick-BB6eYFBM.glb": {
+      "path": "assets/chick-BB6eYFBM.glb",
+      "content_type": "model/gltf-binary",
+      "size": 1924472,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

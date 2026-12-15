@@ -1,0 +1,36 @@
+{
+  "url": "https://p.migdal.pl/advent-of-slop-08-learning-languages/",
+  "final_url": "https://p.migdal.pl/advent-of-slop-08-learning-languages/#1",
+  "slug": "advent-of-slop-08-learning-languages",
+  "title": "Reverse Polish Notation · learn | Word magnets",
+  "description": "Arrange word magnets, solve arithmetic puzzles, and draw shapes with Reverse Polish Notation.",
+  "captured_at": "2026-12-13T14:02:25.285826+00:00",
+  "assets": {
+    "https://p.migdal.pl/advent-of-slop-08-learning-languages/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 5339,
+      "status": 200
+    },
+    "https://p.migdal.pl/advent-of-slop-08-learning-languages/assets/index-Co1mz1_Q.css": {
+      "path": "assets/index-Co1mz1_Q.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 12758,
+      "status": 200
+    },
+    "https://p.migdal.pl/advent-of-slop-08-learning-languages/assets/index-Bbrgznzk.js": {
+      "path": "assets/index-Bbrgznzk.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 34656,
+      "status": 200
+    },
+    "https://p.migdal.pl/advent-of-slop-08-learning-languages/assets/kalam-latin-400-normal-BthBl_aR.woff2": {
+      "path": "assets/kalam-latin-400-normal-BthBl_aR.woff2",
+      "content_type": "font/woff2",
+      "size": 22336,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

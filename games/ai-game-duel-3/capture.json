@@ -1,0 +1,216 @@
+{
+  "url": "https://jambocoder159.github.io/ai-game-duel/#r2-astra",
+  "final_url": "https://jambocoder159.github.io/ai-game-duel/#r2-astra",
+  "slug": "ai-game-duel-3",
+  "title": "兩個 AI 做的遊戲 對決兩回合",
+  "description": "GPT-6.2 Astra 對 Claude Fable 5.2，兩回合遊戲對決：第一回合《夕陽郵航》，第二回合照 GG-skills v4.0 做《Lantern Drift》天燈漂流。同一頁切換著玩。",
+  "captured_at": "2026-12-10T05:25:13.111254+00:00",
+  "assets": {
+    "https://jambocoder159.github.io/ai-game-duel/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 3685,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/app.js": {
+      "path": "app.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5818,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/styles.css": {
+      "path": "styles.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 3867,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/index.html": {
+      "path": "versions/r2-astra/index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 486,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/assets/index-D_hQB36w.css": {
+      "path": "versions/r2-astra/assets/index-D_hQB36w.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 6642,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/assets/index-yB7EqGRD.js": {
+      "path": "versions/r2-astra/assets/index-yB7EqGRD.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 237501,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/config/generalConfiguration.json": {
+      "path": "versions/r2-astra/config/generalConfiguration.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 33,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/config/asset-manifest.json": {
+      "path": "versions/r2-astra/config/asset-manifest.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 2440,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/config/language/zh-tw.json": {
+      "path": "versions/r2-astra/config/language/zh-tw.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 1034,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/config/language/ja.json": {
+      "path": "versions/r2-astra/config/language/ja.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 1122,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/config/language/en.json": {
+      "path": "versions/r2-astra/config/language/en.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 1055,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/common/textures/sym_wish.webp": {
+      "path": "versions/r2-astra/common/textures/sym_wish.webp",
+      "content_type": "image/webp",
+      "size": 56590,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/common/textures/sym_wire.webp": {
+      "path": "versions/r2-astra/common/textures/sym_wire.webp",
+      "content_type": "image/webp",
+      "size": 23314,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/common/textures/panel_gold.webp": {
+      "path": "versions/r2-astra/common/textures/panel_gold.webp",
+      "content_type": "image/webp",
+      "size": 38040,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/config/language/zh-cn.json": {
+      "path": "versions/r2-astra/config/language/zh-cn.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 1031,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/common/audio/sfx_crash.ogg": {
+      "path": "versions/r2-astra/common/audio/sfx_crash.ogg",
+      "content_type": "audio/ogg",
+      "size": 17176,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/common/audio/sfx_ember.ogg": {
+      "path": "versions/r2-astra/common/audio/sfx_ember.ogg",
+      "content_type": "audio/ogg",
+      "size": 46301,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/common/audio/sfx_launch.ogg": {
+      "path": "versions/r2-astra/common/audio/sfx_launch.ogg",
+      "content_type": "audio/ogg",
+      "size": 27205,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/common/audio/sfx_press.ogg": {
+      "path": "versions/r2-astra/common/audio/sfx_press.ogg",
+      "content_type": "audio/ogg",
+      "size": 19447,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/common/audio/sfx_rain.ogg": {
+      "path": "versions/r2-astra/common/audio/sfx_rain.ogg",
+      "content_type": "audio/ogg",
+      "size": 27767,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/common/audio/sfx_wish.ogg": {
+      "path": "versions/r2-astra/common/audio/sfx_wish.ogg",
+      "content_type": "audio/ogg",
+      "size": 38999,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/common/audio/bgm_festival.ogg": {
+      "path": "versions/r2-astra/common/audio/bgm_festival.ogg",
+      "content_type": "audio/ogg",
+      "size": 309921,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/common/textures/logo_title_cn.webp": {
+      "path": "versions/r2-astra/common/textures/logo_title_cn.webp",
+      "content_type": "image/webp",
+      "size": 189970,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/common/textures/bg_pingxi.webp": {
+      "path": "versions/r2-astra/common/textures/bg_pingxi.webp",
+      "content_type": "image/webp",
+      "size": 653824,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/common/textures/logo_title_en.webp": {
+      "path": "versions/r2-astra/common/textures/logo_title_en.webp",
+      "content_type": "image/webp",
+      "size": 162076,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/common/textures/panel_jade.webp": {
+      "path": "versions/r2-astra/common/textures/panel_jade.webp",
+      "content_type": "image/webp",
+      "size": 40490,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/common/textures/logo_title_ja.webp": {
+      "path": "versions/r2-astra/common/textures/logo_title_ja.webp",
+      "content_type": "image/webp",
+      "size": 157760,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/common/textures/bg_sky.webp": {
+      "path": "versions/r2-astra/common/textures/bg_sky.webp",
+      "content_type": "image/webp",
+      "size": 492000,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/common/textures/sym_eave.webp": {
+      "path": "versions/r2-astra/common/textures/sym_eave.webp",
+      "content_type": "image/webp",
+      "size": 59572,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/common/textures/logo_title_tw.webp": {
+      "path": "versions/r2-astra/common/textures/logo_title_tw.webp",
+      "content_type": "image/webp",
+      "size": 196892,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/common/textures/sym_ember.webp": {
+      "path": "versions/r2-astra/common/textures/sym_ember.webp",
+      "content_type": "image/webp",
+      "size": 30596,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/common/textures/sym_swallow.webp": {
+      "path": "versions/r2-astra/common/textures/sym_swallow.webp",
+      "content_type": "image/webp",
+      "size": 50584,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/common/textures/sym_lantern.webp": {
+      "path": "versions/r2-astra/common/textures/sym_lantern.webp",
+      "content_type": "image/webp",
+      "size": 73952,
+      "status": 200
+    },
+    "https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/common/textures/sym_rain.webp": {
+      "path": "versions/r2-astra/common/textures/sym_rain.webp",
+      "content_type": "image/webp",
+      "size": 70936,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

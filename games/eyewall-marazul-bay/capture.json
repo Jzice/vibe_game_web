@@ -32,5 +32,9 @@
     }
   },
   "failures": [],
-  "attempt": 1
+  "attempt": 1,
+  "entry": "fable/index.html",
+  "localized_at": "2026-12-13T22:26:26.701028",
+  "rewrite_count": 1,
+  "stub_count": 2
 }

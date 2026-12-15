@@ -1,0 +1,402 @@
+{
+  "url": "https://clockendbader.github.io/model-arena/opus-5.5/parkour/",
+  "final_url": "https://clockendbader.github.io/model-arena/opus-5.5/parkour/",
+  "slug": "parkour",
+  "title": "HIGHLINE — Rooftop Run",
+  "description": "",
+  "captured_at": "2026-12-10T05:29:48.439385+00:00",
+  "assets": {
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 11883,
+      "status": 200
+    },
+    "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap": {
+      "path": "_remote/fonts.googleapis.com/css2__q_family_Barlow_Condensed_wght_400_600_700_800_family_JetBrains_Mono_wght_500_700_display_swap",
+      "content_type": "text/css; charset=utf-8",
+      "size": 10280,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B47b1z3bWuQ.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B47b1z3bWuQ.woff2",
+      "content_type": "font/woff2",
+      "size": 22464,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/barlowcondensed/v13/HTx3L3I-JCGChYJ8VI-L6OO_au7B6xHT2g.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/barlowcondensed/v13/HTx3L3I-JCGChYJ8VI-L6OO_au7B6xHT2g.woff2",
+      "content_type": "font/woff2",
+      "size": 21164,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/src/main.js": {
+      "path": "src/main.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 10102,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwg.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwg.woff2",
+      "content_type": "font/woff2",
+      "size": 31432,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B46r2z3bWuQ.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B46r2z3bWuQ.woff2",
+      "content_type": "font/woff2",
+      "size": 22444,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/src/config.js": {
+      "path": "src/config.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2080,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/src/arms.js": {
+      "path": "src/arms.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8475,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/src/geometry.js": {
+      "path": "src/geometry.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5757,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/src/ghost.js": {
+      "path": "src/ghost.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5562,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/src/input.js": {
+      "path": "src/input.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2774,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/src/materials.js": {
+      "path": "src/materials.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11555,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/src/player.js": {
+      "path": "src/player.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 28042,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/src/markers.js": {
+      "path": "src/markers.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3750,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/src/cameraRig.js": {
+      "path": "src/cameraRig.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4850,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/src/renderer.js": {
+      "path": "src/renderer.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11243,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/vendor/three/addons/loaders/GLTFLoader.js": {
+      "path": "vendor/three/addons/loaders/GLTFLoader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 110273,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/src/props.js": {
+      "path": "src/props.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 14579,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/vendor/three/addons/loaders/DRACOLoader.js": {
+      "path": "vendor/three/addons/loaders/DRACOLoader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 13699,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/vendor/three/build/three.module.js": {
+      "path": "vendor/three/build/three.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1314681,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/src/physics.js": {
+      "path": "src/physics.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9750,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/src/level.js": {
+      "path": "src/level.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 20214,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/src/city.js": {
+      "path": "src/city.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 10829,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/src/particles.js": {
+      "path": "src/particles.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4453,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/src/audio.js": {
+      "path": "src/audio.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 16701,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/src/ui.js": {
+      "path": "src/ui.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4532,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/src/game.js": {
+      "path": "src/game.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6116,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/vendor/three/addons/utils/BufferGeometryUtils.js": {
+      "path": "vendor/three/addons/utils/BufferGeometryUtils.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 31768,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/vendor/three/addons/loaders/RGBELoader.js": {
+      "path": "vendor/three/addons/loaders/RGBELoader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11377,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/vendor/three/addons/postprocessing/RenderPass.js": {
+      "path": "vendor/three/addons/postprocessing/RenderPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1941,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/vendor/three/addons/postprocessing/EffectComposer.js": {
+      "path": "vendor/three/addons/postprocessing/EffectComposer.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4651,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/vendor/three/addons/postprocessing/UnrealBloomPass.js": {
+      "path": "vendor/three/addons/postprocessing/UnrealBloomPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 12410,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/vendor/three/addons/postprocessing/OutputPass.js": {
+      "path": "vendor/three/addons/postprocessing/OutputPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2524,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/vendor/three/addons/postprocessing/ShaderPass.js": {
+      "path": "vendor/three/addons/postprocessing/ShaderPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1576,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/vendor/three/addons/postprocessing/MaskPass.js": {
+      "path": "vendor/three/addons/postprocessing/MaskPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2231,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/vendor/three/addons/postprocessing/Pass.js": {
+      "path": "vendor/three/addons/postprocessing/Pass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1706,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/vendor/three/addons/shaders/CopyShader.js": {
+      "path": "vendor/three/addons/shaders/CopyShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 571,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/vendor/three/addons/shaders/LuminosityHighPassShader.js": {
+      "path": "vendor/three/addons/shaders/LuminosityHighPassShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1147,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/vendor/three/addons/shaders/OutputShader.js": {
+      "path": "vendor/three/addons/shaders/OutputShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1490,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/assets/hdri/belfast_sunset_puresky_2k.hdr": {
+      "path": "assets/hdri/belfast_sunset_puresky_2k.hdr",
+      "content_type": "application/octet-stream",
+      "size": 4563204,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/assets/models/exterior_aircon_unit.glb": {
+      "path": "assets/models/exterior_aircon_unit.glb",
+      "content_type": "model/gltf-binary",
+      "size": 1294216,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/assets/models/barrel_03.glb": {
+      "path": "assets/models/barrel_03.glb",
+      "content_type": "model/gltf-binary",
+      "size": 264112,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/assets/models/wooden_crate_01.glb": {
+      "path": "assets/models/wooden_crate_01.glb",
+      "content_type": "model/gltf-binary",
+      "size": 301708,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/assets/models/cardboard_box_01.glb": {
+      "path": "assets/models/cardboard_box_01.glb",
+      "content_type": "model/gltf-binary",
+      "size": 277516,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/assets/models/power_box_01.glb": {
+      "path": "assets/models/power_box_01.glb",
+      "content_type": "model/gltf-binary",
+      "size": 304964,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/assets/models/utility_box_02.glb": {
+      "path": "assets/models/utility_box_02.glb",
+      "content_type": "model/gltf-binary",
+      "size": 219608,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/assets/models/modular_airduct_rectangular_01.glb": {
+      "path": "assets/models/modular_airduct_rectangular_01.glb",
+      "content_type": "model/gltf-binary",
+      "size": 597684,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/assets/models/security_camera_01.glb": {
+      "path": "assets/models/security_camera_01.glb",
+      "content_type": "model/gltf-binary",
+      "size": 205688,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/vendor/three/addons/libs/draco/gltf/draco_wasm_wrapper.js": {
+      "path": "vendor/three/addons/libs/draco/gltf/draco_wasm_wrapper.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 58456,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/vendor/three/addons/libs/draco/gltf/draco_decoder.wasm": {
+      "path": "vendor/three/addons/libs/draco/gltf/draco_decoder.wasm",
+      "content_type": "application/wasm",
+      "size": 192420,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/assets/models/metal_trash_can.glb": {
+      "path": "assets/models/metal_trash_can.glb",
+      "content_type": "model/gltf-binary",
+      "size": 814060,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/assets/textures/concrete_floor_worn_001/diff.jpg": {
+      "path": "assets/textures/concrete_floor_worn_001/diff.jpg",
+      "content_type": "image/jpeg",
+      "size": 118806,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/assets/textures/concrete_floor_worn_001/nor.jpg": {
+      "path": "assets/textures/concrete_floor_worn_001/nor.jpg",
+      "content_type": "image/jpeg",
+      "size": 110906,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/assets/textures/concrete_floor_worn_001/arm.jpg": {
+      "path": "assets/textures/concrete_floor_worn_001/arm.jpg",
+      "content_type": "image/jpeg",
+      "size": 152919,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/assets/models/sophia.glb": {
+      "path": "assets/models/sophia.glb",
+      "content_type": "model/gltf-binary",
+      "size": 2635436,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/assets/textures/asphalt_02/nor.jpg": {
+      "path": "assets/textures/asphalt_02/nor.jpg",
+      "content_type": "image/jpeg",
+      "size": 1240122,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/assets/textures/asphalt_02/diff.jpg": {
+      "path": "assets/textures/asphalt_02/diff.jpg",
+      "content_type": "image/jpeg",
+      "size": 731707,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/assets/textures/asphalt_02/arm.jpg": {
+      "path": "assets/textures/asphalt_02/arm.jpg",
+      "content_type": "image/jpeg",
+      "size": 296770,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/assets/textures/concrete_wall_003/diff.jpg": {
+      "path": "assets/textures/concrete_wall_003/diff.jpg",
+      "content_type": "image/jpeg",
+      "size": 264756,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/assets/textures/concrete_wall_003/nor.jpg": {
+      "path": "assets/textures/concrete_wall_003/nor.jpg",
+      "content_type": "image/jpeg",
+      "size": 228062,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/assets/textures/concrete_wall_003/arm.jpg": {
+      "path": "assets/textures/concrete_wall_003/arm.jpg",
+      "content_type": "image/jpeg",
+      "size": 204702,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/assets/textures/plaster_grey_04/diff.jpg": {
+      "path": "assets/textures/plaster_grey_04/diff.jpg",
+      "content_type": "image/jpeg",
+      "size": 456938,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/assets/textures/plaster_grey_04/nor.jpg": {
+      "path": "assets/textures/plaster_grey_04/nor.jpg",
+      "content_type": "image/jpeg",
+      "size": 983244,
+      "status": 200
+    },
+    "https://clockendbader.github.io/model-arena/opus-5.5/parkour/assets/textures/plaster_grey_04/arm.jpg": {
+      "path": "assets/textures/plaster_grey_04/arm.jpg",
+      "content_type": "image/jpeg",
+      "size": 178374,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

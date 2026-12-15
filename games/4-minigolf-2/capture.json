@@ -1,0 +1,96 @@
+{
+  "url": "https://kostikoneuro.github.io/gemini-4-neon-solo/4-minigolf/?lang=en",
+  "final_url": "https://kostikoneuro.github.io/gemini-4-neon-solo/4-minigolf/?lang=en",
+  "slug": "4-minigolf-2",
+  "title": "The Locked Vault mini golf · Gemini 4 Neon",
+  "description": "Своя лунка с чертежом: парный портал, конвейер, кнопка в полу, ворота и мельница. Через ров в портал - коротко и рискованно (проходится за один удар), в обход через кнопку и ворота - длинно и безопасно.",
+  "captured_at": "2026-12-10T05:38:43.099772+00:00",
+  "assets": {
+    "https://kostikoneuro.github.io/gemini-4-neon-solo/4-minigolf/?lang=en": {
+      "path": "index__q_lang_en.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 12281,
+      "status": 200
+    },
+    "https://fonts.googleapis.com/css2?family=Unbounded:wght@800&family=Manrope:wght@500;700;800&display=swap": {
+      "path": "_remote/fonts.googleapis.com/css2__q_family_Unbounded_wght_800_family_Manrope_wght_500_700_800_display_swap",
+      "content_type": "text/css; charset=utf-8",
+      "size": 8389,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/gemini-4-neon-solo/assets/site.css": {
+      "path": "site/gemini-4-neon-solo/assets/site.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 13067,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/gemini-4-neon-solo/media/icons/plane.png": {
+      "path": "site/gemini-4-neon-solo/media/icons/plane.png",
+      "content_type": "image/png",
+      "size": 36522,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/gemini-4-neon-solo/assets/lang.js": {
+      "path": "site/gemini-4-neon-solo/assets/lang.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1165,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/gemini-4-neon-solo/media/icons/hamster.png": {
+      "path": "site/gemini-4-neon-solo/media/icons/hamster.png",
+      "content_type": "image/png",
+      "size": 55213,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/unbounded/v12/Yq6F-LOTXCb04q32xlpat-6uR42XTqtG65j2447Ngc6L.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/unbounded/v12/Yq6F-LOTXCb04q32xlpat-6uR42XTqtG65j2447Ngc6L.woff2",
+      "content_type": "font/woff2",
+      "size": 13156,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSg.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSg.woff2",
+      "content_type": "font/woff2",
+      "size": 24532,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggOxSuXd.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggOxSuXd.woff2",
+      "content_type": "font/woff2",
+      "size": 14352,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/unbounded/v12/Yq6F-LOTXCb04q32xlpat-6uR42XTqtG65j244rNgQ.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/unbounded/v12/Yq6F-LOTXCb04q32xlpat-6uR42XTqtG65j244rNgQ.woff2",
+      "content_type": "font/woff2",
+      "size": 21828,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/gemini-4-neon-solo/media/icons/folder.png": {
+      "path": "site/gemini-4-neon-solo/media/icons/folder.png",
+      "content_type": "image/png",
+      "size": 47300,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/gemini-4-neon-solo/media/t4.jpg": {
+      "path": "site/gemini-4-neon-solo/media/t4.jpg",
+      "content_type": "image/jpeg",
+      "size": 38842,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/gemini-4-neon-solo/media/golf.mp4": {
+      "path": "site/gemini-4-neon-solo/media/golf.mp4",
+      "content_type": "video/mp4",
+      "size": 180991,
+      "status": 206
+    },
+    "https://kostikoneuro.github.io/gemini-4-neon-solo/4-minigolf/game/my-hole.svg": {
+      "path": "game/my-hole.svg",
+      "content_type": "image/svg+xml",
+      "size": 15896,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

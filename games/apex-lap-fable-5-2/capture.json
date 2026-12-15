@@ -1,0 +1,30 @@
+{
+  "url": "https://ololo-dev.github.io/apex-lap-fable-5-2/",
+  "final_url": "https://ololo-dev.github.io/apex-lap-fable-5-2/",
+  "slug": "apex-lap-fable-5-2",
+  "title": "Apex Lap",
+  "description": "A 3D time-trial: one car, one circuit, a lap against the clock.",
+  "captured_at": "2026-12-10T05:13:40.424127+00:00",
+  "assets": {
+    "https://ololo-dev.github.io/apex-lap-fable-5-2/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 680,
+      "status": 200
+    },
+    "https://ololo-dev.github.io/apex-lap-fable-5-2/assets/index-CyA8yx0i.js": {
+      "path": "assets/index-CyA8yx0i.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 595300,
+      "status": 200
+    },
+    "https://ololo-dev.github.io/apex-lap-fable-5-2/assets/index-oje_cz_V.css": {
+      "path": "assets/index-oje_cz_V.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 7746,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

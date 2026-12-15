@@ -1,0 +1,498 @@
+{
+  "url": "https://zhgarylu.github.io/everyday-game/rider/",
+  "final_url": "https://zhgarylu.github.io/everyday-game/rider/",
+  "slug": "rider",
+  "title": "回声 · 骑手",
+  "description": "",
+  "captured_at": "2026-12-10T05:06:57.370271+00:00",
+  "assets": {
+    "https://zhgarylu.github.io/everyday-game/rider/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 10880,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/game.js?t=1796879177030": {
+      "path": "game.js__q_t_1796879177030",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 18488,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/traffic.js?v=5": {
+      "path": "traffic.js__q_v_5",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11934,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/world.js?v=5": {
+      "path": "world.js__q_v_5",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 36094,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/build/three.module.js": {
+      "path": "site/everyday-game/vendor/three/build/three.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 691648,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/ShaderPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/ShaderPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1576,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/UnrealBloomPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/UnrealBloomPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 12410,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/RenderPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/RenderPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1941,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/OutputPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/OutputPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2524,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/EffectComposer.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/EffectComposer.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4651,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/shaders/CopyShader.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/shaders/CopyShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 571,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/Pass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/Pass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1706,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/shaders/LuminosityHighPassShader.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/shaders/LuminosityHighPassShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1147,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/shaders/OutputShader.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/shaders/OutputShader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1490,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/vendor/three/examples/jsm/postprocessing/MaskPass.js": {
+      "path": "site/everyday-game/vendor/three/examples/jsm/postprocessing/MaskPass.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2231,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/sim.js?v=5": {
+      "path": "sim.js__q_v_5",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 39227,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/hazards.js?v=5": {
+      "path": "hazards.js__q_v_5",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 24280,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_sys/index.json": {
+      "path": "voice_sys/index.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 1066,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/index.json": {
+      "path": "voice/index.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 1724,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_npc/index.json": {
+      "path": "voice_npc/index.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 1174,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_sys/v02.mp3": {
+      "path": "voice_sys/v02.mp3",
+      "content_type": "audio/mp3",
+      "size": 11612,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_sys/v07.mp3": {
+      "path": "voice_sys/v07.mp3",
+      "content_type": "audio/mp3",
+      "size": 11036,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_sys/v15.mp3": {
+      "path": "voice_sys/v15.mp3",
+      "content_type": "audio/mp3",
+      "size": 13196,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_sys/v03.mp3": {
+      "path": "voice_sys/v03.mp3",
+      "content_type": "audio/mp3",
+      "size": 9308,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v00.mp3": {
+      "path": "voice/v00.mp3",
+      "content_type": "audio/mp3",
+      "size": 8732,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v02.mp3": {
+      "path": "voice/v02.mp3",
+      "content_type": "audio/mp3",
+      "size": 8012,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v01.mp3": {
+      "path": "voice/v01.mp3",
+      "content_type": "audio/mp3",
+      "size": 5276,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_sys/v09.mp3": {
+      "path": "voice_sys/v09.mp3",
+      "content_type": "audio/mp3",
+      "size": 8300,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_sys/v11.mp3": {
+      "path": "voice_sys/v11.mp3",
+      "content_type": "audio/mp3",
+      "size": 11468,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_sys/v00.mp3": {
+      "path": "voice_sys/v00.mp3",
+      "content_type": "audio/mp3",
+      "size": 14204,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_sys/v14.mp3": {
+      "path": "voice_sys/v14.mp3",
+      "content_type": "audio/mp3",
+      "size": 6572,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_sys/v08.mp3": {
+      "path": "voice_sys/v08.mp3",
+      "content_type": "audio/mp3",
+      "size": 9164,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v22.mp3": {
+      "path": "voice/v22.mp3",
+      "content_type": "audio/mp3",
+      "size": 5708,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_npc/v05.mp3": {
+      "path": "voice_npc/v05.mp3",
+      "content_type": "audio/mp3",
+      "size": 16508,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v05.mp3": {
+      "path": "voice/v05.mp3",
+      "content_type": "audio/mp3",
+      "size": 7004,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v03.mp3": {
+      "path": "voice/v03.mp3",
+      "content_type": "audio/mp3",
+      "size": 8588,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_sys/v01.mp3": {
+      "path": "voice_sys/v01.mp3",
+      "content_type": "audio/mp3",
+      "size": 5708,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v11.mp3": {
+      "path": "voice/v11.mp3",
+      "content_type": "audio/mp3",
+      "size": 9308,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v15.mp3": {
+      "path": "voice/v15.mp3",
+      "content_type": "audio/mp3",
+      "size": 5420,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v21.mp3": {
+      "path": "voice/v21.mp3",
+      "content_type": "audio/mp3",
+      "size": 7868,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_sys/v06.mp3": {
+      "path": "voice_sys/v06.mp3",
+      "content_type": "audio/mp3",
+      "size": 6140,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_npc/v13.mp3": {
+      "path": "voice_npc/v13.mp3",
+      "content_type": "audio/mp3",
+      "size": 13772,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v17.mp3": {
+      "path": "voice/v17.mp3",
+      "content_type": "audio/mp3",
+      "size": 7580,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_sys/v05.mp3": {
+      "path": "voice_sys/v05.mp3",
+      "content_type": "audio/mp3",
+      "size": 13484,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_sys/v10.mp3": {
+      "path": "voice_sys/v10.mp3",
+      "content_type": "audio/mp3",
+      "size": 7580,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v26.mp3": {
+      "path": "voice/v26.mp3",
+      "content_type": "audio/mp3",
+      "size": 9164,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_npc/v07.mp3": {
+      "path": "voice_npc/v07.mp3",
+      "content_type": "audio/mp3",
+      "size": 15212,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_npc/v14.mp3": {
+      "path": "voice_npc/v14.mp3",
+      "content_type": "audio/mp3",
+      "size": 7148,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_sys/v12.mp3": {
+      "path": "voice_sys/v12.mp3",
+      "content_type": "audio/mp3",
+      "size": 11468,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_npc/v11.mp3": {
+      "path": "voice_npc/v11.mp3",
+      "content_type": "audio/mp3",
+      "size": 13628,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v23.mp3": {
+      "path": "voice/v23.mp3",
+      "content_type": "audio/mp3",
+      "size": 10892,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v24.mp3": {
+      "path": "voice/v24.mp3",
+      "content_type": "audio/mp3",
+      "size": 8732,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_npc/v02.mp3": {
+      "path": "voice_npc/v02.mp3",
+      "content_type": "audio/mp3",
+      "size": 17948,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_npc/v10.mp3": {
+      "path": "voice_npc/v10.mp3",
+      "content_type": "audio/mp3",
+      "size": 13628,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v10.mp3": {
+      "path": "voice/v10.mp3",
+      "content_type": "audio/mp3",
+      "size": 5852,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v13.mp3": {
+      "path": "voice/v13.mp3",
+      "content_type": "audio/mp3",
+      "size": 4268,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v20.mp3": {
+      "path": "voice/v20.mp3",
+      "content_type": "audio/mp3",
+      "size": 8588,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_sys/v04.mp3": {
+      "path": "voice_sys/v04.mp3",
+      "content_type": "audio/mp3",
+      "size": 10748,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v18.mp3": {
+      "path": "voice/v18.mp3",
+      "content_type": "audio/mp3",
+      "size": 8300,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v16.mp3": {
+      "path": "voice/v16.mp3",
+      "content_type": "audio/mp3",
+      "size": 5564,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v07.mp3": {
+      "path": "voice/v07.mp3",
+      "content_type": "audio/mp3",
+      "size": 7148,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_npc/v03.mp3": {
+      "path": "voice_npc/v03.mp3",
+      "content_type": "audio/mp3",
+      "size": 16364,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_sys/v13.mp3": {
+      "path": "voice_sys/v13.mp3",
+      "content_type": "audio/mp3",
+      "size": 6140,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v04.mp3": {
+      "path": "voice/v04.mp3",
+      "content_type": "audio/mp3",
+      "size": 5276,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v06.mp3": {
+      "path": "voice/v06.mp3",
+      "content_type": "audio/mp3",
+      "size": 5852,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v09.mp3": {
+      "path": "voice/v09.mp3",
+      "content_type": "audio/mp3",
+      "size": 10316,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v12.mp3": {
+      "path": "voice/v12.mp3",
+      "content_type": "audio/mp3",
+      "size": 8876,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v27.mp3": {
+      "path": "voice/v27.mp3",
+      "content_type": "audio/mp3",
+      "size": 6572,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_npc/v12.mp3": {
+      "path": "voice_npc/v12.mp3",
+      "content_type": "audio/mp3",
+      "size": 9020,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v14.mp3": {
+      "path": "voice/v14.mp3",
+      "content_type": "audio/mp3",
+      "size": 5996,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v08.mp3": {
+      "path": "voice/v08.mp3",
+      "content_type": "audio/mp3",
+      "size": 12620,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_npc/v08.mp3": {
+      "path": "voice_npc/v08.mp3",
+      "content_type": "audio/mp3",
+      "size": 16364,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_npc/v00.mp3": {
+      "path": "voice_npc/v00.mp3",
+      "content_type": "audio/mp3",
+      "size": 22412,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v28.mp3": {
+      "path": "voice/v28.mp3",
+      "content_type": "audio/mp3",
+      "size": 7580,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_npc/v04.mp3": {
+      "path": "voice_npc/v04.mp3",
+      "content_type": "audio/mp3",
+      "size": 8012,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_npc/v09.mp3": {
+      "path": "voice_npc/v09.mp3",
+      "content_type": "audio/mp3",
+      "size": 15932,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v29.mp3": {
+      "path": "voice/v29.mp3",
+      "content_type": "audio/mp3",
+      "size": 8012,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_npc/v06.mp3": {
+      "path": "voice_npc/v06.mp3",
+      "content_type": "audio/mp3",
+      "size": 14060,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v19.mp3": {
+      "path": "voice/v19.mp3",
+      "content_type": "audio/mp3",
+      "size": 7436,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice_npc/v01.mp3": {
+      "path": "voice_npc/v01.mp3",
+      "content_type": "audio/mp3",
+      "size": 19820,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/voice/v25.mp3": {
+      "path": "voice/v25.mp3",
+      "content_type": "audio/mp3",
+      "size": 4844,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

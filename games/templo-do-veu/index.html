@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-BR" data-modo="escuro" data-energia="escuta" data-movimento="padrao">
+<head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Templo do Véu · ViktorKav</title>
+  <meta name="description" content="Atravesse o templo subterrâneo e enfrente o Guardião de 12 metros no jogo do vídeo da Tripo.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0a0d13">
+  <link rel="canonical" href="./index.html">
+  <link rel="icon" type="image/svg+xml" href="./_offline-stub.png">
+  <link rel="apple-touch-icon" href="./_offline-stub.png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Templo do Véu · ViktorKav">
+  <meta property="og:description" content="Atravesse o templo subterrâneo e enfrente o Guardião de 12 metros no jogo do vídeo da Tripo.">
+  <meta property="og:url" content="./index.html">
+  <meta property="og:image" content="./guardiao.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="./site/ds/css/estilos.css__q_v_8f99379737">
+  <link rel="stylesheet" href="./site/css/portal-2035.css__q_v_2b3f56c8af">
+  <link rel="stylesheet" href="./site/apoio/apoio.css__q_v_4904aa002d">
+  <link rel="stylesheet" href="./site/apoio/apoio-pecas.css__q_v_e91686fa34">
+  <script>
+    (function () {
+      var raiz = document.documentElement;
+      var p = new URLSearchParams(location.search);
+      var m = p.get('modo');
+      if (m !== 'claro' && m !== 'escuro') {
+        try { m = localStorage.getItem('vk-modo'); } catch (_) {}
+      }
+      if (m === 'claro' || m === 'escuro') raiz.setAttribute('data-modo', m);
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute('content', raiz.getAttribute('data-modo') === 'claro' ? '#f7f9fc' : '#0a0d13');
+    })();
+  </script>
+</head>
+<body class="terreno apoio">
+  <a class="sitio__pular" href="#conteudo">Pular para o conteúdo</a>
+    <header class="cromo">
+    <div class="miolo cromo__miolo">
+      <a class="cromo__marca" href="/" translate="no" aria-label="ViktorKav, início">
+        <span class="vk-emblema" style="--emblema-tam: 32px" aria-hidden="true"><span class="vk-emblema__sinal"></span></span>
+        <span class="cromo__marca-texto">ViktorKav <span class="cromo__ponto" aria-hidden="true">·</span> <small>Apoio</small></span>
+      </a>
+
+      <button
+        type="button"
+        class="cromo__compacto"
+        data-menu-toggle
+        aria-expanded="false"
+        aria-controls="menu-painel"
+        aria-label="Abrir menu de navegação"
+      ><span class="cromo__compacto-icone" aria-hidden="true"></span></button>
+
+      <div class="cromo__menu" id="menu-painel" data-menu-painel>
+        <nav class="cromo__nav" aria-label="Navegação principal">
+          <a class="cromo__elo" href="/regua">Régua</a>
+          <a class="cromo__elo" href="/regua/arena">Arena</a>
+          <a class="cromo__elo" href="/promos/">VKPromos</a>
+          <a class="cromo__elo" href="/monitor/">KavMonitor</a>
+          <a class="cromo__elo" href="/tutoriais/">Tutoriais</a>
+          <a class="cromo__elo" href="/apoio/" aria-current="page">Apoio</a>
+          <a class="cromo__elo" href="/media_kit/">Media Kit</a>
+        </nav>
+
+        <div class="cromo__fim">
+          <div class="segmentado" role="group" aria-label="Modo de cor" data-vidro-lente>
+            <button type="button" data-acao-modo="escuro" aria-label="Modo escuro" title="Modo escuro" aria-pressed="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+            <button type="button" data-acao-modo="claro" aria-label="Modo claro" title="Modo claro" aria-pressed="false"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+<main id="conteudo" class="apoio-pagina"><div class="sitio__miolo">
+<nav class="apoio-migalha" aria-label="Caminho"><a href="/apoio/">Material de apoio</a><span aria-hidden="true">/</span><span>Templo do Véu</span></nav>
+<section class="apoio-abertura" aria-labelledby="titulo">
+<header class="apoio-abertura__texto"><h1 id="titulo">Templo do Véu</h1><p class="apoio-lead">Atravesse o templo subterrâneo e enfrente o Guardião de 12 metros no jogo do vídeo da Tripo.</p>
+<a class="acao acao--sinal" href="jogo.html">Jogar no navegador →</a><p>WebGL 2 · computador com teclado e mouse ou controle Xbox. O primeiro carregamento inclui o templo, as texturas e os personagens.</p></header>
+<figure class="apoio-heroi apoio-heroi--foto"><img class="apoio-quadro" src="guardiao.webp" width="1440" height="810" alt="Quadro do confronto no templo subterrâneo"><figcaption>Quadro do confronto gravado para o vídeo.</figcaption></figure>
+</section>
+<section class="apoio-complementos" aria-labelledby="comandos"><div class="apoio-secao"><h2 id="comandos">Como jogar</h2><p>Pressione Enter ou A para começar. Para jogar com mouse, clique no jogo depois de entrar. Com controle, pressione um botão com o jogo em foco.</p></div>
+<table class="apoio-tabela"><thead><tr><th>Ação</th><th>Teclado e mouse</th><th>Controle Xbox</th></tr></thead><tbody><tr><th scope="row">Mover</th><td>WASD</td><td>Analógico esquerdo</td></tr>
+<tr><th scope="row">Correr</th><td>Shift + movimento</td><td>Curso cheio ou L3 + movimento</td></tr>
+<tr><th scope="row">Girar a câmera</th><td>Mouse</td><td>Analógico direito</td></tr>
+<tr><th scope="row">Travar ou soltar a mira</th><td>Q ou clique da roda</td><td>R3</td></tr>
+<tr><th scope="row">Golpear</th><td>Botão esquerdo</td><td>RB ou RT</td></tr>
+<tr><th scope="row">Rolar</th><td>Espaço</td><td>B</td></tr>
+<tr><th scope="row">Aparar</th><td>F</td><td>Y</td></tr>
+<tr><th scope="row">Manter a guarda</th><td>G</td><td>LB ou LT</td></tr>
+<tr><th scope="row">Beber poção</th><td>E</td><td>X</td></tr>
+<tr><th scope="row">Pausar</th><td>Esc</td><td>Menu</td></tr>
+</tbody></table></section>
+<section class="apoio-videos" aria-labelledby="processo"><div class="apoio-secao"><h2 id="processo">Por dentro do jogo</h2></div><div class="apoio-videos__grade">
+<a href="./_offline-stub.js"><h3>Código e modelos ↗</h3><p>Abra o projeto Godot e baixe os modelos editáveis da release.</p></a>
+<a href="./_offline-stub.js"><h3>O contrato do construtor ↗</h3><p>Escala, combate, orçamento de desempenho e critérios do crítico visual.</p></a>
+<a href="./_offline-stub.js"><h3>Do pedido ao Guardião ↗</h3><p>Como Blender, Tripo, Mixamo e as rodadas de crítica deram forma ao duelo.</p></a></div></section>
+<p>Céu do templo · NASA/Goddard Space Flight Center Scientific Visualization Studio. Gaia DR2: ESA/Gaia/DPAC. <a href="Godot-LICENSE.txt">Godot</a> · <a href="Godot-COPYRIGHT.txt">Créditos do motor</a></p>
+<a class="apoio-voltar" href="/apoio/">← Todos os materiais de apoio</a></div></main>
+  <footer class="rodape-portal">
+    <div class="miolo">
+      <div class="rodape-portal__pe" style="margin-top:0;padding-top:0;border-top:0">
+        <a class="cromo__marca" href="/" translate="no" aria-label="ViktorKav, início">
+          <span class="vk-emblema" style="--emblema-tam: 28px" aria-hidden="true"><span class="vk-emblema__sinal"></span></span>
+          <span class="cromo__marca-texto">ViktorKav</span>
+        </a>
+        <nav class="rodape-portal__legal" aria-label="Documentos legais">
+          <a href="/apoio/">Material de apoio</a>
+          <a href="/privacy/">Privacidade</a>
+          <a href="/terms/">Termos</a>
+          <span>© 2026 ViktorKav</span>
+        </nav>
+      </div>
+    </div>
+  </footer>
+  <script type="module" src="./site/js/portal-2035.js__q_v_6fd4d5c7b0"></script>
+<script type="module" src="./_remote/static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"8250e267512049feba9f42d32935394a","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

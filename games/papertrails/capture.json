@@ -1,0 +1,66 @@
+{
+  "url": "https://xikhar.github.io/papertrails/",
+  "final_url": "https://xikhar.github.io/papertrails/",
+  "slug": "papertrails",
+  "title": "Papertrails",
+  "description": "Explore an endless paper world. Wander through handcrafted villages, forests, and winding trails in Papertrails.",
+  "captured_at": "2026-12-10T05:16:28.976122+00:00",
+  "assets": {
+    "https://xikhar.github.io/papertrails/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 2585,
+      "status": 200
+    },
+    "https://xikhar.github.io/papertrails/assets/index-D1PC4J-z.js": {
+      "path": "assets/index-D1PC4J-z.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1050972,
+      "status": 200
+    },
+    "https://xikhar.github.io/papertrails/models/traveller.glb": {
+      "path": "models/traveller.glb",
+      "content_type": "model/gltf-binary",
+      "size": 85024,
+      "status": 200
+    },
+    "https://xikhar.github.io/papertrails/textures/manifest.json": {
+      "path": "textures/manifest.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 7723,
+      "status": 200
+    },
+    "https://xikhar.github.io/papertrails/models/assets_meta.json": {
+      "path": "models/assets_meta.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 105222,
+      "status": 200
+    },
+    "https://xikhar.github.io/papertrails/textures/paper/paper_rough.png": {
+      "path": "textures/paper/paper_rough.png",
+      "content_type": "image/png",
+      "size": 36637,
+      "status": 200
+    },
+    "https://xikhar.github.io/papertrails/textures/paper/card_albedo.png": {
+      "path": "textures/paper/card_albedo.png",
+      "content_type": "image/png",
+      "size": 667665,
+      "status": 200
+    },
+    "https://xikhar.github.io/papertrails/models/tiles.glb": {
+      "path": "models/tiles.glb",
+      "content_type": "model/gltf-binary",
+      "size": 6147140,
+      "status": 200
+    },
+    "https://xikhar.github.io/papertrails/textures/paper/card_normal.jpg": {
+      "path": "textures/paper/card_normal.jpg",
+      "content_type": "image/jpeg",
+      "size": 656249,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

@@ -1,0 +1,78 @@
+{
+  "url": "https://zephyer-zhang.github.io/pelican-fm/",
+  "final_url": "https://zephyer-zhang.github.io/pelican-fm/",
+  "slug": "pelican-fm",
+  "title": "Last Call on Pelican FM",
+  "description": "Drive the last pirate-radio shift in Pelican Parish. Replay six seconds of your drive to divert the signal police.",
+  "captured_at": "2026-12-13T13:58:36.627564+00:00",
+  "assets": {
+    "https://zephyer-zhang.github.io/pelican-fm/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 5340,
+      "status": 200
+    },
+    "https://zephyer-zhang.github.io/pelican-fm/style.css": {
+      "path": "style.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 6782,
+      "status": 200
+    },
+    "https://zephyer-zhang.github.io/pelican-fm/src/main.js": {
+      "path": "src/main.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9324,
+      "status": 200
+    },
+    "https://zephyer-zhang.github.io/pelican-fm/src/world.js": {
+      "path": "src/world.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8014,
+      "status": 200
+    },
+    "https://zephyer-zhang.github.io/pelican-fm/src/sim.js": {
+      "path": "src/sim.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 16594,
+      "status": 200
+    },
+    "https://zephyer-zhang.github.io/pelican-fm/src/ui.js": {
+      "path": "src/ui.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2916,
+      "status": 200
+    },
+    "https://zephyer-zhang.github.io/pelican-fm/src/calls.js": {
+      "path": "src/calls.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2617,
+      "status": 200
+    },
+    "https://zephyer-zhang.github.io/pelican-fm/src/sound.js": {
+      "path": "src/sound.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3057,
+      "status": 200
+    },
+    "https://zephyer-zhang.github.io/pelican-fm/src/view.js": {
+      "path": "src/view.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 41424,
+      "status": 200
+    },
+    "https://zephyer-zhang.github.io/pelican-fm/src/util.js": {
+      "path": "src/util.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 767,
+      "status": 200
+    },
+    "https://zephyer-zhang.github.io/pelican-fm/src/actors.js": {
+      "path": "src/actors.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7126,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

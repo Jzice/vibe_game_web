@@ -1,0 +1,218 @@
+/* apoio/apoio-pecas.css — Peças jogáveis e tabelas do material de apoio 2035. */
+
+.apoio-quadro {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--raio-bloco);
+  box-shadow: 0 0 0 1px var(--traco);
+}
+
+.apoio-heroi--foto {
+  padding: 24px;
+}
+
+.apoio-heroi--foto figcaption {
+  margin-top: 12px;
+}
+
+.apoio-card--jogo .apoio-card__foto {
+  margin: 18px 0 0;
+}
+
+.apoio-card--jogo .apoio-card__cabeca {
+  min-height: 0;
+  margin: 18px 0 10px;
+}
+
+.apoio-card--jogo .apoio-card__jogar {
+  margin: auto 0 20px;
+}
+
+.apoio-card--jogo .apoio-links {
+  margin-top: 0;
+}
+
+.apoio-comandos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.apoio-comandos > section {
+  min-width: 0;
+  padding: 22px 24px;
+  border-radius: var(--raio-superficie);
+  background: var(--superficie);
+  box-shadow: inset 0 1px 0 var(--zenital), 0 0 0 1px var(--traco);
+}
+
+.apoio-comandos h3 {
+  margin: 0 0 12px;
+  font-size: 20px;
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+.apoio-tabela {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--tinta-secundaria);
+}
+
+.apoio-tabela th,
+.apoio-tabela td {
+  padding: 10px 0;
+  border-top: 1px solid var(--traco);
+  text-align: left;
+  vertical-align: top;
+}
+
+.apoio-tabela td:not(:last-child) {
+  padding-right: 16px;
+}
+
+.apoio-tabela th {
+  padding-right: 16px;
+  font-family: var(--voz-sistema);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--tinta-cheia);
+  white-space: nowrap;
+}
+
+.apoio-comandos__nota {
+  margin: 14px 0 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--tinta-legenda);
+}
+
+.apoio-numeros {
+  overflow-x: auto;
+  border-radius: var(--raio-superficie);
+  background: var(--superficie);
+  box-shadow: inset 0 1px 0 var(--zenital), 0 0 0 1px var(--traco);
+}
+
+.apoio-numeros .apoio-tabela {
+  min-width: 480px;
+  font-variant-numeric: tabular-nums;
+}
+
+.apoio-numeros .apoio-tabela th,
+.apoio-numeros .apoio-tabela td {
+  padding: 14px 22px;
+}
+
+.apoio-numeros .apoio-tabela thead th {
+  border-top: 0;
+  color: var(--sinal-texto);
+}
+
+.apoio-numeros .apoio-tabela tbody th {
+  font-family: var(--voz-principal);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--tinta-secundaria);
+  white-space: normal;
+}
+
+.apoio-numeros .apoio-tabela td {
+  font-family: var(--voz-sistema);
+  font-size: 15px;
+  color: var(--tinta-cheia);
+}
+
+.apoio-destaque + .apoio-destaque {
+  margin-top: 20px;
+}
+
+.apoio-destaque__arte--foto img {
+  width: 100%;
+}
+
+@media (min-width: 1100px) {
+  .apoio-cards--jogos {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 980px) {
+  .apoio-comandos {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+}
+
+@media (max-width: 720px) {
+  .apoio-heroi--foto {
+    max-width: none;
+    margin: 16px 0 0;
+    padding: 0 20px 20px;
+  }
+
+  .apoio-tabela {
+    font-size: 13.5px;
+  }
+
+  .apoio-tabela th {
+    white-space: normal;
+    padding-right: 12px;
+  }
+
+  .apoio-tabela td:not(:last-child) {
+    padding-right: 12px;
+  }
+
+  .apoio-numeros .apoio-tabela {
+    min-width: 0;
+  }
+
+  .apoio-numeros .apoio-tabela th,
+  .apoio-numeros .apoio-tabela td {
+    padding: 12px 10px;
+  }
+
+  .apoio-numeros .apoio-tabela th:first-child {
+    padding-left: 16px;
+  }
+
+  .apoio-numeros .apoio-tabela tbody th {
+    font-size: 13.5px;
+  }
+
+  .apoio-numeros .apoio-tabela td {
+    font-size: 14px;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .apoio-numeros .apoio-tabela th,
+  .apoio-numeros .apoio-tabela td {
+    padding: 10px 8px;
+    font-size: 12.5px;
+  }
+
+  .apoio-numeros .apoio-tabela th:first-child {
+    padding-left: 12px;
+  }
+
+  .apoio-numeros .apoio-tabela th:last-child,
+  .apoio-numeros .apoio-tabela td:last-child {
+    padding-right: 12px;
+  }
+
+  .apoio-numeros .apoio-tabela tbody th {
+    font-size: 12.5px;
+  }
+
+  .apoio-numeros .apoio-tabela td {
+    font-size: 12.5px;
+  }
+}

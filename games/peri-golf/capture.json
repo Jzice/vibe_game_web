@@ -175,5 +175,9 @@
       "error": "Response.body: Response body is unavailable for redirect responses"
     }
   ],
-  "attempt": 1
+  "attempt": 1,
+  "entry": "index.html",
+  "localized_at": "2026-12-13T22:26:32.011462",
+  "rewrite_count": 7,
+  "stub_count": 4
 }

@@ -1,0 +1,18 @@
+{
+  "url": "https://clockendbader.github.io/model-arena/",
+  "final_url": "https://clockendbader.github.io/model-arena/",
+  "slug": "model-arena",
+  "title": "Model Arena",
+  "description": "Four AI coding models, the same prompt, one shot each. Play every build.",
+  "captured_at": "2026-12-10T05:16:19.780271+00:00",
+  "assets": {
+    "https://clockendbader.github.io/model-arena/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 2700,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

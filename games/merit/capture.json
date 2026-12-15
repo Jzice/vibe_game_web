@@ -1,0 +1,36 @@
+{
+  "url": "https://zhgarylu.github.io/everyday-game/merit/",
+  "final_url": "https://zhgarylu.github.io/everyday-game/merit/",
+  "slug": "merit",
+  "title": "回声 · 天师摇人",
+  "description": "",
+  "captured_at": "2026-12-10T05:34:35.340678+00:00",
+  "assets": {
+    "https://zhgarylu.github.io/everyday-game/merit/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 8734,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/merit/game.js?t=1796880837947": {
+      "path": "game.js__q_t_1796880837947",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 65476,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/merit/art.js": {
+      "path": "art.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 36368,
+      "status": 200
+    },
+    "https://zhgarylu.github.io/everyday-game/merit/voice/index.json": {
+      "path": "voice/index.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 534,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

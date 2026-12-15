@@ -1,0 +1,489 @@
+/* Componentes · Sistema de Design ViktorKav.
+   Raios calibrados R2: 14px superfície · 10px bloco/destaque · 8px chip/botão. */
+
+/* ── Emblema VK de Vidro Óptico 3D (M3) ───────────────────────────── */
+.vk-emblema {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--emblema-tam, 36px);
+  height: var(--emblema-tam, 36px);
+  border-radius: calc(var(--emblema-tam, 36px) * 0.25);
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 96% 64% at 50% 8%, rgba(255, 255, 255, 0.26), transparent 64%),
+    radial-gradient(circle at 22% 18%, rgba(56, 225, 255, 0.34), transparent 58%),
+    radial-gradient(circle at 84% 88%, rgba(255, 159, 46, 0.30), transparent 54%),
+    linear-gradient(180deg, #1a263f 0%, #0d1424 52%, #060a12 100%);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.46),
+    inset 0 -3px 5px rgba(2, 5, 12, 0.78),
+    inset 0 0 0 1px rgba(130, 225, 255, 0.30),
+    0 1px 0 rgba(255, 180, 90, 0.18),
+    0 12px 24px -10px rgba(2, 6, 16, 0.85),
+    0 6px 18px -8px rgba(56, 180, 255, 0.36);
+  flex-shrink: 0;
+}
+
+.vk-emblema__sinal {
+  display: block;
+  width: 72%;
+  height: 72%;
+  background: linear-gradient(145deg, #ffffff 0%, #c6f7ff 58%, #aebfff 100%);
+  -webkit-mask: url("../assets/marca/vk.svg") center/contain no-repeat;
+  mask: url("../assets/marca/vk.svg") center/contain no-repeat;
+  filter: drop-shadow(0 2px 3px rgba(2, 6, 18, 0.72));
+}
+
+[data-modo="claro"] .vk-emblema {
+  background:
+    radial-gradient(ellipse 96% 64% at 50% 6%, rgba(255, 255, 255, 0.88), transparent 62%),
+    radial-gradient(circle at 20% 18%, rgba(0, 174, 239, 0.24), transparent 58%),
+    radial-gradient(circle at 86% 88%, rgba(235, 132, 32, 0.22), transparent 54%),
+    linear-gradient(180deg, #ffffff 0%, #eaf2fc 56%, #d9e6f7 100%);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.98),
+    inset 0 -3px 5px rgba(13, 28, 56, 0.18),
+    inset 0 0 0 1px rgba(0, 145, 200, 0.30),
+    0 10px 22px -10px rgba(13, 18, 28, 0.28),
+    0 3px 8px -4px rgba(0, 145, 200, 0.22);
+}
+
+[data-modo="claro"] .vk-emblema__sinal {
+  background: linear-gradient(145deg, #0d121c 0%, #2447c8 60%, #0088b8 100%);
+  filter: drop-shadow(0 1.5px 2px rgba(255, 255, 255, 0.65));
+}
+
+[data-modo="claro"] [data-modo="escuro"] .vk-emblema {
+  background:
+    radial-gradient(ellipse 96% 64% at 50% 8%, rgba(255, 255, 255, 0.26), transparent 64%),
+    radial-gradient(circle at 22% 18%, rgba(56, 225, 255, 0.34), transparent 58%),
+    radial-gradient(circle at 84% 88%, rgba(255, 159, 46, 0.30), transparent 54%),
+    linear-gradient(180deg, #1a263f 0%, #0d1424 52%, #060a12 100%);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.46),
+    inset 0 -3px 5px rgba(2, 5, 12, 0.78),
+    inset 0 0 0 1px rgba(130, 225, 255, 0.30),
+    0 1px 0 rgba(255, 180, 90, 0.18),
+    0 12px 24px -10px rgba(2, 6, 16, 0.85),
+    0 6px 18px -8px rgba(56, 180, 255, 0.36);
+}
+
+[data-modo="claro"] [data-modo="escuro"] .vk-emblema__sinal {
+  background: linear-gradient(145deg, #ffffff 0%, #c6f7ff 58%, #aebfff 100%);
+  filter: drop-shadow(0 2px 3px rgba(2, 6, 18, 0.72));
+}
+
+/* ── Cursor Prismático 2035 (substitui bloco retrô) ───────────────── */
+.cursor-prismatico {
+  display: inline-block;
+  width: 3px;
+  height: 0.96em;
+  vertical-align: -0.12em;
+  margin-left: 4px;
+  border-radius: var(--raio-capsula);
+  background: var(--grad-cursor);
+  box-shadow: 0 0 12px rgba(56, 225, 255, 0.72), 0 0 24px rgba(94, 123, 255, 0.36);
+  animation: vk-cursor-respiro 1.5s ease-in-out infinite;
+}
+
+@keyframes vk-cursor-respiro {
+  0%, 100% { opacity: 1; transform: scaleY(1); }
+  50% { opacity: 0.38; transform: scaleY(0.92); }
+}
+
+/* ── Cromo de navegação (camada de vidro) ─────────────────────────── */
+.cromo {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: color-mix(in srgb, var(--fundo) 80%, transparent);
+  backdrop-filter: blur(var(--blur-vidro)) saturate(140%);
+  -webkit-backdrop-filter: blur(var(--blur-vidro)) saturate(140%);
+  border-bottom: 1px solid var(--traco);
+}
+
+.cromo__miolo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--vao-medio);
+  min-height: 64px;
+}
+
+.cromo__marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--tinta-cheia);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: -0.025em;
+}
+
+.cromo__nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cromo__elo {
+  padding: 7px 12px;
+  border-radius: var(--raio-chip);
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--tinta-secundaria);
+  text-decoration: none;
+  transition:
+    color var(--dur-efeito-rapido) var(--mola-efeito-rapido),
+    background-color var(--dur-efeito-rapido) var(--mola-efeito-rapido);
+}
+
+.cromo__elo:hover,
+.cromo__elo[aria-current="page"] {
+  color: var(--tinta-cheia);
+  background: color-mix(in srgb, var(--superficie-alta) 82%, transparent);
+}
+
+/* ── Botões e Ações ───────────────────────────────────────────────── */
+.acao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 9px 18px;
+  border: 0;
+  border-radius: var(--raio-chip);
+  font-family: var(--voz-principal);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform var(--dur-espacial-rapida) var(--mola-espacial-rapida),
+    border-radius var(--dur-espacial-rapida) var(--mola-espacial-rapida),
+    background-color var(--dur-efeito-rapido) var(--mola-efeito-rapido),
+    box-shadow var(--dur-efeito-padrao) var(--mola-efeito-padrao),
+    filter var(--dur-efeito-rapido) var(--mola-efeito-rapido);
+}
+
+.acao:hover {
+  transform: translateY(-1px);
+}
+
+.acao:active {
+  transform: scale(0.97);
+}
+
+.acao--principal {
+  background: var(--acao-bg);
+  color: var(--acao-fg);
+  box-shadow: 0 8px 24px -10px rgba(56, 225, 255, 0.36);
+}
+
+.acao--principal:hover {
+  background: var(--acao-hover-bg);
+  box-shadow: 0 10px 28px -8px rgba(56, 225, 255, 0.48);
+}
+
+.acao--energia {
+  background: var(--grad-frio);
+  color: #070a12;
+  box-shadow: 0 10px 28px -10px rgba(56, 225, 255, 0.55);
+}
+
+.acao--energia:hover {
+  filter: brightness(1.06);
+}
+
+.acao--secundaria {
+  background: var(--superficie-alta);
+  color: var(--tinta-cheia);
+  box-shadow: inset 0 1px 0 var(--zenital), 0 0 0 1px var(--traco);
+}
+
+.acao--secundaria:hover {
+  box-shadow: inset 0 1px 0 var(--zenital-ativo), 0 0 0 1px var(--traco-forte);
+}
+
+.acao--fantasma {
+  background: transparent;
+  color: var(--tinta-secundaria);
+  box-shadow: 0 0 0 1px var(--traco);
+}
+
+.acao--fantasma:hover {
+  color: var(--tinta-cheia);
+  background: var(--superficie-alta);
+}
+
+/* ── Chips, Plaquetas e Indicador Ao Vivo ─────────────────────────── */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 32px;
+  padding: 5px 11px;
+  border: 0;
+  border-radius: var(--raio-chip);
+  font-family: var(--voz-sistema);
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--tinta-secundaria);
+  background: var(--superficie-alta);
+  box-shadow: inset 0 1px 0 var(--zenital), 0 0 0 1px var(--traco);
+  cursor: pointer;
+  transition:
+    transform var(--dur-espacial-rapida) var(--mola-espacial-rapida),
+    color var(--dur-efeito-rapido) var(--mola-efeito-rapido),
+    background-color var(--dur-efeito-rapido) var(--mola-efeito-rapido),
+    box-shadow var(--dur-efeito-padrao) var(--mola-efeito-padrao);
+}
+
+.chip:active {
+  transform: scale(0.96);
+}
+
+.chip:hover {
+  color: var(--tinta-cheia);
+  box-shadow: inset 0 1px 0 var(--zenital-ativo), 0 0 0 1px var(--traco-forte);
+}
+
+.chip--ativo,
+.chip[aria-pressed="true"] {
+  color: var(--sinal-texto);
+  background: color-mix(in srgb, var(--energia-ciano) 12%, var(--superficie));
+  box-shadow: inset 0 1px 0 var(--zenital-ativo), 0 0 0 1px rgba(56, 225, 255, 0.34);
+}
+
+.selo {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 10px;
+  border-radius: var(--raio-chip);
+  font-family: var(--voz-sistema);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--sinal-texto);
+  background: color-mix(in srgb, var(--energia-ciano) 11%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--energia-ciano) 28%, transparent);
+}
+
+.selo--quente {
+  color: var(--sinal-quente-texto);
+  background: color-mix(in srgb, var(--energia-ambar) 12%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--energia-ambar) 30%, transparent);
+}
+
+.selo--passou {
+  color: var(--estado-passou);
+  background: color-mix(in srgb, var(--estado-passou) 12%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--estado-passou) 30%, transparent);
+}
+
+.selo--ao-vivo {
+  border-radius: var(--raio-capsula);
+}
+
+/* ── Controle segmentado conectado (lente óptica compartilhada) ────── */
+.segmentado {
+  display: inline-flex;
+  gap: 2px;
+  padding: 3px;
+  border-radius: var(--raio-bloco);
+  background: color-mix(in srgb, var(--superficie-alta) 72%, transparent);
+  box-shadow: inset 0 0 0 1px var(--traco);
+  flex-shrink: 0;
+  max-width: 100%;
+}
+
+.segmentado button {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 32px;
+  padding: 6px 12px;
+  border: 0;
+  border-radius: var(--raio-chip);
+  background-color: transparent;
+  color: var(--tinta-secundaria);
+  font: 500 13px/1 var(--voz-principal);
+  letter-spacing: -0.005em;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    transform var(--dur-espacial-rapida) var(--mola-espacial-rapida),
+    color var(--dur-efeito-rapido) var(--mola-efeito-rapido),
+    background-color var(--dur-efeito-rapido) var(--mola-efeito-rapido),
+    box-shadow var(--dur-efeito-padrao) var(--mola-efeito-padrao);
+}
+
+.segmentado button:hover { color: var(--tinta-cheia); }
+.segmentado button:active { transform: scale(0.97); }
+
+.segmentado button[aria-pressed="true"] {
+  color: var(--tinta-cheia);
+  background-color: var(--superficie);
+  box-shadow: inset 0 1px 0 var(--zenital-ativo), 0 0 0 1px var(--traco-forte);
+}
+
+.ponto-energia {
+  width: 7px;
+  height: 7px;
+  border-radius: var(--raio-capsula);
+  background: var(--energia-ciano);
+  box-shadow: 0 0 10px var(--energia-ciano);
+  flex-shrink: 0;
+}
+
+.ponto-energia--quente {
+  background: var(--energia-ambar);
+  box-shadow: 0 0 10px var(--energia-ambar);
+}
+
+/* ── Tabela de Benchmark / Régua (estilo DeepMind × Luz de Bancada) ─ */
+.regua-tabela {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 4px;
+  font-size: 14px;
+}
+
+.regua-tabela th {
+  padding: 10px 14px;
+  text-align: left;
+  font-family: var(--voz-sistema);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--tinta-legenda);
+  border-bottom: 1px solid var(--traco);
+}
+
+.regua-tabela th.num,
+.regua-tabela td.num {
+  text-align: right;
+  font-family: var(--voz-sistema);
+  font-variant-numeric: tabular-nums;
+}
+
+.regua-tabela td {
+  padding: 11px 14px;
+  color: var(--tinta-secundaria);
+  border-bottom: 1px solid var(--traco);
+}
+
+.regua-tabela tbody tr.lider {
+  background: var(--grad-vencedor);
+  border-radius: var(--raio-chip);
+  clip-path: inset(0 round var(--raio-chip));
+}
+
+.regua-tabela tbody tr.lider td {
+  color: var(--tinta-cheia);
+  font-weight: 600;
+  background: transparent;
+  border-bottom-color: transparent;
+}
+
+.regua-tabela tbody tr.lider td:first-child {
+  border-top-left-radius: var(--raio-chip);
+  border-bottom-left-radius: var(--raio-chip);
+  box-shadow: inset 0 1px 0 var(--zenital-ativo);
+}
+
+.regua-tabela tbody tr.lider td:last-child {
+  border-top-right-radius: var(--raio-chip);
+  border-bottom-right-radius: var(--raio-chip);
+  box-shadow: inset 0 1px 0 var(--zenital-ativo);
+}
+
+.regua-tabela tbody tr.lider td:not(:first-child):not(:last-child) {
+  box-shadow: inset 0 1px 0 var(--zenital-ativo);
+}
+
+.barra-medida {
+  height: 7px;
+  width: 100%;
+  border-radius: var(--raio-capsula);
+  background: color-mix(in srgb, var(--tinta-cheia) 10%, transparent);
+  overflow: hidden;
+}
+
+.barra-medida__valor {
+  height: 100%;
+  border-radius: var(--raio-capsula);
+  background: color-mix(in srgb, var(--tinta-cheia) 30%, transparent);
+}
+
+.barra-medida__valor--energia {
+  background: var(--grad-estudio);
+}
+
+.barra-medida__valor--estudio {
+  background: var(--grad-estudio);
+}
+
+/* ── Terminal 2035 (sempre escuro, sem cromo retrô tmux) ──────────── */
+.terminal {
+  background: #080b11;
+  color: var(--sintaxe-texto);
+  border-radius: var(--raio-bloco);
+  box-shadow: inset 0 1px 0 rgba(56, 225, 255, 0.32), 0 0 0 1px rgba(255, 255, 255, 0.10);
+  overflow: hidden;
+  font-family: var(--voz-sistema);
+  font-size: var(--tam-codigo);
+}
+
+.terminal__barra {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  background: rgba(255, 255, 255, 0.025);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 11.5px;
+  color: #8f9eb8;
+}
+
+.terminal__corpo {
+  padding: 14px 16px;
+  overflow-x: auto;
+  white-space: pre;
+  line-height: 1.65;
+}
+
+.terminal__eco { color: var(--sintaxe-eco); }
+.terminal__cmd { color: var(--sintaxe-identificador); }
+.terminal__num { color: var(--sintaxe-numero); }
+.terminal__ok  { color: var(--sintaxe-literal); }
+.terminal__kw  { color: var(--sintaxe-palavra-chave); }
+
+/* ── Escultura (Horizonte Espectral × Icosaedro Fantasma) ─────────── */
+.escultura {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--raio-superficie);
+  background: var(--fundo);
+  box-shadow: inset 0 1px 0 var(--zenital), 0 0 0 1px var(--traco);
+}
+
+.escultura__repouso,
+.escultura canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.escultura canvas { opacity: 0; transition: opacity var(--t-entrada) ease; }
+.escultura[data-renderizada="sim"] canvas { opacity: 1; }
+.escultura[data-renderizada="sim"] .escultura__repouso { visibility: hidden; }

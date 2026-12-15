@@ -1,0 +1,919 @@
+<!doctype html>
+<html lang="en">
+<head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEONDELVE</title>
+<link rel="preconnect" href="./_offline-stub.js">
+<link href="./_remote/fonts.googleapis.com/css2__q_family_JetBrains_Mono_wght_400_700_800_display_swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #05040a;
+    --panel: rgba(10, 6, 22, 0.92);
+    --cyan: #00f5d4;
+    --pink: #ff007f;
+    --violet: #9b5de5;
+    --amber: #ffd60a;
+    --acid: #39ff14;
+    --text: #d9d2ff;
+    --dim: #6c5f9c;
+    --font: "JetBrains Mono", ui-monospace, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text); font-family: var(--font); overflow: hidden; }
+  canvas#view { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; cursor: none; }
+  .overlay { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; padding: 16px; }
+  .hidden { display: none !important; }
+  .glow-c { color: var(--cyan); text-shadow: 0 0 6px var(--cyan), 0 0 18px rgba(0,245,212,.5); }
+  .glow-p { color: var(--pink); text-shadow: 0 0 6px var(--pink), 0 0 18px rgba(255,0,127,.5); }
+
+  /* ---------- title ---------- */
+  #title { flex-direction: column; gap: 18px; background: radial-gradient(ellipse at center, rgba(5,4,10,.35), rgba(5,4,10,.85) 70%); }
+  #logo { margin: 0; font-size: clamp(5px, 1.35vw, 15px); line-height: 1.05; font-weight: 800; white-space: pre;
+          background: linear-gradient(180deg, #ffd60a 0%, #ff4f9a 45%, #9b5de5 75%, #00f5d4 100%);
+          -webkit-background-clip: text; background-clip: text; color: transparent;
+          filter: drop-shadow(0 0 6px rgba(255,0,127,.7)) drop-shadow(0 0 22px rgba(155,93,229,.5)); animation: flick 6s infinite; }
+  @keyframes flick { 0%,93%,100% { opacity: 1 } 94% { opacity: .55 } 95% { opacity: 1 } 97% { opacity: .75 } }
+  .sub { color: var(--dim); letter-spacing: .35em; font-size: 12px; text-align: center; }
+  #tip { max-width: 560px; text-align: center; color: var(--amber); text-shadow: 0 0 8px rgba(255,214,10,.45); font-size: 13px; min-height: 2.6em; }
+  .btns { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+  button.neo { font: 700 14px var(--font); letter-spacing: .12em; padding: 10px 18px; color: var(--cyan); background: rgba(0,245,212,.06);
+               border: 1px solid var(--cyan); box-shadow: 0 0 10px rgba(0,245,212,.35), inset 0 0 10px rgba(0,245,212,.15); cursor: pointer; }
+  button.neo:hover { background: rgba(0,245,212,.18); box-shadow: 0 0 18px rgba(0,245,212,.7), inset 0 0 14px rgba(0,245,212,.3); }
+  button.neo.pink { color: var(--pink); border-color: var(--pink); background: rgba(255,0,127,.06); box-shadow: 0 0 10px rgba(255,0,127,.35), inset 0 0 10px rgba(255,0,127,.15); }
+  button.neo.pink:hover { background: rgba(255,0,127,.18); }
+  .seed { display: flex; gap: 8px; align-items: center; font-size: 12px; color: var(--dim); }
+  .seed input { font: 13px var(--font); width: 140px; background: transparent; color: var(--violet); border: 1px solid #3a2a66; padding: 6px 8px; outline: none; }
+  .controls { font-size: 12px; color: var(--dim); line-height: 1.7; text-align: center; }
+  .controls b { color: var(--text); font-weight: 400; border: 1px solid #3a2a66; padding: 0 5px; }
+  .credit { position: fixed; bottom: 10px; left: 0; right: 0; text-align: center; font-size: 11px; color: #4a3f75; }
+
+  /* ---------- panels ---------- */
+  .panel { background: var(--panel); border: 1px solid var(--violet); box-shadow: 0 0 24px rgba(155,93,229,.35), inset 0 0 30px rgba(155,93,229,.08);
+           padding: 18px; max-width: 980px; width: 100%; max-height: calc(100vh - 32px); overflow: auto; }
+  .panel h2 { margin: 0 0 10px; font-size: 13px; letter-spacing: .3em; color: var(--pink); text-shadow: 0 0 8px rgba(255,0,127,.6); }
+  .cols { display: grid; grid-template-columns: minmax(0, auto) minmax(0, 1fr); gap: 24px; }
+  @media (max-width: 760px) { .cols { grid-template-columns: 1fr; } }
+  #slots { display: grid; grid-template-columns: repeat(9, 42px); gap: 4px; }
+  #slots .slot:nth-child(-n+9) { border-color: #00f5d466; }
+  .slot { width: 42px; height: 42px; border: 1px solid #3a2a66; background: rgba(155,93,229,.05); position: relative; cursor: pointer;
+          display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 700; user-select: none; }
+  .slot:hover { border-color: var(--cyan); box-shadow: 0 0 8px rgba(0,245,212,.5); }
+  .slot .n { position: absolute; right: 3px; bottom: 1px; font-size: 10px; color: var(--text); }
+  .hint { font-size: 11px; color: var(--dim); margin: 10px 0 0; }
+  #recipes { display: flex; flex-direction: column; gap: 6px; }
+  .rec { display: flex; align-items: center; gap: 10px; padding: 7px 10px; border: 1px solid #2a2050; background: transparent; color: var(--text);
+         font: 12px var(--font); text-align: left; cursor: pointer; }
+  .rec:hover:not(:disabled) { border-color: var(--acid); box-shadow: 0 0 10px rgba(57,255,20,.35); }
+  .rec:disabled { opacity: .38; cursor: default; }
+  .rec .g { font-size: 18px; font-weight: 800; width: 22px; text-align: center; }
+  .rec .nm { min-width: 140px; }
+  .rec .req { color: var(--dim); }
+  .rec .ok { color: var(--acid); } .rec .no { color: var(--pink); }
+  #held { position: fixed; pointer-events: none; font-size: 22px; font-weight: 800; z-index: 9; }
+  #pause .panel, #dead .panel { max-width: 420px; text-align: center; }
+  #dead h1 { color: var(--pink); text-shadow: 0 0 12px var(--pink); letter-spacing: .3em; font-size: 22px; }
+</style>
+</head>
+<body>
+<canvas id="view"></canvas>
+
+<div id="title" class="overlay">
+<pre id="logo">
+ ███╗   ██╗███████╗ ██████╗ ███╗   ██╗██████╗ ███████╗██╗    ██╗   ██╗███████╗
+ ████╗  ██║██╔════╝██╔═══██╗████╗  ██║██╔══██╗██╔════╝██║    ██║   ██║██╔════╝
+ ██╔██╗ ██║█████╗  ██║   ██║██╔██╗ ██║██║  ██║█████╗  ██║    ██║   ██║█████╗
+ ██║╚██╗██║██╔══╝  ██║   ██║██║╚██╗██║██║  ██║██╔══╝  ██║    ╚██╗ ██╔╝██╔══╝
+ ██║ ╚████║███████╗╚██████╔╝██║ ╚████║██████╔╝███████╗███████╗╚████╔╝ ███████╗
+ ╚═╝  ╚═══╝╚══════╝ ╚═════╝ ╚═╝  ╚═══╝╚═════╝ ╚══════╝╚══════╝ ╚═══╝  ╚══════╝</pre>
+  <div class="sub">MINE // BUILD // FABRICATE // SURVIVE THE DARK</div>
+  <div id="tip"></div>
+  <div class="btns">
+    <button class="neo" id="btnContinue">&gt; CONTINUE SIGNAL</button>
+    <button class="neo pink" id="btnNew">&gt; NEW WORLD</button>
+  </div>
+  <label class="seed">SEED <input id="seedIn" placeholder="random" maxlength="16"></label>
+  <div class="controls">
+    <b>A</b><b>D</b> move &nbsp; <b>W</b>/<b>SPACE</b> jump·swim &nbsp; <b>LMB</b> mine·attack &nbsp; <b>RMB</b> place·eat<br>
+    <b>1-9</b>/<b>WHEEL</b> hotbar &nbsp; <b>E</b> cargo + fabricator &nbsp; <b>ESC</b> pause
+  </div>
+  <div class="credit">engine: Claude (Opus 5.5) · world content: Antigravity (Gemini 4 Neon)</div>
+</div>
+
+<div id="inv" class="overlay hidden">
+  <div class="panel">
+    <div class="cols">
+      <section>
+        <h2>// CARGO</h2>
+        <div id="slots"></div>
+        <p class="hint">Click to pick up / drop / swap. Top row is your hotbar.<br>Shift-click a recipe to fabricate as many as you can.</p>
+      </section>
+      <section>
+        <h2>// FABRICATOR</h2>
+        <div id="recipes"></div>
+      </section>
+    </div>
+  </div>
+</div>
+<div id="held" class="hidden"></div>
+
+<div id="pause" class="overlay hidden">
+  <div class="panel">
+    <h2>// PAUSED</h2>
+    <div class="btns">
+      <button class="neo" id="btnResume">&gt; RESUME</button>
+      <button class="neo pink" id="btnQuit">&gt; SAVE + EXIT</button>
+    </div>
+  </div>
+</div>
+
+<div id="dead" class="overlay hidden">
+  <div class="panel"><h1>SIGNAL LOST</h1><p class="sub">re-materialising at spawn...</p></div>
+</div>
+
+<script id="content" type="application/json">{"blocks":[{"id":"air","name":"Void Air","glyph":" ","fg":"#000000","bg":"#06060c","hardness":0,"solid":false,"light":0,"drops":null,"tier":0},{"id":"neon_turf","name":"Neon Turf","glyph":"^","fg":"#39ff14","bg":"#09140a","hardness":0.5,"solid":true,"light":0,"drops":"silt_soil","tier":0},{"id":"silt_soil","name":"Carbon Silt","glyph":":","fg":"#9b5de5","bg":"#120b1c","hardness":0.4,"solid":true,"light":0,"drops":"silt_soil","tier":0},{"id":"basalt_slab","name":"Grid Basalt","glyph":"#","fg":"#6c7bbd","bg":"#0d101c","hardness":1.4,"solid":true,"light":0,"drops":"basalt_slab","tier":0},{"id":"null_substrate","name":"Null Substrate","glyph":"X","fg":"#ff007f","bg":"#14040c","hardness":-1,"solid":true,"light":0,"drops":null,"tier":3},{"id":"fiber_trunk","name":"Fiber Trunk","glyph":"|","fg":"#ff9e00","bg":"#1a1005","hardness":0.9,"solid":false,"light":0,"drops":"fiber_trunk","tier":0},{"id":"holo_canopy","name":"Holo Canopy","glyph":"&","fg":"#00f5d4","bg":"#041816","hardness":0.25,"solid":true,"light":1,"drops":"pulse_berry","tier":0},{"id":"phosphor_grit","name":"Phosphor Grit","glyph":".","fg":"#ffd60a","bg":"#1a1606","hardness":0.35,"solid":true,"light":0,"drops":"phosphor_grit","tier":0},{"id":"cryo_coolant","name":"Cryo Coolant","glyph":"~","fg":"#00bbf9","bg":"#031524","hardness":0.2,"solid":false,"light":2,"drops":null,"tier":0},{"id":"volt_vein","name":"Volt Vein","glyph":"+","fg":"#00f5d4","bg":"#0a1a1c","hardness":1.8,"solid":true,"light":1,"drops":"volt_shard","tier":1},{"id":"plasma_vein","name":"Plasma Vein","glyph":"*","fg":"#ff2a85","bg":"#1c0814","hardness":2.6,"solid":true,"light":2,"drops":"plasma_cell","tier":2},{"id":"aether_vein","name":"Aether Vein","glyph":"$","fg":"#c77dff","bg":"#17071e","hardness":3.8,"solid":true,"light":3,"drops":"aether_core","tier":3},{"id":"lumen_moss","name":"Lumen Moss","glyph":";","fg":"#72efdd","bg":"#061c1a","hardness":0.4,"solid":true,"light":8,"drops":"lumen_moss","tier":0},{"id":"cyber_ash","name":"Synth Ash","glyph":"%","fg":"#f72585","bg":"#190814","hardness":0.45,"solid":true,"light":0,"drops":"cyber_ash","tier":0},{"id":"synth_plank","name":"Synth Plank","glyph":"=","fg":"#ffbe0b","bg":"#1f1505","hardness":0.8,"solid":true,"light":0,"drops":"synth_plank","tier":0},{"id":"alloy_brick","name":"Alloy Brick","glyph":"H","fg":"#00bbf9","bg":"#0a1524","hardness":2.2,"solid":true,"light":0,"drops":"alloy_brick","tier":0},{"id":"neon_beacon","name":"Neon Beacon","glyph":"0","fg":"#00ffff","bg":"#062229","hardness":0.6,"solid":true,"light":12,"drops":"neon_beacon","tier":0}],"items":[{"id":"carbon_cutter","name":"Carbon Cutter","glyph":"T","fg":"#ffbe0b","kind":"tool","tier":1,"damage":6},{"id":"volt_ripper","name":"Volt Ripper","glyph":"T","fg":"#00f5d4","kind":"tool","tier":2,"damage":10},{"id":"plasma_bore","name":"Plasma Bore","glyph":"T","fg":"#ff2a85","kind":"tool","tier":3,"damage":15},{"id":"pulse_blade","name":"Pulse Blade","glyph":"/","fg":"#00ffff","kind":"tool","tier":1,"damage":16},{"id":"aether_glaive","name":"Aether Glaive","glyph":"!","fg":"#c77dff","kind":"tool","tier":3,"damage":28},{"id":"volt_shard","name":"Volt Shard","glyph":"+","fg":"#00f5d4","kind":"material"},{"id":"plasma_cell","name":"Plasma Cell","glyph":"*","fg":"#ff2a85","kind":"material"},{"id":"aether_core","name":"Aether Core","glyph":"$","fg":"#c77dff","kind":"material"},{"id":"static_wire","name":"Static Wire","glyph":"~","fg":"#39ff14","kind":"material"},{"id":"fuse_powder","name":"Fuse Powder","glyph":":","fg":"#ff9e00","kind":"material"},{"id":"pulse_berry","name":"Pulse Berry","glyph":"o","fg":"#39ff14","kind":"food","heal":15},{"id":"synth_ration","name":"Synth Ration","glyph":"=","fg":"#ffbe0b","kind":"food","heal":40}],"recipes":[{"out":"synth_plank","count":4,"in":{"fiber_trunk":1}},{"out":"carbon_cutter","count":1,"in":{"synth_plank":4,"basalt_slab":3}},{"out":"volt_ripper","count":1,"in":{"synth_plank":2,"volt_shard":4}},{"out":"plasma_bore","count":1,"in":{"volt_ripper":1,"plasma_cell":4,"volt_shard":3}},{"out":"pulse_blade","count":1,"in":{"synth_plank":2,"volt_shard":3}},{"out":"aether_glaive","count":1,"in":{"plasma_cell":3,"aether_core":2,"static_wire":2}},{"out":"neon_beacon","count":2,"in":{"synth_plank":2,"lumen_moss":2}},{"out":"alloy_brick","count":4,"in":{"basalt_slab":4,"volt_shard":1}},{"out":"synth_ration","count":1,"in":{"pulse_berry":2,"lumen_moss":1}},{"out":"static_wire","count":2,"in":{"volt_shard":2,"phosphor_grit":2}},{"out":"fuse_powder","count":2,"in":{"cyber_ash":3,"phosphor_grit":2}},{"out":"plasma_cell","count":1,"in":{"fuse_powder":2,"volt_shard":2}}],"mobs":[{"id":"glitch_hare","name":"Glitch Hare","glyph":"r","fg":"#39ff14","hp":18,"damage":0,"speed":5.2,"behavior":"flee","spawn":"day_surface","drops":"pulse_berry"},{"id":"null_stalker","name":"Null Stalker","glyph":"S","fg":"#ff007f","hp":40,"damage":10,"speed":3.8,"behavior":"chase","spawn":"night_surface","drops":"static_wire"},{"id":"capacitor_mite","name":"Capacitor Mite","glyph":"m","fg":"#ff9e00","hp":28,"damage":26,"speed":4.1,"behavior":"explode","spawn":"night_surface","drops":"fuse_powder"},{"id":"prism_drifter","name":"Prism Drifter","glyph":"D","fg":"#b5179e","hp":55,"damage":14,"speed":2.6,"behavior":"wander","spawn":"caves","drops":"volt_shard"}],"biomes":[{"id":"neon_gridlands","name":"Neon Gridlands","surface":"neon_turf","subsurface":"silt_soil","tree_chance":0.22,"sky_top":"#090418","sky_bottom":"#240b36"},{"id":"phosphor_dunes","name":"Phosphor Dunes","surface":"phosphor_grit","subsurface":"phosphor_grit","tree_chance":0.03,"sky_top":"#12081c","sky_bottom":"#3d1245"},{"id":"magenta_wastes","name":"Magenta Wastes","surface":"cyber_ash","subsurface":"basalt_slab","tree_chance":0.07,"sky_top":"#140412","sky_bottom":"#420a2c"},{"id":"lumen_canopy","name":"Lumen Canopy","surface":"lumen_moss","subsurface":"silt_soil","tree_chance":0.42,"sky_top":"#04101c","sky_bottom":"#0b2c3d"}],"tips":["Jack into a Carbon Cutter before sundown; bare knuckles won't crack Volt Veins.","Wire Neon Beacons along your shafts so Null Stalkers lose the dark.","Keep distance from Capacitor Mites—their overload clears rock and chrome alike.","Harvest Holo Canopies for Pulse Berries before your vitals flatline.","Deep Grid Basalt hides Plasma and Aether seams; bring a high-tier bore.","Null Substrate marks the terminal floor—no rig in the sector cuts past it."]}</script>
+<script>
+"use strict";
+// ============================================================================
+//  NEONDELVE  — engine by Claude, content (content.json) by Antigravity/Gemini
+// ============================================================================
+const C = JSON.parse(document.getElementById('content').textContent);
+addEventListener('error', e => { try { toast('ERR ' + e.message, '#ff007f'); } catch (_) {} console.error(e.message); });
+
+// ---------- content tables ----------
+const BLOCKS = C.blocks;
+const BI = {}; BLOCKS.forEach((b, i) => BI[b.id] = i);
+const AIR = BI.air;
+const ITEMS = {};
+BLOCKS.forEach((b, i) => { if (i !== AIR) ITEMS[b.id] = Object.assign({}, b, { kind: 'block', block: i }); });
+C.items.forEach(it => ITEMS[it.id] = Object.assign({}, it));
+const isMiner = id => { const it = ITEMS[id]; return !!it && it.kind === 'tool' && /cutter|ripper|bore|drill|pick/.test(id); };
+const LIQUID = new Set(BLOCKS.map((b, i) => (!b.solid && i !== AIR && b.glyph === '~') ? i : -1).filter(i => i >= 0));
+const FOLIAGE = new Set([BI.fiber_trunk, BI.holo_canopy].filter(v => v !== undefined));
+const FALLING = new Set([BI.phosphor_grit].filter(v => v !== undefined));
+const BEDROCK = BLOCKS.findIndex(b => b.hardness < 0);
+const MOBDEF = {}; C.mobs.forEach(m => MOBDEF[m.id] = m);
+const STACK = id => (ITEMS[id] && ITEMS[id].kind === 'tool') ? 1 : 64;
+
+// ---------- colour helpers ----------
+const hex = h => { h = (h || '#000').replace('#', ''); if (h.length === 3) h = h.split('').map(c => c + c).join(''); const n = parseInt(h, 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; };
+const rgb = (c, k = 1, a) => a === undefined ? `rgb(${c[0] * k | 0},${c[1] * k | 0},${c[2] * k | 0})` : `rgba(${c[0] * k | 0},${c[1] * k | 0},${c[2] * k | 0},${a})`;
+const mix = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
+const clamp = (v, a, b) => v < a ? a : v > b ? b : v;
+const smooth = (a, b, x) => { const t = clamp((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
+const lightK = L => L <= 0 ? 0 : 0.06 + 0.94 * Math.pow(L / 15, 1.35);
+// pre-baked per-block per-light-level colours (16 levels) — keeps the render loop allocation-free
+const FG = [], BG = [];
+BLOCKS.forEach((b, i) => {
+  const f = hex(b.fg), g = hex(b.bg); FG[i] = []; BG[i] = [];
+  for (let L = 0; L < 16; L++) { const k = lightK(L); FG[i][L] = rgb(f, Math.min(1, k * 1.1)); BG[i][L] = rgb(g, k); }
+});
+const WALL = []; { const w = hex('#5a3f9c'); for (let L = 0; L < 16; L++) WALL[L] = rgb(w, lightK(L)); }
+const WALLBG = []; { const w = hex('#1c1238'); for (let L = 0; L < 16; L++) WALLBG[L] = rgb(w, lightK(L)); }
+
+// ---------- world ----------
+const W = 640, H = 170;
+let SEED = 1, world, surf, skyH, biomeAt, spawn;
+const idx = (x, y) => y * W + x;
+const get = (x, y) => (x < 0 || x >= W || y >= H) ? BEDROCK : y < 0 ? AIR : world[idx(x, y)];
+const solidAt = (x, y) => { if (x < 0 || x >= W || y >= H) return true; if (y < 0) return false; return BLOCKS[world[idx(x, y)]].solid; };
+function recomputeSky(x) { let y = 0; while (y < H) { const b = world[idx(x, y)]; if (b !== AIR) break; y++; } skyH[x] = y; }
+function set(x, y, b) { if (x < 0 || x >= W || y < 0 || y >= H) return; world[idx(x, y)] = b; if (y <= skyH[x] + 1 || b === AIR) recomputeSky(x); dirty = true; }
+
+function hash(x, y) {
+  let h = Math.imul(x | 0, 374761393) + Math.imul(y | 0, 668265263) + Math.imul(SEED, 144665) | 0;
+  h = Math.imul(h ^ (h >>> 13), 1274126177); h ^= h >>> 16; return (h >>> 0) / 4294967296;
+}
+function vnoise(x, y) {
+  const xi = Math.floor(x), yi = Math.floor(y), xf = x - xi, yf = y - yi;
+  const u = xf * xf * (3 - 2 * xf), v = yf * yf * (3 - 2 * yf);
+  const a = hash(xi, yi), b = hash(xi + 1, yi), c = hash(xi, yi + 1), d = hash(xi + 1, yi + 1);
+  return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v;
+}
+function fbm(x, y, oct) { let s = 0, a = 0.5, f = 1, n = 0; for (let i = 0; i < oct; i++) { s += a * vnoise(x * f, y * f); n += a; a *= 0.5; f *= 2; } return s / n; }
+
+function generate(seed) {
+  SEED = seed | 0;
+  world = new Uint8Array(W * H); surf = new Int16Array(W); skyH = new Int16Array(W); biomeAt = new Uint8Array(W);
+  const NB = C.biomes.length, WATER = 66, coolant = BI.cryo_coolant, basalt = BI.basalt_slab;
+  const roughOf = i => C.biomes[i].id.includes('waste') ? 1.5 : C.biomes[i].id.includes('dune') ? 0.6 : 1;
+  for (let x = 0; x < W; x++) biomeAt[x] = Math.floor(clamp((fbm(x / 110, 7.3, 2) - 0.28) / 0.44, 0, 0.999) * NB);
+  for (let x = 0; x < W; x++) {
+    const bi = biomeAt[x];
+    let rough = 0; for (let k = -12; k <= 12; k++) rough += roughOf(biomeAt[clamp(x + k, 0, W - 1)]); rough /= 25; // smoothed: no border cliffs
+    const h = Math.floor(60 + (fbm(x / 64, 1.1, 4) - 0.5) * 44 * rough + (fbm(x / 14, 3.7, 2) - 0.5) * 6);
+    surf[x] = h;
+    const B = C.biomes[bi], top = BI[B.surface], sub = BI[B.subsurface];
+    const subDepth = 3 + Math.floor(hash(x, 77) * 3), floor = H - 1 - Math.floor(hash(x, 999) * 3);
+    for (let y = 0; y < H; y++) {
+      let b = AIR;
+      if (y >= floor) b = BEDROCK;
+      else if (y >= h) {
+        const d = y - h;
+        b = d === 0 ? top : d < subDepth ? sub : basalt;
+        if (d > 4) {
+          const n = fbm(x / 30, y / 17, 3), worm = fbm(x / 11 + 50, y / 9, 2);
+          if (n > 0.66 - Math.min(d, 90) * 0.0016 || (Math.abs(worm - 0.5) < 0.028 && d > 10)) b = AIR;
+          else if (b === basalt) {
+            if (d > 75 && vnoise(x / 2.6 + 200, y / 2.6) > 0.86) b = BI.aether_vein;
+            else if (d > 34 && vnoise(x / 3 + 77, y / 3) > 0.84) b = BI.plasma_vein;
+            else if (d > 6 && fbm(x / 4 + 11, y / 4, 2) > 0.74) b = BI.volt_vein;
+            else if (d > 20 && vnoise(x / 5 + 400, y / 5) > 0.86) b = BI.cyber_ash;
+          }
+        }
+        if (b === AIR && y > H - 28) b = coolant;
+      } else if (y >= WATER) b = coolant;
+      world[idx(x, y)] = b;
+    }
+  }
+  // luminous moss on cave floors
+  for (let x = 1; x < W - 1; x++) for (let y = surf[x] + 8; y < H - 4; y++)
+    if (world[idx(x, y)] === AIR && BLOCKS[world[idx(x, y + 1)]].solid && world[idx(x, y + 1)] !== BEDROCK && hash(x, y) > 0.9) world[idx(x, y + 1)] = BI.lumen_moss;
+  // trees
+  let last = -9;
+  for (let x = 3; x < W - 3; x++) {
+    const B = C.biomes[biomeAt[x]], h = surf[x];
+    if (x - last < 4 || hash(x, 5) > B.tree_chance || world[idx(x, h - 1)] !== AIR || h <= 8) continue;
+    last = x; const th = 4 + Math.floor(hash(x, 6) * 3);
+    for (let i = 1; i <= th; i++) world[idx(x, h - i)] = BI.fiber_trunk;
+    const cy = h - th - 1, r = 2 + (hash(x, 8) > 0.6 ? 1 : 0);
+    for (let dy = -r; dy <= r; dy++) for (let dx = -r - 1; dx <= r + 1; dx++) {
+      const tx = x + dx, ty = cy + dy; if (ty < 0 || tx < 0 || tx >= W) continue;
+      if ((dx * dx) / ((r + 1) * (r + 1)) + (dy * dy) / (r * r) <= 1.05 && world[idx(tx, ty)] === AIR && hash(tx, ty + 31) > 0.12) world[idx(tx, ty)] = BI.holo_canopy;
+    }
+  }
+  for (let x = 0; x < W; x++) recomputeSky(x);
+  spawn = findSpawn(W >> 1);
+}
+// first standable ground in a column, looking through foliage (so nothing spawns on a canopy)
+function groundY(x) { let y = skyH[x]; while (y < H && (world[idx(x, y)] === AIR || FOLIAGE.has(world[idx(x, y)]))) y++; return y; }
+function findSpawn(x0) {
+  for (let r = 0; r < W / 2; r++) for (const s of [1, -1]) {
+    const x = x0 + r * s; if (x < 2 || x >= W - 2) continue;
+    const y = groundY(x);
+    if (y < H && !LIQUID.has(world[idx(x, y)]) && !overlapsSolid(x + 0.15, y - 1.85, 0.7, 1.8)) return { x: x + 0.15, y: y - 1.85 };
+  }
+  return { x: x0, y: 10 };
+}
+
+// ---------- light (bucket-queue flood fill over the visible region) ----------
+let LX = 0, LY = 0, LW = 0, LH = 0, light = new Uint8Array(1);
+const LQ = Array.from({ length: 16 }, () => []);
+function computeLight(x0, y0, w, h, sky) {
+  LX = x0; LY = y0; LW = w; LH = h;
+  if (light.length < w * h) light = new Uint8Array(w * h);
+  for (let i = 0; i < 16; i++) LQ[i].length = 0;
+  for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) {
+    const x = x0 + i, y = y0 + j, b = get(x, y);
+    let v = Math.min(15, Math.round(BLOCKS[b].light * 1.25));
+    if (x >= 0 && x < W && y <= skyH[x] && sky > v) v = sky; // the exposed surface block itself is sky-lit
+    light[j * w + i] = v; if (v > 1) LQ[v].push(j * w + i);
+  }
+  // player headlamp (brighter while holding a beacon)
+  if (player && state !== 'title') {
+    const hs = inv && inv[sel], v = hs && hs.id === 'neon_beacon' ? 13 : 8;
+    const i = Math.floor(player.x + player.w / 2) - x0, j = Math.floor(player.y + 0.5) - y0;
+    if (i >= 0 && j >= 0 && i < w && j < h) { const p = j * w + i; if (light[p] < v) { light[p] = v; LQ[v].push(p); } }
+  }
+  for (let lv = 15; lv > 1; lv--) {
+    const q = LQ[lv];
+    for (let k = 0; k < q.length; k++) {
+      const p = q[k]; if (light[p] !== lv) continue;
+      const i = p % w, j = (p / w) | 0;
+      for (let d = 0; d < 4; d++) {
+        const ni = i + (d === 0 ? 1 : d === 1 ? -1 : 0), nj = j + (d === 2 ? 1 : d === 3 ? -1 : 0);
+        if (ni < 0 || nj < 0 || ni >= w || nj >= h) continue;
+        const b = get(x0 + ni, y0 + nj), cost = BLOCKS[b].solid ? 4 : LIQUID.has(b) ? 2 : 1;
+        const nl = lv - cost, n = nj * w + ni;
+        if (nl > light[n]) { light[n] = nl; if (nl > 1) LQ[nl].push(n); }
+      }
+    }
+  }
+}
+const lightAt = (x, y) => { const i = x - LX, j = y - LY; return (i < 0 || j < 0 || i >= LW || j >= LH) ? 0 : light[j * LW + i]; };
+
+// ---------- state ----------
+let player, inv, sel = 0, mobs = [], parts = [], toasts = [], time = 0.06, dirty = false;
+let mining = null, attackCd = 0, placeCd = 0, spawnT = 0, tickT = 0, saveT = 0, shake = 0, hurtFlash = 0, deadT = 0;
+let state = 'title', camX = 0, camY = 0;
+const DAY = 360; // seconds per full day
+const keys = {}, mouse = { x: 0, y: 0, l: false, r: false, rClick: false };
+
+function newPlayer() { return { x: spawn.x, y: spawn.y, w: 0.7, h: 1.8, vx: 0, vy: 0, hp: 100, inv: 0, ground: false, face: 1, walk: 0 }; }
+function newGame(seed) {
+  generate(seed); player = newPlayer(); inv = Array(36).fill(null); sel = 0; mobs = []; parts = []; time = 0.06;
+  addItem('pulse_berry', 3, true); addItem('neon_beacon', 4, true);
+  toast('// link established. dig in. night falls fast.', '#00f5d4');
+  camX = player.x - cols() / 2; camY = player.y - rows() / 2;
+}
+
+// ---------- inventory ----------
+function addItem(id, n, quiet) {
+  const max = STACK(id), start = n;
+  for (const s of inv) if (n > 0 && s && s.id === id && s.n < max) { const t = Math.min(n, max - s.n); s.n += t; n -= t; }
+  for (let i = 0; i < inv.length && n > 0; i++) if (!inv[i]) { const t = Math.min(n, max); inv[i] = { id, n: t }; n -= t; }
+  if (!quiet && start - n > 0) toast(`+${start - n} ${ITEMS[id].name}`, ITEMS[id].fg);
+  if (n > 0) toast('cargo full — item lost', '#ff007f');
+  if (!document.getElementById('inv').classList.contains('hidden')) renderInv();
+}
+const countOf = id => inv.reduce((s, it) => s + (it && it.id === id ? it.n : 0), 0);
+function take(id, n) { for (let i = 0; i < inv.length && n > 0; i++) { const s = inv[i]; if (s && s.id === id) { const t = Math.min(n, s.n); s.n -= t; n -= t; if (!s.n) inv[i] = null; } } }
+const held = () => inv[sel];
+function takeSel() { const s = inv[sel]; if (s && !--s.n) inv[sel] = null; }
+// can n of id fit into cargo, after `freed` (map id→count) has been removed?
+function canFit(id, n, freed) {
+  const sim = inv.map(s => s && { id: s.id, n: s.n });
+  for (const [k, v] of Object.entries(freed || {})) { let r = v; for (let i = 0; i < sim.length && r > 0; i++) if (sim[i] && sim[i].id === k) { const t = Math.min(r, sim[i].n); sim[i].n -= t; r -= t; if (!sim[i].n) sim[i] = null; } }
+  const max = STACK(id);
+  for (const s of sim) { if (n <= 0) break; if (!s) n -= max; else if (s.id === id) n -= max - s.n; }
+  return n <= 0;
+}
+const heldTier = () => { const h = held(); return h && isMiner(h.id) ? (ITEMS[h.id].tier || 0) : 0; };
+const heldDamage = () => { const h = held(); return h && ITEMS[h.id].kind === 'tool' ? (ITEMS[h.id].damage || 4) : 3; };
+
+// ---------- toasts & particles ----------
+function toast(text, color) { toasts.push({ text, color: color || '#d9d2ff', t: 4 }); if (toasts.length > 6) toasts.shift(); }
+function burst(x, y, glyph, color, n, spd = 6) {
+  for (let i = 0; i < n; i++) { const a = Math.random() * Math.PI * 2, s = Math.random() * spd;
+    parts.push({ x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s - 3, life: 0.5 + Math.random() * 0.6, g: glyph, c: color, grav: 1 }); }
+}
+
+// ---------- physics ----------
+function inLiquid(e) { return LIQUID.has(get(Math.floor(e.x + e.w / 2), Math.floor(e.y + e.h * 0.6))); }
+function overlapsSolid(x, y, w, h) {
+  for (let ty = Math.floor(y); ty <= Math.floor(y + h - 1e-4); ty++) for (let tx = Math.floor(x); tx <= Math.floor(x + w - 1e-4); tx++) if (solidAt(tx, ty)) return true;
+  return false;
+}
+// if something got entombed (falling grit, a block built over spawn), lift it straight up to free space
+function unstick(e) {
+  if (!overlapsSolid(e.x, e.y, e.w, e.h)) return;
+  for (let k = 1; k <= 6; k++) if (!overlapsSolid(e.x, Math.floor(e.y) - k + (e.y % 1), e.w, e.h)) { e.y = Math.floor(e.y) - k + (e.y % 1); e.vy = 0; return; }
+}
+function move(e, dt) {
+  unstick(e);
+  e.wall = false; const wasGround = e.ground; e.ground = false; let landV = 0;
+  const steps = Math.ceil(Math.max(Math.abs(e.vx), Math.abs(e.vy)) * dt / 0.4) || 1, sdt = dt / steps;
+  for (let s = 0; s < steps; s++) {
+    if (e.vx !== 0) {
+      e.x += e.vx * sdt;
+      if (overlapsSolid(e.x, e.y, e.w, e.h)) { e.x = e.vx > 0 ? Math.floor(e.x + e.w) - e.w - 1e-3 : Math.floor(e.x) + 1 + 1e-3; e.vx = 0; e.wall = true; }
+    }
+    if (e.vy !== 0) {
+      e.y += e.vy * sdt;
+      if (overlapsSolid(e.x, e.y, e.w, e.h)) {
+        if (e.vy > 0) { e.y = Math.floor(e.y + e.h) - e.h - 1e-3; e.ground = true; landV = e.vy; } else e.y = Math.floor(e.y) + 1 + 1e-3;
+        e.vy = 0;
+      }
+    }
+  }
+  if (!e.ground && e.vy >= 0 && overlapsSolid(e.x, e.y + 0.02, e.w, e.h)) e.ground = true;
+  return wasGround ? 0 : landV;
+}
+function hurtPlayer(d, kx = 0) {
+  if (player.inv > 0 || state !== 'play') return;
+  player.hp -= d; player.inv = 0.6; player.vx += kx; player.vy = Math.min(player.vy, -5); hurtFlash = 0.35; shake = Math.max(shake, 0.25);
+  burst(player.x + 0.35, player.y + 0.9, '*', '#ff007f', 8);
+  if (player.hp <= 0) { player.hp = 0; state = 'dead'; deadT = 2.2; document.getElementById('dead').classList.remove('hidden'); }
+}
+function explode(cx, cy, r, dmg) {
+  for (let y = Math.floor(cy - r); y <= Math.ceil(cy + r); y++) for (let x = Math.floor(cx - r); x <= Math.ceil(cx + r); x++) {
+    const d = Math.hypot(x + 0.5 - cx, y + 0.5 - cy), b = get(x, y);
+    if (d <= r && b !== AIR && BLOCKS[b].hardness >= 0 && !LIQUID.has(b)) { set(x, y, AIR); if (Math.random() < 0.3) burst(x + .5, y + .5, BLOCKS[b].glyph, BLOCKS[b].fg, 1, 9); }
+  }
+  burst(cx, cy, '#', '#ff9e00', 30, 14); burst(cx, cy, '*', '#ffd60a', 24, 10); burst(cx, cy, '+', '#ff007f', 16, 12);
+  const pd = Math.hypot(player.x + 0.35 - cx, player.y + 0.9 - cy);
+  if (pd < r + 2) hurtPlayer(Math.round(dmg * (1 - pd / (r + 2.5))), Math.sign(player.x - cx) * 14);
+  shake = 0.6;
+}
+
+// ---------- mobs ----------
+function spawnMob(id, x, y) { const d = MOBDEF[id]; const fly = d.spawn === 'caves' && d.behavior === 'wander';
+  mobs.push({ id, d, x, y, w: 0.8, h: 0.9, vx: 0, vy: 0, hp: d.hp, dir: Math.random() < .5 ? -1 : 1, t: 0, fuse: 0, hit: 0, cd: 0, fly, ph: Math.random() * 9 }); }
+function trySpawn() {
+  const night = sunAlt() < -0.05;
+  const cap = { flee: 3, chase: 4, explode: 3, wander: 4 };
+  const pool = C.mobs.filter(m => (m.spawn === 'night_surface' && night) || (m.spawn === 'day_surface' && !night) || m.spawn === 'caves');
+  if (!pool.length || mobs.length >= 11) return;
+  const d = pool[Math.floor(Math.random() * pool.length)];
+  if (mobs.filter(m => m.d.behavior === d.behavior).length >= (cap[d.behavior] || 3)) return;
+  for (let k = 0; k < 16; k++) {
+    const x = Math.floor(player.x + (Math.random() < .5 ? -1 : 1) * (26 + Math.random() * 22));
+    if (x < 2 || x >= W - 2) continue;
+    if (d.spawn === 'caves') {
+      const y = Math.floor(player.y + (Math.random() * 40 - 15));
+      if (y > surf[x] + 6 && y < H - 3 && get(x, y) === AIR && get(x, y - 1) === AIR) { spawnMob(d.id, x + .1, y); return; }
+    } else {
+      const y = groundY(x);
+      if (d.spawn === 'night_surface' && beaconNear(x, y - 1, 9)) continue; // beacons keep the dark-dwellers away
+      if (y < H && BLOCKS[get(x, y)].solid && Math.abs(y - player.y) < 30) { spawnMob(d.id, x + .1, y - 0.95); return; }
+    }
+  }
+}
+const BEACON = BI.neon_beacon;
+function beaconNear(cx, cy, r) {
+  for (let y = cy - r; y <= cy + r; y++) for (let x = cx - r; x <= cx + r; x++) if (get(x, y) === BEACON) return true;
+  return false;
+}
+function updateMobs(dt) {
+  const px = player.x + player.w / 2, py = player.y + player.h / 2, day = sunAlt() > 0.05;
+  for (const m of mobs) {
+    const d = m.d, dx = px - (m.x + .4), dy = py - (m.y + .45), dist = Math.hypot(dx, dy), wet = inLiquid(m);
+    m.t -= dt; m.hit -= dt; m.cd -= dt;
+    if (m.t <= 0) { m.dir = Math.random() < 0.3 ? 0 : Math.random() < .5 ? -1 : 1; m.t = 1 + Math.random() * 2.5; }
+    let dir = m.dir, spd = d.speed * (wet ? 0.5 : 1), aggro = false;
+    if (d.behavior === 'flee' && dist < 8) { dir = -Math.sign(dx) || 1; spd *= 1.15; }
+    if ((d.behavior === 'chase' || d.behavior === 'explode') && dist < 28) { dir = Math.sign(dx); aggro = true; }
+    if (m.fly && dist < 12) aggro = true;
+    if (m.fly) {
+      const tx = aggro ? Math.sign(dx) * spd : m.dir * spd * 0.6;
+      const ty = aggro ? clamp(dy, -1, 1) * spd * 0.8 : Math.sin((performance.now() / 600) + m.ph) * 1.5;
+      m.vx += (tx - m.vx) * Math.min(1, dt * 3); m.vy += (ty - m.vy) * Math.min(1, dt * 3);
+    } else {
+      if (d.behavior === 'explode' && m.fuse > 0) dir = 0;
+      m.vx += (dir * spd - m.vx) * Math.min(1, dt * 8);
+      m.vy = Math.min(m.vy + 36 * (wet ? 0.25 : 1) * dt, wet ? 3 : 30);
+      if (wet && aggro && dy < 0) m.vy = Math.max(m.vy - 40 * dt, -4);
+    }
+    move(m, dt);
+    if (!m.fly && m.wall && m.ground) m.vy = -11.5;
+    // contact damage
+    if (d.damage > 0 && d.behavior !== 'explode' && m.cd <= 0 && Math.abs(dx) < 0.8 && Math.abs(dy) < 1.3) { hurtPlayer(d.damage, Math.sign(dx) * 9); m.cd = 0.9; }
+    if (d.behavior === 'explode') {
+      if (dist < 1.9 && m.fuse <= 0) { m.fuse = 1.3; toast('!! capacitor overload imminent', '#ff9e00'); }
+      if (m.fuse > 0) { m.fuse -= dt; if (dist > 4.5) m.fuse = 0; else if (m.fuse <= 0) { explode(m.x + .4, m.y + .45, 3.2, d.damage); m.hp = -999; m.noDrop = true; } }
+    }
+    // night creatures de-rez in daylight or next to a beacon (no loot from that)
+    m.bt = (m.bt || 0) - dt;
+    if (m.bt <= 0) { m.bt = 0.4; m.nearBeacon = d.spawn === 'night_surface' && beaconNear(Math.floor(m.x + .4), Math.floor(m.y + .4), 4); }
+    if (d.spawn === 'night_surface' && ((day && m.y < skyH[Math.floor(m.x + .4)] + 1) || m.nearBeacon)) {
+      m.hp -= 12 * dt; m.noDrop = true; if (m.nearBeacon) m.vx = -Math.sign(dx) * d.speed; if (Math.random() < 0.4) parts.push({ x: m.x + Math.random(), y: m.y + Math.random(), vx: 0, vy: -3, life: .6, g: Math.random() < .5 ? '0' : '1', c: d.fg, grav: 0 });
+    }
+  }
+  for (const m of mobs) if (m.hp <= 0) {
+    burst(m.x + .4, m.y + .45, m.d.glyph, m.d.fg, 14, 8);
+    if (!m.noDrop && m.d.drops && Math.hypot(player.x - m.x, player.y - m.y) < 40) addItem(m.d.drops, 1);
+  }
+  mobs = mobs.filter(m => m.hp > 0 && Math.abs(m.x - player.x) < 95);
+}
+
+// ---------- world ticks: falling grit + flowing coolant (near the player only) ----------
+let moved = new Uint8Array(W * H);
+function worldTick() {
+  const x0 = Math.max(1, Math.floor(player.x - 50)), x1 = Math.min(W - 2, Math.floor(player.x + 50));
+  const y0 = Math.max(0, Math.floor(player.y - 40)), y1 = Math.min(H - 2, Math.floor(player.y + 40));
+  if (moved.length !== W * H) moved = new Uint8Array(W * H); else moved.fill(0);
+  const go = (fx, fy, tx, ty, b, leave) => { set(tx, ty, b); set(fx, fy, leave); moved[idx(tx, ty)] = 1; };
+  for (let y = y1; y >= y0; y--) for (let x = x0; x <= x1; x++) {
+    const i = idx(x, y), b = world[i];
+    if (moved[i] || !(FALLING.has(b) || LIQUID.has(b))) continue;
+    const below = world[idx(x, y + 1)];
+    if (below === AIR || (FALLING.has(b) && LIQUID.has(below))) {
+      if (FALLING.has(b) && overlapsSolidEntity(x, y + 1)) continue;
+      go(x, y, x, y + 1, b, FALLING.has(b) && LIQUID.has(below) ? below : AIR);
+    } else if (LIQUID.has(b)) {
+      // spill over ledges always; a cell resting on other liquid slides sideways, so pools level out flat and then stop
+      const onLiquid = LIQUID.has(below), s = Math.random() < .5 ? 1 : -1;
+      for (const dx of [s, -s]) {
+        if (world[idx(x + dx, y)] !== AIR) continue;
+        if (world[idx(x + dx, y + 1)] === AIR || onLiquid) { go(x, y, x + dx, y, b, AIR); break; }
+      }
+    }
+  }
+}
+function overlapsSolidEntity(tx, ty) { const e = player; return tx + 1 > e.x && tx < e.x + e.w && ty + 1 > e.y && ty < e.y + e.h; }
+
+// ---------- time of day ----------
+const sunAlt = () => Math.sin(time * Math.PI * 2);
+const daylight = () => smooth(-0.2, 0.3, sunAlt());
+
+// ---------- main update ----------
+const cols = () => Math.ceil(innerWidth / CW) + 1, rows = () => Math.ceil(innerHeight / CH) + 1;
+function update(dt) {
+  if (state === 'title') { time += dt / DAY * 3; camX += dt * 4; if (camX > W - cols()) camX = 0; camY = 40; tickParts(dt); return; }
+  if (state === 'dead') { deadT -= dt; tickParts(dt); if (deadT <= 0) { spawn = findSpawn(Math.floor(spawn.x)); Object.assign(player, newPlayer()); state = 'play'; document.getElementById('dead').classList.add('hidden'); } return; }
+  if (state !== 'play') return;
+  time = (time + dt / DAY) % 1;
+  const p = player, wet = inLiquid(p);
+  const dir = (keys.KeyD || keys.ArrowRight ? 1 : 0) - (keys.KeyA || keys.ArrowLeft ? 1 : 0);
+  if (dir) p.face = dir;
+  const target = dir * 6.2 * (wet ? 0.55 : 1);
+  p.vx += (target - p.vx) * Math.min(1, dt * (p.ground ? 16 : 7));
+  const jump = keys.Space || keys.KeyW || keys.ArrowUp;
+  if (jump) { if (wet) p.vy = Math.max(p.vy - 42 * dt, -5.5); else if (p.ground) { p.vy = -12.8; p.ground = false; } }
+  p.vy = Math.min(p.vy + 36 * (wet ? 0.28 : 1) * dt, wet ? 3.5 : 32);
+  const land = move(p, dt);
+  if (land > 19 && !wet && !inLiquid(p)) hurtPlayer(Math.round((land - 19) * 4.5));
+  p.walk += Math.abs(p.vx) * dt; p.inv -= dt;
+  if (p.y > H + 5) hurtPlayer(999);
+
+  // mouse → world cell
+  const tx = Math.floor(mouse.x / CW + camX), ty = Math.floor(mouse.y / CH + camY);
+  const reach = Math.hypot(tx + .5 - (p.x + p.w / 2), ty + .5 - (p.y + 0.5)) <= 5.5;
+  attackCd -= dt; placeCd -= dt;
+  const mwx = mouse.x / CW + camX, mwy = mouse.y / CH + camY;
+  const target_m = mobs.find(m => mwx >= m.x - .2 && mwx <= m.x + m.w + .2 && mwy >= m.y - .2 && mwy <= m.y + m.h + .2 && Math.hypot(m.x - p.x, m.y - p.y) < 5);
+  if (mouse.l && target_m) {
+    mining = null;
+    if (attackCd <= 0) { target_m.hp -= heldDamage(); target_m.hit = 0.15; target_m.vx = Math.sign(target_m.x - p.x) * 10; target_m.vy = -5; attackCd = 0.38;
+      burst(target_m.x + .4, target_m.y + .4, '*', '#ffffff', 4); shake = Math.max(shake, 0.08);
+      // slash arc
+      const f = Math.sign(target_m.x - p.x) || p.face, hc = held() ? ITEMS[held().id].fg : '#00f5d4';
+      ['/', '|', '\\'].forEach((g, k) => parts.push({ x: p.x + p.w / 2 + f * (0.9 + k * 0.15), y: p.y + 0.3 + k * 0.45, vx: f * 2, vy: 0, life: 0.18 + k * 0.04, g: f > 0 ? g : (g === '/' ? '\\' : g === '\\' ? '/' : g), c: hc, grav: 0 })); }
+  } else if (mouse.l && reach) {
+    const b = get(tx, ty), B = BLOCKS[b];
+    if (b === AIR || LIQUID.has(b) || B.hardness < 0) mining = null;
+    else {
+      if (!mining || mining.x !== tx || mining.y !== ty) mining = { x: tx, y: ty, p: 0, warned: false };
+      if (heldTier() < (B.tier || 0)) { if (!mining.warned) { toast(`${B.name} needs a tier ${B.tier} cutter`, '#ff007f'); mining.warned = true; } }
+      else {
+        const t = heldTier(), mult = isMiner(held() && held().id) ? 1 / (1 + t * 0.9) : (B.hardness >= 1 ? 1.6 : 1);
+        mining.p += dt / Math.max(0.08, B.hardness * mult);
+        if (Math.random() < dt * 14) parts.push({ x: tx + Math.random(), y: ty + Math.random(), vx: (Math.random() - .5) * 4, vy: -2 - Math.random() * 3, life: .35, g: '.', c: B.fg, grav: 1 });
+        if (mining.p >= 1) breakBlock(tx, ty);
+      }
+    }
+  } else mining = null;
+
+  if (mouse.r && placeCd <= 0) {
+    placeCd = 0.18; const h = held();
+    if (h && ITEMS[h.id].kind === 'food') {
+      if (p.hp < 100) { p.hp = Math.min(100, p.hp + (ITEMS[h.id].heal || 10)); takeSel(); toast(`consumed ${ITEMS[h.id].name} (+${ITEMS[h.id].heal})`, '#39ff14'); burst(p.x + .35, p.y + .3, '+', '#39ff14', 6, 3); }
+      else if (mouse.rClick) toast('vitals already at max', '#6c5f9c');
+    } else if (h && ITEMS[h.id].kind === 'block' && reach) {
+      const cur = get(tx, ty), hasNb = [[1,0],[-1,0],[0,1],[0,-1]].some(([a, c]) => { const n = get(tx + a, ty + c); return n !== AIR && !LIQUID.has(n); });
+      const blocked = (tx + 1 > p.x && tx < p.x + p.w && ty + 1 > p.y && ty < p.y + p.h) || mobs.some(m => tx + 1 > m.x && tx < m.x + m.w && ty + 1 > m.y && ty < m.y + m.h);
+      if (tx >= 0 && tx < W && ty >= 0 && ty < H && (cur === AIR || LIQUID.has(cur)) && hasNb && !blocked) { set(tx, ty, ITEMS[h.id].block); takeSel(); burst(tx + .5, ty + .5, '.', ITEMS[h.id].fg, 4, 3); }
+    }
+    mouse.rClick = false;
+  }
+
+  spawnT -= dt; if (spawnT <= 0) { spawnT = 1.4; trySpawn(); }
+  updateMobs(dt);
+  tickT -= dt; if (tickT <= 0) { tickT = 0.12; worldTick(); }
+  ambient(dt);
+  tickParts(dt);
+  for (const t of toasts) t.t -= dt; toasts = toasts.filter(t => t.t > 0);
+  // camera
+  const tcx = p.x + p.w / 2 - innerWidth / CW / 2, tcy = p.y + p.h / 2 - innerHeight / CH / 2;
+  camX += (tcx - camX) * Math.min(1, dt * 6); camY += (tcy - camY) * Math.min(1, dt * 6);
+  camX = clamp(camX, 0, W - innerWidth / CW); camY = clamp(camY, -10, H - innerHeight / CH);
+  saveT -= dt; if (saveT <= 0) { saveT = 30; save(); }
+}
+function breakBlock(x, y) {
+  const b = get(x, y), B = BLOCKS[b]; set(x, y, AIR); mining = null;
+  burst(x + .5, y + .5, B.glyph === ' ' ? '.' : B.glyph, B.fg, 9, 5); shake = Math.max(shake, 0.05);
+  if (B.drops && ITEMS[B.drops]) { if (ITEMS[B.drops].kind !== 'food' || Math.random() < 0.22) addItem(B.drops, 1); }
+}
+// biome atmosphere: drifting spores, embers, dust, fireflies — only near the surface
+function ambient(dt) {
+  const px = clamp(Math.floor(player.x), 0, W - 1); if (player.y > surf[px] + 12 || Math.random() > dt * 9) return;
+  const id = C.biomes[biomeAt[px]].id, vw = innerWidth / CW, vh = innerHeight / CH;
+  const x = camX + Math.random() * vw, y = camY + Math.random() * vh, cx = clamp(Math.floor(x), 0, W - 1);
+  if (y > skyH[cx] + 1) return;
+  const nightish = sunAlt() < 0.1;
+  const P = id.includes('canopy') ? { g: '.', c: '#00f5d4', vx: (Math.random() - .5) * .6, vy: -.4 }
+    : id.includes('waste') ? { g: Math.random() < .5 ? "'" : '^', c: '#ff007f', vx: (Math.random() - .5) * .8, vy: -1.6 }
+    : id.includes('dune') ? { g: ',', c: '#ffd60a', vx: 2.4, vy: .2 }
+    : nightish ? { g: '+', c: '#39ff14', vx: (Math.random() - .5), vy: (Math.random() - .5) } : null;
+  if (P) parts.push({ x, y, vx: P.vx, vy: P.vy, life: 2.5 + Math.random() * 2, g: P.g, c: P.c, grav: 0, amb: 1 });
+}
+function tickParts(dt) {
+  for (const q of parts) { q.life -= dt; q.vy += 22 * q.grav * dt; q.x += q.vx * dt; q.y += q.vy * dt; }
+  parts = parts.filter(q => q.life > 0); if (parts.length > 600) parts.splice(0, parts.length - 600);
+}
+
+// ---------- rendering ----------
+const view = document.getElementById('view'), vctx = view.getContext('2d');
+const scene = document.createElement('canvas'), ctx = scene.getContext('2d');
+const bloom = document.createElement('canvas'), bctx = bloom.getContext('2d');
+let CW = 14, CH = 18, DPR = 1, FONT = '';
+const STARS = Array.from({ length: 160 }, () => ({ x: Math.random(), y: Math.random() * 0.7, g: Math.random() < 0.15 ? '+' : Math.random() < .5 ? '.' : '·', p: Math.random() * 9 }));
+let scan;
+function resize() {
+  DPR = Math.min(2, devicePixelRatio || 1);
+  CW = innerWidth < 700 ? 11 : 14; CH = innerWidth < 700 ? 14 : 18;
+  FONT = `700 ${Math.round(CH * 0.86)}px "JetBrains Mono", ui-monospace, Consolas, monospace`;
+  for (const c of [view, scene]) { c.width = innerWidth * DPR; c.height = innerHeight * DPR; }
+  bloom.width = Math.ceil(view.width / 4); bloom.height = Math.ceil(view.height / 4);
+  scan = document.createElement('canvas'); scan.width = 4; scan.height = 3 * DPR;
+  const s = scan.getContext('2d'); s.fillStyle = 'rgba(0,0,0,0.55)'; s.fillRect(0, 0, 4, DPR);
+}
+addEventListener('resize', resize); resize();
+
+function skyColors() {
+  const cx = Math.floor(clamp(camX + innerWidth / CW / 2, 0, W - 1));
+  let top = [0, 0, 0], bot = [0, 0, 0], n = 0;
+  for (let x = cx - 30; x <= cx + 30; x += 6) { const b = C.biomes[biomeAt[clamp(x, 0, W - 1)]]; top = mix(top, hex(b.sky_top), 1 / (++n)); bot = mix(bot, hex(b.sky_bottom), 1 / n); }
+  const dl = daylight(), dusk = 1 - smooth(0, 0.35, Math.abs(sunAlt()));
+  const dayTop = [48, 18, 110], dayBot = mix([255, 79, 154], [255, 140, 66], dusk);
+  return { top: mix(top, dayTop, dl * 0.55), bot: mix(bot, dayBot, dl * 0.6), cx }; // keep each biome's own sky tint by day
+}
+function glyph(c, x, y, color) { ctx.fillStyle = color; ctx.fillText(c, x + CW / 2, y + CH / 2 + 1); }
+
+function render(now) {
+  const w = innerWidth, h = innerHeight;
+  ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  ctx.font = FONT; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  let sx = 0, sy = 0; if (shake > 0) { sx = (Math.random() - .5) * shake * 16; sy = (Math.random() - .5) * shake * 16; }
+  // --- sky ---
+  const sk = skyColors(), dl = daylight(), night = 1 - dl;
+  const g = ctx.createLinearGradient(0, 0, 0, h); g.addColorStop(0, rgb(sk.top)); g.addColorStop(1, rgb(sk.bot));
+  ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+  if (night > 0.05) for (const s of STARS) { const a = night * (0.5 + 0.5 * Math.sin(now / 700 + s.p)); ctx.fillStyle = `rgba(217,210,255,${a.toFixed(2)})`; ctx.fillText(s.g, s.x * w, s.y * h); }
+  const horizon = clamp((56 - camY) * CH, h * 0.25, h * 1.1);
+  drawSun(w, horizon, now);
+  // parallax ridges
+  for (const [par, col, amp, base] of [[0.12, [74, 36, 140], 10, 4], [0.3, [40, 18, 80], 14, 0]]) {
+    ctx.fillStyle = rgb(mix(col, [255, 79, 154], dl * 0.25));
+    const off = camX * par, cs = Math.ceil(w / CW) + 1;
+    for (let c = 0; c < cs; c++) {
+      const wx = c + Math.floor(off), hgt = Math.floor(fbm(wx / 26, base + 3.3, 3) * amp * 2.2), hp = Math.floor(fbm((wx - 1) / 26, base + 3.3, 3) * amp * 2.2);
+      const px = (c - (off % 1)) * CW, top = horizon - (hgt + base) * CH;
+      ctx.fillText(hgt > hp ? '/' : hgt < hp ? '\\' : '^', px + CW / 2, top);
+      for (let r = 1; top + r * CH < h; r++) if ((wx * 7 + r * 3) % 5 === 0) ctx.fillText('.', px + CW / 2, top + r * CH);
+    }
+  }
+  // --- tiles ---
+  const x0 = Math.floor(camX), y0 = Math.floor(camY), nc = Math.ceil(w / CW) + 2, nr = Math.ceil(h / CH) + 2;
+  const skyLv = Math.round(6 + 9 * dl); // moonlight keeps the surface readable at night
+  computeLight(x0 - 15, y0 - 15, nc + 30, nr + 30, skyLv);
+  const ox = -(camX - x0) * CW + sx, oy = -(camY - y0) * CH + sy, t = now / 1000;
+  for (let j = 0; j < nr; j++) {
+    const y = y0 + j, py = oy + j * CH;
+    for (let i = 0; i < nc; i++) {
+      const x = x0 + i, px = ox + i * CW;
+      if (x < 0 || x >= W || y < 0) continue;
+      const b = get(x, y), Bk = BLOCKS[b]; let L = lightAt(x, y);
+      if (b === AIR) {
+        if (y < skyH[x]) continue;
+        if (y >= surf[x]) { ctx.fillStyle = WALLBG[L]; ctx.fillRect(px, py, CW + .5, CH + .5); if (L > 1 && ((x * 31 + y * 17) % 3 !== 0)) glyph(((x * 7 + y * 3) % 5 === 0) ? '+' : ((x + y) & 1) ? ':' : '.', px, py, WALL[L]); }
+        else { ctx.fillStyle = 'rgba(5,4,10,0.35)'; ctx.fillRect(px, py, CW + .5, CH + .5); }
+        continue;
+      }
+      // emissive blocks only flare when exposed to open space — no X-raying seams through solid rock
+      if (Bk.light > 0 && (!solidAt(x + 1, y) || !solidAt(x - 1, y) || !solidAt(x, y + 1) || !solidAt(x, y - 1))) L = Math.max(L, Math.min(15, Bk.light + 4));
+      if (LIQUID.has(b)) {
+        ctx.fillStyle = rgb(hex(Bk.bg), lightK(Math.max(L, 3)) * 1.6, 0.82); ctx.fillRect(px, py, CW + .5, CH + .5);
+        const surface = get(x, y - 1) !== b, wave = Math.sin(t * 2.2 + x * 0.7 + y * 0.3);
+        if (surface || wave > 0.55) glyph(surface ? (wave > 0 ? '~' : '-') : '~', px, py, FG[b][Math.max(L, 4)]);
+        continue;
+      }
+      ctx.fillStyle = BG[b][L]; ctx.fillRect(px, py, CW + .5, CH + .5);
+      if (L > 0) {
+        let gch = Bk.glyph, fc = FG[b][L];
+        if (Bk.light >= 6) { const pul = 0.85 + 0.15 * Math.sin(t * 3 + x + y); fc = rgb(hex(Bk.fg), pul); }
+        glyph(gch, px, py, fc);
+      }
+    }
+  }
+  // --- entities ---
+  for (const m of mobs) {
+    const px = ox + (m.x - x0) * CW, py = oy + (m.y - y0) * CH;
+    let col = m.hit > 0 ? '#ffffff' : m.d.fg; // creatures are self-lit neon
+    ctx.save(); ctx.shadowColor = m.d.fg; ctx.shadowBlur = 12;
+    if (m.fuse > 0 && Math.floor(now / 90) % 2) col = '#ffffff';
+    const bob = m.fly ? Math.sin(now / 300 + m.ph) * 2 : 0;
+    ctx.font = `800 ${Math.round(CH * 1.05)}px "JetBrains Mono", monospace`;
+    glyph(m.d.glyph, px - CW * 0.1, py + bob - 2, col); ctx.restore();
+    if (m.hp < m.d.hp) { ctx.fillStyle = '#2a1f4a'; ctx.fillRect(px - 2, py - 6, CW + 4, 2); ctx.fillStyle = m.d.fg; ctx.fillRect(px - 2, py - 6, (CW + 4) * clamp(m.hp / m.d.hp, 0, 1), 2); }
+  }
+  if (state === 'play' || state === 'paused' || state === 'inv') drawPlayer(ox, oy, x0, y0, now);
+  for (const q of parts) { ctx.globalAlpha = q.amb ? clamp(q.life, 0, 1) * (0.45 + 0.35 * Math.sin(now / 200 + q.x * 3)) : clamp(q.life * 2, 0, 1); glyph(q.g, ox + (q.x - x0) * CW - CW / 2, oy + (q.y - y0) * CH - CH / 2, q.c); }
+  ctx.globalAlpha = 1;
+  // --- cursor / mining overlay ---
+  if (state === 'play') {
+    const tx = Math.floor(mouse.x / CW + camX), ty = Math.floor(mouse.y / CH + camY), px = ox + (tx - x0) * CW, py = oy + (ty - y0) * CH;
+    const inReach = Math.hypot(tx + .5 - (player.x + player.w / 2), ty + .5 - (player.y + .5)) <= 5.5;
+    const B = BLOCKS[get(tx, ty)], locked = get(tx, ty) !== AIR && (B.hardness < 0 || heldTier() < (B.tier || 0));
+    ctx.strokeStyle = !inReach ? 'rgba(108,95,156,.5)' : locked ? '#ff007f' : '#00f5d4'; ctx.lineWidth = 1.5;
+    ctx.strokeRect(px + .75, py + .75, CW - 1.5, CH - 1.5);
+    if (mining) { const k = mining.p; ctx.fillStyle = `rgba(255,0,127,${0.15 + k * 0.35})`; ctx.fillRect(px, py + CH * (1 - k), CW, CH * k);
+      glyph('.:*%#'[Math.min(4, Math.floor(k * 5))], px, py, '#ffffff'); }
+  }
+  // --- compose: scene + bloom + scanlines + vignette ---
+  vctx.setTransform(1, 0, 0, 1, 0, 0); vctx.globalCompositeOperation = 'source-over'; vctx.globalAlpha = 1; vctx.filter = 'none';
+  vctx.drawImage(scene, 0, 0);
+  bctx.globalCompositeOperation = 'source-over'; bctx.filter = 'none'; bctx.fillStyle = '#000'; bctx.fillRect(0, 0, bloom.width, bloom.height);
+  // contrast pushes dark terrain/sky toward black so mostly the bright neon glyphs bloom
+  bctx.filter = 'contrast(2.2) brightness(0.9) blur(2px)'; bctx.drawImage(scene, 0, 0, bloom.width, bloom.height); bctx.filter = 'none';
+  vctx.globalCompositeOperation = 'lighter'; vctx.globalAlpha = 0.6; vctx.imageSmoothingEnabled = true; vctx.drawImage(bloom, 0, 0, view.width, view.height);
+  vctx.globalAlpha = 0.25; vctx.drawImage(bloom, -view.width * .01, -view.height * .01, view.width * 1.02, view.height * 1.02);
+  vctx.globalCompositeOperation = 'source-over'; vctx.globalAlpha = 1;
+  vctx.fillStyle = vctx.createPattern(scan, 'repeat'); vctx.globalAlpha = 0.35; vctx.fillRect(0, 0, view.width, view.height); vctx.globalAlpha = 1;
+  const vg = vctx.createRadialGradient(view.width / 2, view.height / 2, view.height * 0.35, view.width / 2, view.height / 2, view.height * 0.95);
+  vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,0.65)'); vctx.fillStyle = vg; vctx.fillRect(0, 0, view.width, view.height);
+  if (hurtFlash > 0 || shake > 0.3) { // CRT glitch: shear a few horizontal slices sideways
+    const n = 3 + Math.floor(Math.random() * 4), amt = Math.max(hurtFlash, shake - 0.3) * 60 * DPR;
+    for (let k = 0; k < n; k++) { const sy = Math.random() * view.height, sh = (4 + Math.random() * 30) * DPR;
+      vctx.drawImage(view, 0, sy, view.width, sh, (Math.random() - .5) * amt, sy, view.width, sh); }
+  }
+  if (hurtFlash > 0) { vctx.fillStyle = `rgba(255,0,127,${hurtFlash * 0.5})`; vctx.fillRect(0, 0, view.width, view.height); }
+  if (state !== 'title') drawHUD(now);
+  if (state === 'play') drawCursor();
+}
+function drawSun(w, horizon, now) {
+  const a = time * Math.PI * 2, R = 6;
+  const sxp = w * 0.5 - Math.cos(a) * w * 0.42, syp = horizon - Math.sin(a) * Math.max(0, horizon - (R + 2) * CH);
+  if (Math.sin(a) > -0.15) {
+    for (let dy = -R; dy <= R; dy++) {
+      if (dy > 0 && (dy % 2 === 1 || (dy > 3 && dy % 3 !== 0))) continue; // synthwave stripes
+      const half = Math.sqrt(R * R - dy * dy) * (CH / CW) * 0.9, c = mix([255, 214, 10], [255, 0, 127], (dy + R) / (2 * R));
+      ctx.fillStyle = rgb(c);
+      for (let dx = -Math.floor(half); dx <= Math.floor(half); dx++) ctx.fillText(dy < 0 ? '#' : '=', sxp + dx * CW, syp + dy * CH);
+    }
+  }
+  const ma = a + Math.PI, mx = w * 0.5 - Math.cos(ma) * w * 0.42, my = horizon - Math.sin(ma) * Math.max(0, horizon - 4 * CH);
+  if (Math.sin(ma) > -0.15) {
+    const moon = ['  .--.', ' /  ((', '|   ((', ' \\  ((', "  '--'"];
+    ctx.fillStyle = '#b8f2ff'; ctx.textAlign = 'left'; moon.forEach((l, i) => ctx.fillText(l, mx - 3 * CW, my + (i - 2) * CH)); ctx.textAlign = 'center';
+  }
+}
+function drawPlayer(ox, oy, x0, y0, now) {
+  const p = player, px = ox + (p.x - x0) * CW - (CW - p.w * CW) / 2, py = oy + (p.y - y0) * CH;
+  if (p.inv > 0 && Math.floor(now / 70) % 2) return;
+  const legs = Math.abs(p.vx) > 0.5 && p.ground ? (Math.floor(p.walk * 2.5) % 2 ? '/\\'[0] : '\\') : !p.ground ? '^' : 'A';
+  ctx.save(); ctx.font = `800 ${Math.round(CH * 0.95)}px "JetBrains Mono", monospace`;
+  ctx.shadowColor = '#00f5d4'; ctx.shadowBlur = 10;
+  glyph('@', px, py - 1, '#e8fffb');
+  glyph(legs, px, py + CH * 0.82, '#00f5d4');
+  const h = held();
+  if (h) { ctx.font = `700 ${Math.round(CH * 0.7)}px "JetBrains Mono", monospace`; ctx.shadowColor = ITEMS[h.id].fg; glyph(ITEMS[h.id].glyph, px + p.face * CW * 0.75, py + CH * 0.45, ITEMS[h.id].fg); }
+  ctx.restore();
+}
+function drawCursor() {
+  vctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  vctx.strokeStyle = '#ff007f'; vctx.lineWidth = 1.5; vctx.shadowColor = '#ff007f'; vctx.shadowBlur = 8;
+  vctx.beginPath(); vctx.moveTo(mouse.x - 7, mouse.y); vctx.lineTo(mouse.x - 2, mouse.y); vctx.moveTo(mouse.x + 2, mouse.y); vctx.lineTo(mouse.x + 7, mouse.y);
+  vctx.moveTo(mouse.x, mouse.y - 7); vctx.lineTo(mouse.x, mouse.y - 2); vctx.moveTo(mouse.x, mouse.y + 2); vctx.lineTo(mouse.x, mouse.y + 7); vctx.stroke();
+  vctx.shadowBlur = 0;
+}
+function hudText(s, x, y, color, glow) { vctx.fillStyle = color; if (glow) { vctx.shadowColor = color; vctx.shadowBlur = 8; } vctx.fillText(s, x, y); vctx.shadowBlur = 0; }
+function drawHUD(now) {
+  const c = vctx; c.setTransform(DPR, 0, 0, DPR, 0, 0);
+  c.font = `700 13px "JetBrains Mono", ui-monospace, monospace`; c.textAlign = 'left'; c.textBaseline = 'top';
+  const p = player, depth = Math.floor(p.y + p.h) - surf[clamp(Math.floor(p.x), 0, W - 1)];
+  const hr = (time * 24 + 6) % 24, clock = `${String(Math.floor(hr)).padStart(2, '0')}:${String(Math.floor(hr % 1 * 60)).padStart(2, '0')}`;
+  const bname = C.biomes[biomeAt[clamp(Math.floor(p.x), 0, W - 1)]].name.toUpperCase();
+  hudText('NEONDELVE', 16, 14, '#ff007f', true);
+  hudText(`// ${bname}  ·  X ${Math.floor(p.x)}  ${depth > 0 ? 'DEPTH ' + depth : 'ALT ' + (-depth)}  ·  ${clock} ${sunAlt() > 0 ? 'DAY' : 'NIGHT'}`, 110, 14, '#9b5de5');
+  // vitals bar
+  const segs = 20, fill = Math.ceil(p.hp / 100 * segs);
+  const hpCol = p.hp > 50 ? '#39ff14' : p.hp > 25 ? '#ffd60a' : '#ff007f';
+  hudText('HP [', 16, 34, '#6c5f9c'); hudText('|'.repeat(fill), 50, 34, hpCol, true); hudText('.'.repeat(segs - fill), 50 + fill * 7.8, 34, '#2a1f4a');
+  hudText(`] ${Math.ceil(p.hp)}`, 50 + segs * 7.8, 34, '#6c5f9c');
+  // toasts
+  toasts.forEach((t, i) => { c.globalAlpha = clamp(t.t, 0, 1); hudText('> ' + t.text, 16, innerHeight - 92 - (toasts.length - 1 - i) * 18, t.color, true); }); c.globalAlpha = 1;
+  // hotbar
+  const sw = 44, total = sw * 9, bx = Math.round(innerWidth / 2 - total / 2), by = innerHeight - 58;
+  c.textAlign = 'center'; c.textBaseline = 'middle';
+  for (let i = 0; i < 9; i++) {
+    const x = bx + i * sw, s = inv[i], on = i === sel;
+    c.fillStyle = on ? 'rgba(0,245,212,.12)' : 'rgba(10,6,22,.75)'; c.fillRect(x + 2, by, sw - 4, 44);
+    c.strokeStyle = on ? '#00f5d4' : '#3a2a66'; c.lineWidth = on ? 2 : 1; if (on) { c.shadowColor = '#00f5d4'; c.shadowBlur = 12; }
+    c.strokeRect(x + 2.5, by + .5, sw - 5, 43); c.shadowBlur = 0;
+    c.font = '10px "JetBrains Mono", monospace'; c.fillStyle = '#4a3f75'; c.fillText(String(i + 1), x + 9, by + 8);
+    if (s) { c.font = '800 21px "JetBrains Mono", monospace'; hudText(ITEMS[s.id].glyph, x + sw / 2, by + 22, ITEMS[s.id].fg, true);
+      if (s.n > 1) { c.font = '700 10px "JetBrains Mono", monospace'; hudText(String(s.n), x + sw - 11, by + 36, '#d9d2ff'); } }
+  }
+  const h = held(); c.font = '700 12px "JetBrains Mono", monospace';
+  if (h) { const it = ITEMS[h.id]; hudText(it.name.toUpperCase() + (it.kind === 'tool' ? `  ·  ${isMiner(h.id) ? 'MINE T' + it.tier + '  ·  ' : ''}DMG ${it.damage}` :it.kind === 'food' ? `  ·  +${it.heal} HP (RMB)` : ''), innerWidth / 2, by - 12, it.fg, true); }
+}
+
+// ---------- inventory UI ----------
+let cursorStack = null;
+function slotHTML(s) { return s ? `<span style="color:${ITEMS[s.id].fg};text-shadow:0 0 8px ${ITEMS[s.id].fg}">${esc(ITEMS[s.id].glyph)}</span>${s.n > 1 ? `<span class="n">${s.n}</span>` : ''}` : ''; }
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+function renderInv() {
+  const el = document.getElementById('slots'); el.innerHTML = '';
+  inv.forEach((s, i) => { const d = document.createElement('div'); d.className = 'slot'; d.innerHTML = slotHTML(s); d.title = s ? `${ITEMS[s.id].name} x${s.n}` : '';
+    d.onclick = () => clickSlot(i); el.appendChild(d); });
+  const rl = document.getElementById('recipes'); rl.innerHTML = '';
+  C.recipes.forEach(r => {
+    const has = () => Object.entries(r.in).every(([k, v]) => countOf(k) >= v), o = ITEMS[r.out];
+    const ok = has() && canFit(r.out, r.count, r.in);
+    const b = document.createElement('button'); b.className = 'rec'; b.disabled = !ok; if (has() && !ok) b.title = 'cargo full';
+    b.innerHTML = `<span class="g" style="color:${o.fg};text-shadow:0 0 8px ${o.fg}">${esc(o.glyph)}</span><span class="nm">${esc(o.name)} ×${r.count}</span><span class="req">` +
+      Object.entries(r.in).map(([k, v]) => `<span class="${countOf(k) >= v ? 'ok' : 'no'}">${v} ${esc(ITEMS[k].name)}</span>`).join(' · ') + '</span>';
+    b.onclick = e => { let n = 0; // craft one at a time so every batch is checked for room first
+      do { if (!has() || !canFit(r.out, r.count, r.in)) break; Object.entries(r.in).forEach(([k, v]) => take(k, v)); addItem(r.out, r.count, true); n++; } while (e.shiftKey && n < 64);
+      if (n) toast(`fabricated ${r.count * n} ${o.name}`, o.fg); renderInv(); };
+    rl.appendChild(b);
+  });
+  const hd = document.getElementById('held'); hd.classList.toggle('hidden', !cursorStack);
+  if (cursorStack) hd.innerHTML = slotHTML(cursorStack);
+}
+function clickSlot(i) {
+  const s = inv[i];
+  if (cursorStack && s && s.id === cursorStack.id && s.n < STACK(s.id)) { const t = Math.min(cursorStack.n, STACK(s.id) - s.n); s.n += t; cursorStack.n -= t; if (!cursorStack.n) cursorStack = null; }
+  else { inv[i] = cursorStack; cursorStack = s; }
+  renderInv();
+}
+function toggleInv(open) {
+  const el = document.getElementById('inv');
+  if (open) { state = 'inv'; el.classList.remove('hidden'); renderInv(); }
+  else { el.classList.add('hidden'); if (cursorStack) { addItem(cursorStack.id, cursorStack.n, true); cursorStack = null; } document.getElementById('held').classList.add('hidden'); state = 'play'; }
+}
+
+// ---------- save / load (localStorage is best-effort) ----------
+const SAVE_KEY = 'neondelve_save_v1';
+function save() {
+  if (!player || state === 'title') return;
+  try {
+    let bin = ''; for (let i = 0; i < world.length; i += 8192) bin += String.fromCharCode.apply(null, world.subarray(i, i + 8192));
+    // fold a stack held on the cursor back into the save so closing the tab mid-drag loses nothing
+    const sinv = inv.map(s => s && { id: s.id, n: s.n });
+    if (cursorStack) { const k = sinv.findIndex(s => !s); if (k >= 0) sinv[k] = { id: cursorStack.id, n: cursorStack.n }; }
+    const dead = state === 'dead' || player.hp <= 0;
+    const ps = dead ? { x: spawn.x, y: spawn.y, hp: 100 } : { x: player.x, y: player.y, hp: player.hp };
+    localStorage.setItem(SAVE_KEY, JSON.stringify({ seed: SEED, world: btoa(bin), inv: sinv, sel, time, p: ps, spawn }));
+    dirty = false;
+  } catch (e) { /* storage unavailable — game still plays */ }
+}
+function load() {
+  try {
+    const s = JSON.parse(localStorage.getItem(SAVE_KEY)); if (!s) return false;
+    generate(s.seed); const bin = atob(s.world); for (let i = 0; i < world.length; i++) world[i] = bin.charCodeAt(i);
+    for (let x = 0; x < W; x++) recomputeSky(x);
+    player = newPlayer(); Object.assign(player, s.p); spawn = s.spawn || spawn; inv = s.inv; sel = s.sel || 0; time = s.time || 0.06;
+    mobs = []; parts = []; toast('// signal restored', '#00f5d4');
+    camX = player.x - cols() / 2; camY = player.y - rows() / 2; return true;
+  } catch (e) { return false; }
+}
+const hasSave = () => { try { return !!localStorage.getItem(SAVE_KEY); } catch (e) { return false; } };
+
+// ---------- input ----------
+addEventListener('keydown', e => {
+  if (e.target.tagName === 'INPUT') { if (e.code === 'Enter') startNew(); return; }
+  keys[e.code] = true;
+  if (e.code === 'Space' || e.code.startsWith('Arrow')) e.preventDefault();
+  if (state === 'play' || state === 'inv') {
+    if (/^Digit[1-9]$/.test(e.code)) sel = +e.code.slice(5) - 1;
+    if (e.code === 'KeyE') toggleInv(state === 'play');
+  }
+  if (e.code === 'Escape') {
+    if (state === 'inv') toggleInv(false);
+    else if (state === 'play') { state = 'paused'; document.getElementById('pause').classList.remove('hidden'); }
+    else if (state === 'paused') resume();
+  }
+  if (state === 'title' && e.code === 'Enter') hasSave() ? cont() : startNew();
+});
+addEventListener('keyup', e => keys[e.code] = false);
+addEventListener('blur', () => { for (const k in keys) keys[k] = false; mouse.l = mouse.r = false; });
+view.addEventListener('mousemove', e => { mouse.x = e.clientX; mouse.y = e.clientY; });
+addEventListener('mousemove', e => { const hd = document.getElementById('held'); hd.style.left = (e.clientX + 8) + 'px'; hd.style.top = (e.clientY + 8) + 'px'; });
+view.addEventListener('mousedown', e => { if (e.button === 0) mouse.l = true; if (e.button === 2) { mouse.r = true; mouse.rClick = true; placeCd = 0; } });
+addEventListener('mouseup', e => { if (e.button === 0) mouse.l = false; if (e.button === 2) mouse.r = false; });
+view.addEventListener('contextmenu', e => e.preventDefault());
+view.addEventListener('wheel', e => { if (state === 'play') sel = (sel + (e.deltaY > 0 ? 1 : 8)) % 9; e.preventDefault(); }, { passive: false });
+addEventListener('beforeunload', save);
+
+// ---------- menus ----------
+function hideTitle() { document.getElementById('title').classList.add('hidden'); state = 'play'; }
+function startNew() {
+  const v = document.getElementById('seedIn').value.trim();
+  const seed = v ? [...v].reduce((h, c) => Math.imul(h ^ c.charCodeAt(0), 16777619), 2166136261) | 0 : (Math.random() * 1e9) | 0;
+  newGame(seed); hideTitle(); save();
+}
+function cont() { if (load()) hideTitle(); else startNew(); }
+function resume() { state = 'play'; document.getElementById('pause').classList.add('hidden'); }
+document.getElementById('btnNew').onclick = startNew;
+document.getElementById('btnContinue').onclick = cont;
+document.getElementById('btnResume').onclick = resume;
+document.getElementById('btnQuit').onclick = () => { state = 'play'; save(); location.reload(); };
+function showTitle() {
+  document.getElementById('btnContinue').classList.toggle('hidden', !hasSave());
+  const tips = C.tips; let ti = Math.floor(Math.random() * tips.length);
+  const tipEl = document.getElementById('tip'); tipEl.textContent = '> ' + tips[ti];
+  setInterval(() => { if (state === 'title') { ti = (ti + 1) % tips.length; tipEl.textContent = '> ' + tips[ti]; } }, 5000);
+  generate((Math.random() * 1e9) | 0); player = newPlayer(); inv = Array(36).fill(null); camX = W / 3;
+}
+
+// ---------- loop ----------
+let last = performance.now();
+function frame(now) {
+  const dt = Math.min(0.05, (now - last) / 1000); last = now;
+  shake = Math.max(0, shake - dt * 1.8); hurtFlash = Math.max(0, hurtFlash - dt);
+  update(dt); render(now);
+  requestAnimationFrame(frame);
+}
+showTitle();
+// test hook: index.html#play&seed=42&t=0.6&x=300&y=90  (skips the title screen)
+if (location.hash.startsWith('#play')) {
+  const q = new URLSearchParams(location.hash.slice(1));
+  newGame(+(q.get('seed') || 42)); hideTitle();
+  if (q.get('t')) time = +q.get('t');
+  if (q.get('x')) { player.x = +q.get('x'); player.y = +(q.get('y') || player.y); }
+  if (q.get('kit')) ['carbon_cutter', 'volt_ripper', 'plasma_bore', 'pulse_blade', 'neon_beacon'].forEach(i => addItem(i, i === 'neon_beacon' ? 20 : 1, true));
+  camX = player.x - innerWidth / CW / 2; camY = player.y - innerHeight / CH / 2;
+}
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+{
+  "url": "https://chan-yuu.github.io/orc-forest-combat-gemini-4-neon-xhigh/",
+  "final_url": "https://chan-yuu.github.io/orc-forest-combat-gemini-4-neon-xhigh/",
+  "slug": "orc-forest-combat-gemini-4-neon-xhigh",
+  "title": "林海斩兽 · 剑盾战魂 3D 战斗 Demo",
+  "description": "",
+  "captured_at": "2026-12-10T05:38:33.303895+00:00",
+  "assets": {
+    "https://chan-yuu.github.io/orc-forest-combat-gemini-4-neon-xhigh/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 14171,
+      "status": 200
+    },
+    "https://chan-yuu.github.io/orc-forest-combat-gemini-4-neon-xhigh/js/main.js": {
+      "path": "js/main.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 13686,
+      "status": 200
+    },
+    "https://chan-yuu.github.io/orc-forest-combat-gemini-4-neon-xhigh/js/audio.js": {
+      "path": "js/audio.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5951,
+      "status": 200
+    },
+    "https://chan-yuu.github.io/orc-forest-combat-gemini-4-neon-xhigh/js/combat.js": {
+      "path": "js/combat.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 55989,
+      "status": 200
+    },
+    "https://chan-yuu.github.io/orc-forest-combat-gemini-4-neon-xhigh/js/models.js": {
+      "path": "js/models.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 20191,
+      "status": 200
+    },
+    "https://chan-yuu.github.io/orc-forest-combat-gemini-4-neon-xhigh/style.css": {
+      "path": "style.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 23199,
+      "status": 200
+    },
+    "https://chan-yuu.github.io/orc-forest-combat-gemini-4-neon-xhigh/js/vfx.js": {
+      "path": "js/vfx.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 13271,
+      "status": 200
+    },
+    "https://chan-yuu.github.io/orc-forest-combat-gemini-4-neon-xhigh/js/textures.js": {
+      "path": "js/textures.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6977,
+      "status": 200
+    },
+    "https://chan-yuu.github.io/orc-forest-combat-gemini-4-neon-xhigh/js/config.js": {
+      "path": "js/config.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 4467,
+      "status": 200
+    },
+    "https://chan-yuu.github.io/orc-forest-combat-gemini-4-neon-xhigh/js/ui.js": {
+      "path": "js/ui.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11944,
+      "status": 200
+    },
+    "https://chan-yuu.github.io/orc-forest-combat-gemini-4-neon-xhigh/js/environment.js": {
+      "path": "js/environment.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 13900,
+      "status": 200
+    },
+    "https://unpkg.com/three@0.170.0/build/three.module.js": {
+      "path": "_remote/unpkg.com/three@0.170.0/build/three.module.js",
+      "content_type": "text/javascript; charset=utf-8",
+      "size": 1314681,
+      "status": 200
+    }
+  },
+  "failures": [
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "error": "net::ERR_CONNECTION_RESET"
+    }
+  ],
+  "attempt": 1
+}

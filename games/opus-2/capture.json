@@ -1,0 +1,131 @@
+{
+  "url": "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/",
+  "final_url": "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/",
+  "slug": "opus-2",
+  "title": "Last Light — a Vesperra story",
+  "description": "",
+  "captured_at": "2026-12-10T06:13:41.973885+00:00",
+  "assets": {
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 5276,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/src/main.js": {
+      "path": "src/main.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 13356,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/src/roads.js": {
+      "path": "src/roads.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8924,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/src/game/models.js": {
+      "path": "src/game/models.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11500,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/src/daynight.js": {
+      "path": "src/daynight.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8145,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/src/people.js": {
+      "path": "src/people.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 26495,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/src/traffic.js": {
+      "path": "src/traffic.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 37506,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/src/life.js": {
+      "path": "src/life.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9030,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/src/buildings.js": {
+      "path": "src/buildings.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11208,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/src/textures.js": {
+      "path": "src/textures.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 16210,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/src/sky.js": {
+      "path": "src/sky.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9049,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/src/camera.js": {
+      "path": "src/camera.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 12727,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/src/citydata.js": {
+      "path": "src/citydata.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 32036,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/src/nature.js": {
+      "path": "src/nature.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 20693,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/src/audio.js": {
+      "path": "src/audio.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2842,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/src/game/post.js": {
+      "path": "src/game/post.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3233,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/src/game/game.js": {
+      "path": "src/game/game.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 64702,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/src/game/i18n.js": {
+      "path": "src/game/i18n.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 39377,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/src/landmarks.js": {
+      "path": "src/landmarks.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 23048,
+      "status": 200
+    }
+  },
+  "failures": [
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js",
+      "error": "net::ERR_CONNECTION_RESET"
+    }
+  ],
+  "attempt": 1
+}

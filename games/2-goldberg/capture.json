@@ -1,0 +1,90 @@
+{
+  "url": "https://kostikoneuro.github.io/glm-5-4-solo/2-goldberg/?lang=en",
+  "final_url": "https://kostikoneuro.github.io/glm-5-4-solo/2-goldberg/?lang=en",
+  "slug": "2-goldberg",
+  "title": "The Hamster Alarm · GLM-5.4",
+  "description": "The Hamster Alarm: красная кнопка запускает 12 этапов - рампа, разводной мост, домино, ксилофон, полутруба, библиотека. В конце звенит колокол, и хомяк в колпаке таращит глаза. Настоящая физика на Matter.js.",
+  "captured_at": "2026-12-10T06:19:35.028896+00:00",
+  "assets": {
+    "https://kostikoneuro.github.io/glm-5-4-solo/2-goldberg/?lang=en": {
+      "path": "index__q_lang_en.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 11327,
+      "status": 200
+    },
+    "https://fonts.googleapis.com/css2?family=Unbounded:wght@800&family=Manrope:wght@500;700;800&display=swap": {
+      "path": "_remote/fonts.googleapis.com/css2__q_family_Unbounded_wght_800_family_Manrope_wght_500_700_800_display_swap",
+      "content_type": "text/css; charset=utf-8",
+      "size": 8389,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/glm-5-4-solo/assets/lang.js": {
+      "path": "site/glm-5-4-solo/assets/lang.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1180,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/glm-5-4-solo/assets/site.css": {
+      "path": "site/glm-5-4-solo/assets/site.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 13263,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggOxSuXd.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggOxSuXd.woff2",
+      "content_type": "font/woff2",
+      "size": 14352,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/unbounded/v12/Yq6F-LOTXCb04q32xlpat-6uR42XTqtG65j2447Ngc6L.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/unbounded/v12/Yq6F-LOTXCb04q32xlpat-6uR42XTqtG65j2447Ngc6L.woff2",
+      "content_type": "font/woff2",
+      "size": 13156,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSg.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSg.woff2",
+      "content_type": "font/woff2",
+      "size": 24532,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/unbounded/v12/Yq6F-LOTXCb04q32xlpat-6uR42XTqtG65j244rNgQ.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/unbounded/v12/Yq6F-LOTXCb04q32xlpat-6uR42XTqtG65j244rNgQ.woff2",
+      "content_type": "font/woff2",
+      "size": 21828,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/glm-5-4-solo/media/icons/hamster.png": {
+      "path": "site/glm-5-4-solo/media/icons/hamster.png",
+      "content_type": "image/png",
+      "size": 55213,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/glm-5-4-solo/media/icons/folder.png": {
+      "path": "site/glm-5-4-solo/media/icons/folder.png",
+      "content_type": "image/png",
+      "size": 47300,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/glm-5-4-solo/media/icons/plane.png": {
+      "path": "site/glm-5-4-solo/media/icons/plane.png",
+      "content_type": "image/png",
+      "size": 36522,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/glm-5-4-solo/media/t2.jpg": {
+      "path": "site/glm-5-4-solo/media/t2.jpg",
+      "content_type": "image/jpeg",
+      "size": 174669,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/glm-5-4-solo/media/goldberg.mp4": {
+      "path": "site/glm-5-4-solo/media/goldberg.mp4",
+      "content_type": "video/mp4",
+      "size": 373518,
+      "status": 206
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

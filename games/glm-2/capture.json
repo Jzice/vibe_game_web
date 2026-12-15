@@ -1,0 +1,84 @@
+{
+  "url": "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/2-gta/glm/",
+  "final_url": "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/2-gta/glm/",
+  "slug": "glm-2",
+  "title": "Calypso City — Episode 1: Duchess",
+  "description": "",
+  "captured_at": "2026-12-13T14:05:30.492885+00:00",
+  "assets": {
+    "https://fonts.googleapis.com/css2?family=Bungee&family=Barlow+Condensed:wght@500;600;700;800&display=swap": {
+      "path": "_remote/fonts.googleapis.com/css2__q_family_Bungee_family_Barlow_Condensed_wght_500_600_700_800_display_swap",
+      "content_type": "text/css; charset=utf-8",
+      "size": 6541,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B4-Lwz3bWuQ.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B4-Lwz3bWuQ.woff2",
+      "content_type": "font/woff2",
+      "size": 21424,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/bungee/v17/N0bU2SZBIuF2PU_0DXR1.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/bungee/v17/N0bU2SZBIuF2PU_0DXR1.woff2",
+      "content_type": "font/woff2",
+      "size": 14344,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/2-gta/glm/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 226770,
+      "status": 200
+    },
+    "https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/2-gta/glm/assets/models.js": {
+      "path": "assets/models.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5873022,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/loaders/GLTFLoader.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/loaders/GLTFLoader.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 108522,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/utils/SkeletonUtils.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/utils/SkeletonUtils.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8007,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/utils/BufferGeometryUtils.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/utils/BufferGeometryUtils.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 31906,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1272972,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B4873z3bWuQ.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B4873z3bWuQ.woff2",
+      "content_type": "font/woff2",
+      "size": 22308,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B47b1z3bWuQ.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B47b1z3bWuQ.woff2",
+      "content_type": "font/woff2",
+      "size": 22464,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B46r2z3bWuQ.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B46r2z3bWuQ.woff2",
+      "content_type": "font/woff2",
+      "size": 22444,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

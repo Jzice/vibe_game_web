@@ -1,0 +1,42 @@
+{
+  "url": "https://ololo-dev.github.io/apex-lap-gemini-4-carbon-blender/",
+  "final_url": "https://ololo-dev.github.io/apex-lap-gemini-4-carbon-blender/",
+  "slug": "apex-lap-gemini-4-carbon-blender",
+  "title": "Sundial Autodrome — Helion RS-7",
+  "description": "",
+  "captured_at": "2026-12-10T14:59:36.000544+00:00",
+  "assets": {
+    "https://ololo-dev.github.io/apex-lap-gemini-4-carbon-blender/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 419,
+      "status": 200
+    },
+    "https://ololo-dev.github.io/apex-lap-gemini-4-carbon-blender/assets/index-B4s4SwQS.css": {
+      "path": "assets/index-B4s4SwQS.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 9168,
+      "status": 200
+    },
+    "https://ololo-dev.github.io/apex-lap-gemini-4-carbon-blender/assets/index-CHZZbrpu.js": {
+      "path": "assets/index-CHZZbrpu.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 622630,
+      "status": 200
+    },
+    "https://ololo-dev.github.io/apex-lap-gemini-4-carbon-blender/assets/trackside-props.glb": {
+      "path": "assets/trackside-props.glb",
+      "content_type": "model/gltf-binary",
+      "size": 61496,
+      "status": 200
+    },
+    "https://ololo-dev.github.io/apex-lap-gemini-4-carbon-blender/assets/helion-rs7.glb": {
+      "path": "assets/helion-rs7.glb",
+      "content_type": "model/gltf-binary",
+      "size": 80356,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

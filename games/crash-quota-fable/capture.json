@@ -1,0 +1,168 @@
+{
+  "url": "https://smashi.app/arcade/crash-quota-fable/",
+  "final_url": "https://smashi.app/arcade/crash-quota-fable/",
+  "slug": "crash-quota-fable",
+  "title": "Crash Quota",
+  "description": "Crash Quota is a sunny 3D smash-up driving game where the last human test driver races a shift clock around a proving ground, wrecking feral prototype cars and bonking runaway crash-test dummies.",
+  "captured_at": "2026-12-10T05:31:31.069371+00:00",
+  "assets": {
+    "https://smashi.app/arcade/crash-quota-fable/": {
+      "path": "index.html",
+      "content_type": "text/html",
+      "size": 1841,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/style.css": {
+      "path": "style.css",
+      "content_type": "text/css",
+      "size": 56354,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/main.js": {
+      "path": "src/main.js",
+      "content_type": "application/javascript",
+      "size": 12855,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/game/config.js": {
+      "path": "src/game/config.js",
+      "content_type": "application/javascript",
+      "size": 12266,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/engine/math.js": {
+      "path": "src/engine/math.js",
+      "content_type": "application/javascript",
+      "size": 17639,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/game/world.js": {
+      "path": "src/game/world.js",
+      "content_type": "application/javascript",
+      "size": 53066,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/game/game.js": {
+      "path": "src/game/game.js",
+      "content_type": "application/javascript",
+      "size": 29002,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/view.js": {
+      "path": "src/view.js",
+      "content_type": "application/javascript",
+      "size": 24838,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/sys/storage.js": {
+      "path": "src/sys/storage.js",
+      "content_type": "application/javascript",
+      "size": 1382,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/sys/input.js": {
+      "path": "src/sys/input.js",
+      "content_type": "application/javascript",
+      "size": 28627,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/sys/audio.js": {
+      "path": "src/sys/audio.js",
+      "content_type": "application/javascript",
+      "size": 58663,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/game/kit.js": {
+      "path": "src/game/kit.js",
+      "content_type": "application/javascript",
+      "size": 9559,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/ui/ui.js": {
+      "path": "src/ui/ui.js",
+      "content_type": "application/javascript",
+      "size": 49201,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/engine/geom.js": {
+      "path": "src/engine/geom.js",
+      "content_type": "application/javascript",
+      "size": 21549,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/game/vehicle.js": {
+      "path": "src/game/vehicle.js",
+      "content_type": "application/javascript",
+      "size": 30448,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/game/ai.js": {
+      "path": "src/game/ai.js",
+      "content_type": "application/javascript",
+      "size": 88370,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/game/dummies.js": {
+      "path": "src/game/dummies.js",
+      "content_type": "application/javascript",
+      "size": 44597,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/game/pickups.js": {
+      "path": "src/game/pickups.js",
+      "content_type": "application/javascript",
+      "size": 6491,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/game/props.js": {
+      "path": "src/game/props.js",
+      "content_type": "application/javascript",
+      "size": 41977,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/game/fx.js": {
+      "path": "src/game/fx.js",
+      "content_type": "application/javascript",
+      "size": 64393,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/engine/renderer.js": {
+      "path": "src/engine/renderer.js",
+      "content_type": "application/javascript",
+      "size": 76951,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/art/world-art.js": {
+      "path": "src/art/world-art.js",
+      "content_type": "application/javascript",
+      "size": 74177,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/ui/minimap.js": {
+      "path": "src/ui/minimap.js",
+      "content_type": "application/javascript",
+      "size": 12637,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/art/prop-art.js": {
+      "path": "src/art/prop-art.js",
+      "content_type": "application/javascript",
+      "size": 18569,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/art/dummy-art.js": {
+      "path": "src/art/dummy-art.js",
+      "content_type": "application/javascript",
+      "size": 26583,
+      "status": 200
+    },
+    "https://smashi.app/arcade/crash-quota-fable/src/art/car-art.js": {
+      "path": "src/art/car-art.js",
+      "content_type": "application/javascript",
+      "size": 46683,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

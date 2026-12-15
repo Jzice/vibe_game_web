@@ -1,0 +1,18 @@
+{
+  "url": "https://cdn.firetable.tech/file/tiny-glade-aaa.html",
+  "final_url": "https://cdn.firetable.tech/file/tiny-glade-aaa.html",
+  "slug": "tiny-glade-aaa",
+  "title": "Tiny Glade",
+  "captured_at": "2026-12-13T14:19:15.371205+00:00",
+  "assets": {
+    "https://cdn.firetable.tech/file/tiny-glade-aaa.html": {
+      "path": "dist/tiny-glade-aaa.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 951903,
+      "status": 200
+    }
+  },
+  "entry": "dist/tiny-glade-aaa.html",
+  "source_repo": "FireTable/tiny-glade",
+  "source_method": "repo-fallback"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://sashatchersunov6-rgb.github.io/lisenok-game/",
+  "final_url": "https://sashatchersunov6-rgb.github.io/lisenok-game/",
+  "slug": "lisenok-game",
+  "title": "Лисёнок и огненный жёлудь",
+  "description": "",
+  "captured_at": "2026-12-10T05:04:45.577048+00:00",
+  "assets": {
+    "https://sashatchersunov6-rgb.github.io/lisenok-game/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 87871,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

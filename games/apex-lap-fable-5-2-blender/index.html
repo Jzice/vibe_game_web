@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>Apex Lap - Tarn Hollow</title>
+    <link rel="icon" href="data:," />
+    <script type="module" crossorigin src="./assets/index-D1D0e3Lk.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DXL7psNW.css">
+  </head>
+  <body>
+    <canvas id="view" aria-label="Four Orvane GT9s racing on the Tarn Hollow circuit, the player's seen from behind"></canvas>
+
+    <div id="hud">
+      <div class="rush" data-hud="rush" aria-hidden="true"></div>
+
+      <header class="title">
+        <strong>Apex Lap</strong>
+        <span>Tarn Hollow &middot; Orvane GT9</span>
+      </header>
+
+      <section class="timing" aria-label="Race position and lap times">
+        <div class="timing__place">Place <b data-hud="place">4 / 4</b></div>
+        <div class="timing__lap">Lap <b data-hud="lap">1 / 3</b></div>
+        <dl>
+          <dt>Time</dt>
+          <dd data-hud="time">0:00.000</dd>
+          <dt>Last</dt>
+          <dd data-hud="last">-:--.---</dd>
+          <dt>Best</dt>
+          <dd data-hud="best">-:--.---</dd>
+        </dl>
+      </section>
+
+      <div class="banners" aria-live="polite">
+        <p class="banner banner--offroad" data-hud="offroad" hidden>Off the road &middot; held to 72 km/h</p>
+        <p class="banner banner--demo" data-hud="demo" hidden>
+          Demo &middot; the car drives itself &middot; steer or use a pedal to take over &middot; boost still works
+        </p>
+      </div>
+
+      <svg class="map" data-hud="map" aria-label="Map of the circuit">
+        <path data-map="road" class="map__road" />
+        <path data-map="start" class="map__start" />
+      </svg>
+
+      <p class="countdown" data-hud="countdown" aria-live="assertive">3</p>
+
+      <section class="results" data-hud="results" aria-label="Race results" hidden>
+        <h2>Race results</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Place</th>
+              <th>Driver</th>
+              <th>Race time</th>
+              <th>Best lap</th>
+            </tr>
+          </thead>
+          <tbody data-hud="rows"></tbody>
+        </table>
+        <button type="button" data-action="restart"><kbd>R</kbd> new race</button>
+      </section>
+
+      <div class="speed">
+        <div class="speed__readout" aria-label="Speed">
+          <b data-hud="speed">0</b>
+          <span>km/h</span>
+        </div>
+        <div class="boost" role="meter" aria-label="Boost charge">
+          <span>Boost</span>
+          <div class="boost__gauge"><i data-hud="charge"></i></div>
+        </div>
+      </div>
+
+      <footer class="controls">
+        <ul>
+          <li><kbd>W</kbd><kbd>&uarr;</kbd> accelerate</li>
+          <li><kbd>S</kbd><kbd>&darr;</kbd> brake / reverse</li>
+          <li><kbd>A</kbd><kbd>D</kbd><kbd>&larr;</kbd><kbd>&rarr;</kbd> steer</li>
+          <li><kbd>Space</kbd> boost</li>
+        </ul>
+        <button type="button" data-action="demo"><kbd>P</kbd> demo on / off</button>
+        <button type="button" data-action="restart"><kbd>R</kbd> new race</button>
+      </footer>
+
+      <div class="pad" id="pad" aria-label="Touch controls">
+        <div class="pad__group">
+          <button type="button" data-control="left" aria-label="Steer left">&#9664;</button>
+          <button type="button" data-control="right" aria-label="Steer right">&#9654;</button>
+        </div>
+        <div class="pad__group">
+          <button type="button" data-control="boost" class="pad__boost">Boost</button>
+          <button type="button" data-control="brake">Brake</button>
+          <button type="button" data-control="throttle" class="pad__go">Go</button>
+        </div>
+      </div>
+    </div>
+
+    <p class="loading" data-loading>Loading Tarn Hollow&hellip;</p>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+{
+  "url": "https://ololo-dev.github.io/apex-lap-fable-5-2-blender/",
+  "final_url": "https://ololo-dev.github.io/apex-lap-fable-5-2-blender/",
+  "slug": "apex-lap-fable-5-2-blender",
+  "title": "Apex Lap - Tarn Hollow",
+  "description": "",
+  "captured_at": "2026-12-10T05:14:20.823835+00:00",
+  "assets": {
+    "https://ololo-dev.github.io/apex-lap-fable-5-2-blender/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 3931,
+      "status": 200
+    },
+    "https://ololo-dev.github.io/apex-lap-fable-5-2-blender/assets/index-DXL7psNW.css": {
+      "path": "assets/index-DXL7psNW.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 6975,
+      "status": 200
+    },
+    "https://ololo-dev.github.io/apex-lap-fable-5-2-blender/assets/index-D1D0e3Lk.js": {
+      "path": "assets/index-D1D0e3Lk.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 656211,
+      "status": 200
+    },
+    "https://ololo-dev.github.io/apex-lap-fable-5-2-blender/models/pieces.glb": {
+      "path": "models/pieces.glb",
+      "content_type": "model/gltf-binary",
+      "size": 203376,
+      "status": 200
+    },
+    "https://ololo-dev.github.io/apex-lap-fable-5-2-blender/models/car.glb": {
+      "path": "models/car.glb",
+      "content_type": "model/gltf-binary",
+      "size": 304004,
+      "status": 200
+    },
+    "https://ololo-dev.github.io/apex-lap-fable-5-2-blender/models/scenery.glb": {
+      "path": "models/scenery.glb",
+      "content_type": "model/gltf-binary",
+      "size": 227224,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

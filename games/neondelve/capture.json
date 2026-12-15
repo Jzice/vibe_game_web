@@ -1,0 +1,30 @@
+{
+  "url": "https://hatedeb19-sudo.github.io/neondelve/",
+  "final_url": "https://hatedeb19-sudo.github.io/neondelve/",
+  "slug": "neondelve",
+  "title": "NEONDELVE",
+  "description": "",
+  "captured_at": "2026-12-10T15:00:25.385692+00:00",
+  "assets": {
+    "https://hatedeb19-sudo.github.io/neondelve/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 65312,
+      "status": 200
+    },
+    "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&display=swap": {
+      "path": "_remote/fonts.googleapis.com/css2__q_family_JetBrains_Mono_wght_400_700_800_display_swap",
+      "content_type": "text/css; charset=utf-8",
+      "size": 7458,
+      "status": 200
+    },
+    "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwg.woff2": {
+      "path": "_remote/fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwg.woff2",
+      "content_type": "font/woff2",
+      "size": 31432,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

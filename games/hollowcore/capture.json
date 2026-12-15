@@ -1,0 +1,120 @@
+{
+  "url": "https://kevintngo.github.io/hollowcore/",
+  "final_url": "https://kevintngo.github.io/hollowcore/",
+  "slug": "hollowcore",
+  "title": "HOLLOWCORE",
+  "description": "HOLLOWCORE: a 90s anime sci-fi dungeon shooter. Nine floors down, one core.",
+  "captured_at": "2026-12-10T14:59:46.087870+00:00",
+  "assets": {
+    "https://kevintngo.github.io/hollowcore/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 2338,
+      "status": 200
+    },
+    "https://kevintngo.github.io/hollowcore/assets/index-Bc89MUxR.css": {
+      "path": "assets/index-Bc89MUxR.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 32244,
+      "status": 200
+    },
+    "https://kevintngo.github.io/hollowcore/assets/index--oNB-AAD.js": {
+      "path": "assets/index--oNB-AAD.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1029081,
+      "status": 200
+    },
+    "https://kevintngo.github.io/hollowcore/assets/atlas/floor_decals.json": {
+      "path": "assets/atlas/floor_decals.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 1389,
+      "status": 200
+    },
+    "https://kevintngo.github.io/hollowcore/assets/atlas/decals.json": {
+      "path": "assets/atlas/decals.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 2639,
+      "status": 200
+    },
+    "https://kevintngo.github.io/hollowcore/assets/chakra-petch-latin-700-normal-CnDBPjkL.woff2": {
+      "path": "assets/chakra-petch-latin-700-normal-CnDBPjkL.woff2",
+      "content_type": "font/woff2",
+      "size": 9900,
+      "status": 200
+    },
+    "https://kevintngo.github.io/hollowcore/assets/chakra-petch-latin-400-normal-SafcrIr2.woff2": {
+      "path": "assets/chakra-petch-latin-400-normal-SafcrIr2.woff2",
+      "content_type": "font/woff2",
+      "size": 9756,
+      "status": 200
+    },
+    "https://kevintngo.github.io/hollowcore/assets/share-tech-mono-latin-400-normal-CCqdbj5z.woff2": {
+      "path": "assets/share-tech-mono-latin-400-normal-CCqdbj5z.woff2",
+      "content_type": "font/woff2",
+      "size": 13500,
+      "status": 200
+    },
+    "https://kevintngo.github.io/hollowcore/assets/atlas/world.json": {
+      "path": "assets/atlas/world.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 36913,
+      "status": 200
+    },
+    "https://kevintngo.github.io/hollowcore/assets/atlas/faces.json": {
+      "path": "assets/atlas/faces.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 176,
+      "status": 200
+    },
+    "https://kevintngo.github.io/hollowcore/assets/ui/icons/roll.webp": {
+      "path": "assets/ui/icons/roll.webp",
+      "content_type": "image/webp",
+      "size": 13360,
+      "status": 200
+    },
+    "https://kevintngo.github.io/hollowcore/assets/ui/icons/arc.webp": {
+      "path": "assets/ui/icons/arc.webp",
+      "content_type": "image/webp",
+      "size": 8764,
+      "status": 200
+    },
+    "https://kevintngo.github.io/hollowcore/assets/ui/icons/od.webp": {
+      "path": "assets/ui/icons/od.webp",
+      "content_type": "image/webp",
+      "size": 22254,
+      "status": 200
+    },
+    "https://kevintngo.github.io/hollowcore/assets/ui/icons/flare.webp": {
+      "path": "assets/ui/icons/flare.webp",
+      "content_type": "image/webp",
+      "size": 13452,
+      "status": 200
+    },
+    "https://kevintngo.github.io/hollowcore/assets/tex/transit/00.webp": {
+      "path": "assets/tex/transit/00.webp",
+      "content_type": "image/webp",
+      "size": 279406,
+      "status": 200
+    },
+    "https://kevintngo.github.io/hollowcore/assets/tex/transit/01.webp": {
+      "path": "assets/tex/transit/01.webp",
+      "content_type": "image/webp",
+      "size": 256676,
+      "status": 200
+    },
+    "https://kevintngo.github.io/hollowcore/assets/tex/transit/02.webp": {
+      "path": "assets/tex/transit/02.webp",
+      "content_type": "image/webp",
+      "size": 368856,
+      "status": 200
+    },
+    "https://kevintngo.github.io/hollowcore/assets/tex/transit/03.webp": {
+      "path": "assets/tex/transit/03.webp",
+      "content_type": "image/webp",
+      "size": 310138,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

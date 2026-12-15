@@ -1,0 +1,48 @@
+{
+  "url": "https://souranyp-stack.github.io/solar-drift/",
+  "final_url": "https://souranyp-stack.github.io/solar-drift/",
+  "slug": "solar-drift",
+  "title": "SOLAR DRIFT — Mesa Circuit",
+  "description": "SOLAR DRIFT. A golden-hour hover-bike time trial through a sandstone canyon.",
+  "captured_at": "2026-12-10T05:45:12.557022+00:00",
+  "assets": {
+    "https://souranyp-stack.github.io/solar-drift/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 6327,
+      "status": 200
+    },
+    "https://souranyp-stack.github.io/solar-drift/assets/index-CCI_Y3zY.css": {
+      "path": "assets/index-CCI_Y3zY.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 15746,
+      "status": 200
+    },
+    "https://souranyp-stack.github.io/solar-drift/assets/index-BbEpzMXm.js": {
+      "path": "assets/index-BbEpzMXm.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 649566,
+      "status": 200
+    },
+    "https://souranyp-stack.github.io/solar-drift/assets/evening-sky-CUiXfdvH.webp": {
+      "path": "assets/evening-sky-CUiXfdvH.webp",
+      "content_type": "image/webp",
+      "size": 87378,
+      "status": 200
+    },
+    "https://souranyp-stack.github.io/solar-drift/assets/hardpan-_wX2lJmV.webp": {
+      "path": "assets/hardpan-_wX2lJmV.webp",
+      "content_type": "image/webp",
+      "size": 221890,
+      "status": 200
+    },
+    "https://souranyp-stack.github.io/solar-drift/assets/strata-DkHIGJcn.webp": {
+      "path": "assets/strata-DkHIGJcn.webp",
+      "content_type": "image/webp",
+      "size": 1030172,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

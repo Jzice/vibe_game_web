@@ -32,5 +32,9 @@
     }
   },
   "failures": [],
-  "attempt": 1
+  "attempt": 1,
+  "entry": "index.html",
+  "localized_at": "2026-12-13T22:26:29.585037",
+  "rewrite_count": 4,
+  "stub_count": 5
 }

@@ -1,0 +1,102 @@
+{
+  "url": "https://noclipepe.com/chase/",
+  "final_url": "https://noclipepe.com/chase/",
+  "slug": "chase",
+  "title": "Red Clay Chase",
+  "description": "",
+  "captured_at": "2026-12-10T06:07:30.652273+00:00",
+  "assets": {
+    "https://noclipepe.com/chase/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 20067,
+      "status": 200
+    },
+    "https://noclipepe.com/chase/js/textures.js": {
+      "path": "js/textures.js",
+      "content_type": "application/javascript",
+      "size": 34158,
+      "status": 200
+    },
+    "https://noclipepe.com/chase/js/util.js": {
+      "path": "js/util.js",
+      "content_type": "application/javascript",
+      "size": 10925,
+      "status": 200
+    },
+    "https://noclipepe.com/chase/js/world.js": {
+      "path": "js/world.js",
+      "content_type": "application/javascript",
+      "size": 36149,
+      "status": 200
+    },
+    "https://noclipepe.com/chase/js/props.js": {
+      "path": "js/props.js",
+      "content_type": "application/javascript",
+      "size": 23730,
+      "status": 200
+    },
+    "https://noclipepe.com/chase/js/traffic.js": {
+      "path": "js/traffic.js",
+      "content_type": "application/javascript",
+      "size": 12708,
+      "status": 200
+    },
+    "https://noclipepe.com/chase/js/car.js": {
+      "path": "js/car.js",
+      "content_type": "application/javascript",
+      "size": 28037,
+      "status": 200
+    },
+    "https://noclipepe.com/chase/js/veg.js": {
+      "path": "js/veg.js",
+      "content_type": "application/javascript",
+      "size": 19676,
+      "status": 200
+    },
+    "https://noclipepe.com/chase/js/menu.js": {
+      "path": "js/menu.js",
+      "content_type": "application/javascript",
+      "size": 7917,
+      "status": 200
+    },
+    "https://noclipepe.com/chase/js/people.js": {
+      "path": "js/people.js",
+      "content_type": "application/javascript",
+      "size": 37805,
+      "status": 200
+    },
+    "https://noclipepe.com/chase/js/game.js": {
+      "path": "js/game.js",
+      "content_type": "application/javascript",
+      "size": 65799,
+      "status": 200
+    },
+    "https://noclipepe.com/chase/js/three.min.js": {
+      "path": "js/three.min.js",
+      "content_type": "application/javascript",
+      "size": 669649,
+      "status": 200
+    },
+    "https://noclipepe.com/chase/js/main.js": {
+      "path": "js/main.js",
+      "content_type": "application/javascript",
+      "size": 102571,
+      "status": 200
+    },
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092": {
+      "path": "_remote/static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "content_type": "text/javascript;charset=UTF-8",
+      "size": 31853,
+      "status": 200
+    },
+    "https://noclipepe.com/cdn-cgi/rum?": {
+      "path": "site/cdn-cgi/rum",
+      "content_type": "text/plain",
+      "size": 0,
+      "status": 204
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+<meta charset="utf-8">
+<title>DEAD SUMMER</title>
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+@font-face { font-family: "Bebas Neue"; src: url("./vendor/fonts/bebas-neue-latin-400-normal.woff2") format("woff2"); font-display: block; }
+@font-face { font-family: "Oswald"; font-weight: 500; src: url("./vendor/fonts/oswald-latin-500-normal.woff2") format("woff2"); font-display: block; }
+@font-face { font-family: "Oswald"; font-weight: 700; src: url("./vendor/fonts/oswald-latin-700-normal.woff2") format("woff2"); font-display: block; }
+:root { --u: calc(100vh / 1080); --red: #d6352b; --teal: #3fa79a; --ink: #e9e4d6; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #000; overflow: hidden; cursor: crosshair; user-select: none; }
+canvas#gl { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; }
+#hud { position: fixed; inset: 0; pointer-events: none; font-family: "Bebas Neue", "Oswald", Impact, sans-serif; color: var(--ink); letter-spacing: calc(var(--u) * 1); text-shadow: 0 0 calc(var(--u)*4) #000; }
+#hud > div { position: absolute; }
+/* minimap */
+#mm { left: calc(var(--u)*12); top: calc(var(--u)*46); width: calc(var(--u)*196); height: calc(var(--u)*196); background: #0c1412; padding: calc(var(--u)*5);
+  clip-path: polygon(0 1%,3% 0,9% 1.5%,20% 0,34% 1%,47% 0,60% 1.5%,74% 0,88% 1%,97% 0,100% 3%,99% 14%,100% 30%,98.5% 46%,100% 62%,99% 78%,100% 97%,96% 100%,82% 98.8%,66% 100%,50% 99%,35% 100%,18% 98.8%,4% 100%,0 96%,1.2% 80%,0 64%,1.5% 48%,0 30%,1% 14%); }
+#mm canvas { width: 100%; height: 100%; display: block; }
+#tgt { left: calc(var(--u)*16); top: calc(var(--u)*252); font-size: calc(var(--u)*17); display: flex; align-items: center; gap: calc(var(--u)*8); letter-spacing: calc(var(--u)*1.6); }
+#tgt svg { width: calc(var(--u)*13); height: calc(var(--u)*17); }
+#tgt .arr { display: inline-block; font-size: calc(var(--u)*11); opacity: .9; }
+#f1 { left: calc(var(--u)*24); top: calc(var(--u)*380); font: 500 calc(var(--u)*11) "Oswald", sans-serif; opacity: .45; letter-spacing: calc(var(--u)*1.5); }
+/* clock */
+#clock { right: calc(var(--u)*16); top: calc(var(--u)*46); display: flex; align-items: center; gap: calc(var(--u)*10); font-size: calc(var(--u)*27); }
+#clock svg { width: calc(var(--u)*20); height: calc(var(--u)*20); }
+#clock .t { color: var(--red); font-size: calc(var(--u)*29); letter-spacing: calc(var(--u)*1.5); }
+#clock .d { font-size: calc(var(--u)*22); }
+/* stats */
+#stats { left: calc(var(--u)*16); bottom: calc(var(--u)*72); display: grid; row-gap: calc(var(--u)*13); }
+.st { display: flex; align-items: center; gap: calc(var(--u)*12); }
+.st svg { width: calc(var(--u)*20); height: calc(var(--u)*18); fill: var(--ink); }
+.bar { width: calc(var(--u)*128); height: calc(var(--u)*8); background: rgba(40,34,26,.75); position: relative; box-shadow: 0 0 0 calc(var(--u)*1) rgba(0,0,0,.5); }
+.bar i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--teal); }
+.bar.r i { background: var(--red); }
+#tags { left: calc(var(--u)*16); bottom: calc(var(--u)*44); display: flex; gap: calc(var(--u)*8); font-size: calc(var(--u)*13.5); }
+.tag { padding: calc(var(--u)*1) calc(var(--u)*8) 0; background: #a82a22; color: #f4e9dc; display: flex; align-items: center; gap: calc(var(--u)*5); text-shadow: none; }
+.tag.c { background: #2f8377; }
+.tag b { width: calc(var(--u)*7); height: calc(var(--u)*7); background: currentColor; display: inline-block; border-radius: 50%; opacity: .85; margin-top: calc(var(--u)*-2); }
+/* hotbar */
+#hot { left: 50%; bottom: calc(var(--u)*42); transform: translateX(-50%); display: flex; gap: calc(var(--u)*13); }
+.slot { width: calc(var(--u)*62); height: calc(var(--u)*62); background: rgba(14,13,12,.72); border: calc(var(--u)*2) solid rgba(70,64,56,.9); position: relative; }
+.slot.on { border-color: var(--red); background: rgba(60,18,14,.6); }
+.slot .n { position: absolute; left: 0; top: calc(var(--u)*-21); font-size: calc(var(--u)*14); opacity: .9; }
+.slot .q { position: absolute; right: calc(var(--u)*-4); bottom: calc(var(--u)*-9); font-size: calc(var(--u)*14); }
+.slot svg { position: absolute; inset: calc(var(--u)*5); width: calc(100% - var(--u)*10); height: calc(100% - var(--u)*10); }
+.slot .bat { position: absolute; left: calc(var(--u)*4); right: calc(var(--u)*4); bottom: calc(var(--u)*3); height: calc(var(--u)*4); background: rgba(0,0,0,.7); }
+.slot .bat i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--teal); }
+.slot .bp { position: absolute; right: calc(var(--u)*-2); top: calc(var(--u)*-20); font-size: calc(var(--u)*13); color: #6fd0c2; }
+#lowbat { left: 50%; bottom: calc(var(--u)*150); transform: translateX(-50%); font-size: calc(var(--u)*24); color: #ff4a3c; letter-spacing: calc(var(--u)*3); background: rgba(12,11,10,.7); padding: calc(var(--u)*4) calc(var(--u)*14) calc(var(--u)*1); display: none; white-space: nowrap; animation: blink 1.1s steps(2) infinite; }
+@keyframes blink { 50% { opacity: .55; } }
+#start { position: fixed; inset: 0; z-index: 4; display: flex; flex-direction: column; align-items: center; justify-content: center; cursor: pointer; background: radial-gradient(ellipse at center, rgba(6,6,6,.55), rgba(6,6,6,.92)); color: var(--ink); font-family: "Bebas Neue", Impact, sans-serif; text-align: center; }
+#start h1 { font-size: calc(var(--u)*150); margin: 0; color: var(--red); letter-spacing: calc(var(--u)*10); font-weight: 400; line-height: 1; }
+#start canvas { width: calc(var(--u)*900); height: auto; position: static; margin-bottom: calc(var(--u)*-10); }
+#start .go { font-size: calc(var(--u)*34); letter-spacing: calc(var(--u)*6); margin: calc(var(--u)*26) 0 calc(var(--u)*30); animation: blink 1.4s steps(2) infinite; }
+#start .ctl { font: 500 calc(var(--u)*16) "Oswald", sans-serif; letter-spacing: calc(var(--u)*2); opacity: .8; }
+#start .by { font: 500 calc(var(--u)*13) "Oswald", sans-serif; letter-spacing: calc(var(--u)*2); opacity: .55; margin-top: calc(var(--u)*40); } #start a { color: var(--teal); }
+#drive { left: 50%; bottom: calc(var(--u)*128); transform: translateX(-50%); font: 500 calc(var(--u)*13) "Oswald", sans-serif; letter-spacing: calc(var(--u)*2); display: none; }
+/* weapon + weight */
+#wpn { right: calc(var(--u)*150); bottom: calc(var(--u)*42); width: calc(var(--u)*130); text-align: right; }
+#wpn svg { width: calc(var(--u)*92); height: calc(var(--u)*86); display: block; margin-left: auto; }
+#wpn .dur { height: calc(var(--u)*6); background: rgba(40,34,26,.8); margin-top: calc(var(--u)*2); position: relative; }
+#wpn .dur i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--red); }
+#wpn .lb { font-size: calc(var(--u)*13); margin-top: calc(var(--u)*6); letter-spacing: calc(var(--u)*1.5); }
+#wgt { right: calc(var(--u)*16); bottom: calc(var(--u)*42); width: calc(var(--u)*122); text-align: center; border-left: calc(var(--u)*2) solid rgba(120,112,100,.5); padding-left: calc(var(--u)*8); }
+#wgt svg { width: calc(var(--u)*30); height: calc(var(--u)*34); fill: var(--ink); margin-top: calc(var(--u)*30); }
+#wgt .lb { font-size: calc(var(--u)*15.5); margin-top: calc(var(--u)*10); letter-spacing: calc(var(--u)*1.2); white-space: nowrap; }
+#wgt .ar { font-size: calc(var(--u)*13.5); color: #6fd0c2; letter-spacing: calc(var(--u)*1.4); margin-top: calc(var(--u)*2); }
+#inv { left: 50%; top: 50%; transform: translate(-50%,-52%); width: calc(var(--u)*1180); height: calc(var(--u)*690); background: rgba(10,10,9,.88); border: calc(var(--u)*2) solid rgba(120,112,100,.45); display: none; pointer-events: auto; cursor: default; text-shadow: none; }
+#inv h2 { position: absolute; left: calc(var(--u)*28); top: calc(var(--u)*14); margin: 0; font: 400 calc(var(--u)*38) "Bebas Neue", sans-serif; letter-spacing: calc(var(--u)*3); color: var(--red); }
+#inv h2 span { color: var(--ink); opacity: .55; font-size: calc(var(--u)*17); margin-left: calc(var(--u)*14); letter-spacing: calc(var(--u)*2); }
+#inv .colL { position: absolute; left: calc(var(--u)*28); top: calc(var(--u)*82); width: calc(var(--u)*390); }
+#inv .colR { position: absolute; right: calc(var(--u)*28); top: calc(var(--u)*82); width: calc(var(--u)*330); }
+#inv canvas { position: absolute; left: calc(var(--u)*430); top: calc(var(--u)*66); width: calc(var(--u)*380); height: calc(var(--u)*560); background: radial-gradient(ellipse at 50% 60%, rgba(63,167,154,.16), rgba(0,0,0,0) 65%); }
+.row { display: flex; align-items: center; height: calc(var(--u)*58); margin-bottom: calc(var(--u)*8); background: rgba(34,31,27,.85); border-left: calc(var(--u)*4) solid rgba(90,84,74,.9); padding: 0 calc(var(--u)*12); cursor: pointer; }
+.row.mod { border-left-color: var(--red); background: rgba(60,22,18,.7); } .row:hover { background: rgba(70,62,52,.9); }
+.row .sl { width: calc(var(--u)*76); font-size: calc(var(--u)*15); color: var(--teal); letter-spacing: calc(var(--u)*1.5); }
+.row .nm { flex: 1; font-size: calc(var(--u)*20); letter-spacing: calc(var(--u)*1); line-height: 1; } .row .sx { font: 500 calc(var(--u)*11.5) "Oswald", sans-serif; opacity: .6; letter-spacing: calc(var(--u)*1); margin-top: calc(var(--u)*4); }
+#inv h3 { margin: 0 0 calc(var(--u)*10); font: 400 calc(var(--u)*19) "Bebas Neue", sans-serif; letter-spacing: calc(var(--u)*2); opacity: .7; }
+.tot { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: calc(var(--u)*8); margin-top: calc(var(--u)*18); } .tot div { background: rgba(34,31,27,.85); padding: calc(var(--u)*8) calc(var(--u)*10); font-size: calc(var(--u)*13); color: var(--teal); letter-spacing: calc(var(--u)*1.5); } .tot b { display: block; font-weight: 400; font-size: calc(var(--u)*30); color: var(--ink); }
+#inv .hint { position: absolute; left: calc(var(--u)*430); width: calc(var(--u)*380); bottom: calc(var(--u)*16); text-align: center; font: 500 calc(var(--u)*12) "Oswald", sans-serif; opacity: .5; letter-spacing: calc(var(--u)*2); }
+/* world-anchored labels */
+#prompt { display: none; transform: translate(-50%,-100%); background: rgba(12,11,10,.82); padding: calc(var(--u)*4) calc(var(--u)*10) calc(var(--u)*2) calc(var(--u)*5); font-size: calc(var(--u)*15); white-space: nowrap; align-items: center; gap: calc(var(--u)*8); border: calc(var(--u)*1) solid rgba(90,84,74,.7); }
+#prompt b { background: var(--red); color: #fff; padding: 0 calc(var(--u)*6); font-weight: 400; }
+#pips { display: none; transform: translate(-50%,-100%); gap: calc(var(--u)*2); }
+#pips i { width: calc(var(--u)*3); height: calc(var(--u)*8); background: #efe8d8; display: block; box-shadow: 0 0 calc(var(--u)*3) #000; }
+#pips i.e { opacity: .25; }
+#wpn .am { position: absolute; right: calc(100% + var(--u)*8); bottom: calc(var(--u)*30); font-size: calc(var(--u)*46); letter-spacing: calc(var(--u)*1); white-space: nowrap; line-height: 1; }
+#wpn .am small { font-size: 50%; opacity: .7; }
+#reload { left: 50%; bottom: calc(var(--u)*196); transform: translateX(-50%); font-size: calc(var(--u)*22); color: #ffd58a; letter-spacing: calc(var(--u)*3); background: rgba(12,11,10,.7); padding: calc(var(--u)*4) calc(var(--u)*14) calc(var(--u)*1); display: none; white-space: nowrap; }
+.slot .ic { transition: opacity .2s; }
+.row.sm { height: calc(var(--u)*50); margin-bottom: calc(var(--u)*6); }
+#inv .colR { max-height: calc(var(--u)*596); overflow-y: auto; scrollbar-width: thin; }
+#pips i.s { width: calc(var(--u)*4); background: #e0574a; }
+#help input { pointer-events: auto; vertical-align: middle; width: calc(var(--u)*170); accent-color: #d6352b; }
+#toast { left: 50%; bottom: calc(var(--u)*170); transform: translateX(-50%); font-size: calc(var(--u)*20); background: rgba(12,11,10,.8); padding: calc(var(--u)*5) calc(var(--u)*14) calc(var(--u)*3); opacity: 0; transition: opacity .3s; white-space: nowrap; }
+#help { left: 50%; top: 50%; transform: translate(-50%,-50%); background: rgba(10,10,9,.9); padding: calc(var(--u)*26) calc(var(--u)*34); font: 500 calc(var(--u)*17) "Oswald", sans-serif; line-height: 1.75; display: none; border: calc(var(--u)*2) solid rgba(120,112,100,.5); min-width: calc(var(--u)*430); }
+#help h1 { font: 400 calc(var(--u)*40) "Bebas Neue", sans-serif; margin: 0 0 calc(var(--u)*10); color: var(--red); letter-spacing: calc(var(--u)*3); }
+#help kbd { color: var(--red); font-family: inherit; display: inline-block; min-width: calc(var(--u)*140); }
+#help .cr { font-size: calc(var(--u)*11.5); line-height: 1.45; opacity: .6; margin-top: calc(var(--u)*14); max-width: calc(var(--u)*520); letter-spacing: 0; }
+#prompt { background: none; border: none; padding: 0; gap: 0; transform: translate(calc(var(--u)*-34), calc(-100% - var(--u)*26)); font-size: calc(var(--u)*17); letter-spacing: calc(var(--u)*1.5); }
+#prompt::after { content: ""; position: absolute; left: calc(var(--u)*30); top: 100%; width: calc(var(--u)*34); height: calc(var(--u)*26); border-left: calc(var(--u)*1.5) solid rgba(233,228,214,.75); transform: skewX(-28deg); transform-origin: top left; }
+#prompt span { margin-right: calc(var(--u)*7); opacity: .85; align-self: center; }
+#prompt b { background: var(--red); color: #fff; width: calc(var(--u)*30); height: calc(var(--u)*30); border-radius: 50%; display: flex; align-items: center; justify-content: center; padding: calc(var(--u)*2) 0 0; box-shadow: 0 0 0 calc(var(--u)*2) rgba(12,11,10,.85); z-index: 1; }
+#prompt em { font-style: normal; background: rgba(46,26,18,.92); padding: calc(var(--u)*5) calc(var(--u)*12) calc(var(--u)*3) calc(var(--u)*18); margin-left: calc(var(--u)*-10); align-self: center; }
+#zbar { display: none; transform: translate(calc(var(--u)*22), -50%); gap: calc(var(--u)*2); }
+#zbar i { width: calc(var(--u)*5); height: calc(var(--u)*9); background: #efe8d8; display: block; box-shadow: 0 0 calc(var(--u)*3) #000; } #zbar i.e { background: none; outline: calc(var(--u)*1) solid rgba(239,232,216,.6); outline-offset: calc(var(--u)*-1); }
+#fade { inset: 0; background: #000; opacity: 0; }
+#dmg { inset: 0; background: radial-gradient(ellipse at center, rgba(160,0,0,0) 45%, rgba(160,0,0,.55) 100%); opacity: 0; }
+#load { position: fixed; inset: 0; background: #060606; color: #e9e4d6; display: flex; align-items: center; justify-content: center; font: 400 32px "Bebas Neue", Impact, sans-serif; letter-spacing: 4px; z-index: 5; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/build/three.module.js", "three/addons/": "./vendor/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="hud">
+  <div id="dmg"></div>
+  <div id="mm"><canvas width="256" height="256"></canvas></div>
+  <div id="tgt"></div>
+  <div id="f1">F1 &nbsp; CONTROLS</div>
+  <div id="clock"></div>
+  <div id="stats"></div>
+  <div id="tags"></div>
+  <div id="lowbat">LOW BATTERY</div>
+  <div id="reload"></div>
+  <div id="drive">0 km/h &nbsp;&nbsp; fuel 40 L</div>
+  <div id="hot"></div>
+  <div id="wpn"></div>
+  <div id="wgt"></div>
+  <div id="inv"><h2>SURVIVOR<span>EQUIPMENT · DAY 12</span></h2><div class="colL" id="invL"></div><canvas id="prev" width="760" height="1120"></canvas><div class="colR" id="invR"></div><div class="hint">CLICK AN ITEM TO EQUIP · CLICK A SLOT TO TAKE IT OFF · I TO CLOSE</div></div>
+  <div id="prompt"></div>
+  <div id="pips"></div>
+  <div id="zbar"></div>
+  <div id="fade"></div>
+  <div id="toast"></div>
+  <div id="help"><h1>DEAD SUMMER</h1>
+    <div style="columns:2;column-gap:calc(var(--u)*40);width:calc(var(--u)*900)">
+    <div><kbd>W A S D</kbd>move</div><div><kbd>SHIFT</kbd>run</div><div><kbd>MOUSE</kbd>aim / face</div><div><kbd>LEFT CLICK</kbd>swing / shoot</div><div><kbd>R</kbd>reload</div>
+    <div><kbd>1</kbd>headlamp</div><div><kbd>2</kbd>melee (again: next melee)</div><div><kbd>3 &nbsp; 4 &nbsp; 5</kbd>pistol · shotgun · rifle</div><div><kbd>6 &nbsp; 7</kbd>bandage · eat</div><div><kbd>8 / B</kbd>swap in fresh AA batteries</div>
+    <div><kbd>L</kbd>headlamp on / off</div><div><kbd>F</kbd>interact / search / take</div><div><kbd>I</kbd>equipment</div><div><kbd>E</kbd>enter / exit pickup</div><div><kbd>V</kbd>look at the sky</div>
+    <div><kbd>M</kbd>mute sound</div><div><kbd>VOLUME</kbd><input id="vol" type="range" min="0" max="1" step="0.05" value="0.8"></div>
+    <div><kbd>[ &nbsp; ] &nbsp; T</kbd>time −1h / +1h / +3h (debug)</div><div><kbd>F9</kbd>toggle rain (debug)</div><div><kbd>Q</kbd>low quality on / off (if it lags)</div><div><kbd>F1</kbd>close</div></div>
+    <div class="cr" style="max-width:calc(var(--u)*900)">Gunshots are loud: zombies hear the pistol ~25 m, the shotgun ~30 m and the rifle ~40 m away and come running. Melee is quiet. All sound is synthesized live in the browser.</div><div class="cr">MODELS (CC BY 4.0, optimized, animations retargeted): “Cool Man” by ardhanaputra · “Zombie Walk Test” by oscar_creativo · “Zombie” by pxltiger · “Zombie Hazmat” by LxNazarov · “Realistic Zombie Hitman” by jungle_jim · “Animated Injured Zombie Crawling Loop” by LasquetiSpice — sketchfab.com. Motion clips: Quaternius (CC0). Full list: <a href="./CREDITS.md" target="_blank" style="color:inherit;pointer-events:auto">CREDITS.md</a></div></div>
+</div>
+<div id="start"><canvas id="logo"></canvas><div class="go">CLICK TO START</div><div class="ctl">WASD MOVE · SHIFT RUN · MOUSE AIM · CLICK ATTACK · R RELOAD · 1–8 HOTBAR · F SEARCH · L HEADLAMP · B BATTERIES · I GEAR · E DRIVE · Q LOW QUALITY · M MUTE · F1 HELP</div><div class="by"><a href="./CREDITS.md" target="_blank" onclick="event.stopPropagation()">MODEL CREDITS (CC BY 4.0)</a></div></div>
+<div id="load">DEAD SUMMER — LOADING…</div>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>

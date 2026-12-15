@@ -1,0 +1,36 @@
+{
+  "url": "https://bhoult.github.io/phone-games/rufus-crush/",
+  "final_url": "https://bhoult.github.io/phone-games/rufus-crush/",
+  "slug": "rufus-crush",
+  "title": "Rufus Crush",
+  "description": "",
+  "captured_at": "2026-12-10T04:58:10.901173+00:00",
+  "assets": {
+    "https://bhoult.github.io/phone-games/rufus-crush/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 3216,
+      "status": 200
+    },
+    "https://bhoult.github.io/phone-games/rufus-crush/rufus.js": {
+      "path": "rufus.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3526,
+      "status": 200
+    },
+    "https://bhoult.github.io/phone-games/rufus-crush/engine.js": {
+      "path": "engine.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 73413,
+      "status": 200
+    },
+    "https://bhoult.github.io/phone-games/rufus-crush/rufus-crush.wasm": {
+      "path": "rufus-crush.wasm",
+      "content_type": "application/wasm",
+      "size": 2489519,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://last-light-arcade.2020124002.workers.dev/dusk-rotor/",
+  "final_url": "https://last-light-arcade.2020124002.workers.dev/dusk-rotor/",
+  "slug": "dusk-rotor",
+  "title": "Dusk Rotor",
+  "captured_at": "2026-12-13T14:18:15.208091+00:00",
+  "assets": {
+    "https://last-light-arcade.2020124002.workers.dev/dusk-rotor/": {
+      "path": "dusk-rotor/index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 127639,
+      "status": 200
+    }
+  },
+  "entry": "dusk-rotor/index.html",
+  "source_repo": "LeeHongji/last-light-arcade",
+  "source_method": "repo-fallback"
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Feline havoc | Advent of AI Slop</title>
+    <meta name="description" content="You’re the cat. Knock as many ornaments off the tree as you can before the humans come home." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Feline havoc | Advent of AI Slop" />
+    <meta property="og:description" content="You’re the cat. Knock as many ornaments off the tree as you can before the humans come home." />
+    <meta property="og:url" content="./index.html" />
+    <meta property="og:image" content="./index.htmlpreview.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="./assets/index-CxqhfJzm.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CPmqeYlV.css">
+  </head>
+  <body>
+    <advent-badge day="9" name="Feline havoc"></advent-badge>
+    <main>
+      <header><h1>FELINE <i>HAVOC</i></h1><div class="hud"><b id="level">LVL 1</b><span id="hearts" aria-label="7 lives">♥♥♥♥♥♥♥</span><b id="score" aria-label="Score: 0">✦ 000</b><time>◷ 30</time><button id="sound" aria-label="Mute sound">♪</button></div></header>
+      <section><svg id="field" viewBox="0 0 640 490" aria-label="Christmas tree arcade playfield"></svg><output id="message" aria-live="polite"></output></section>
+      <footer id="end" hidden><h2 aria-live="polite"></h2><p></p><button id="again">↻ Play again</button></footer>
+    </main>
+  </body>
+</html>

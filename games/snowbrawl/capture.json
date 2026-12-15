@@ -1,0 +1,18 @@
+{
+  "url": "https://snowbrawl.vercel.app/",
+  "final_url": "https://snowbrawl.vercel.app/",
+  "slug": "snowbrawl",
+  "title": "SNOWBRAWL",
+  "captured_at": "2026-12-13T14:18:27.621082+00:00",
+  "assets": {
+    "https://snowbrawl.vercel.app/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 13987,
+      "status": 200
+    }
+  },
+  "entry": "index.html",
+  "source_repo": "tyler-lemke/neon-test-game-2",
+  "source_method": "repo-fallback"
+}

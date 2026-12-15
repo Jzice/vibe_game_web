@@ -1,0 +1,85 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
+      "port": 5173
+    },
+    {
+      "name": "dev-host",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev:host"
+      ],
+      "port": 5174
+    },
+    {
+      "name": "preview",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "preview"
+      ],
+      "port": 4173
+    },
+    {
+      "name": "preview-host",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "preview:host"
+      ],
+      "port": 4174
+    },
+    {
+      "name": "preview-4175",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "vite",
+        "preview",
+        "--host",
+        "--port",
+        "4175",
+        "--strictPort",
+        "--bypass-lock"
+      ],
+      "port": 4175
+    },
+    {
+      "name": "preview-alt",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "vite",
+        "preview",
+        "--host",
+        "--port",
+        "4176",
+        "--strictPort",
+        "--bypass-lock",
+        "--outDir",
+        "dist-alt"
+      ],
+      "port": 4176
+    },
+    {
+      "name": "preview-4178",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "vite",
+        "preview",
+        "--host",
+        "--port",
+        "4178",
+        "--strictPort",
+        "--bypass-lock"
+      ],
+      "port": 4178
+    }
+  ]
+}

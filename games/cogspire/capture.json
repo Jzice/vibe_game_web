@@ -1,0 +1,24 @@
+{
+  "url": "https://games.gradedprompts.com/cogspire/",
+  "final_url": "https://games.gradedprompts.com/cogspire/",
+  "slug": "cogspire",
+  "title": "Cogspire",
+  "description": "",
+  "captured_at": "2026-12-10T06:10:18.108552+00:00",
+  "assets": {
+    "https://games.gradedprompts.com/cogspire/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 130098,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 651651,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

@@ -1,0 +1,48 @@
+{
+  "url": "https://waitlens.github.io/mind-the-gap-gemini/",
+  "final_url": "https://waitlens.github.io/mind-the-gap-gemini/",
+  "slug": "mind-the-gap-gemini",
+  "title": "Mind the Gap — London Underground Backrooms",
+  "description": "",
+  "captured_at": "2026-12-10T06:16:55.643469+00:00",
+  "assets": {
+    "https://waitlens.github.io/mind-the-gap-gemini/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 7250,
+      "status": 200
+    },
+    "https://waitlens.github.io/mind-the-gap-gemini/assets/index-CLcKeO8T.css": {
+      "path": "assets/index-CLcKeO8T.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 30333,
+      "status": 200
+    },
+    "https://waitlens.github.io/mind-the-gap-gemini/assets/index-B-HI3owi.js": {
+      "path": "assets/index-B-HI3owi.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 585122,
+      "status": 200
+    },
+    "https://waitlens.github.io/mind-the-gap-gemini/assets/cabin-latin-400-normal-CexE3FJz.woff2": {
+      "path": "assets/cabin-latin-400-normal-CexE3FJz.woff2",
+      "content_type": "font/woff2",
+      "size": 16776,
+      "status": 200
+    },
+    "https://waitlens.github.io/mind-the-gap-gemini/assets/cabin-latin-700-normal-BSVyX4_V.woff2": {
+      "path": "assets/cabin-latin-700-normal-BSVyX4_V.woff2",
+      "content_type": "font/woff2",
+      "size": 16556,
+      "status": 200
+    },
+    "https://waitlens.github.io/mind-the-gap-gemini/assets/cabin-latin-600-normal-DtpeLQXC.woff2": {
+      "path": "assets/cabin-latin-600-normal-DtpeLQXC.woff2",
+      "content_type": "font/woff2",
+      "size": 17492,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/042-chalk-quarry.html",
+  "final_url": "https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/042-chalk-quarry.html",
+  "slug": "042-chalk-quarry",
+  "title": "The Chalk Yard",
+  "description": "",
+  "captured_at": "2026-12-10T05:27:19.446246+00:00",
+  "assets": {
+    "https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/042-chalk-quarry.html": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 3115,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

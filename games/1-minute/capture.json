@@ -1,0 +1,18 @@
+{
+  "url": "https://modelbehavioryt.github.io/claude-ai-kart-racer/1-minute/",
+  "final_url": "https://modelbehavioryt.github.io/claude-ai-kart-racer/1-minute/",
+  "slug": "1-minute",
+  "title": "Turbo Critters",
+  "description": "",
+  "captured_at": "2026-12-10T05:48:41.995088+00:00",
+  "assets": {
+    "https://modelbehavioryt.github.io/claude-ai-kart-racer/1-minute/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 3906,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

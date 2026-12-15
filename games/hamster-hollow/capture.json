@@ -1,0 +1,23 @@
+{
+  "url": "https://kostikoneuro.github.io/glm-5-4-solo/5-hamsters/game/?lang=en",
+  "final_url": "https://kostikoneuro.github.io/glm-5-4-solo/5-hamsters/game/?lang=en",
+  "slug": "hamster-hollow",
+  "title": "Hamster Hollow",
+  "description": "",
+  "captured_at": "2026-12-10T06:20:52.326745+00:00",
+  "assets": {
+    "https://kostikoneuro.github.io/glm-5-4-solo/5-hamsters/game/?lang=en": {
+      "path": "index__q_lang_en.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 118913,
+      "status": 200
+    }
+  },
+  "failures": [
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "error": "net::ERR_CONNECTION_RESET"
+    }
+  ],
+  "attempt": 1
+}

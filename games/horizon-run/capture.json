@@ -1,0 +1,111 @@
+{
+  "url": "https://oorbitproductivity-oss.github.io/horizon-run/",
+  "final_url": "https://oorbitproductivity-oss.github.io/horizon-run/",
+  "slug": "horizon-run",
+  "title": "Horizon Run",
+  "description": "",
+  "captured_at": "2026-12-10T14:58:12.189815+00:00",
+  "assets": {
+    "https://oorbitproductivity-oss.github.io/horizon-run/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 1841,
+      "status": 200
+    },
+    "https://oorbitproductivity-oss.github.io/horizon-run/src/main.js": {
+      "path": "src/main.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 30959,
+      "status": 200
+    },
+    "https://oorbitproductivity-oss.github.io/horizon-run/src/fable-audio.js": {
+      "path": "src/fable-audio.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7107,
+      "status": 200
+    },
+    "https://oorbitproductivity-oss.github.io/horizon-run/src/fable-fx.js": {
+      "path": "src/fable-fx.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11401,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1314681,
+      "status": 200
+    },
+    "https://oorbitproductivity-oss.github.io/horizon-run/src/road.js": {
+      "path": "src/road.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1117,
+      "status": 200
+    },
+    "https://oorbitproductivity-oss.github.io/horizon-run/src/car.js": {
+      "path": "src/car.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 28198,
+      "status": 200
+    },
+    "https://oorbitproductivity-oss.github.io/horizon-run/src/traffic.js": {
+      "path": "src/traffic.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 20476,
+      "status": 200
+    },
+    "https://oorbitproductivity-oss.github.io/horizon-run/src/world.js": {
+      "path": "src/world.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 23414,
+      "status": 200
+    },
+    "https://oorbitproductivity-oss.github.io/horizon-run/src/astro-roadbed.js": {
+      "path": "src/astro-roadbed.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3779,
+      "status": 200
+    },
+    "https://oorbitproductivity-oss.github.io/horizon-run/src/astro-route.js": {
+      "path": "src/astro-route.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5856,
+      "status": 200
+    },
+    "https://oorbitproductivity-oss.github.io/horizon-run/src/astro-tyres.js": {
+      "path": "src/astro-tyres.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3239,
+      "status": 200
+    },
+    "https://oorbitproductivity-oss.github.io/horizon-run/src/astro-coachwork.js": {
+      "path": "src/astro-coachwork.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2715,
+      "status": 200
+    },
+    "https://oorbitproductivity-oss.github.io/horizon-run/src/astro-biomes.js": {
+      "path": "src/astro-biomes.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3065,
+      "status": 200
+    },
+    "https://oorbitproductivity-oss.github.io/horizon-run/src/astro-light.js": {
+      "path": "src/astro-light.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 3130,
+      "status": 200
+    }
+  },
+  "failures": [
+    {
+      "url": "https://oorbitproductivity-oss.github.io/horizon-run/src/hud.js",
+      "status": 503
+    },
+    {
+      "url": "https://oorbitproductivity-oss.github.io/horizon-run/src/hud.js",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "attempt": 1
+}

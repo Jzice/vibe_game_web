@@ -1,0 +1,18 @@
+{
+  "url": "https://kostikoneuro.github.io/glm-5-4-solo/4-minigolf/game/?lang=en",
+  "final_url": "https://kostikoneuro.github.io/glm-5-4-solo/4-minigolf/game/?lang=en",
+  "slug": "wormhole-cove",
+  "title": "Wormhole Cove — Hole 4",
+  "description": "",
+  "captured_at": "2026-12-10T06:20:13.577774+00:00",
+  "assets": {
+    "https://kostikoneuro.github.io/glm-5-4-solo/4-minigolf/game/?lang=en": {
+      "path": "index__q_lang_en.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 104383,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

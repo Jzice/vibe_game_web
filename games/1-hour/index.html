@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Turbo Pals Grand Prix</title>
+<style>
+@font-face{font-family:'Fredoka One';src:url('./_offline-stub.js') format('woff2'),url('./_offline-stub.js') format('woff2');font-display:swap}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+html,body{margin:0;height:100%;background:#0b1020;overflow:hidden;font-family:'Fredoka One','Baloo 2','Arial Rounded MT Bold','Trebuchet MS',sans-serif;color:#fff;touch-action:none}
+body{display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 30%,#24345f,#070a14)}
+#app{position:relative;height:100vh;height:100dvh;aspect-ratio:9/16;max-width:100vw;overflow:hidden;background:#000;box-shadow:0 0 60px #000a;container-type:size}
+@media (max-aspect-ratio:9/16){#app{width:100vw;height:auto}}
+#c{position:absolute;inset:0;width:100%;height:100%;display:block}
+.screen{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;font-size:3.2cqw}
+.screen.on{display:flex}
+.txt{ text-shadow:0 .5cqw 0 #0006, 0 0 2cqw #0005}
+h1.logo{margin:9cqh 0 0;font-size:15cqw;line-height:.9;text-align:center;letter-spacing:.3cqw;color:#fff;
+ background:linear-gradient(180deg,#fff36b 10%,#ffb21e 50%,#ff5a1f 90%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+ filter:drop-shadow(0 .9cqw 0 #7a1a00) drop-shadow(0 1.6cqw 0 #3a0a00) drop-shadow(0 0 5cqw #ff9a2e88);transform:rotate(-4deg)}
+h1.logo small{display:block;font-size:6cqw;letter-spacing:1.2cqw;background:linear-gradient(180deg,#bff,#3cf);-webkit-background-clip:text;background-clip:text;margin-top:1.5cqw}
+h1.logo{animation:logof 3.2s ease-in-out infinite}
+@keyframes logof{0%,100%{transform:rotate(-4deg) translateY(0) scale(1)}50%{transform:rotate(-2.5deg) translateY(-1.2cqh) scale(1.03)}}
+#title::before,#menu::before{content:"";position:absolute;left:50%;top:22cqh;width:170cqw;height:170cqw;margin:-85cqw 0 0 -85cqw;border-radius:50%;pointer-events:none;
+ background:repeating-conic-gradient(from 0deg,#fff6 0 7deg,#fff0 7deg 20deg);-webkit-mask:radial-gradient(circle,#000 0,#0008 28%,#0000 62%);mask:radial-gradient(circle,#000 0,#0008 28%,#0000 62%);animation:spin 40s linear infinite;opacity:.55}
+@keyframes spin{to{transform:rotate(360deg)}}
+#title::after,#menu::after,#hud::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,#0000 55%,#02082a66 100%)}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,#fff0,#fff7,#fff0);transform:skewX(-20deg);animation:shine 3.6s ease-in-out infinite}
+@keyframes shine{0%,55%{left:-60%}100%{left:130%}}
+.screen.on .card{animation:cardin .35s both cubic-bezier(.2,1.4,.4,1)}
+.screen.on .card:nth-child(2){animation-delay:.04s}.screen.on .card:nth-child(3){animation-delay:.08s}.screen.on .card:nth-child(4){animation-delay:.12s}.screen.on .card:nth-child(5){animation-delay:.16s}.screen.on .card:nth-child(6){animation-delay:.2s}.screen.on .card:nth-child(7){animation-delay:.24s}.screen.on .card:nth-child(8){animation-delay:.28s}
+@keyframes cardin{from{transform:translateY(6cqw) scale(.8);opacity:0}to{opacity:1}}
+.screen.on .btn.wide,.screen.on .ccbtn{animation:btnin .4s both cubic-bezier(.2,1.3,.4,1)}
+@keyframes btnin{from{transform:translateY(5cqw);opacity:0}to{opacity:1}}
+.card.sel::after{content:"\2713";position:absolute;right:1cqw;top:1cqw;width:5.4cqw;height:5.4cqw;border-radius:50%;background:linear-gradient(#8df06a,#18a84a);color:#fff;font-size:3.6cqw;line-height:5.4cqw;border:.4cqw solid #fff}
+.hdr h2{animation:btnin .35s both}
+.tap{position:absolute;bottom:11cqh;font-size:6cqw;animation:pulse 1.1s infinite ease-in-out}
+.foot{position:absolute;bottom:2.5cqh;font-size:2.6cqw;opacity:.75}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.08);opacity:.75}}
+.hdr{width:100%;padding:3.5cqh 4cqw 1cqh;display:flex;align-items:center;gap:3cqw}
+.hdr h2{flex:1;margin:0;font-size:7.5cqw;text-align:center;padding-right:13cqw;color:#fff;-webkit-text-stroke:.35cqw #1b2a5c;paint-order:stroke fill;text-shadow:0 .8cqw 0 #1b2a5c}
+.back{width:13cqw;height:13cqw;border-radius:50%;border:.7cqw solid #fff;background:linear-gradient(#ff7a7a,#e02a4a);color:#fff;font:inherit;font-size:7cqw;line-height:1;box-shadow:0 1cqw 0 #8a1028,0 1.6cqw 3cqw #0007;cursor:pointer}
+.btn{font:inherit;color:#fff;border:.7cqw solid #fff;border-radius:5cqw;padding:2.6cqw 6cqw;font-size:6.4cqw;cursor:pointer;
+ background:linear-gradient(#5fd0ff,#1e7bff);box-shadow:0 1.3cqw 0 #0d3fa0,0 2.2cqw 4cqw #0008;text-shadow:0 .5cqw 0 #0005;transition:transform .08s}
+.btn:active,.back:active,.card:active{transform:translateY(.8cqw) scale(.98)}
+.btn.go{background:linear-gradient(#ffe25a,#ff8a00);box-shadow:0 1.3cqw 0 #a84a00,0 2.2cqw 4cqw #0008}
+.btn.green{background:linear-gradient(#8df06a,#18a84a);box-shadow:0 1.3cqw 0 #0b6a2a,0 2.2cqw 4cqw #0008}
+.btn.gray{background:linear-gradient(#c8d0e6,#7b86a8);box-shadow:0 1.3cqw 0 #444e70,0 2.2cqw 4cqw #0008}
+.btn.wide{width:74cqw}
+.col{display:flex;flex-direction:column;gap:3.4cqw;align-items:center}
+.bottom{position:absolute;left:0;right:0;bottom:0;padding:3cqw 4cqw 4cqh;display:flex;flex-direction:column;align-items:center;gap:2.5cqw;
+ background:linear-gradient(180deg,#0000,#0a1440cc 22%,#0a1440f2)}
+.panel{background:linear-gradient(180deg,#ffffffee,#dfeaffee);color:#1b2a5c;border-radius:5cqw;border:.7cqw solid #fff;box-shadow:0 1.2cqw 0 #1b2a5c55,0 2cqw 5cqw #0008;padding:3cqw 4cqw;width:90cqw}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:2.2cqw;width:90cqw}
+.card{position:relative;border-radius:4cqw;border:.7cqw solid #fff;background:linear-gradient(#ffffffdd,#cfe0ffdd);box-shadow:0 1cqw 0 #1b2a5c66;cursor:pointer;overflow:hidden;color:#1b2a5c;text-align:center;transition:transform .08s}
+.card.sel{border-color:#ffd21e;box-shadow:0 0 0 .8cqw #ff8a00,0 0 5cqw #ffd21e;transform:scale(1.04)}
+.card img{width:100%;display:block;aspect-ratio:1}
+.card .nm{font-size:3.3cqw;padding:0 0 1.2cqw}
+.kcards{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5cqw;width:90cqw}
+.name{font-size:8cqw;-webkit-text-stroke:.35cqw #1b2a5c;paint-order:stroke fill;text-shadow:0 .8cqw 0 #1b2a5c}
+.desc{font-size:3.6cqw;opacity:.95;text-align:center;min-height:5cqw}
+.stat{display:flex;align-items:center;gap:2cqw;font-size:3.6cqw;margin:1.1cqw 0}
+.stat span{width:25cqw;text-align:left}
+.bar{flex:1;height:3.2cqw;border-radius:2cqw;background:#1b2a5c33;overflow:hidden;box-shadow:inset 0 .4cqw .6cqw #0004}
+.bar i{display:block;height:100%;border-radius:2cqw;background:linear-gradient(90deg,#3de07a,#ffe25a,#ff7a1e);transition:width .25s}
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:3cqw;width:90cqw;margin-top:1cqh}
+.tcard{height:29cqh}
+.tcard canvas{width:100%;height:100%;display:block}
+.tcard .tp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;aspect-ratio:auto}
+.tcard .tm{position:absolute;right:1cqw;top:1cqw;width:17cqw!important;height:17cqw!important;filter:drop-shadow(0 .4cqw .6cqw #000a)}
+.tcard .nm{position:absolute;left:0;right:0;bottom:0;padding:1.4cqw;font-size:4.3cqw;color:#fff;background:linear-gradient(#0000,#000a);text-shadow:0 .4cqw 0 #0008}
+.tcard .no{position:absolute;left:1.6cqw;top:1.2cqw;font-size:4cqw;color:#fff;background:#1b2a5ccc;border-radius:3cqw;padding:.3cqw 2cqw}
+.ccbtn{width:80cqw;display:flex;align-items:center;justify-content:space-between;text-align:left}
+.ccbtn small{font-size:3.3cqw;opacity:.95;display:block}
+.ccbtn b{font-size:8cqw;font-weight:400}
+.srow{display:flex;align-items:center;gap:3cqw;font-size:4.4cqw;margin:2.4cqw 0}
+.srow label{width:30cqw}
+.srow input[type=range]{flex:1;accent-color:#ff8a00;height:6cqw}
+.seg{display:flex;flex:1;border-radius:3cqw;overflow:hidden;border:.5cqw solid #1b2a5c}
+.seg button{flex:1;font:inherit;font-size:4.2cqw;border:0;padding:1.6cqw;background:#fff;color:#1b2a5c;cursor:pointer}
+.seg button.on{background:linear-gradient(#ffe25a,#ff8a00);color:#fff}
+.keys{display:grid;grid-template-columns:auto 1fr;gap:1.8cqw 3cqw;font-size:4cqw;align-items:center}
+.key{display:inline-block;background:#1b2a5c;color:#fff;border-radius:1.6cqw;padding:.5cqw 2cqw;box-shadow:0 .6cqw 0 #0a1230;margin:0 .4cqw;font-size:3.6cqw}
+/* HUD */
+#hud{pointer-events:none}
+#place{position:absolute;left:4cqw;bottom:6cqh;font-size:22cqw;line-height:1;color:#ffe25a;-webkit-text-stroke:.8cqw #1b2a5c;paint-order:stroke fill;text-shadow:0 1.2cqw 0 #1b2a5c;font-style:italic}
+#place sup{font-size:9cqw}
+#lapbox{position:absolute;left:3cqw;top:2.2cqh;background:#0a1440b0;border:.5cqw solid #fff;border-radius:4cqw;padding:.8cqw 3cqw;font-size:5cqw}
+#lapbox small{font-size:3.2cqw;opacity:.85;margin-right:1.5cqw}
+#coinbox{position:absolute;left:3cqw;top:9cqh;background:#0a1440b0;border:.5cqw solid #fff;border-radius:4cqw;padding:.6cqw 3cqw .6cqw 1.6cqw;font-size:4.6cqw;display:flex;align-items:center;gap:1.6cqw}
+.coin{width:5cqw;height:5cqw;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff6a8,#ffc21e 55%,#c97a00);border:.4cqw solid #a86a00;display:inline-block}
+#timebox{position:absolute;left:3cqw;top:15.2cqh;font-size:3.6cqw;opacity:.9;text-shadow:0 .4cqw 0 #000a}
+#itembox{position:absolute;left:50%;top:2.2cqh;transform:translateX(-50%);width:19cqw;height:19cqw;border-radius:5cqw;border:.8cqw solid #fff;background:radial-gradient(circle at 50% 35%,#4a66c8cc,#0a1440dd);box-shadow:0 0 3cqw #6cf8,inset 0 0 3cqw #0008;display:flex;align-items:center;justify-content:center}
+#itembox canvas{width:86%;height:86%;position:relative}
+#itembox::before{content:"\2605";position:absolute;font-size:11cqw;color:#fff;opacity:.16}
+#mini{position:absolute;right:2.5cqw;top:2cqh;width:30cqw;height:30cqw;filter:drop-shadow(0 .6cqw 1cqw #000a)}
+#count{position:absolute;left:0;right:0;top:30cqh;text-align:center;font-size:40cqw;line-height:1;color:#fff;-webkit-text-stroke:1.2cqw #1b2a5c;paint-order:stroke fill;text-shadow:0 2cqw 0 #1b2a5c,0 0 8cqw #ffd21e;display:none}
+#count.pop{animation:pop2 .9s ease-out both}
+@keyframes pop2{0%{transform:scale(2.6);opacity:0}25%{transform:scale(1);opacity:1}100%{transform:scale(.92);opacity:1}}
+@keyframes pop{0%{transform:scale(2.4);opacity:0}25%{transform:scale(1);opacity:1}80%{opacity:1}100%{transform:scale(.8);opacity:0}}
+#banner{position:absolute;left:0;right:0;top:24cqh;text-align:center;font-size:11cqw;color:#ffe25a;-webkit-text-stroke:.7cqw #1b2a5c;paint-order:stroke fill;text-shadow:0 1.2cqw 0 #1b2a5c;display:none}
+#banner.pop{display:block;animation:pop 1.8s ease-out both}
+#itemname{position:absolute;left:50%;top:13.4cqh;transform:translateX(-50%);font-size:3.2cqw;background:#0a1440b0;border-radius:3cqw;padding:.3cqw 2.4cqw;white-space:nowrap}
+#itemname:empty{display:none}
+#spd{position:absolute;right:4cqw;bottom:6.5cqh;text-align:right;line-height:1;-webkit-text-stroke:.5cqw #1b2a5c;paint-order:stroke fill;text-shadow:0 .7cqw 0 #1b2a5c;font-style:italic}
+#spd b{font-size:11cqw;font-weight:400;display:block}
+#spd small{font-size:3.6cqw}
+#touch.on~#spd,#hud:has(#touch.on) #spd{bottom:33cqh}
+#hint{position:absolute;left:50%;transform:translateX(-50%);bottom:1.6cqh;white-space:nowrap;font-size:3cqw;background:#0a1440b0;border-radius:3cqw;padding:.8cqw 3cqw;transition:opacity .6s}
+#touch{position:absolute;inset:0;display:none;pointer-events:none}
+#touch.on{display:block}
+.tb{position:absolute;pointer-events:auto;width:20cqw;height:20cqw;border-radius:50%;border:.7cqw solid #fffc;background:#0a144088;color:#fff;font:inherit;font-size:8cqw;display:flex;align-items:center;justify-content:center}
+.tb.act{background:#ff8a00cc}
+#tl{left:4cqw;bottom:20cqh}#tr{left:27cqw;bottom:20cqh}#td{right:4cqw;bottom:20cqh;font-size:4.2cqw}#ti{right:27cqw;bottom:24cqh;width:16cqw;height:16cqw;font-size:4cqw}
+#pbtn{position:absolute;pointer-events:auto;right:3cqw;top:21cqh;width:9cqw;height:9cqw;border-radius:50%;border:.5cqw solid #fff;background:#0a1440b0;color:#fff;font:inherit;font-size:4cqw;cursor:pointer}
+#speedfx{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .2s;background:radial-gradient(ellipse at 50% 55%,#0000 45%,#ffffff22 70%,#aee6ff55 100%)}
+#speedfx::before{content:"";position:absolute;left:50%;top:55%;width:240cqw;height:240cqw;margin:-120cqw;background:repeating-conic-gradient(#fff0 0 5deg,#ffffff55 5deg 5.6deg,#fff0 5.6deg 11deg);-webkit-mask:radial-gradient(circle,#0000 22%,#000 55%);mask:radial-gradient(circle,#0000 22%,#000 55%);animation:spin 1.2s linear infinite}
+.rrow .p{border-radius:50%;height:9cqw;line-height:9cqw;font-size:5.4cqw}
+.rrow:nth-child(1) .p{background:radial-gradient(circle at 35% 30%,#fff6a8,#ffc21e 60%,#c97a00);color:#fff;text-shadow:0 .3cqw 0 #8a5a00}
+.rrow:nth-child(2) .p{background:radial-gradient(circle at 35% 30%,#fff,#b9c4d8 60%,#7b86a8);color:#fff;text-shadow:0 .3cqw 0 #4a5470}
+.rrow:nth-child(3) .p{background:radial-gradient(circle at 35% 30%,#ffd9b0,#d98a4a 60%,#8a4a1a);color:#fff;text-shadow:0 .3cqw 0 #6a3410}
+.dim{background:#060c28c8;justify-content:center;gap:3cqw;backdrop-filter:blur(3px)}
+#results{background:linear-gradient(180deg,#0a1440cc,#0a1440f0);}
+#rtitle{margin:3.5cqh 0 1cqh;font-size:11cqw;color:#ffe25a;-webkit-text-stroke:.6cqw #1b2a5c;paint-order:stroke fill;text-shadow:0 1.1cqw 0 #1b2a5c;text-align:center;line-height:1}
+#rsub{font-size:3.5cqw;margin-bottom:1.2cqh;text-align:center;padding:0 3cqw}
+#rlist{width:90cqw;display:flex;flex-direction:column;gap:.9cqh}
+.rrow{display:flex;align-items:center;gap:2.5cqw;height:6.6cqh;border-radius:3.6cqw;padding:0 3cqw 0 2cqw;background:linear-gradient(90deg,#ffffffee,#dbe6ffdd);color:#1b2a5c;font-size:4.6cqw;border:.5cqw solid #fff;animation:slide .4s both}
+.rrow.me{background:linear-gradient(90deg,#ffe25a,#ffb21e);box-shadow:0 0 3cqw #ffd21e}
+.rrow .p{width:9cqw;font-size:6cqw;text-align:center}
+.rrow img{height:90%;aspect-ratio:1;border-radius:50%;background:#1b2a5c22}
+.rrow .n{flex:1;text-align:left}
+.rrow .t{font-size:3.8cqw;opacity:.8}
+@keyframes slide{from{transform:translateX(60cqw);opacity:0}to{transform:none;opacity:1}}
+.rbtns{display:flex;gap:2cqw;margin-top:1.6cqh;flex-wrap:wrap;justify-content:center}
+.rbtns .btn{font-size:4.4cqw;padding:2.2cqw 3.6cqw}
+#loading{background:radial-gradient(circle at 50% 35%,#3a6cff,#0a1440);justify-content:center;gap:4cqw;display:flex;z-index:10}
+#loading.off{display:none}
+#lbar{width:70cqw;height:4cqw;border-radius:3cqw;background:#0006;border:.5cqw solid #fff;overflow:hidden}
+#lbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ffe25a,#ff8a00);transition:width .2s}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="app">
+<canvas id="c"></canvas>
+
+<div id="title" class="screen">
+  <h1 class="logo">TURBO<br>PALS<small>GRAND PRIX</small></h1>
+  <div class="tap txt">TAP TO START</div>
+  <div class="foot txt">An original kart racer &middot; music &amp; sound made in code</div>
+</div>
+
+<div id="menu" class="screen">
+  <h1 class="logo" style="font-size:11cqw;margin-top:6cqh">TURBO PALS<small style="font-size:4.4cqw">GRAND PRIX</small></h1>
+  <div class="bottom"><div class="col" style="margin-bottom:5cqh">
+    <button class="btn go wide" data-go="char" style="font-size:9cqw">RACE</button>
+    <button class="btn wide" data-go="settings">SETTINGS</button>
+  </div></div>
+</div>
+
+<div id="char" class="screen">
+  <div class="hdr"><button class="back" data-go="menu">&#8249;</button><h2>Choose your Pal</h2></div>
+  <div class="bottom">
+    <div class="name" id="chname"></div><div class="desc txt" id="chdesc"></div>
+    <div class="grid4" id="chgrid"></div>
+    <button class="btn go wide" data-go="kart">NEXT</button>
+  </div>
+</div>
+
+<div id="kart" class="screen">
+  <div class="hdr"><button class="back" data-go="char">&#8249;</button><h2>Choose your Kart</h2></div>
+  <div class="bottom">
+    <div class="name" id="kname"></div><div class="desc txt" id="kdesc"></div>
+    <div class="panel" id="kstats"></div>
+    <div class="kcards" id="kgrid"></div>
+    <button class="btn go wide" data-go="track">NEXT</button>
+  </div>
+</div>
+
+<div id="track" class="screen" style="background:linear-gradient(180deg,#0a1440aa,#0a1440ee)">
+  <div class="hdr"><button class="back" data-go="kart">&#8249;</button><h2>Choose a Track</h2></div>
+  <div class="tgrid" id="tgrid"></div>
+  <div class="desc txt" id="tdesc" style="margin:1.5cqh 5cqw;font-size:3.8cqw"></div>
+  <button class="btn go wide" data-go="cc">NEXT</button>
+</div>
+
+<div id="cc" class="screen" style="background:linear-gradient(180deg,#0a144055,#0a1440ee 45%)">
+  <div class="hdr"><button class="back" data-go="track">&#8249;</button><h2>Engine Class</h2></div>
+  <div class="bottom"><div class="col" style="margin-bottom:3cqh" id="ccgrid"></div></div>
+</div>
+
+<div id="settings" class="screen" style="background:linear-gradient(180deg,#0a144055,#0a1440ee 40%)">
+  <div class="hdr"><button class="back" data-go="menu">&#8249;</button><h2>Settings</h2></div>
+  <div class="bottom"><div class="panel">
+    <div class="srow"><label>Music</label><input id="smus" type="range" min="0" max="100"></div>
+    <div class="srow"><label>Sound FX</label><input id="ssfx" type="range" min="0" max="100"></div>
+    <div class="srow"><label>Graphics</label><div class="seg" id="sq"><button data-q="low">Low</button><button data-q="high">High</button></div></div>
+  </div>
+  <button class="btn wide" data-go="controls">CONTROLS</button>
+  <button class="btn green wide" data-go="menu" style="margin-bottom:3cqh">DONE</button></div>
+</div>
+
+<div id="controls" class="screen" style="background:linear-gradient(180deg,#0a144055,#0a1440ee 30%)">
+  <div class="hdr"><button class="back" data-go="settings">&#8249;</button><h2>Controls</h2></div>
+  <div class="bottom"><div class="panel"><div class="keys">
+    <div><span class="key">&#8593;</span><span class="key">W</span></div><div>Accelerate</div>
+    <div><span class="key">&#8592;</span><span class="key">&#8594;</span><span class="key">A</span><span class="key">D</span></div><div>Steer</div>
+    <div><span class="key">&#8595;</span><span class="key">S</span></div><div>Brake / reverse</div>
+    <div><span class="key">Space</span></div><div>Hold while turning to drift. Sparks go blue &rarr; orange &rarr; pink. Release for a mini-turbo!</div>
+    <div><span class="key">E</span></div><div>Use your item</div>
+    <div><span class="key">Esc</span></div><div>Pause</div>
+  </div>
+  <div style="font-size:3.5cqw;margin-top:2.5cqw;opacity:.85">Touch screens: your kart accelerates by itself. Use the &#9664; &#9654; buttons to steer, DRIFT to slide and ITEM to use what you are holding. Grab coins to raise your top speed.</div></div>
+  <button class="btn green wide" data-go="settings" style="margin-bottom:3cqh">OK</button></div>
+</div>
+
+<div id="hud" class="screen">
+  <div id="speedfx"></div>
+  <div id="lapbox"><small>LAP</small><span id="lap">1/3</span></div>
+  <div id="coinbox"><i class="coin"></i><span id="coins">0</span></div>
+  <div id="timebox">0:00.0</div>
+  <div id="itembox"><canvas id="itemc" width="128" height="128"></canvas></div>
+  <div id="itemname"></div>
+  <div id="spd"><b id="spdv">0</b><small>km/h</small></div>
+  <canvas id="mini" width="220" height="220"></canvas>
+  <div id="place">1<sup>st</sup></div>
+  <div id="count"></div>
+  <div id="banner"></div>
+  <div id="hint">&#8593; Go &nbsp;&middot;&nbsp; &#8592; &#8594; Steer &nbsp;&middot;&nbsp; SPACE Drift &nbsp;&middot;&nbsp; E Item</div>
+  <button id="pbtn">II</button>
+  <div id="touch">
+    <div class="tb" id="tl">&#9664;</div><div class="tb" id="tr">&#9654;</div>
+    <div class="tb" id="td">DRIFT</div><div class="tb" id="ti">ITEM</div>
+  </div>
+</div>
+
+<div id="pause" class="screen dim">
+  <div class="name" style="font-size:13cqw">PAUSED</div>
+  <button class="btn go wide" id="presume">RESUME</button>
+  <button class="btn wide" id="prestart">RESTART</button>
+  <button class="btn gray wide" id="pquit">MAIN MENU</button>
+</div>
+
+<div id="results" class="screen">
+  <div id="rtitle"></div><div id="rsub" class="txt"></div>
+  <div id="rlist"></div>
+  <div class="rbtns">
+    <button class="btn go" id="rretry">RETRY</button>
+    <button class="btn" id="rtrack">CHANGE TRACK</button>
+    <button class="btn gray" id="rmenu">MAIN MENU</button>
+  </div>
+</div>
+
+<div id="loading" class="screen"><h1 class="logo" style="margin:0">TURBO<br>PALS</h1><div id="lbar"><i></i></div><div id="ltxt" class="txt">Warming up engines…</div></div>
+</div>
+<script type="module" src="js/game.js?v=7"></script>
+</body>
+</html>

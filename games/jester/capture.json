@@ -1,0 +1,18 @@
+{
+  "url": "https://jester-pi.vercel.app",
+  "final_url": "https://jester-pi.vercel.app",
+  "slug": "jester",
+  "title": "Jester",
+  "captured_at": "2026-12-13T14:17:45.005123+00:00",
+  "assets": {
+    "https://jester-pi.vercel.app": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 70084,
+      "status": 200
+    }
+  },
+  "entry": "index.html",
+  "source_repo": "aaron-sulbaran/jester",
+  "source_method": "repo-fallback"
+}

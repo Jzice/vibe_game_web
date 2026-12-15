@@ -633,5 +633,9 @@
       "error": "[WinError 123] 文件名、目录名或卷标语法不正确。: 'cache\\\\raw\\\\body-cam\\\\site\\\\cdn-cgi\\\\image\\\\width=160,quality=80,format=auto,fit=scale-down\\\\https:\\\\cdn.tesana.ai\\\\one-tap\\\\assets'"
     }
   ],
-  "attempt": 1
+  "attempt": 1,
+  "entry": "index.html",
+  "localized_at": "2026-12-13T22:27:45.930094",
+  "rewrite_count": 12,
+  "stub_count": 20
 }

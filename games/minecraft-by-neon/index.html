@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+  <head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>Minecraft — 3D Воксельная Песочница</title>
+    <link rel="icon" href="./_offline-stub.png" />
+    <link rel="manifest" href="./_offline-stub.json" />
+    <meta name="theme-color" content="#3d8b37" />
+    <meta name="description" content="Полноценная 3D-песочница Minecraft с биомами, глубокими пещерами, подводным миром, Незером, Краем, шейдерами и облачным кооперативным мультиплеером." />
+    <meta property="og:title" content="Minecraft — 3D Воксельная Песочница" />
+    <meta property="og:description" content="Полноценная 3D-песочница Minecraft с биомами, глубокими пещерами, подводным миром, Незером, Краем, шейдерами и облачным кооперативным мультиплеером." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "Minecraft by Neon",
+        "description": "Полноценная 3D-песочница Minecraft в браузере на Three.js, React и TypeScript с детализированными 32×32 Faithful текстурами, шейдерами Vibrant Visuals, Distant Horizons (32 чанка), правилами мира /gamerule, компасной навигацией по меткам, локальным менеджером миров и кооперативным мультиплеером.",
+        "genre": ["Sandbox", "Survival", "Adventure"],
+        "gamePlatform": "Web Browser",
+        "operatingSystem": "Any",
+        "applicationCategory": "Game",
+        "playMode": ["SinglePlayer", "CoOp", "MultiPlayer"],
+        "inLanguage": ["ru", "en"],
+        "url": "https://minecraft-by-neon.ai.studio",
+        "codeRepository": "https://github.com/artyrroma35-wq/Minecraft-by-Neon"
+      }
+    </script>
+    <link rel="preconnect" href="./_offline-stub.js" />
+    <link rel="preconnect" href="./_offline-stub.js" crossorigin />
+    <link href="./_remote/fonts.googleapis.com/css2__q_family_JetBrains_Mono_wght_500_700_family_Plus_Jakarta_Sans_wght_500_600_700_family_Silkscreen_wght_400_700_display_swap" rel="stylesheet" />
+    <script type="module" crossorigin src="./assets/index-CKXbIGgM.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-XKyaHtl9.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendor-react-BNCMh3YF.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendor-three-ClB06SUZ.js">
+    <link rel="modulepreload" crossorigin href="./assets/game-textures-B9JbG7OF.js">
+    <link rel="modulepreload" crossorigin href="./assets/game-catalog-BO8jZFqF.js">
+    <link rel="modulepreload" crossorigin href="./assets/game-worldgen-fOA6t0qt.js">
+    <link rel="modulepreload" crossorigin href="./assets/game-entities-BaQHPNDW.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-tZcn_d33.css">
+  </head>
+  <body class="bg-[#1b1f23] text-white overflow-hidden select-none">
+    <div id="root"></div>
+  </body>
+</html>

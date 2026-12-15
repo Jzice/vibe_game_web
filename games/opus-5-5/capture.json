@@ -1,0 +1,66 @@
+{
+  "url": "https://rlorca.github.io/mall-action/opus-5.5/",
+  "final_url": "https://rlorca.github.io/mall-action/opus-5.5/",
+  "slug": "opus-5-5",
+  "title": "Mall Action",
+  "description": "",
+  "captured_at": "2026-12-10T05:31:19.321521+00:00",
+  "assets": {
+    "https://rlorca.github.io/mall-action/opus-5.5/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 636,
+      "status": 200
+    },
+    "https://rlorca.github.io/mall-action/opus-5.5/assets/index-DI0qpooM.js": {
+      "path": "assets/index-DI0qpooM.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 388254,
+      "status": 200
+    },
+    "https://rlorca.github.io/mall-action/opus-5.5/assets/WebGLRenderer-ClKK_2rY.js": {
+      "path": "assets/WebGLRenderer-ClKK_2rY.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 72651,
+      "status": 200
+    },
+    "https://rlorca.github.io/mall-action/opus-5.5/assets/BufferResource-BHN8BVrz.js": {
+      "path": "assets/BufferResource-BHN8BVrz.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 11136,
+      "status": 200
+    },
+    "https://rlorca.github.io/mall-action/opus-5.5/assets/CanvasPool-sINGrLHV.js": {
+      "path": "assets/CanvasPool-sINGrLHV.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1887,
+      "status": 200
+    },
+    "https://rlorca.github.io/mall-action/opus-5.5/assets/RenderTargetSystem-Ceu8kR_R.js": {
+      "path": "assets/RenderTargetSystem-Ceu8kR_R.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 54310,
+      "status": 200
+    },
+    "https://rlorca.github.io/mall-action/opus-5.5/assets/browserAll-BUrAqCjz.js": {
+      "path": "assets/browserAll-BUrAqCjz.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 43338,
+      "status": 200
+    },
+    "https://rlorca.github.io/mall-action/opus-5.5/assets/webworkerAll-CQ0qgGnA.js": {
+      "path": "assets/webworkerAll-CQ0qgGnA.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 16143,
+      "status": 200
+    },
+    "https://rlorca.github.io/mall-action/opus-5.5/assets/canvasUtils-BtqNGGVO.js": {
+      "path": "assets/canvasUtils-BtqNGGVO.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5802,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

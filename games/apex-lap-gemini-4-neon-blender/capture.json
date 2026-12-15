@@ -1,0 +1,54 @@
+{
+  "url": "https://ololo-dev.github.io/apex-lap-gemini-4-neon-blender/",
+  "final_url": "https://ololo-dev.github.io/apex-lap-gemini-4-neon-blender/",
+  "slug": "apex-lap-gemini-4-neon-blender",
+  "title": "Solaris Circuit — Vespera GT-7",
+  "description": "",
+  "captured_at": "2026-12-10T06:08:11.545456+00:00",
+  "assets": {
+    "https://ololo-dev.github.io/apex-lap-gemini-4-neon-blender/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 761,
+      "status": 200
+    },
+    "https://ololo-dev.github.io/apex-lap-gemini-4-neon-blender/assets/index-XHRZAwsr.css": {
+      "path": "assets/index-XHRZAwsr.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 10668,
+      "status": 200
+    },
+    "https://ololo-dev.github.io/apex-lap-gemini-4-neon-blender/assets/index-D_UBwyGO.js": {
+      "path": "assets/index-D_UBwyGO.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 623281,
+      "status": 200
+    },
+    "https://ololo-dev.github.io/apex-lap-gemini-4-neon-blender/models/vespera-gt7.glb": {
+      "path": "models/vespera-gt7.glb",
+      "content_type": "model/gltf-binary",
+      "size": 234432,
+      "status": 200
+    },
+    "https://ololo-dev.github.io/apex-lap-gemini-4-neon-blender/models/grandstand.glb": {
+      "path": "models/grandstand.glb",
+      "content_type": "model/gltf-binary",
+      "size": 37336,
+      "status": 200
+    },
+    "https://ololo-dev.github.io/apex-lap-gemini-4-neon-blender/models/pine-tree.glb": {
+      "path": "models/pine-tree.glb",
+      "content_type": "model/gltf-binary",
+      "size": 13780,
+      "status": 200
+    },
+    "https://ololo-dev.github.io/apex-lap-gemini-4-neon-blender/models/start-gantry.glb": {
+      "path": "models/start-gantry.glb",
+      "content_type": "model/gltf-binary",
+      "size": 117676,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

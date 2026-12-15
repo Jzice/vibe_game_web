@@ -1,0 +1,48 @@
+{
+  "url": "https://kevintngo.github.io/pocketling2/",
+  "final_url": "https://kevintngo.github.io/pocketling2/",
+  "slug": "pocketling2",
+  "title": "Pocketling 2",
+  "description": "A pocket toy with a monster to raise and make your own.",
+  "captured_at": "2026-12-13T14:07:37.257346+00:00",
+  "assets": {
+    "https://kevintngo.github.io/pocketling2/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 38898,
+      "status": 200
+    },
+    "https://kevintngo.github.io/pocketling2/assets/charms.json": {
+      "path": "assets/charms.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 34401,
+      "status": 200
+    },
+    "https://kevintngo.github.io/pocketling2/assets/scenes/scenes.json": {
+      "path": "assets/scenes/scenes.json",
+      "content_type": "application/json; charset=utf-8",
+      "size": 12869,
+      "status": 200
+    },
+    "https://kevintngo.github.io/pocketling2/assets/index-D04Lht6x.css": {
+      "path": "assets/index-D04Lht6x.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 23060,
+      "status": 200
+    },
+    "https://kevintngo.github.io/pocketling2/assets/fredoka-latin-wght-normal-DM6njrJ3.woff2": {
+      "path": "assets/fredoka-latin-wght-normal-DM6njrJ3.woff2",
+      "content_type": "font/woff2",
+      "size": 29732,
+      "status": 200
+    },
+    "https://kevintngo.github.io/pocketling2/assets/index-WXfSBLSF.js": {
+      "path": "assets/index-WXfSBLSF.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1067294,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

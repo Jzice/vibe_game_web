@@ -1,0 +1,24 @@
+{
+  "url": "https://rlorca.github.io/mall-action/fable-5.2/",
+  "final_url": "https://rlorca.github.io/mall-action/fable-5.2/",
+  "slug": "fable-5-2",
+  "title": "MALL ACTION - FLICKERSOFT",
+  "description": "",
+  "captured_at": "2026-12-10T05:30:39.272651+00:00",
+  "assets": {
+    "https://rlorca.github.io/mall-action/fable-5.2/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 701,
+      "status": 200
+    },
+    "https://rlorca.github.io/mall-action/fable-5.2/assets/index-DbwqFbhr.js": {
+      "path": "assets/index-DbwqFbhr.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 136189,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

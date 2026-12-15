@@ -1,0 +1,200 @@
+/* Física de Movimento · Sistema de Design ViktorKav.
+   Baseado no Material 3 Expressive (Spatial vs Effects) + Energia da Era de IA:
+   1. ENTRADA: mola espacial (geometria/posição/forma) + efeito crítico sem overshoot (opacidade/luz)
+      + ignição zenital na chegada (bioluminescência "1 + 1 = 3").
+   2. PERMANÊNCIA: vivo sem idle bobbing; modulado pelos 4 estados de energia + resposta tátil elástica.
+   3. SAÍDA: assimétrica, ~65% do tempo da entrada, zero bounce, opacidade apaga primeiro. */
+
+/* ── 1 · ENTRADA (Materialização) ─────────────────────────────────── */
+@keyframes vk-entrar-geometria {
+  from { transform: translate3d(var(--vk-x, 0px), var(--vk-y, 20px), 0) scale(var(--vk-escala, 0.965)); }
+  to   { transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes vk-entrar-opacidade {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes vk-entrar-mascara {
+  from { clip-path: inset(0 0 100% 0 round var(--raio-bloco)); }
+  to   { clip-path: inset(0 0 0% 0 round var(--raio-bloco)); }
+}
+
+/* Ignição bioluminescente no fio zenital quando um elemento chega à posição */
+@keyframes vk-ignicao-zenital {
+  0%   { opacity: 0; transform: translateX(-110%); }
+  25%  { opacity: 1; }
+  100% { opacity: 0; transform: translateX(130%); }
+}
+
+.vk-entrar {
+  --vk-atraso: calc(var(--ordem, 0) * 45ms);
+  animation:
+    vk-entrar-geometria var(--dur-espacial-padrao) var(--mola-espacial-padrao) var(--vk-atraso) both,
+    vk-entrar-opacidade var(--dur-efeito-padrao) var(--mola-efeito-padrao) var(--vk-atraso) both;
+  will-change: transform, opacity;
+}
+
+.vk-entrar--rapido {
+  --vk-y: 12px;
+  --vk-escala: 0.98;
+  --vk-atraso: calc(var(--ordem, 0) * 32ms);
+  animation:
+    vk-entrar-geometria var(--dur-espacial-rapida) var(--mola-espacial-rapida) var(--vk-atraso) both,
+    vk-entrar-opacidade var(--dur-efeito-rapido) var(--mola-efeito-rapido) var(--vk-atraso) both;
+  will-change: transform, opacity;
+}
+
+.vk-entrar--heroi {
+  --vk-y: 26px;
+  --vk-escala: 0.975;
+  --vk-atraso: calc(var(--ordem, 0) * 55ms);
+  animation:
+    vk-entrar-geometria var(--dur-espacial-lenta) var(--mola-espacial-lenta) var(--vk-atraso) both,
+    vk-entrar-opacidade var(--dur-efeito-lento) var(--mola-efeito-lento) var(--vk-atraso) both;
+  will-change: transform, opacity;
+}
+
+.vk-entrar--mascara {
+  --vk-atraso: calc(var(--ordem, 0) * 45ms);
+  animation:
+    vk-entrar-mascara var(--dur-espacial-padrao) var(--mola-espacial-padrao) var(--vk-atraso) both,
+    vk-entrar-opacidade var(--dur-efeito-padrao) var(--mola-efeito-padrao) var(--vk-atraso) both;
+  will-change: clip-path, opacity;
+}
+
+/* Fio zenital com ignição luminosa na chegada (aplicar em cartões ativos / destaques / alertas) */
+.vk-ignicao {
+  position: relative;
+  overflow: hidden;
+}
+
+.vk-ignicao::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1.5px;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(56, 225, 255, 0.92) 34%,
+    rgba(155, 140, 255, 0.85) 58%,
+    rgba(255, 159, 46, 0.82) 82%,
+    transparent 100%
+  );
+  opacity: 0;
+  animation: vk-ignicao-zenital 760ms var(--mola-efeito-lento) calc(var(--ordem, 0) * 45ms + 80ms) both;
+}
+
+/* ── 2 · PERMANÊNCIA (Presença viva, zero idle bobbing) ───────────── */
+@keyframes vk-corrente-zenital {
+  0%   { transform: translateX(-120%); opacity: 0; }
+  20%  { opacity: 0.92; }
+  80%  { opacity: 0.92; }
+  100% { transform: translateX(140%); opacity: 0; }
+}
+
+/* Corrente óptica ativa apenas enquanto o documento ou bloco está em estado "processando" */
+[data-energia="processando"] .vk-pulso-processando::before,
+.vk-pulso-processando[data-energia="processando"]::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 65%;
+  height: 1.5px;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--energia-ciano) 38%,
+    var(--energia-violeta) 64%,
+    var(--energia-ambar) 88%,
+    transparent 100%
+  );
+  animation: vk-corrente-zenital 2.4s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+}
+
+/* Transição contínua de superfícies interativas (espacial separado de efeito; propriedades explícitas) */
+.vk-interativo {
+  transition:
+    transform var(--dur-espacial-rapida) var(--mola-espacial-rapida),
+    border-radius var(--dur-espacial-rapida) var(--mola-espacial-rapida),
+    background-color var(--dur-efeito-rapido) var(--mola-efeito-rapido),
+    color var(--dur-efeito-rapido) var(--mola-efeito-rapido),
+    box-shadow var(--dur-efeito-padrao) var(--mola-efeito-padrao),
+    opacity var(--dur-efeito-padrao) var(--mola-efeito-padrao);
+}
+
+.vk-interativo:active {
+  transform: scale(0.97);
+}
+
+/* ── 3 · SAÍDA (Retração assimétrica, rápida e sem overshoot) ─────── */
+@keyframes vk-sair-geometria {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to   { transform: translate3d(var(--vk-sair-x, 0px), var(--vk-sair-y, -10px), 0) scale(var(--vk-sair-escala, 0.965)); }
+}
+
+@keyframes vk-sair-opacidade {
+  from { opacity: 1; }
+  to   { opacity: 0; }
+}
+
+.vk-sair,
+[data-estado-tela="saindo"] {
+  animation:
+    vk-sair-geometria var(--dur-saida-padrao) var(--curva-saida-assimetrica) both,
+    vk-sair-opacidade var(--dur-saida-rapida) var(--mola-efeito-rapido) both !important;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.vk-sair--rapido {
+  animation:
+    vk-sair-geometria var(--dur-saida-rapida) var(--curva-saida-assimetrica) both,
+    vk-sair-opacidade 120ms var(--mola-efeito-rapido) both !important;
+  pointer-events: none;
+}
+
+/* Transição de estado em painéis (ex.: OBS destaque / alerta / inspetor) */
+.vk-presenca {
+  transition:
+    transform var(--dur-espacial-padrao) var(--mola-espacial-padrao),
+    opacity var(--dur-efeito-padrao) var(--mola-efeito-padrao);
+}
+
+.vk-presenca[data-visivel="nao"] {
+  opacity: 0;
+  transform: translate3d(var(--vk-sair-x, 0px), var(--vk-sair-y, 14px), 0) scale(0.965);
+  transition:
+    transform var(--dur-saida-padrao) var(--curva-saida-assimetrica),
+    opacity var(--dur-saida-rapida) var(--mola-efeito-rapido);
+  pointer-events: none;
+}
+
+/* ── Respeito absoluto a prefers-reduced-motion ───────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  .vk-entrar,
+  .vk-entrar--rapido,
+  .vk-entrar--heroi,
+  .vk-entrar--mascara,
+  .vk-ignicao::before,
+  .vk-pulso-processando::before,
+  .vk-sair,
+  .vk-sair--rapido,
+  [data-estado-tela="saindo"] {
+    animation: none !important;
+  }
+
+  .vk-presenca,
+  .vk-presenca[data-visivel="nao"],
+  .vk-interativo {
+    transition-duration: 0.01ms !important;
+    transform: none !important;
+  }
+}

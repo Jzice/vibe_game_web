@@ -1,0 +1,30 @@
+{
+  "url": "https://smashi.app/arcade/saltline-brawl-fable/",
+  "final_url": "https://smashi.app/arcade/saltline-brawl-fable/",
+  "slug": "saltline-brawl-fable",
+  "title": "Saltline Brawl — demo",
+  "description": "",
+  "captured_at": "2026-12-10T05:36:31.941327+00:00",
+  "assets": {
+    "https://smashi.app/arcade/saltline-brawl-fable/": {
+      "path": "index.html",
+      "content_type": "text/html",
+      "size": 1103,
+      "status": 200
+    },
+    "https://smashi.app/arcade/saltline-brawl-fable/src/ai.js": {
+      "path": "src/ai.js",
+      "content_type": "application/javascript",
+      "size": 1897,
+      "status": 200
+    },
+    "https://smashi.app/arcade/saltline-brawl-fable/src/game.js": {
+      "path": "src/game.js",
+      "content_type": "application/javascript",
+      "size": 31719,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

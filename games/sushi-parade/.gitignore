@@ -1,0 +1,30 @@
+# Secrets: only .env.example is tracked (global rule)
+.env
+.env.*
+!.env.example
+
+# Claude Code
+.claude/worktrees/
+.claude/settings.local.json
+
+# Visual Studio local state
+.vs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+*.log
+
+# SB-T03 art work files (candidates, cut-outs); kept picks are copied into art/ by the pipeline scripts
+art/work/
+
+# Node and Vite (SB-T04)
+node_modules/
+dist/
+dist-itch/
+dist-alt/
+
+# SB-T12: the page video is uploaded to YouTube by the user, not kept in git (SB-T12-Q10)
+page/*.mp4

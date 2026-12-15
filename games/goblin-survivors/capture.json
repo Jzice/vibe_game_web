@@ -95,5 +95,9 @@
       "error": "Response.body: Protocol error (Network.loadNetworkResource): Target not supported\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any"
     }
   ],
-  "attempt": 1
+  "attempt": 1,
+  "entry": "index.html",
+  "localized_at": "2026-12-13T22:26:28.901253",
+  "rewrite_count": 1,
+  "stub_count": 1
 }

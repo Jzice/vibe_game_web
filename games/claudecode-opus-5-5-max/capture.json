@@ -1,0 +1,18 @@
+{
+  "url": "https://chojondocho.github.io/single-html-game-bench/claudecode-opus-5-5-max.html",
+  "final_url": "https://chojondocho.github.io/single-html-game-bench/claudecode-opus-5-5-max.html",
+  "slug": "claudecode-opus-5-5-max",
+  "title": "The Tallow Deep",
+  "description": "The Tallow Deep — a first-person gothic horror roguelike RPG. Descend beneath Saint Aldric's Hospice with only a lantern, your wits, and whatever the dead left behind.",
+  "captured_at": "2026-12-10T05:30:00.213121+00:00",
+  "assets": {
+    "https://chojondocho.github.io/single-html-game-bench/claudecode-opus-5-5-max.html": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 573310,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

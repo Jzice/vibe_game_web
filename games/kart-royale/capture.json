@@ -44,5 +44,9 @@
     }
   },
   "failures": [],
-  "attempt": 1
+  "attempt": 1,
+  "entry": "index__q_via_homie.rocks_room_pub-100000000.html",
+  "localized_at": "2026-12-13T22:27:00.453121",
+  "rewrite_count": 3,
+  "stub_count": 5
 }

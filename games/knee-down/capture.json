@@ -1,0 +1,18 @@
+{
+  "url": "https://last-light-arcade.2020124002.workers.dev/#knee-down",
+  "final_url": "https://last-light-arcade.2020124002.workers.dev/#knee-down",
+  "slug": "knee-down",
+  "title": "Knee Down",
+  "captured_at": "2026-12-13T14:18:09.239079+00:00",
+  "assets": {
+    "https://last-light-arcade.2020124002.workers.dev/#knee-down": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 20032,
+      "status": 200
+    }
+  },
+  "entry": "index.html",
+  "source_repo": "LeeHongji/last-light-arcade",
+  "source_method": "repo-fallback"
+}

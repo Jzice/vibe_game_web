@@ -1,0 +1,14 @@
+# what Cloudflare should not serve: only the arcade, the games and the trailer go online
+.git
+.gitignore
+.assetsignore
+.wrangler
+wrangler.jsonc
+README.md
+README.zh-CN.md
+LICENSE
+docs
+film
+prompts
+dusk-depths/src
+.DS_Store

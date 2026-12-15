@@ -1,0 +1,18 @@
+{
+  "url": "https://last-light-arcade.2020124002.workers.dev/dusk-depths/",
+  "final_url": "https://last-light-arcade.2020124002.workers.dev/dusk-depths/",
+  "slug": "dusk-depths",
+  "title": "Dusk Depths",
+  "captured_at": "2026-12-13T14:18:21.106892+00:00",
+  "assets": {
+    "https://last-light-arcade.2020124002.workers.dev/dusk-depths/": {
+      "path": "dusk-depths/index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 152015,
+      "status": 200
+    }
+  },
+  "entry": "dusk-depths/index.html",
+  "source_repo": "LeeHongji/last-light-arcade",
+  "source_method": "repo-fallback"
+}

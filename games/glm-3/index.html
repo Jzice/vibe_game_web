@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+<meta charset="utf-8">
+<title>Cosmic Zoo — Intergalactic Wildlife Park</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<style>
+  :root { --ink:#1b2430; --cream:#f6ecd2; --accent:#ffb347; --teal:#45d6d0; --red:#e0463c; }
+  html, body { margin:0; height:100%; overflow:hidden; background:#0b1020; font-family:"Segoe UI", "Helvetica Neue", Arial, sans-serif; color:#fff; }
+  #app canvas { display:block; }
+  #ui { position:fixed; inset:0; pointer-events:none; }
+  #ui .clickable { pointer-events:auto; }
+
+  /* ---------- loading / title ---------- */
+  #loading { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center;
+    background:radial-gradient(ellipse at 50% 30%, #273a66 0%, #0b1020 70%); transition:opacity .9s ease; z-index:20; }
+  #loading.hide { opacity:0; pointer-events:none; }
+  #loading h1 { font-family: Impact, "Arial Black", "Segoe UI", sans-serif; font-size:84px; letter-spacing:6px; margin:0; color:#ffd36b;
+    text-shadow:0 4px 0 #7a3b12, 0 0 40px rgba(255,180,80,.6); transform:skewX(-6deg); }
+  #loading h1 span { color:#8ff3ff; }
+  #loading .sub { margin-top:6px; font-size:18px; letter-spacing:5px; text-transform:uppercase; color:#cfe3ff; opacity:.9; }
+  #loading .tag { margin-top:26px; font-size:15px; color:#f6ecd2; background:rgba(255,255,255,.08); padding:8px 16px; border-radius:20px; }
+  #bar { margin-top:14px; width:320px; height:8px; background:rgba(255,255,255,.15); border-radius:4px; overflow:hidden; }
+  #bar i { display:block; height:100%; width:0%; background:linear-gradient(90deg,#8ff3ff,#ffd36b); transition:width .3s; }
+  #loading .glyphs { margin-top:18px; color:#8ff3ff; letter-spacing:6px; font-size:20px; opacity:.8; }
+
+  /* ---------- top HUD ---------- */
+  #hud { position:absolute; top:14px; left:16px; right:16px; display:flex; justify-content:space-between; align-items:flex-start; z-index:10; }
+  #brand { font-family:Impact,"Arial Black",sans-serif; font-size:20px; letter-spacing:3px; color:#ffd36b; text-shadow:0 2px 0 #7a3b12;
+    background:rgba(10,14,28,.55); padding:6px 14px; border-radius:8px; backdrop-filter:blur(4px); }
+  #brand small { display:block; font-family:"Segoe UI",sans-serif; font-size:10px; letter-spacing:2px; color:#cfe3ff; margin-top:2px; }
+  #buttons { display:flex; gap:8px; }
+  .btn { pointer-events:auto; cursor:pointer; background:rgba(10,14,28,.6); color:#fff; border:1px solid rgba(255,255,255,.25); border-radius:8px;
+    padding:8px 12px; font-size:13px; letter-spacing:.5px; backdrop-filter:blur(4px); display:flex; align-items:center; gap:8px; transition:background .2s; }
+  .btn:hover { background:rgba(40,60,100,.8); }
+  .btn b { display:inline-block; min-width:22px; text-align:center; background:#ffd36b; color:#1b2430; border-radius:4px; padding:1px 6px; font-weight:700; }
+  .btn.off { opacity:.55; }
+
+  /* ---------- progress ---------- */
+  #progress { position:absolute; left:50%; bottom:26px; transform:translateX(-50%); width:min(720px, 80vw); z-index:10; }
+  #progress .track { position:relative; height:6px; background:rgba(255,255,255,.2); border-radius:3px; }
+  #progress .fill { position:absolute; left:0; top:0; bottom:0; width:0%; background:linear-gradient(90deg,#8ff3ff,#ffd36b); border-radius:3px; }
+  #progress .ticks { position:absolute; left:0; right:0; top:-4px; height:14px; }
+  #progress .ticks i { position:absolute; top:0; width:2px; height:6px; background:rgba(255,255,255,.5); transform:translateX(-1px); }
+  #progress .ticks i.past { background:#ffd36b; }
+  #progress .labels { display:flex; justify-content:space-between; font-size:11px; letter-spacing:1px; color:#cfe3ff; margin-top:6px; opacity:.85; }
+
+  /* ---------- caption ---------- */
+  #caption { position:absolute; left:50%; bottom:66px; transform:translateX(-50%) translateY(20px); width:min(760px, 86vw);
+    background:rgba(12,18,34,.78); border:1px solid rgba(255,211,107,.35); border-radius:14px; padding:14px 20px 14px; backdrop-filter:blur(6px);
+    opacity:0; transition:opacity .45s ease, transform .45s ease; z-index:9; display:grid; grid-template-columns:84px 1fr; gap:14px; align-items:center; }
+  #caption.show { opacity:1; transform:translateX(-50%) translateY(0); }
+  #caption .pic { width:84px; height:84px; border-radius:10px; background:rgba(255,255,255,.06); display:flex; align-items:center; justify-content:center; overflow:hidden; border:1px solid rgba(255,255,255,.15); }
+  #caption .pic canvas { width:100%; height:100%; }
+  #caption h2 { margin:0; font-size:24px; letter-spacing:2px; color:#ffd36b; font-family:Impact,"Arial Black",sans-serif; }
+  #caption h2 small { font-family:"Segoe UI",sans-serif; font-size:13px; letter-spacing:1px; color:#cfe3ff; margin-left:10px; font-style:italic; font-weight:400; }
+  #caption .rows { display:flex; flex-wrap:wrap; gap:6px 18px; margin-top:6px; font-size:14px; line-height:1.35; }
+  #caption .rows span b { color:#8ff3ff; font-weight:600; margin-right:4px; font-size:11px; letter-spacing:1.5px; }
+  #caption .rows span.d b { color:#ff8b80; }
+  #caption .glyphs { grid-column:1 / -1; font-size:13px; letter-spacing:5px; color:#8ff3ff; opacity:.75; margin-top:2px; }
+  #caption.alien { border-color:rgba(143,243,255,.45); }
+  #caption.alien h2 { color:#8ff3ff; }
+
+  /* ---------- hints ---------- */
+  #hint { position:absolute; left:50%; bottom:150px; transform:translateX(-50%); background:rgba(10,14,28,.55); padding:7px 14px; border-radius:20px;
+    font-size:13px; letter-spacing:.5px; color:#fff; opacity:0; transition:opacity .3s; backdrop-filter:blur(4px); z-index:9; }
+  #hint.show { opacity:1; }
+  #hint b { background:#ffd36b; color:#1b2430; border-radius:4px; padding:1px 7px; font-weight:700; }
+  #crosshair { position:absolute; left:50%; top:50%; width:6px; height:6px; margin:-3px 0 0 -3px; border-radius:50%; background:rgba(255,255,255,.8);
+    box-shadow:0 0 0 2px rgba(0,0,0,.35); display:none; z-index:9; }
+  #crosshair.show { display:block; }
+  #walkhelp { position:absolute; left:16px; bottom:20px; font-size:12px; color:#e8eef8; background:rgba(10,14,28,.6); padding:8px 12px; border-radius:8px;
+    line-height:1.6; display:none; backdrop-filter:blur(4px); z-index:9; }
+  #walkhelp.show { display:block; }
+  #walkhelp b { background:#ffd36b; color:#1b2430; border-radius:4px; padding:0 6px; font-weight:700; }
+  #toast { position:absolute; left:50%; top:22%; transform:translateX(-50%); background:rgba(255,211,107,.95); color:#1b2430; font-weight:600; font-size:15px;
+    padding:10px 18px; border-radius:24px; opacity:0; transition:opacity .35s, transform .35s; z-index:15; pointer-events:none; }
+  #toast.show { opacity:1; transform:translateX(-50%) translateY(-8px); }
+  #fade { position:absolute; inset:0; background:#000; opacity:0; transition:opacity .5s; pointer-events:none; z-index:12; }
+  #modebadge { position:absolute; top:62px; right:16px; font-size:11px; letter-spacing:2px; color:#cfe3ff; background:rgba(10,14,28,.5); padding:5px 10px; border-radius:6px; z-index:10; }
+  #modebadge b { color:#ffd36b; }
+  #err { position:absolute; inset:auto 16px 16px 16px; background:rgba(120,20,20,.9); padding:10px; font-size:13px; display:none; z-index:50; }
+</style>
+<script type="importmap">
+{
+  "imports": {
+    "three": "./_remote/cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+<div id="app"></div>
+<div id="ui">
+  <div id="loading">
+    <h1>COSMIC <span>ZOO</span></h1>
+    <div class="sub">Intergalactic Wildlife Park</div>
+    <div class="tag" id="loadmsg">Waking the creatures…</div>
+    <div id="bar"><i></i></div>
+    <div class="glyphs" id="loadglyphs">✦ ✧ ✦ ✧ ✦</div>
+  </div>
+
+  <div id="hud" style="display:none">
+    <div id="brand">COSMIC ZOO<small>EST. 3024 · SOL 3 · TERRA</small></div>
+    <div id="buttons">
+      <div class="btn clickable" id="btnWalk"><b>C</b> Walk yourself</div>
+      <div class="btn clickable" id="btnTour"><b>T</b> Restart tour</div>
+      <div class="btn clickable" id="btnSound"><b>M</b> Sound on</div>
+    </div>
+  </div>
+  <div id="modebadge"></div>
+
+  <div id="progress" style="display:none">
+    <div class="track"><div class="fill"></div><div class="ticks"></div></div>
+    <div class="labels"><span>ENTRANCE</span><span>60 SECOND GUIDED TOUR</span><span>BACK TO GATE</span></div>
+  </div>
+
+  <div id="caption">
+    <div class="pic"><canvas width="160" height="160"></canvas></div>
+    <div>
+      <h2 id="capTitle">—<small id="capLatin"></small></h2>
+      <div class="rows">
+        <span id="capFrom"><b>FROM</b> </span>
+        <span id="capDiet"><b>DIET</b> </span>
+        <span id="capDanger" class="d"><b>WHY DANGEROUS</b> </span>
+      </div>
+    </div>
+    <div class="glyphs" id="capGlyphs"></div>
+  </div>
+
+  <div id="hint"></div>
+  <div id="crosshair"></div>
+  <div id="walkhelp"><b>W A S D</b> move &nbsp; <b>MOUSE</b> look &nbsp; <b>E</b> feed &nbsp; <b>C</b> back to tour</div>
+  <div id="toast"></div>
+  <div id="fade"></div>
+  <div id="err"></div>
+</div>
+<script type="module">
+  window.addEventListener('error', e => {
+    const el = document.getElementById('err');
+    if (el) { el.style.display = 'block'; el.textContent = 'Error: ' + (e.message || e) + (e.filename ? ' @ ' + e.filename.split('/').pop() + ':' + e.lineno : ''); }
+  });
+</script>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

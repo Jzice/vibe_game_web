@@ -1,0 +1,265 @@
+{
+  "url": "https://aiarcade.games/play/becario-del-universo",
+  "final_url": "https://aiarcade.games/play/becario-del-universo",
+  "slug": "becario-del-universo",
+  "title": "Becario del Universo Game – Play Online Free, Guide & Prompt",
+  "description": "The Boss has gone for coffee for 13.8 billion years. You're the unpaid intern running the universe: rapid-fire micro-tasks on phone or desktop.",
+  "captured_at": "2026-12-10T04:55:35.378186+00:00",
+  "assets": {
+    "https://aiarcade.games/_next/static/css/65c1e3535c707a09.css": {
+      "path": "site/_next/static/css/65c1e3535c707a09.css",
+      "content_type": "text/css",
+      "size": 55487,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/webpack-b8e1e74fcc0052ca.js": {
+      "path": "site/_next/static/chunks/webpack-b8e1e74fcc0052ca.js",
+      "content_type": "text/javascript",
+      "size": 3409,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/1255-b84741b894bb9354.js": {
+      "path": "site/_next/static/chunks/1255-b84741b894bb9354.js",
+      "content_type": "text/javascript",
+      "size": 174134,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/main-app-9b9797db8d5ecc90.js": {
+      "path": "site/_next/static/chunks/main-app-9b9797db8d5ecc90.js",
+      "content_type": "text/javascript",
+      "size": 560,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/2619-3c9e02e22d10480a.js": {
+      "path": "site/_next/static/chunks/2619-3c9e02e22d10480a.js",
+      "content_type": "text/javascript",
+      "size": 8538,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/app/layout-bf2711b1ddab8f7f.js": {
+      "path": "site/_next/static/chunks/app/layout-bf2711b1ddab8f7f.js",
+      "content_type": "text/javascript",
+      "size": 13656,
+      "status": 200
+    },
+    "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2193909574232300": {
+      "path": "_remote/pagead2.googlesyndication.com/pagead/js/adsbygoogle.js__q_client_ca-pub-2193909574232300",
+      "content_type": "text/javascript; charset=UTF-8",
+      "size": 168930,
+      "status": 200
+    },
+    "https://www.googletagmanager.com/gtm.js?id=GTM-THK9CVJC": {
+      "path": "_remote/www.googletagmanager.com/gtm.js__q_id_GTM-THK9CVJC",
+      "content_type": "application/javascript; charset=UTF-8",
+      "size": 556077,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/app/play/%5Bslug%5D/page-038c43f495330339.js": {
+      "path": "site/_next/static/chunks/app/play/[slug]/page-038c43f495330339.js",
+      "content_type": "text/javascript",
+      "size": 139,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/4bd1b696-f785427dddbba9fb.js": {
+      "path": "site/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "content_type": "text/javascript",
+      "size": 173020,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/9344-9b894580c7d480f1.js": {
+      "path": "site/_next/static/chunks/9344-9b894580c7d480f1.js",
+      "content_type": "text/javascript",
+      "size": 44814,
+      "status": 200
+    },
+    "https://aiarcade.games/_next/static/chunks/8889-1095d28bd9ed6690.js": {
+      "path": "site/_next/static/chunks/8889-1095d28bd9ed6690.js",
+      "content_type": "text/javascript",
+      "size": 6502,
+      "status": 200
+    },
+    "https://aiarcade.games/play/becario-del-universo": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 151062,
+      "status": 200
+    },
+    "https://analytics.privakit.ai/js/pa-53gta_hVParBmgSIWYu5K.js": {
+      "path": "_remote/analytics.privakit.ai/js/pa-53gta_hVParBmgSIWYu5K.js",
+      "content_type": "application/javascript",
+      "size": 6200,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/sternenjaeger.jpg": {
+      "path": "site/thumbs/sternenjaeger.jpg",
+      "content_type": "image/jpeg",
+      "size": 30141,
+      "status": 200
+    },
+    "https://aiarcade.games/submit?_rsc=uFNhG3N9Pp0ymIIN": {
+      "path": "site/submit__q__rsc_uFNhG3N9Pp0ymIIN",
+      "content_type": "text/x-component",
+      "size": 132,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/wukong-tiger-vanguard.jpg": {
+      "path": "site/thumbs/wukong-tiger-vanguard.jpg",
+      "content_type": "image/jpeg",
+      "size": 13999,
+      "status": 200
+    },
+    "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612040101/show_ads_impl_fy2021.js": {
+      "path": "_remote/pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612040101/show_ads_impl_fy2021.js",
+      "content_type": "text/javascript; charset=UTF-8",
+      "size": 535944,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/pelican-on-a-bike.jpg": {
+      "path": "site/thumbs/pelican-on-a-bike.jpg",
+      "content_type": "image/jpeg",
+      "size": 46316,
+      "status": 200
+    },
+    "https://googleads.g.doubleclick.net/pagead/html/r20261209/r20190131/zrt_lookup_fy2021.html": {
+      "path": "_remote/googleads.g.doubleclick.net/pagead/html/r20261209/r20190131/zrt_lookup_fy2021.html",
+      "content_type": "text/html; charset=UTF-8",
+      "size": 9395,
+      "status": 200
+    },
+    "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-2193909574232300&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1796878527&plat=3%3A16%2C4%3A16%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Faiarcade.games%2Fplay%2Fbecario-del-universo&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTAuMCIsIng4NiIsIiIsIjE1MS4wLjc5MjIuMzQiLG51bGwsMCxudWxsLCI2NCIsW1siTm90PUE_QnJhbmQiLCI5OS4wLjAuMCJdLFsiSGVhZGxlc3NDaHJvbWUiLCIxNTEuMC43OTIyLjM0Il0sWyJDaHJvbWl1bSIsIjE1MS4wLjc5MjIuMzQiXV0sMF0.&dt=1796878527434&bpp=4&bdt=844&idt=478&shv=r20261209&mjsv=m202612040101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=3273436712180&frm=20&pv=2&u_tz=480&u_his=2&u_h=720&u_w=1280&u_ah=720&u_aw=1280&u_cd=24&u_sd=1&dmc=32&adx=-12245933&ady=-12245933&biw=1280&bih=720&scr_x=0&scr_y=0&eid=95411883%2C95412251%2C95413103%2C122881368&oid=2&pvsid=7747764338065072&tmod=892996904&uas=0&nvt=1&fsapi=1&fc=1920&brdim=0%2C0%2C0%2C0%2C1280%2C0%2C1280%2C720%2C1280%2C720&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&pgls=CAk.&ifi=1&uci=a!1&fsb=1&dtd=496": {
+      "path": "_remote/googleads.g.doubleclick.net/pagead/ads__q_client_ca-pub-2193909574232300_output_html_adk_1812271804_adf_3025194257_abgtt_6_lmt_1796878527_plat_3_3A16_2C4_3A16_2C9_3A32_2C16_3A8388608_2C17_3A32_2C24_3A32",
+      "content_type": "text/html; charset=UTF-8",
+      "size": 603,
+      "status": 200
+    },
+    "https://aiarcade.games/?_rsc=uFNhG3N9Pp0ymIIN": {
+      "path": "site/__q__rsc_uFNhG3N9Pp0ymIIN",
+      "content_type": "text/x-component",
+      "size": 6875,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/transport-ship-3d.jpg": {
+      "path": "site/thumbs/transport-ship-3d.jpg",
+      "content_type": "image/jpeg",
+      "size": 13320,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/pocket-soccer-3d.jpg": {
+      "path": "site/thumbs/pocket-soccer-3d.jpg",
+      "content_type": "image/jpeg",
+      "size": 54452,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/mothlight.jpg": {
+      "path": "site/thumbs/mothlight.jpg",
+      "content_type": "image/jpeg",
+      "size": 71565,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/feiche-3d.jpg": {
+      "path": "site/thumbs/feiche-3d.jpg",
+      "content_type": "image/jpeg",
+      "size": 81352,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/ge-mig-sill.jpg": {
+      "path": "site/thumbs/ge-mig-sill.jpg",
+      "content_type": "image/jpeg",
+      "size": 143847,
+      "status": 200
+    },
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092": {
+      "path": "_remote/static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "content_type": "text/javascript;charset=UTF-8",
+      "size": 31853,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/duskline-vxn7rh.jpg": {
+      "path": "site/thumbs/duskline-vxn7rh.jpg",
+      "content_type": "image/jpeg",
+      "size": 189856,
+      "status": 200
+    },
+    "https://aiarcade.games/thumbs/saltline-fable-5-2-fps.jpg": {
+      "path": "site/thumbs/saltline-fable-5-2-fps.jpg",
+      "content_type": "image/jpeg",
+      "size": 234202,
+      "status": 200
+    },
+    "https://aiarcade.games/api/like/becario-del-universo": {
+      "path": "site/api/like/becario-del-universo",
+      "content_type": "application/json",
+      "size": 25,
+      "status": 200
+    },
+    "https://aiarcade.games/play/becario-del-universo/stats?_rsc=uFNhG3N9Pp0ymIIN": {
+      "path": "stats__q__rsc_uFNhG3N9Pp0ymIIN",
+      "content_type": "text/x-component",
+      "size": 3442,
+      "status": 200
+    },
+    "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261209&st=env&sjk=7747764338065072": {
+      "path": "_remote/ep1.adtrafficquality.google/getconfig/sodar__q_sv_200_tid_gda_tv_r20261209_st_env_sjk_7747764338065072",
+      "content_type": "application/json; charset=UTF-8",
+      "size": 18770,
+      "status": 200
+    },
+    "https://aiarcade.games/cdn-cgi/rum?": {
+      "path": "site/cdn-cgi/rum",
+      "content_type": "text/plain",
+      "size": 0,
+      "status": 204
+    },
+    "https://ep2.adtrafficquality.google/sodar/sodar2.js": {
+      "path": "_remote/ep2.adtrafficquality.google/sodar/sodar2.js",
+      "content_type": "text/javascript",
+      "size": 22418,
+      "status": 200
+    },
+    "https://aiarcade.games/make?_rsc=uFNhG3N9Pp0ymIIN": {
+      "path": "site/make__q__rsc_uFNhG3N9Pp0ymIIN",
+      "content_type": "text/x-component",
+      "size": 5745,
+      "status": 200
+    },
+    "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html": {
+      "path": "_remote/ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+      "content_type": "text/html",
+      "size": 15280,
+      "status": 200
+    },
+    "https://pagead2.googlesyndication.com/bg/sN_1sgh4cM0AeAIPmX4hm9W2Az5UXR-OelvmUNfaKwE.js": {
+      "path": "_remote/pagead2.googlesyndication.com/bg/sN_1sgh4cM0AeAIPmX4hm9W2Az5UXR-OelvmUNfaKwE.js",
+      "content_type": "text/javascript",
+      "size": 65259,
+      "status": 200
+    },
+    "https://ep2.adtrafficquality.google/generate_204?h2Ybzw": {
+      "path": "_remote/ep2.adtrafficquality.google/generate_204__q_h2Ybzw",
+      "content_type": "",
+      "size": 0,
+      "status": 204
+    },
+    "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261209&jk=7747764338065072&bg=!GBulG3nNAAakQ1O-hEM7AEcBdsCQkyhlbUdZBCRFUT63h4Xweso55NMesV_G9pO6P5t0RbdAzNMo-B56rIfwMrX3WSo-cFIwWeQ6He-ob-wqeQEuOKpIBQIAAABUUgAAAANoAQd-ADfTLkoagkIzSJ51tuM_ZsEMEgnGW1eC1Inz4MhieFs6a2q4FVnLcqgBFFWR5tlFdL2kNeGYVN6SCgAUt4dFLZxNaL1s5TFixzqBVjJskj2ZApBckpz2Rk6eqJfM-iqGWSrshkMs7T4IparsSPVoWuRuP4ak8ViCNgbiTrphzhsIH1S3H0HzM8Ho4q6klgS9N16lDoDl2HAV-V9qxcDePO__9IjquYxG7FWnHBABR47q7WWLdYl2yMJg-xjyoPpvAju1lXVQcYRFUOzww5HlrOfn2qMOPagSNiwMEUWbML8cXlJwSAK7KGTteu5cqROY9G551zNsvXMUfJZpSeGhOnBHLJu43P0MqI1ldA0B2ALKuqIfYZgztpvHLfLFW2JLCsi0M2HQVKjeAFKwdAYHoMaqBs47yLQmUk_CGYKOD4cshg1aD6m6Vamq_Mw4nFH210RtM4M_-mKnKL7sJodeP5gDpU5hrg4uhnd7wWxDT9-Q9mc2tKyZvI4wiVBeA0idj4ujXJ2Y0l-SUQpQaMO51OQRP3zKUDQLXO9O7Hfr_gKyAAR-51N0nfP49KSaEuzyQSjN0M2lEwnkHtV28SvTI4Ocy-gQ4QdnBGjnVpWwNU6Vq1nYo2KNRW-4KiVs1mQIEFH_zg5Bw_jvPnG8XquCNSIVCq0LX7AK6qNwTletmKbuuVHnRgV6eHTLaPiTZx5DLoVYkhfMMmspTcjz4v5R6mmchpzvgVWZ79zYYhfPjJfllQbDsZPUvATWGK_TgMyfD8c3ItTZ6DyeR775dNTxQMcdJNeOs1dfeT8wss8iO2HZge6HnruZ1q48IHALCvsHMkCgbOQJngnz_VaGupQvuZ8wKpi3VhzR7iEQ4CTWIB8XXbbZAXFxWTKYv2j50qy6UKu03HpUY6t8nN4xBZiVPgdTtWXq4gu1Jdah1JU12BfyfQHFRGitlXyWSzRheUD-3TxNTqNyaX6NS68MeNs_3WQdzQ": {
+      "path": "_remote/ep1.adtrafficquality.google/pagead/sodar__q_id_sodar2_v_257_t_2_li_gda_r20261209_jk_7747764338065072_bg_GBulG3nNAAakQ1O-hEM7AEcBdsCQkyhlbUdZBCRFUT63h4Xweso55NMesV_G9pO6P5t0RbdAzNMo-B56rIfwMrX3WSo-cFIwWeQ6",
+      "content_type": "image/",
+      "size": 0,
+      "status": 204
+    }
+  },
+  "failures": [
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-BN7PK2LRMR&gtm=45He6c81v9286800428za208zd9286800428xf1&_p=1796878527014&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1250138287.1796878527&frm=0&ngs=1&pscdl=noapi&rcb=7&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~119404697~120385423~121049589~124664543~124706729~124706737~124896445&sid=1796878527&sct=1&seg=0&dl=https%3A%2F%2Faiarcade.games%2Fplay%2Fbecario-del-universo&dt=Becario%20del%20Universo%20Game%20%E2%80%93%20Play%20Online%20Free%2C%20Guide%20%26%20Prompt&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=1758",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-BN7PK2LRMR&gtm=45He6c81v9286800428za208zd9286800428xf1&_p=1796878527014&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1250138287.1796878527&frm=0&ngs=1&pscdl=noapi&rcb=7&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~119404697~120385423~121049589~124664543~124706729~124706737~124896445&sid=1796878527&sct=1&seg=0&dl=https%3A%2F%2Faiarcade.games%2Fplay%2Fbecario-del-universo&dt=Becario%20del%20Universo%20Game%20%E2%80%93%20Play%20Online%20Free%2C%20Guide%20%26%20Prompt&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=1758",
+      "error": "Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier\nResponse body is not available for a response that was navigated away from. Read response.body"
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api2/aframe",
+      "error": "net::ERR_CONNECTION_RESET"
+    }
+  ],
+  "attempt": 1
+}

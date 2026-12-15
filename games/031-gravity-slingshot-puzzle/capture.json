@@ -1,0 +1,18 @@
+{
+  "url": "https://miaai-lab.github.io/Gemini-4-Neon-100-HTML-Files/031-gravity-slingshot-puzzle.html",
+  "final_url": "https://miaai-lab.github.io/Gemini-4-Neon-100-HTML-Files/031-gravity-slingshot-puzzle.html",
+  "slug": "031-gravity-slingshot-puzzle",
+  "title": "VOYAGER SLINGSHOT // Deep Space Relay",
+  "description": "",
+  "captured_at": "2026-12-10T05:42:03.715421+00:00",
+  "assets": {
+    "https://miaai-lab.github.io/Gemini-4-Neon-100-HTML-Files/031-gravity-slingshot-puzzle.html": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 86869,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

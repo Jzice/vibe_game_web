@@ -1,0 +1,63 @@
+{
+  "url": "https://modelbehavioryt.github.io/fable-vs-opus-block-game/fable/",
+  "final_url": "https://modelbehavioryt.github.io/fable-vs-opus-block-game/fable/",
+  "slug": "fable-2",
+  "title": "Loamlands",
+  "description": "",
+  "captured_at": "2026-12-10T05:35:14.088570+00:00",
+  "assets": {
+    "https://modelbehavioryt.github.io/fable-vs-opus-block-game/fable/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 17227,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/fable-vs-opus-block-game/fable/js/defs.js": {
+      "path": "js/defs.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 45579,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/fable-vs-opus-block-game/fable/js/world.js": {
+      "path": "js/world.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 32528,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/fable-vs-opus-block-game/touch.js": {
+      "path": "site/fable-vs-opus-block-game/touch.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 16706,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/fable-vs-opus-block-game/fable/js/ui.js": {
+      "path": "js/ui.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 19989,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/fable-vs-opus-block-game/fable/js/main.js": {
+      "path": "js/main.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 76258,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/fable-vs-opus-block-game/fable/js/entities.js": {
+      "path": "js/entities.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 43215,
+      "status": 200
+    }
+  },
+  "failures": [
+    {
+      "url": "https://cdn.jsdelivr.net/npm/@fontsource/vt323@5.0.8/index.css",
+      "error": "net::ERR_CONNECTION_RESET"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js",
+      "error": "net::ERR_CONNECTION_RESET"
+    }
+  ],
+  "attempt": 1
+}

@@ -1,0 +1,78 @@
+{
+  "url": "https://tetriss22.github.io/unwritten/",
+  "final_url": "https://tetriss22.github.io/unwritten/",
+  "slug": "unwritten",
+  "title": "UNWRITTEN — an ASCII action game, one small world of five lands",
+  "description": "Something is deleting the world one word at a time. Collect the letters, write it back. A browser game drawn entirely in text.",
+  "captured_at": "2026-12-10T05:46:45.866223+00:00",
+  "assets": {
+    "https://tetriss22.github.io/unwritten/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 28162,
+      "status": 200
+    },
+    "https://tetriss22.github.io/unwritten/fonts/jetbrains-mono-latin-500-normal.woff2": {
+      "path": "fonts/jetbrains-mono-latin-500-normal.woff2",
+      "content_type": "font/woff2",
+      "size": 21832,
+      "status": 200
+    },
+    "https://tetriss22.github.io/unwritten/fonts/jetbrains-mono-latin-800-normal.woff2": {
+      "path": "fonts/jetbrains-mono-latin-800-normal.woff2",
+      "content_type": "font/woff2",
+      "size": 21236,
+      "status": 200
+    },
+    "https://tetriss22.github.io/unwritten/js/game.js": {
+      "path": "js/game.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 174035,
+      "status": 200
+    },
+    "https://tetriss22.github.io/unwritten/js/models.js": {
+      "path": "js/models.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 50555,
+      "status": 200
+    },
+    "https://tetriss22.github.io/unwritten/js/wreck.js": {
+      "path": "js/wreck.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 16454,
+      "status": 200
+    },
+    "https://tetriss22.github.io/unwritten/js/render.js": {
+      "path": "js/render.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 27377,
+      "status": 200
+    },
+    "https://tetriss22.github.io/unwritten/js/terrain.js": {
+      "path": "js/terrain.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 43832,
+      "status": 200
+    },
+    "https://tetriss22.github.io/unwritten/js/audio.js": {
+      "path": "js/audio.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 12687,
+      "status": 200
+    },
+    "https://tetriss22.github.io/unwritten/js/glyph.js": {
+      "path": "js/glyph.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6138,
+      "status": 200
+    },
+    "https://tetriss22.github.io/unwritten/lib/three.module.min.js": {
+      "path": "lib/three.module.min.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 691648,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

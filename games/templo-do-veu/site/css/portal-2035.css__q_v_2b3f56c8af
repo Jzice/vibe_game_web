@@ -1,0 +1,401 @@
+/* portal-2035.css — Camada compartilhada de cromo, estados e navegação do portal ViktorKav 2035.
+   Carregada logo após /ds/css/estilos.css em todas as superfícies públicas do portal.
+   Zero serifa · R2 (14/10/8 px) · Fio zenital ciano · Molas M3 Expressive · Transições explícitas. */
+
+:root {
+  --cabecalho-alt: 64px;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--cabecalho-alt) + 20px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+body {
+  overflow-x: clip;
+  overflow-y: visible;
+  min-height: 100dvh;
+}
+
+[hidden]:not([hidden="until-found"]) {
+  display: none !important;
+}
+
+/* ── Utilitários de modo (funcionam sem JS) ───────────────────────── */
+[data-modo="claro"] .repouso--escuro,
+[data-modo="claro"] .so-escuro {
+  display: none !important;
+}
+
+:root:not([data-modo="claro"]) .repouso--claro,
+:root:not([data-modo="claro"]) .so-claro {
+  display: none !important;
+}
+
+/* ── Ícones inline / sprite ───────────────────────────────────────── */
+.ico {
+  width: 1em;
+  height: 1em;
+  flex: none;
+}
+
+/* ── Link pular para conteúdo ─────────────────────────────────────── */
+.pular,
+.sitio__pular {
+  position: fixed;
+  left: 16px;
+  top: 12px;
+  z-index: 100;
+  padding: 10px 16px;
+  border-radius: var(--raio-chip);
+  background: var(--acao-bg);
+  color: var(--acao-fg);
+  font-family: var(--voz-principal);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transform: translateY(-200%);
+  transition: transform var(--dur-espacial-rapida) var(--mola-espacial-rapida);
+}
+
+.pular:focus,
+.sitio__pular:focus {
+  transform: translateY(0);
+}
+
+/* ── Estados fechados (Passou · Ressalva · Falhou · Ao vivo) ──────── */
+.selo--ressalva {
+  color: var(--estado-ressalva);
+  background: color-mix(in srgb, var(--estado-ressalva) 12%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--estado-ressalva) 30%, transparent);
+}
+
+.selo--falhou {
+  color: var(--estado-falhou);
+  background: color-mix(in srgb, var(--estado-falhou) 12%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--estado-falhou) 30%, transparent);
+}
+
+.ponto-estado {
+  width: 7px;
+  height: 7px;
+  border-radius: var(--raio-capsula);
+  background: currentColor;
+  flex-shrink: 0;
+}
+
+/* ── Cromo de navegação unificado ─────────────────────────────────── */
+.cromo.cabecalho {
+  transition:
+    background-color var(--dur-efeito-lento) var(--mola-efeito-lento),
+    border-color var(--dur-efeito-lento) var(--mola-efeito-lento),
+    backdrop-filter var(--dur-efeito-lento) var(--mola-efeito-lento),
+    -webkit-backdrop-filter var(--dur-efeito-lento) var(--mola-efeito-lento);
+}
+
+.cromo.cabecalho[data-rolado="nao"] {
+  background: transparent;
+  border-bottom-color: transparent;
+  backdrop-filter: blur(0px) saturate(100%);
+  -webkit-backdrop-filter: blur(0px) saturate(100%);
+}
+
+a.cromo__marca,
+a.cromo__marca:hover {
+  color: var(--tinta-cheia);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.cromo__marca-texto {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.cromo__marca-texto small {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--tinta-secundaria);
+}
+
+.cromo__ponto {
+  color: var(--tinta-legenda);
+}
+
+.cromo__elo {
+  position: relative;
+  white-space: nowrap;
+}
+
+.cromo__elo[aria-current="page"],
+.cromo__elo[aria-current="true"] {
+  color: var(--sinal-texto);
+  background: color-mix(in srgb, var(--superficie-alta) 82%, transparent);
+  box-shadow: inset 0 1px 0 var(--zenital-ativo);
+}
+
+.cromo__fim {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.segmentado button[data-acao-modo] {
+  min-width: 34px;
+  padding: 6px 9px;
+  justify-content: center;
+}
+
+.segmentado button[data-acao-modo] svg {
+  display: block;
+  width: 15px;
+  height: 15px;
+  flex: none;
+}
+
+/* ── Digitação do herói e cursor prismático ativo ─────────────────── */
+.vk-digitando .cursor-prismatico {
+  animation: none !important;
+  opacity: 1 !important;
+}
+
+/* ── Scroll Reveal M3 Expressive (desenrolar conforme o scroll) ───── */
+[data-revelar="aguardando"] {
+  opacity: 0;
+  transform: translate3d(0, 24px, 0);
+  will-change: transform, opacity;
+}
+
+[data-revelar="aguardando"][data-revelar-escala="sim"] {
+  transform: translate3d(0, 22px, 0) scale(0.98);
+}
+
+[data-revelar="visivel"] {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+  transition:
+    transform var(--dur-espacial-padrao, 500ms) var(--mola-espacial-padrao, cubic-bezier(0.38, 1.21, 0.22, 1)) var(--revelar-atraso, 0ms),
+    opacity var(--dur-efeito-padrao, 320ms) var(--mola-efeito-padrao, cubic-bezier(0.2, 0, 0, 1)) var(--revelar-atraso, 0ms);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-revelar="aguardando"],
+  [data-revelar="visivel"] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* Menu compacto (mobile / tablet) */
+.cromo__compacto {
+  display: none;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--raio-chip);
+  background: var(--superficie-alta);
+  box-shadow: inset 0 1px 0 var(--zenital), 0 0 0 1px var(--traco-forte);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition:
+    transform var(--dur-espacial-rapida) var(--mola-espacial-rapida),
+    background-color var(--dur-efeito-rapido) var(--mola-efeito-rapido),
+    box-shadow var(--dur-efeito-padrao) var(--mola-efeito-padrao);
+}
+
+.cromo__compacto:hover {
+  box-shadow: inset 0 1px 0 var(--zenital-ativo), 0 0 0 1px var(--traco-forte);
+}
+
+.cromo__compacto:active {
+  transform: scale(0.96);
+}
+
+.cromo__compacto-icone,
+.cromo__compacto-icone::before,
+.cromo__compacto-icone::after {
+  content: "";
+  display: block;
+  width: 18px;
+  height: 2px;
+  border-radius: var(--raio-capsula);
+  background-color: var(--tinta-cheia);
+  transition:
+    transform var(--dur-espacial-rapida) var(--mola-espacial-rapida),
+    opacity var(--dur-efeito-rapido) var(--mola-efeito-rapido),
+    top var(--dur-espacial-rapida) var(--mola-espacial-rapida);
+}
+
+.cromo__compacto-icone { position: relative; }
+.cromo__compacto-icone::before,
+.cromo__compacto-icone::after { position: absolute; left: 0; }
+.cromo__compacto-icone::before { top: -6px; }
+.cromo__compacto-icone::after { top: 6px; }
+
+.cromo__compacto[aria-expanded="true"] .cromo__compacto-icone {
+  background-color: transparent;
+}
+.cromo__compacto[aria-expanded="true"] .cromo__compacto-icone::before {
+  top: 0;
+  transform: rotate(45deg);
+}
+.cromo__compacto[aria-expanded="true"] .cromo__compacto-icone::after {
+  top: 0;
+  transform: rotate(-45deg);
+}
+
+.cromo__menu {
+  display: contents;
+}
+
+@media (max-width: 1120px) {
+  .cromo__compacto {
+    display: inline-grid;
+    place-items: center;
+  }
+
+  .cromo__menu {
+    display: none;
+    position: absolute;
+    inset-inline: 0;
+    top: 100%;
+    padding: 18px var(--vao-respiro) 24px;
+    background: var(--superficie);
+    border-bottom: 1px solid var(--traco-forte);
+    box-shadow: var(--sombra-superficie);
+    z-index: 45;
+  }
+
+  .cromo__menu.is-open {
+    display: grid;
+    gap: 16px;
+  }
+
+  .cromo__menu .cromo__nav {
+    display: grid;
+    gap: 4px;
+  }
+
+  .cromo__menu .cromo__elo {
+    padding: 10px 12px;
+    font-size: 15px;
+  }
+
+  .cromo__menu .cromo__fim {
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding-top: 12px;
+    border-top: 1px solid var(--traco);
+  }
+}
+
+@media (max-width: 640px) {
+  .cromo__menu {
+    padding-inline: var(--vao-medio);
+  }
+}
+
+/* ── Rodapé unificado 2035 ────────────────────────────────────────── */
+.rodape-portal {
+  margin-top: var(--vao-secao);
+  border-top: 1px solid var(--traco);
+  background: var(--rebaixo);
+  padding-block: 44px 36px;
+}
+
+.rodape-portal__grade {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.rodape-portal__sobre {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+
+.rodape-portal__desc {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.56;
+  color: var(--tinta-secundaria);
+  max-width: 38ch;
+}
+
+.rodape-portal__col h3,
+.rodape-portal__titulo {
+  margin: 0 0 12px;
+  font-family: var(--voz-principal);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--tinta-cheia);
+}
+
+.rodape-portal__lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.rodape-portal__lista a {
+  font-size: 14px;
+  color: var(--tinta-secundaria);
+  text-decoration: none;
+  transition: color var(--dur-efeito-rapido) var(--mola-efeito-rapido);
+}
+
+.rodape-portal__lista a:hover {
+  color: var(--tinta-cheia);
+}
+
+.rodape-portal__pe {
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid var(--traco);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  font-size: 13px;
+  color: var(--tinta-legenda);
+}
+
+.rodape-portal__legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.rodape-portal__legal a {
+  color: var(--tinta-secundaria);
+  text-decoration: none;
+}
+
+.rodape-portal__legal a:hover {
+  color: var(--tinta-cheia);
+}
+
+@media (max-width: 900px) {
+  .rodape-portal__grade {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .rodape-portal__grade {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

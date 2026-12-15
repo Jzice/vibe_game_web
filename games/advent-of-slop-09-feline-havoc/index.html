@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>O Tannenbonk</title>
+    <meta
+      name="description"
+      content="You are a very long cat made of text. Knock the ornaments off an ASCII Christmas tree before the humans come home."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="O Tannenbonk" />
+    <meta
+      property="og:description"
+      content="You are a very long cat made of text. Knock the ornaments off an ASCII Christmas tree before the humans come home."
+    />
+    <meta property="og:url" content="./index.html" />
+    <meta property="og:image" content="./index.htmlpreview.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="./assets/index-COWJbkY5.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BtUowy71.css">
+  </head>
+  <body>
+    <!-- day: the day of December this was made for, 1 to 24. name: the title of that day. -->
+    <advent-badge day="9" name="Feline havoc"></advent-badge>
+    <main id="app">
+      <canvas
+        id="room"
+        role="img"
+        aria-label="A living room drawn in text characters: a Christmas tree full of ornaments and a cat that stretches up to reach them."
+      ></canvas>
+      <div id="bar">
+        <h1>O Tannenbonk</h1>
+        <button id="sound" type="button" aria-pressed="true">[sound on]</button>
+      </div>
+      <div id="card" hidden>
+        <pre id="note"></pre>
+        <button id="go" type="button"></button>
+      </div>
+    </main>
+  </body>
+</html>

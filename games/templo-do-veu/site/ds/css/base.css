@@ -1,0 +1,142 @@
+/* Base tipográfica, reset e acessibilidade · Sistema de Design ViktorKav.
+   Zero serifa: Plus Jakarta Sans (display e leitura) + JetBrains Mono (dados, código, telemetria). */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  font-family: var(--voz-principal);
+  font-size: var(--tam-corpo);
+  line-height: 1.56;
+  color: var(--tinta-cheia);
+  background-color: var(--fundo);
+  transition: background-color var(--t-entrada) var(--curva-entrada),
+              color var(--t-entrada) var(--curva-entrada);
+}
+
+/* ── Vozes tipográficas ───────────────────────────────────────────── */
+.manchete {
+  margin: 0;
+  font-family: var(--voz-principal);
+  font-size: var(--tam-manchete);
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: var(--tracking-manchete);
+  color: var(--tinta-cheia);
+}
+
+.titulo {
+  margin: 0;
+  font-family: var(--voz-principal);
+  font-size: var(--tam-titulo);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: var(--tracking-titulo);
+  color: var(--tinta-cheia);
+}
+
+.subtitulo {
+  margin: 0;
+  font-family: var(--voz-principal);
+  font-size: var(--tam-subtitulo);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: var(--tracking-subtitulo);
+  color: var(--tinta-cheia);
+}
+
+.deck {
+  margin: 0;
+  font-family: var(--voz-principal);
+  font-size: var(--tam-deck);
+  font-weight: 400;
+  line-height: 1.54;
+  color: var(--tinta-secundaria);
+  max-width: 64ch;
+}
+
+.corpo {
+  margin: 0;
+  font-family: var(--voz-principal);
+  font-size: var(--tam-corpo);
+  line-height: 1.58;
+  color: var(--tinta-secundaria);
+  max-width: 72ch;
+}
+
+/* JetBrains Mono: exclusiva para dados tabulares, código, comandos e telemetria */
+.mono,
+.dado,
+.codigo,
+code,
+pre {
+  font-family: var(--voz-sistema);
+  font-variant-numeric: tabular-nums;
+}
+
+.rotulo {
+  font-family: var(--voz-sistema);
+  font-size: var(--tam-rotulo);
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: var(--tracking-rotulo);
+  color: var(--tinta-legenda);
+}
+
+.rotulo--sinal {
+  color: var(--sinal-texto);
+}
+
+.numero-tabular {
+  font-family: var(--voz-sistema);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── Foco e acessibilidade ────────────────────────────────────────── */
+a {
+  color: var(--sinal-texto);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--energia-ciano);
+  outline-offset: 3px;
+}
+
+[data-modo="claro"] :where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline-color: var(--energia-ciano-escuro);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

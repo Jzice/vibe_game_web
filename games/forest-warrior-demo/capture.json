@@ -1,0 +1,24 @@
+{
+  "url": "https://chan-yuu.github.io/forest-warrior-3d-gemini-4-carbon-high/forest_warrior_demo/",
+  "final_url": "https://chan-yuu.github.io/forest-warrior-3d-gemini-4-carbon-high/forest_warrior_demo/",
+  "slug": "forest-warrior-demo",
+  "title": "林间血战 · 剑盾怒气战斗 Demo (Three.js 3D)",
+  "description": "",
+  "captured_at": "2026-12-10T05:37:52.905420+00:00",
+  "assets": {
+    "https://chan-yuu.github.io/forest-warrior-3d-gemini-4-carbon-high/forest_warrior_demo/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 123228,
+      "status": 200
+    },
+    "https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js": {
+      "path": "_remote/cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 1284652,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

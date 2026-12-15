@@ -1,0 +1,198 @@
+{
+  "url": "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/",
+  "final_url": "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/",
+  "slug": "chatgpt",
+  "title": "Sundown Syndicate • Port Azure",
+  "description": "",
+  "captured_at": "2026-12-10T06:05:00.844139+00:00",
+  "assets": {
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 1287,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/style.css": {
+      "path": "style.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 2331,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/main.js": {
+      "path": "main.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 834,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/game.css": {
+      "path": "game.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 15372,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/assets/condensed.woff2": {
+      "path": "assets/condensed.woff2",
+      "content_type": "font/woff2",
+      "size": 21440,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/assets/display.woff2": {
+      "path": "assets/display.woff2",
+      "content_type": "font/woff2",
+      "size": 22816,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/engine.js": {
+      "path": "engine.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 57490,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/streetart.js": {
+      "path": "streetart.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 10946,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/mesh.js": {
+      "path": "mesh.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 8717,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/city.js": {
+      "path": "city.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 27475,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/people.js": {
+      "path": "people.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 13272,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/sound.js": {
+      "path": "sound.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6669,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/interface.js": {
+      "path": "interface.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 20457,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/cars.js": {
+      "path": "cars.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 18242,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/map.js": {
+      "path": "map.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 9581,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/population.js": {
+      "path": "population.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 18638,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/art.js": {
+      "path": "art.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 257,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/architecture.js": {
+      "path": "architecture.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 15834,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/palms.js": {
+      "path": "palms.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6062,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/geography.js": {
+      "path": "geography.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 5793,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/landscape.js": {
+      "path": "landscape.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 7957,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/lib/three.module.min.js": {
+      "path": "lib/three.module.min.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 338908,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/reflections.js": {
+      "path": "reflections.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 2745,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/assets/cover.jpg": {
+      "path": "assets/cover.jpg",
+      "content_type": "image/jpeg",
+      "size": 723730,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/assets/shop-0.jpg": {
+      "path": "assets/shop-0.jpg",
+      "content_type": "image/jpeg",
+      "size": 236742,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/assets/shop-1.jpg": {
+      "path": "assets/shop-1.jpg",
+      "content_type": "image/jpeg",
+      "size": 234815,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/lib/three.core.min.js": {
+      "path": "lib/three.core.min.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 381124,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/assets/shop-2.jpg": {
+      "path": "assets/shop-2.jpg",
+      "content_type": "image/jpeg",
+      "size": 249617,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/assets/posters.jpg": {
+      "path": "assets/posters.jpg",
+      "content_type": "image/jpeg",
+      "size": 1063288,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/assets/shop-3.jpg": {
+      "path": "assets/shop-3.jpg",
+      "content_type": "image/jpeg",
+      "size": 266225,
+      "status": 200
+    },
+    "https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/assets/sans.woff2": {
+      "path": "assets/sans.woff2",
+      "content_type": "font/woff2",
+      "size": 14140,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 3
+}

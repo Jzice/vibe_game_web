@@ -1,0 +1,18 @@
+{
+  "url": "https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/074-egg-balance.html",
+  "final_url": "https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/074-egg-balance.html",
+  "slug": "074-egg-balance",
+  "title": "The Patient Egg",
+  "description": "",
+  "captured_at": "2026-12-10T05:27:57.598265+00:00",
+  "assets": {
+    "https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/074-egg-balance.html": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 2723,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1
+}

@@ -38,5 +38,9 @@
     }
   },
   "failures": [],
-  "attempt": 1
+  "attempt": 1,
+  "entry": "index.html",
+  "localized_at": "2026-12-13T22:26:33.837595",
+  "rewrite_count": 0,
+  "stub_count": 1
 }

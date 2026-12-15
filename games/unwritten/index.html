@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>UNWRITTEN — an ASCII action game, one small world of five lands</title>
+<meta name="description" content="Something is deleting the world one word at a time. Collect the letters, write it back. A browser game drawn entirely in text.">
+<meta property="og:title" content="UNWRITTEN">
+<meta property="og:description" content="An ASCII action game: one small open world of five lands. Plays in the browser.">
+<meta name="theme-color" content="#05060c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%2305060c%27/%3E%3Ctext x=%2716%27 y=%2724%27 font-family=%27monospace%27 font-weight=%27bold%27 font-size=%2724%27 text-anchor=%27middle%27 fill=%27%23fff1c9%27%3EU%3C/text%3E%3C/svg%3E">
+<style>
+@font-face { font-family: "JetBrains Mono"; src: url("fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2"); font-weight: 500; font-display: block; }
+@font-face { font-family: "JetBrains Mono"; src: url("fonts/jetbrains-mono-latin-800-normal.woff2") format("woff2"); font-weight: 800; font-display: block; }
+:root { --ink: #e9e6f5; --dim: #8a86a8; --gold: #fff1c9; --pink: #f3a0c8; --red: #ff3a5a; --bg: #05060c; }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; height: 100%; background: var(--bg); overflow: hidden; overscroll-behavior: none; }
+body { font-family: "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace; font-weight: 500; color: var(--ink); user-select: none; -webkit-user-select: none; touch-action: none; }
+#game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+.layer { position: fixed; inset: 0; pointer-events: none; }
+#hud { padding: max(14px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) 14px max(16px, env(safe-area-inset-left)); opacity: 0; transition: opacity .6s; }
+#hud.on { opacity: 1; }
+#panel { display: inline-block; min-width: 230px; padding: 2px 4px; text-shadow: 0 0 3px #000, 0 0 8px #000, 0 0 14px rgba(0,0,0,.9); }
+#panel b { font-weight: 800; color: var(--dim); font-size: 11px; letter-spacing: .14em; margin-right: 6px; }
+#chapter { font-size: 12px; font-weight: 800; letter-spacing: .1em; color: #fff; }
+#hearts { margin-top: 4px; font-size: 22px; line-height: 1; letter-spacing: .04em; color: #fff; white-space: nowrap; }
+#hearts .h { color: #ff4d6d; text-shadow: 0 0 6px rgba(255,50,90,.75), 0 0 2px #000; } #hearts .h.e { color: #3c3850; text-shadow: 0 0 2px #000; } #hearts .h.lost { animation: hlost .5s; }
+@keyframes hlost { 0% { transform: scale(1.6); color: #fff; } 100% { transform: scale(1); } } #hearts .h { display: inline-block; }
+.bar { display: inline-block; position: relative; width: 150px; height: 9px; margin-right: 6px; vertical-align: middle; border-radius: 5px; background: rgba(10,10,24,.55); box-shadow: 0 0 0 1px rgba(255,255,255,.28), 0 0 8px rgba(0,0,0,.8); overflow: hidden; }
+.bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 5px; transition: width .25s; }
+#ink .bar i { background: linear-gradient(90deg, #2f6cff, #8fd6ff); box-shadow: 0 0 8px #4a9aff; } #lv .bar i { background: linear-gradient(90deg, #d89a2a, #ffe9a8); box-shadow: 0 0 8px #ffc860; }
+#ink b, #lv b { display: inline-block; min-width: 42px; }
+
+#ink, #lv { margin-top: 5px; font-size: 12px; white-space: nowrap; }
+#ink { color: #7fc0ff; } #lv { color: var(--gold); }
+#ink small, #lv small { font-size: 10px; color: var(--dim); margin-left: 4px; }
+#slots { margin-top: 7px; display: flex; gap: 5px; font-size: 10px; font-weight: 800; letter-spacing: .08em; }
+#slots span { border: 1px solid rgba(200,196,224,.7); border-radius: 3px; padding: 2px 5px; color: #fff; background: rgba(8,8,20,.35); }
+#slots span.off { color: #55516f; border-color: #3a3860; }
+.ft.lvl { font-size: 30px; color: var(--gold); letter-spacing: .2em; }
+.ft.ink { color: #7fc0ff; font-size: 18px; }
+.ft.burn { color: #ffb050; font-size: 13px; }
+#hearts small { font-size: 11px; color: var(--dim); margin-left: 4px; }
+#word { margin-top: 5px; font-size: 16px; font-weight: 800; letter-spacing: .3em; color: var(--gold); white-space: nowrap; }
+#word i { font-style: normal; color: #4a4668; }
+.say { position: absolute; left: 0; top: 0; max-width: 220px; padding: 3px 8px; border-radius: 9px; background: rgba(255,248,230,.93); color: #1a1626; font-size: 11px; font-weight: 800; line-height: 1.25; text-align: center; white-space: normal; will-change: transform; display: none; box-shadow: 0 2px 8px rgba(0,0,0,.5); }
+.say::after { content: ''; position: absolute; left: 50%; bottom: -5px; margin-left: -5px; border: 5px solid transparent; border-bottom: 0; border-top-color: rgba(255,248,230,.93); }
+.say.yell { background: #ffe066; } .say.fear { background: #ffb0b8; }
+.lab { position: absolute; left: 0; top: 0; font-size: 11px; font-weight: 800; letter-spacing: .04em; color: #fff; text-align: center; text-shadow: 0 0 4px #000, 0 0 2px #000; white-space: nowrap; will-change: transform; display: none; }
+.lab i { display: block; width: 38px; height: 4px; margin: 2px auto 0; background: rgba(0,0,0,.7); border: 1px solid rgba(255,255,255,.55); }
+.lab b { display: block; height: 100%; background: #ff3a5a; }
+.lab.you i { display: none; }
+.ft { position: absolute; left: 0; top: 0; font-weight: 800; font-size: 17px; color: #fff; text-shadow: 0 0 5px #000, 0 0 2px #000; will-change: transform, opacity; white-space: nowrap; }
+.ft.crit { font-size: 23px; color: var(--gold); }
+.ft.hurt { color: var(--red); font-size: 20px; }
+.ft.miss { color: var(--dim); font-size: 13px; }
+.ft.gain { color: var(--gold); font-size: 22px; }
+#word.done { animation: pulse 1.2s ease-in-out 3; }
+@keyframes pulse { 50% { color: #fff; text-shadow: 0 0 26px #fff1c9; } }
+#lanterns { margin-top: 5px; font-size: 13px; letter-spacing: .2em; color: var(--gold); }
+#lanterns i { font-style: normal; color: #4a4668; }
+#lanterns small { font-size: 10px; letter-spacing: .2em; color: var(--dim); }
+#secrets { margin-top: 3px; font-size: 11px; color: var(--gold); } #secrets i { font-style: normal; color: var(--dim); }
+#map { opacity: 0; transition: opacity .25s; }
+.ml { position: absolute; left: 0; top: 0; font-size: clamp(10px, 1.3vw, 14px); letter-spacing: .16em; color: #fff; text-align: center; white-space: nowrap; text-shadow: 0 0 6px #000, 0 0 12px #000, 0 0 2px #000; will-change: transform; }
+.ml b { color: var(--pink); }
+.ml small { display: block; margin-top: 3px; font-size: .8em; color: var(--dim); }
+.ml.lit small { color: var(--gold); }
+.ml.site { font-size: clamp(9px, 1.05vw, 12px); color: #ffd9a0; opacity: .9; } .ml.site small { color: var(--dim); } .ml.site.lit { color: #ffe9a8; } .ml.site.lit small { color: var(--gold); }
+#you { position: absolute; left: 0; top: 0; font-size: 11px; font-weight: 800; letter-spacing: .14em; line-height: 1.1; text-align: center; color: var(--gold); text-shadow: 0 0 6px #000, 0 0 2px #000; animation: blink 1s steps(2) infinite; will-change: transform; }
+#tools { position: absolute; top: max(12px, env(safe-area-inset-top)); right: max(14px, env(safe-area-inset-right)); display: flex; gap: 6px; pointer-events: auto; flex-wrap: wrap; justify-content: flex-end; max-width: 60vw; }
+button, a.btn { font: inherit; text-decoration: none; display: inline-block; color: var(--ink); background: rgba(10,11,22,.72); border: 1px solid #3a3860; padding: 8px 12px; cursor: pointer; letter-spacing: .12em; font-size: 12px; }
+button:hover, button:focus-visible, a.btn:hover, a.btn:focus-visible { border-color: var(--gold); color: var(--gold); outline: none; }
+#boss { position: absolute; left: 50%; top: max(16px, env(safe-area-inset-top)); transform: translateX(-50%); width: min(520px, 62vw); text-align: center; display: none; }
+#boss b { display: block; font-size: 12px; letter-spacing: .4em; color: var(--red); margin-bottom: 6px; }
+#bossbar { height: 10px; border: 1px solid var(--red); padding: 1px; }
+#bossbar div { height: 100%; width: 100%; background: var(--red); transition: width .15s; box-shadow: 0 0 14px rgba(255,58,90,.7); }
+#msg { position: absolute; left: 50%; bottom: 17%; transform: translateX(-50%); width: min(820px, 90vw); text-align: center; font-size: clamp(13px, 1.9vw, 19px); line-height: 1.5; color: var(--ink); text-shadow: 0 0 10px #000, 0 0 3px #000; min-height: 1.5em; }
+#msg span { background: rgba(5,6,12,.62); padding: 3px 10px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+#hint { position: absolute; left: 50%; bottom: max(14px, env(safe-area-inset-bottom)); transform: translateX(-50%); font-size: 11px; letter-spacing: .16em; color: var(--dim); white-space: nowrap; }
+#arrow { position: absolute; left: 0; top: 0; font-size: 26px; font-weight: 800; color: var(--gold); text-shadow: 0 0 12px rgba(255,241,201,.8); display: none; will-change: transform; }
+#arrow small { position: absolute; left: 50%; top: 100%; transform: translateX(-50%); font-size: 10px; letter-spacing: .2em; white-space: nowrap; }
+.screen { position: fixed; inset: 0; display: none; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 24px; pointer-events: auto; }
+.screen.on { display: flex; }
+#title { background: radial-gradient(ellipse at center, rgba(5,6,12,.1) 0%, rgba(5,6,12,.72) 80%); }
+h1 { margin: 0; font-weight: 800; font-size: clamp(34px, 9.4vw, 118px); letter-spacing: .2em; padding-left: .2em; color: #fff; text-shadow: 0 0 30px rgba(142,162,255,.75), 0 0 80px rgba(243,160,200,.35); line-height: 1; }
+h1 s { color: var(--red); text-decoration-thickness: .06em; text-decoration-color: var(--red); }
+.tag { margin-top: 18px; font-size: clamp(11px, 1.6vw, 15px); letter-spacing: .3em; color: var(--pink); }
+.lead { margin-top: 26px; max-width: 620px; font-size: clamp(12px, 1.5vw, 15px); line-height: 1.7; color: #c8c4e0; }
+.go { margin-top: 26px; font-size: 15px; padding: 14px 30px; border-color: var(--gold); color: var(--gold); letter-spacing: .3em; animation: blink 1.6s steps(2) infinite; }
+@keyframes blink { 50% { opacity: .55; } }
+.keys { margin-top: 26px; font-size: 11px; letter-spacing: .14em; color: var(--dim); line-height: 2; }
+#card { background: rgba(5,6,12,.0); transition: opacity .5s; }
+#card .n { font-size: clamp(12px, 1.8vw, 16px); letter-spacing: .5em; color: var(--pink); }
+#card .t { margin-top: 12px; font-size: clamp(26px, 6vw, 68px); font-weight: 800; letter-spacing: .16em; color: #fff; text-shadow: 0 0 30px rgba(142,162,255,.7), 0 0 4px #000; }
+#card .s { margin-top: 12px; font-size: clamp(11px, 1.6vw, 15px); letter-spacing: .24em; color: var(--dim); text-shadow: 0 0 6px #000; }
+#end { background: rgba(5,6,12,.78); }
+#end .t { font-size: clamp(34px, 9vw, 110px); font-weight: 800; letter-spacing: .2em; color: var(--gold); text-shadow: 0 0 40px rgba(255,241,201,.6); }
+#end .row { margin-top: 26px; display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+#pause { background: rgba(5,6,12,.7); }
+#touch { display: none; pointer-events: none; }
+#touch #stick, #touch .tb { pointer-events: auto; }   /* only the controls catch touches, so the buttons up top still work */
+body.touch.playing #touch { display: block; }
+body.touch #hint { display: none; }
+body.touch #msg { bottom: 47%; }
+#stick { position: absolute; left: 0; top: 0; width: 55%; height: 100%; }
+#base { position: absolute; width: 120px; height: 120px; margin: -60px 0 0 -60px; border: 1px solid rgba(233,230,245,.35); border-radius: 50%; display: none; }
+#knob { position: absolute; left: 50%; top: 50%; width: 46px; height: 46px; margin: -23px 0 0 -23px; border-radius: 50%; background: rgba(233,230,245,.3); }
+.tb { position: absolute; width: 78px; height: 78px; border-radius: 50%; border: 1px solid rgba(255,241,201,.6); color: var(--gold); font-size: 11px; letter-spacing: .1em; display: flex; align-items: center; justify-content: center; background: rgba(10,11,22,.45); }
+.tb.down { background: rgba(255,241,201,.3); }
+#bA { right: max(20px, env(safe-area-inset-right)); bottom: max(44px, env(safe-area-inset-bottom)); width: 92px; height: 92px; }
+#bD { right: calc(max(20px, env(safe-area-inset-right)) + 104px); bottom: max(24px, env(safe-area-inset-bottom)); }
+.tb.sm { width: 58px; height: 58px; font-size: 9px; border-color: rgba(233,230,245,.5); color: var(--ink); }
+#bU { right: max(20px, env(safe-area-inset-right)); bottom: calc(max(44px, env(safe-area-inset-bottom)) + 104px); }
+#bR { right: calc(max(20px, env(safe-area-inset-right)) + 68px); bottom: calc(max(44px, env(safe-area-inset-bottom)) + 104px); }
+#bF { right: calc(max(20px, env(safe-area-inset-right)) + 136px); bottom: calc(max(44px, env(safe-area-inset-bottom)) + 96px); }
+.lab.npc i, .lab.prompt i { display: none; }
+.lab.npc { color: var(--gold); }
+.lab.prompt { color: #05060c; background: var(--gold); padding: 2px 7px; text-shadow: none; letter-spacing: .08em; }
+#bW { right: max(20px, env(safe-area-inset-right)); bottom: calc(max(44px, env(safe-area-inset-bottom)) + 170px); }
+#b1 { right: calc(max(20px, env(safe-area-inset-right)) + 68px); bottom: calc(max(44px, env(safe-area-inset-bottom)) + 170px); border-color: #ffb050; color: #ffb050; }
+#b2 { right: calc(max(20px, env(safe-area-inset-right)) + 136px); bottom: calc(max(44px, env(safe-area-inset-bottom)) + 162px); border-color: #a8e0ff; color: #a8e0ff; }
+#b3 { right: calc(max(20px, env(safe-area-inset-right)) + 204px); bottom: calc(max(44px, env(safe-area-inset-bottom)) + 150px); border-color: #ff8a6a; color: #ff8a6a; }
+body.cap #card, body.cap #msg, body.cap #hint, body.cap #tools, body.cap #arrow, body.cap #touch { display: none !important; }
+
+/* loot: four colours of rarity */
+.r0 { --rc: #cfcbe0; } .r1 { --rc: #6f9bff; } .r2 { --rc: #ffe066; } .r3 { --rc: #ff8a2a; }
+.lab.loot { color: var(--rc); background: rgba(4,5,10,.82); border: 1px solid var(--rc); padding: 1px 6px; text-shadow: none; font-size: 10px; }
+.lab.loot i { display: none; }
+.lab.loot.r3 { box-shadow: 0 0 12px rgba(255,138,42,.7); }
+.ft.loot { color: var(--rc); font-size: 15px; }
+.ft.leg { color: #ff8a2a; font-size: 30px; letter-spacing: .3em; text-shadow: 0 0 16px rgba(255,138,42,.9), 0 0 3px #000; }
+.ft.critx { color: #ff8a2a; font-size: 25px; }
+#slots span.bagk { color: var(--gold); border-color: var(--gold); }
+#bag { background: rgba(5,6,12,.86); align-items: center; justify-content: center; }
+#bag .box { width: min(980px, 96vw); max-height: 92vh; overflow: auto; border: 1px solid #c8c4e0; background: rgba(4,5,10,.96); padding: 16px 18px; text-align: left; }
+#bag h2 { margin: 0 0 12px; font-size: 14px; letter-spacing: .4em; color: var(--gold); display: flex; justify-content: space-between; align-items: center; }
+#bag .cols { display: grid; grid-template-columns: 1fr 1fr 1.1fr; gap: 14px; }
+#bag .col > span, .slot > span { display: block; font-size: 10px; letter-spacing: .3em; color: var(--dim); margin: 0 0 6px; }
+.slot { margin-bottom: 10px; }
+.it { border: 1px solid var(--rc, #3a3860); padding: 8px 10px; background: rgba(255,255,255,.02); }
+.it.empty { color: #4a4668; font-size: 11px; letter-spacing: .2em; }
+.it b { display: block; color: var(--rc); font-size: 13px; letter-spacing: .04em; }
+.it small { display: block; color: var(--dim); font-size: 9px; letter-spacing: .14em; margin-top: 2px; }
+.it ul { margin: 6px 0 0; padding: 0; list-style: none; font-size: 11px; line-height: 1.6; color: #a8c4ff; }
+.it p { margin: 6px 0 0; font-size: 11px; color: #ff8a2a; line-height: 1.5; }
+.it i { display: block; margin-top: 8px; font-style: normal; font-size: 10px; letter-spacing: .2em; color: var(--dim); }
+.it em { font-style: normal; } .up { color: #6fe08a !important; } .dn { color: #ff5a6a !important; }
+#gearTot { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 10px; font-size: 10px; color: var(--dim); letter-spacing: .08em; margin-top: 4px; }
+#gearTot b { color: #fff; }
+#bagList { display: flex; flex-direction: column; gap: 4px; max-height: 52vh; overflow: auto; }
+#bagList .row { text-align: left; color: var(--rc); border-color: #2a2840; padding: 7px 9px; font-size: 12px; letter-spacing: .02em; display: flex; justify-content: space-between; gap: 8px; }
+#bagList .row small { color: var(--dim); font-size: 9px; letter-spacing: .2em; text-transform: uppercase; }
+#bagList .row.sel { border-color: var(--rc); background: rgba(255,255,255,.06); }
+#bagList .none { font-size: 11px; color: var(--dim); line-height: 1.7; margin: 0; }
+#bagAct { gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+#bagAct button, #bag h2 button { font-size: 11px; padding: 7px 11px; }
+#bagEquip { border-color: var(--gold); color: var(--gold); }
+@media (max-width: 760px) { #bag .cols { grid-template-columns: 1fr; } #bagList { max-height: 30vh; } }
+/* the title's text sits on a dark band, so the letters running behind it never get in the way */
+#title .lead, #title .keys { background: rgba(5,6,12,.84); border: 1px solid #22203a; padding: 10px 18px; }
+#title .tag { background: rgba(5,6,12,.6); padding: 2px 10px; }
+@media (max-width: 560px) {
+  #panel { min-width: 0; max-width: 56vw; padding: 6px 8px 8px; }
+  #chapter { font-size: 10px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #hearts { font-size: 17px; } #ink, #lv { font-size: 10px; } .bar { width: 96px; height: 7px; } #word { font-size: 13px; letter-spacing: .2em; } #lanterns { font-size: 11px; }
+  #slots { flex-wrap: wrap; font-size: 9px; gap: 3px; }
+  #tools { max-width: 40vw; gap: 4px; } #tools button { padding: 6px 7px; font-size: 10px; letter-spacing: .06em; }
+}
+.ft.streak { color: #ffd060; font-size: 24px; letter-spacing: .12em; text-shadow: 0 0 14px rgba(255,208,96,.8), 0 0 3px #000; }
+.ft.mat { color: #c9b8ff; font-size: 13px; }
+.lab.npc.maker { color: #05060c; background: #c9b8ff; padding: 1px 6px; text-shadow: none; }
+#shop { background: rgba(5,6,12,.86); align-items: center; justify-content: center; }
+#shop .box { width: min(760px, 96vw); max-height: 92vh; overflow: auto; border: 1px solid #c8c4e0; background: rgba(4,5,10,.96); padding: 16px 18px; text-align: left; }
+#shop h2 { margin: 0 0 8px; font-size: 14px; letter-spacing: .3em; color: #c9b8ff; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+#shopLine { font-size: 12px; color: var(--ink); line-height: 1.6; min-height: 2.4em; }
+#shopMats { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 11px; letter-spacing: .14em; color: var(--dim); margin: 8px 0 12px; padding: 8px 10px; border: 1px solid #2a2840; }
+#shopMats b { color: #fff; font-size: 14px; } #shopMats small { flex-basis: 100%; letter-spacing: .02em; line-height: 1.5; font-size: 10px; }
+.rec { display: grid; grid-template-columns: 1fr auto auto; gap: 12px; align-items: center; border: 1px solid #3a3860; padding: 8px 10px; margin-bottom: 5px; }
+.rec b { display: block; font-size: 13px; color: var(--gold); letter-spacing: .04em; } .rec small { display: block; font-size: 10px; color: var(--dim); margin-top: 3px; line-height: 1.5; }
+.rec i { font-style: normal; font-size: 11px; color: #c9b8ff; white-space: nowrap; }
+.rec button { border-color: var(--gold); color: var(--gold); font-size: 11px; padding: 7px 11px; min-width: 104px; }
+.rec.off { opacity: .55; } .rec.off button { border-color: #3a3860; color: var(--dim); cursor: default; }
+.aud { margin-top: 22px; display: grid; gap: 12px; font-size: 11px; letter-spacing: .2em; color: var(--dim); width: min(420px, 86vw); }
+.aud label, .aud .tr { display: grid; grid-template-columns: 90px 1fr; align-items: center; gap: 12px; text-align: left; }
+.aud input[type=range] { width: 100%; accent-color: #fff1c9; touch-action: auto; height: 22px; }
+.aud .tr div { display: flex; align-items: center; gap: 10px; } .aud .tr span { flex: 1; text-align: center; color: var(--gold); font-weight: 800; letter-spacing: .3em; }
+@media (max-width: 560px) { .rec { grid-template-columns: 1fr auto; } .rec i { grid-column: 1; } #secrets { font-size: 9px; } }
+/* the bag as a grid of things drawn in symbols */
+#bag .box { width: min(1080px, 97vw); }
+#bag .cols { grid-template-columns: .95fr 1.25fr 1.05fr; }
+#bag pre { margin: 0; font: 800 11px/1.08 "JetBrains Mono", monospace; color: var(--rc, #c8c4e0); text-shadow: 0 0 8px color-mix(in srgb, var(--rc, #c8c4e0) 60%, transparent); white-space: pre; }
+#bagList, #bagWeapons { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; max-height: none; overflow: visible; }
+.tile { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 84px; padding: 7px 3px 5px; border: 1px solid #2a2840; background: rgba(255,255,255,.02); text-align: center; letter-spacing: 0; }
+button.tile { cursor: pointer; border-color: color-mix(in srgb, var(--rc, #c8c4e0) 45%, #1a1830); }
+.tile span { font-size: 9px; line-height: 1.25; color: var(--rc, #c8c4e0); letter-spacing: .02em; }
+.tile small { font-size: 8px; letter-spacing: .14em; color: var(--dim); }
+.tile.sel { border-color: var(--rc, #fff1c9); background: rgba(255,255,255,.08); box-shadow: 0 0 12px color-mix(in srgb, var(--rc, #fff1c9) 35%, transparent); }
+.tile.none pre { color: #2a2840; text-shadow: none; }
+.tile.wp { --rc: #e9e6f5; min-height: 78px; } .tile.wp.cur { --rc: #fff1c9; border-color: #fff1c9; } .tile.wp.locked { opacity: .4; }
+.it .hd { display: flex; gap: 12px; align-items: center; } .it .hd pre { font-size: 13px; }
+.it .fl { color: #a8a4c4; font-style: italic; margin: 8px 0 2px; font-size: 11px; line-height: 1.5; }
+.it.empty { display: flex; gap: 10px; align-items: center; line-height: 1.6; letter-spacing: .04em; } .it.empty pre { color: #3a3860; text-shadow: none; }
+.it.wpn { --rc: #fff1c9; }
+#bagMats { display: flex; gap: 14px; font-size: 11px; color: var(--dim); } #bagMats div { display: flex; gap: 6px; align-items: center; } #bagMats b { color: #fff; font-size: 13px; } #bagMats pre { color: #c9b8ff; }
+@media (max-width: 760px) { #bag .cols { grid-template-columns: 1fr; } .tile { min-height: 70px; } }
+#err { position: fixed; inset: 0; display: none; align-items: center; justify-content: center; padding: 30px; text-align: center; color: var(--pink); line-height: 1.7; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="UNWRITTEN game view"></canvas>
+
+<div id="hud" class="layer">
+  <div id="panel"><div id="chapter"></div>
+  <div id="hearts" aria-label="health"></div>
+  <div id="ink" aria-label="ink for spells"></div>
+  <div id="lv" aria-label="level and experience"></div>
+  <div id="word" aria-label="word to write"></div>
+  <div id="lanterns" aria-label="lanterns lit"></div>
+  <div id="secrets" aria-label="hidden caches found"></div>
+  <div id="slots" aria-label="weapon and spells"></div></div>
+  <div id="tools"><button id="zout" type="button" aria-label="zoom out">&minus;</button><button id="zmap" type="button" aria-label="toggle map view">MAP</button><button id="zin" type="button" aria-label="zoom in">+</button><button id="bagBtn" type="button" aria-label="open bag">BAG</button><button id="audBtn" type="button" aria-label="music and sound settings">&#9834;</button><button id="snd" type="button" aria-label="toggle sound">SOUND ON</button><button id="pz" type="button" aria-label="pause">II</button></div>
+  <div id="boss"><b>THE EDITOR</b><div id="bossbar"><div></div></div></div>
+  <div id="arrow">&gt;<small></small></div>
+  <div id="msg"></div>
+  <div id="hint"></div>
+</div>
+
+<div id="fx" class="layer"><div id="you2" class="lab you">Scribe</div><div id="prompt" class="lab prompt"></div></div>
+
+<div id="map" class="layer"><div class="ml"></div><div class="ml"></div><div class="ml"></div><div class="ml"></div><div class="ml"></div><div id="you">YOU<br>&#9660;</div></div>
+
+<div id="touch" class="layer">
+  <div id="stick"><div id="base"><div id="knob"></div></div></div>
+  <div id="bD" class="tb">DASH</div>
+  <div id="bU" class="tb sm">USE</div>
+  <div id="bR" class="tb sm">HORSE</div>
+  <div id="bF" class="tb sm">CAMP</div>
+  <div id="bW" class="tb sm">WPN</div>
+  <div id="b1" class="tb sm">FLAME</div>
+  <div id="b2" class="tb sm">BOLT</div>
+  <div id="b3" class="tb sm">BOMB</div>
+  <div id="bA" class="tb">STRIKE</div>
+</div>
+
+<div id="card" class="screen" style="pointer-events:none"><div class="n"></div><div class="t"></div><div class="s"></div></div>
+
+<div id="title" class="screen on">
+  <h1>UN<s>WRITTEN</s></h1>
+  <div class="tag">AN ASCII ACTION GAME &middot; ONE SMALL WORLD &middot; FIVE LANDS</div>
+  <div class="lead">Something is deleting the world, one word at a time. You are the last Scribe. It is an open world: no walls, five lands, any order. Ride, climb the towers, light fires, find the letters and write the world back.</div>
+  <div id="loading" class="tag" style="margin-top:30px;color:var(--gold)">WRITING THE WORLD...</div>
+  <div class="row" style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center"><button id="cont" class="go" type="button" style="display:none">CONTINUE</button><button id="start" class="go" type="button" style="visibility:hidden">NEW GAME</button></div>
+  <div class="keys" id="keys">WASD / ARROWS move &nbsp;·&nbsp; CLICK / J strike &nbsp;·&nbsp; SHIFT / K / RIGHT CLICK dash<br>R call or leave your horse &nbsp;·&nbsp; E climb a tower, talk &nbsp;·&nbsp; F light a campfire<br>Q switch weapon &nbsp;·&nbsp; 1 fire &nbsp;·&nbsp; 2 lightning &nbsp;·&nbsp; I bag &nbsp;·&nbsp; N next music track &nbsp;·&nbsp; ESC pause, volume<br>MOUSE WHEEL or + &minus; zoom &nbsp;·&nbsp; Z map &nbsp;·&nbsp; M sound &nbsp;·&nbsp; ESC pause</div>
+</div>
+
+<div id="bag" class="screen"><div class="box">
+  <h2><span>YOUR BAG <small id="bagCount" style="color:var(--dim);letter-spacing:.2em"></small></span><button id="bagClose" type="button">CLOSE [I]</button></h2>
+  <div class="cols">
+    <div class="col"><span>WORN</span><div id="gearSlots"></div><span style="margin-top:8px">TOTAL</span><div id="gearTot"></div><span style="margin-top:10px">MATERIALS</span><div id="bagMats"></div></div>
+    <div class="col"><span>CARRIED</span><div id="bagList"></div><span style="margin-top:10px">WEAPONS &middot; Q SWITCHES</span><div id="bagWeapons"></div></div>
+    <div class="col"><span>SELECTED</span><div id="bagInfo"></div><div id="bagAct" style="display:flex"><button id="bagEquip" type="button">WEAR IT</button><button id="bagSalv" type="button">SALVAGE: XP + DUST</button><button id="bagJunk" type="button">SALVAGE ALL GREY</button></div></div>
+  </div>
+</div></div>
+
+<div id="shop" class="screen"><div class="box">
+  <h2><span id="shopTitle"></span><button id="shopClose" type="button">CLOSE [E]</button></h2>
+  <div id="shopLine"></div><div id="shopMats"></div><div id="shopList"></div>
+</div></div>
+
+<div id="pause" class="screen"><div class="t" style="font-size:32px;font-weight:800;letter-spacing:.3em">PAUSED</div>
+  <div class="aud"><label>MUSIC <input id="volM" type="range" min="0" max="100" step="1" aria-label="music volume"></label><label>SOUNDS <input id="volS" type="range" min="0" max="100" step="1" aria-label="sound effects volume"></label>
+  <div class="tr">TRACK <div><button id="trPrev" type="button" aria-label="previous track">&lt;</button><span id="trName"></span><button id="trNext" type="button" aria-label="next track">&gt;</button></div></div></div><div class="row" style="margin-top:22px;display:flex;gap:10px"><button id="resume" type="button">RESUME</button><button id="quit" type="button">TITLE</button></div></div>
+
+<div id="end" class="screen">
+  <div class="t">THE END</div>
+  <div class="tag">YOU WROTE IT YOURSELF</div>
+  <div class="lead" id="stats"></div>
+  <div class="row"><button id="again" type="button">WRITE IT AGAIN</button><a id="share" class="btn" target="_blank" rel="noopener" href="./_offline-stub.js">POST YOUR TIME</a></div>
+</div>
+
+<div id="err">This game needs WebGL2. Try a current Chrome, Safari, Firefox or Edge.</div>
+<script type="module" src="js/game.js"></script>
+</body>
+</html>

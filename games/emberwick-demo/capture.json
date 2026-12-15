@@ -1,0 +1,18 @@
+{
+  "url": "https://xikhar.github.io/emberwick-demo/",
+  "final_url": "https://xikhar.github.io/emberwick-demo/",
+  "slug": "emberwick-demo",
+  "title": "Emberwick",
+  "captured_at": "2026-12-13T14:17:50.324668+00:00",
+  "assets": {
+    "https://xikhar.github.io/emberwick-demo/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 11440986,
+      "status": 200
+    }
+  },
+  "entry": "index.html",
+  "source_repo": "xikhar/emberwick-demo",
+  "source_method": "repo-fallback"
+}
