@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head><script>
+(function(){try{
+  var fake={register:function(){return Promise.resolve({addEventListener:function(){},update:function(){return Promise.resolve()}})},
+    getRegistration:function(){return Promise.resolve()},getRegistrations:function(){return Promise.resolve([])},
+    addEventListener:function(){},controller:null};
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:fake});
+}catch(e){}})();
+</script>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Drive to 2077</title>
+<meta name="description" content="Drive well and the graphics jump forward, from 1977 pixels to a 2077 dream. Crash and you go back in time.">
+<link rel="canonical" href="./index.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Drive to 2077">
+<meta property="og:title" content="Drive to 2077">
+<meta property="og:description" content="Drive well and the graphics jump forward, from 1977 pixels to a 2077 dream. Crash and you go back in time.">
+<meta property="og:url" content="./index.html">
+<meta property="og:image" content="./card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="./app.webmanifest">
+<link rel="apple-touch-icon" href="./icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Drive to 2077">
+  <script type="module" crossorigin src="./assets/index-DhntV4kG.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-aMJsbxp8.css">
+</head>
+<body>
+<canvas id="gl"></canvas><canvas id="hud"></canvas>
+<picture><source srcset="poster-tall.webp" media="(max-aspect-ratio:1/1)"><img id="poster" src="./poster.webp" alt=""></picture>
+<div id="ui"></div>
+<div id="fail" hidden><h2>Drive to 2077</h2><p id="why"></p><button class="main" id="retry"><span>Try again</span></button></div>
+<script>
+// if the game itself cannot start, say so in plain words instead of leaving a still picture
+(function(){var f=document.getElementById('fail'),gl=null;try{gl=document.createElement('canvas').getContext('webgl2')}catch(e){}
+function show(t){if(window.GAME||!f.hidden)return;document.getElementById('why').textContent=t;f.hidden=false}
+document.getElementById('retry').onclick=function(){location.reload()};
+if(!gl){window.NOGL=1;show('This browser cannot draw the game. Open the page in Safari, Chrome or Firefox, or update your browser.')}else{var x=gl.getExtension('WEBGL_lose_context');if(x)x.loseContext()}
+addEventListener('error',function(e){show(e.target&&e.target.src?'The connection dropped while loading. Try again.':'The game could not start here. Try again, or open the page in Safari, Chrome or Firefox.')},true)})();
+</script>
+</body>
+</html>

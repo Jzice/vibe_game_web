@@ -1,0 +1,163 @@
+{
+  "url": "https://kerem-turhan.github.io/drive-to-2077/",
+  "final_url": "https://kerem-turhan.github.io/drive-to-2077/",
+  "slug": "drive-to-2077",
+  "title": "Drive to 2077",
+  "description": "Drive well and the graphics jump forward, from 1977 pixels to a 2077 dream. Crash and you go back in time.",
+  "captured_at": "2026-12-24T15:44:31.400417+00:00",
+  "assets": {
+    "https://kerem-turhan.github.io/drive-to-2077/": {
+      "path": "index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size": 3126,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/assets/index-aMJsbxp8.css": {
+      "path": "assets/index-aMJsbxp8.css",
+      "content_type": "text/css; charset=utf-8",
+      "size": 5181,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/assets/index-DhntV4kG.js": {
+      "path": "assets/index-DhntV4kG.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 777698,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/poster.webp": {
+      "path": "poster.webp",
+      "content_type": "image/webp",
+      "size": 75272,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/assets/e2027-BNYqxMFy.js": {
+      "path": "assets/e2027-BNYqxMFy.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 28293,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/assets/BufferGeometryUtils-Ue20h_CR.js": {
+      "path": "assets/BufferGeometryUtils-Ue20h_CR.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 6143,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/assets/post-DIFztkqj.js": {
+      "path": "assets/post-DIFztkqj.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 87412,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/assets/e1977-Dqt6lkb8.js": {
+      "path": "assets/e1977-Dqt6lkb8.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 22343,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/assets/audio.worker-CoIhAcSy.js": {
+      "path": "assets/audio.worker-CoIhAcSy.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 35167,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/assets/e1980-B2IwH50q.js": {
+      "path": "assets/e1980-B2IwH50q.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 22218,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/assets/e1985-xwIyb0BK.js": {
+      "path": "assets/e1985-xwIyb0BK.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 32588,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/favicon.svg": {
+      "path": "favicon.svg",
+      "content_type": "image/svg+xml",
+      "size": 315,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/app.webmanifest": {
+      "path": "app.webmanifest",
+      "content_type": "application/manifest+json; charset=utf-8",
+      "size": 568,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/icon-180.png": {
+      "path": "icon-180.png",
+      "content_type": "image/png",
+      "size": 593,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/poster-tall.webp": {
+      "path": "poster-tall.webp",
+      "content_type": "image/webp",
+      "size": 55814,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/card.jpg": {
+      "path": "card.jpg",
+      "content_type": "image/jpeg",
+      "size": 104708,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/assets/e2035-RLWepq-r.js": {
+      "path": "assets/e2035-RLWepq-r.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 50642,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/assets/render-B9Fzv1Fb.js": {
+      "path": "assets/render-B9Fzv1Fb.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 33204,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/assets/e2077-BVZ4YsK1.js": {
+      "path": "assets/e2077-BVZ4YsK1.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 47248,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/assets/e2013-DndiWb0c.js": {
+      "path": "assets/e2013-DndiWb0c.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 68469,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/assets/e1996-BM3bFM7X.js": {
+      "path": "assets/e1996-BM3bFM7X.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 32217,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/assets/e2050-xzv2EJvh.js": {
+      "path": "assets/e2050-xzv2EJvh.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 59740,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/assets/e2007-3n6Q_hZ-.js": {
+      "path": "assets/e2007-3n6Q_hZ-.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 33298,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/assets/e2001-DDlzwQeJ.js": {
+      "path": "assets/e2001-DDlzwQeJ.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 47657,
+      "status": 200
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/assets/e1991-DuPEUr6V.js": {
+      "path": "assets/e1991-DuPEUr6V.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "size": 39951,
+      "status": 200
+    }
+  },
+  "failures": [],
+  "attempt": 1,
+  "entry": "index.html"
+}

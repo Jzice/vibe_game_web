@@ -1,0 +1,5 @@
+{
+  "name": "Drive to 2077", "short_name": "Drive to 2077", "description": "Drive well and the graphics jump forward, from 1977 pixels to a 2077 dream.",
+  "id": "./", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#000000", "theme_color": "#000000", "categories": ["games"],
+  "icons": [{ "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }, { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }, { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" }]
+}
